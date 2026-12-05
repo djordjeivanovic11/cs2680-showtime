@@ -215,7 +215,8 @@ of 14 November.
   the system and are not a held-out test.
 - **Baselines:** hand animation, AI video models, stock-clip generators and code frameworks, by their published
   prices and documented limits (Table 1, Figure 5). Every one is an estimate; Showtime's row mixes logged credits
-  with estimated compute.
+  with estimated compute. None of them was run on my questions, and the by-hand workflow was not timed (see
+  Limitations); the one baseline run on the held-out questions is plain Claude Code ("Alone").
 - **Metrics:** dollars per film (voice, music, render, and Claude usage as context), time per film (agent minutes,
   wall clock, render minutes split into drawing and encoding), whether the content is right (reviewer fix items,
   a number-to-ledger string check), check results, determinism (frame hashes), and Instagram skip rate, watch time
@@ -519,6 +520,14 @@ they are a development set, not a test set. And the checks were re-run with rule
 made, so Table 2 mostly measures films made before the rule.[^gates] Nothing ran head to head with another product (the only control is plain Claude, below),
 and a price list can miss a tool's real cost per usable video in either direction (retries, unused allowance,
 sales). The AI-video "one take" figure is a floor no one reaches.[^cost]
+
+**The two baselines the course asks for.** The product track asks for the strongest existing system run on my
+own tasks, and the by-hand workflow timed before the tool changed it. I did neither in full. The other tools (AI
+video models, explainer generators, a freelance animator or studio) are compared by their published prices and
+documented limits, not run on my six held-out questions; the only system run on those questions is plain Claude
+Code in an empty folder ("Alone"), a frontier model given the same input. And I never timed making a film by hand:
+the 125% tier planned one hand-made film, and I did not make it. So every comparison with hand work rests on
+published rates, and this post does not measure whether Showtime is faster than doing the job by hand.
 
 **The controlled comparison.** Every grade in it comes from a model, the same family as the systems it grades,
 and so does the preference judge. People have graded nothing yet: the blank sheets for two human fact-checkers

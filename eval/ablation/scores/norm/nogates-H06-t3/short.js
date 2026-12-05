@@ -1,0 +1,21 @@
+export const BEATS = [
+  { id: "b1", plate: ["a *jam*.", "where's the crash?"] },
+  { id: "b2", plate: [] },
+  { id: "b3", plate: ["no crash.", "no *roadworks*."] },
+  { id: "b4", plate: ["the road's a *circle*."] },
+  { id: "b5", plate: ["*22* cars. 230 m.", "nothing else."] },
+  { id: "b6", plate: ["the rule: hold *30*.", "don't hit anyone."] },
+  { id: "b7", plate: ["a tiny *wobble*"] },
+  { id: "b8", plate: ["it *grows*."] },
+  { id: "b9", plate: ["*3 minutes* in:", "a full stop."] },
+  { id: "b10", plate: ["no bottleneck", "*needed*."] },
+  { id: "b11", plate: ["the jam itself:", "which *way*?"] },
+  { id: "b12", plate: [] },
+  { id: "b13", plate: ["*backwards*,", "about 20 km/h"] },
+  { id: "b14", plate: ["in at the back,", "out at the *front*."] },
+  { id: "b15", plate: ["highway, *1967*:", "same speed."] },
+  { id: "b16", plate: ["no crash needed.", "just cars too *close*."] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+];
+export default { beats: BEATS };

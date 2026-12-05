@@ -1,0 +1,44 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9e86b63d	1	1	plate	boomerang, thrown flat									
+9e86b63d	2	1	say	My first throw too. Like a frisbee.									
+9e86b63d	3	2	plate	so why do they come back?									
+9e86b63d	4	3	plate	thrown almost upright									
+9e86b63d	5	3	say	Pros do this. I'd have bet it was the mistake.									
+9e86b63d	6	4	plate	each arm is a wing									
+9e86b63d	7	4	say	So the lift shoves it sideways, not up.									
+9e86b63d	8	5	plate	never aimed back									
+9e86b63d	9	5	say	It's going round, and you're standing on the circle.									
+9e86b63d	10	6	plate	top arm: flight + spin / bottom: flight − spin									
+9e86b63d	11	6	say	Nerd bit: the two arms don't feel the same wind.	two								
+9e86b63d	12	7	plate	tip spin vs the throw?									
+9e86b63d	13	7	say	Spin speed at the tips, next to the throw? I'll guess half.									
+9e86b63d	14	9	plate	1.41 times the throw	1.41								
+9e86b63d	15	10	say	Half, I said. The bottom tip's flying backwards through the air.									
+9e86b63d	16	11	plate	the top arm wins									
+9e86b63d	17	11	say	Lift goes with speed squared, so it's not even close.									
+9e86b63d	18	12	plate	pushed to tip, it turns									
+9e86b63d	19	12	say	That's the gyroscope rule, and it never gets less weird.									
+9e86b63d	20	13	plate	a little turn every spin									
+9e86b63d	21	13	say	All the way round, back to you.									
+9e86b63d	22	14	plate	throw it harder?									
+9e86b63d	23	14	say	Surely it goes further.									
+9e86b63d	24	15	plate	same circle									
+9e86b63d	25	15	say	Hugh Hunt's maths: the loop's size ignores your arm completely.									
+9e86b63d	26	16	plate	solved 1838. no name.	1838								
+9e86b63d	27	16	say	Then forgotten for a century. Sign your work, people.									
+9e86b63d	28	17	say	And it comes home flat, just how I threw it first.									
+

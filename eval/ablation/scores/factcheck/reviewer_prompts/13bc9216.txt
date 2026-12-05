@@ -1,0 +1,42 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do traffic jams appear out of nowhere?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+13bc9216	1	1	plate	a jam out of nowhere?									
+13bc9216	2	1	say	Nobody crashed, nobody merged, and still, this.									
+13bc9216	3	2	plate	a jam out of nowhere? / nothing ahead.									
+13bc9216	4	3	plate	a test ring, 2008	2008								
+13bc9216	5	3	say	I'm Annika, and I'd blame whoever's up front. Except there's no front.									
+13bc9216	6	4	plate	told: hold 30 km/h	30								
+13bc9216	7	4	say	Physicists in Japan gave the drivers one job. Honestly, the easiest exam ever.	one								
+13bc9216	8	5	plate	one tiny wobble	one								
+13bc9216	9	5	say	Then one driver eases off the gas, just a touch.	one								
+13bc9216	10	6	plate	each brakes a bit harder									
+13bc9216	11	6	say	The one behind sees it late and brakes harder, the next one later and harder still, and round it goes.	one one								
+13bc9216	12	7	plate	no bad driver.									
+13bc9216	13	7	say	The villain? Everyone.									
+13bc9216	14	8	plate	how few cars / can do this?									
+13bc9216	15	8	say	My bet: you'd need a whole motorway's worth.									
+13bc9216	16	10	plate	22 cars.	22								
+13bc9216	17	11	say	Oh, come on. Twenty-two? That's not traffic, that's a car park.	twenty two								
+13bc9216	18	12	plate	too close to absorb a brake									
+13bc9216	19	12	say	Packed this tight, no gap is big enough to soak up one little brake.	one								
+13bc9216	20	13	say	Physicists file this right next to water freezing: a phase transition.									
+13bc9216	21	14	plate	the jam drives backwards									
+13bc9216	22	14	say	Now watch the red: every car goes forward, and the jam slides the other way.									
+13bc9216	23	15	plate	same jam, real road									
+13bc9216	24	15	say	That's the stop you hit on the highway, long after the wobble's gone.									
+13bc9216	25	16	plate	22 cars. no cause.	22								
+13bc9216	26	16	say	No crash up there. You're just inside one of these.	one								
+

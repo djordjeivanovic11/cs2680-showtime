@@ -1,0 +1,21 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d2805117	1	1	plate	why don't spiders stick / to their own webs?		N	N	n/a			model:claude-opus-5-5	0.6	
+d2805117	2	1	say	That's glue. And she's standing in it.		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	3	2	plate	the spokes are / dry		Y	N	supported		Sahni V, Blackledge TA, Dhinojwala A 2010, Nature Communications 1:19, doi:10.1038/ncomms1019	model:claude-opus-5-5		
+d2805117	4	2	say	The usual answer: only the spiral's sticky, so she sticks to the spokes.		Y	N	supported		Sahni V, Blackledge TA, Dhinojwala A 2010, Nature Communications 1:19, doi:10.1038/ncomms1019	model:claude-opus-5-5		Framed as the common belief and corrected in items 6-7; only the spiral capture thread being sticky is accurate.
+d2805117	5	3	say	I'm Annika, and I'd have bet on that too. Then Briceño and Eberhard filmed one building.	one	Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		one here means a spider, not a count; the study used video.
+d2805117	6	4	plate	she touches the / glue anyway		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	7	4	say	Lap after lap, her legs press right on the fresh glue.		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	8	5	say	So how many times does she touch her own glue, building one web? Guess.	one	N	N	n/a			model:claude-opus-5-5		
+d2805117	9	6	plate	hundreds to thousands / of touches, one web	one	Y	Y	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		"Matches the abstract wording ""hundreds to thousands"" of leg contacts per orb; it counts contacts, not legs."
+d2805117	10	7	say	Barefoot, every time. I'd be stuck at touch one.	one	N	N	n/a			model:claude-opus-5-5		
+d2805117	11	8	plate	hairs on / the hairs		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	12	8	say	Trick one: her legs are covered in branched hairs, so the glue meets their tips, not the leg.	one	Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	13	9	say	The paper calls them drip-tip setae. Hairs. Fancy hairs.		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	14	10	say	Trick two is footwork: a careful tap in, a careful pull out.	two	Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	15	11	plate	washed leg: / it sticks		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	16	11	say	Trick three turned up in the lab. Wash a leg in solvent and it sticks.	three	Y	Y	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		Third of the three traits; isolated legs washed in hexane and water stuck more.
+d2805117	17	12	plate	a non-stick / coat		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		"Matches the paper's ""anti-adhesive surfaces""; does not claim oil and is given as one of three traits."
+d2805117	18	12	say	So the clean leg's the sticky one. That's backwards, and I love it.	one	Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	19	13	say	That's the answer: hairs that barely touch, careful steps, and a coating the glue won't grab.		Y	N	supported		Briceño RD, Eberhard WG 2012, Naturwissenschaften 99(4):337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+d2805117	20	14	say	I watch spiders build in slow motion. Recreationally.		N	N	n/a			model:claude-opus-5-5		

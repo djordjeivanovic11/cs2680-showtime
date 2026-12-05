@@ -1,0 +1,157 @@
+{
+ "run_id": "nohooks-H06-t3",
+ "arm": "nohooks",
+ "qid": "H06",
+ "trial": 3,
+ "question": "why do traffic jams appear out of nowhere?",
+ "category": "S",
+ "title": "why do traffic jams come from nowhere?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "traffic jam,",
+    "*nothing* ahead?"
+   ],
+   "say": "Nobody crashed, no roadworks, nobody's even *merging*.",
+   "picture": "frame one (L1): camera LOW at bumper height, locked just ahead of the jam's front car and looking back along it: a long knot of lit red brake lights curving gently away (the ring's bend, not yet readable as a ring), warm late sun raking across the asphalt; the hero's mustard hatchback is third in the knot, the driver's face through the windscreen bored, chin up (no hands visible); the other half of the frame is the road AHEAD, clean, empty, dashed centre line glinting to the horizon. The meter 'brake lights on' 7 beside the square. At 0.5 s the front car's brake lights go off and it rolls away out of frame (a soft tyre tick), and the red knot visibly slides back one car (the first change). Never a top-down motorway; no skyline"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "the jam drives",
+    "*backwards*"
+   ],
+   "say": "Annika, hi. Watch the *red*.",
+   "picture": "the twist (L2), the reverse follow begins: the camera lifts to about roof height and starts drifting BACKWARDS along the road, locked to the red knot; cars arrive at the knot's tail from the bottom of frame, brake lights flare on, crawl through, lights off, roll away out the top; the knot holds its shape in frame while the asphalt slides forwards under it. Muted, the plate plus the sliding road carry it; her hello is a direction, not a claim (rule: hello never on frame one, carries a dare/take)"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Every car gets through it, and the jam just grabs whoever's next in *line*.",
+   "picture": "the hero's hatchback leaves the front of the knot (its driver's face: brief relief, eyebrows up), accelerates away out of frame; the camera does NOT follow it, it stays on the knot, and a new car (blue estate) brakes into the tail. The meter wobbles 6-8 as cars enter and leave (R1)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "*22* cars, a circle,",
+    "no obstacles"
+   ],
+   "say": "Physicists in Japan did it on purpose: everyone told to hold *thirty*.",
+   "picture": "the reveal (L5, L6, L13): a crane up from the knot to high overhead: the road is a closed circle of asphalt (230 m round) on a wide flat field, 22 cars on it, the red knot on one side; nothing on the ring but cars. At 2.0 s the picture Bayer-dithers to the same ring at the run's start (a small 'reconstruction' tag, R1): 22 cars evenly spaced, every brake light off, all rolling at one speed; a small painted '30' on the asphalt (the speed they were asked to hold, L5). The meter drops to 0"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "one tiny *slowdown*"
+   ],
+   "say": "Then somebody eases off. Barely a *blink*.",
+   "picture": "the trigger (L3): the camera swoops down to the hero's hatchback in the even ring; the driver's eyes drift to the field for a moment; ONE brake light flickers on for about 0.3 s (the transient: a tiny click) and the gap ahead of the car behind shrinks a little. The meter ticks 0 to 1. No phone, no cause shown: the fluctuation is ordinary"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "it *grows*"
+   ],
+   "say": "The driver behind brakes a bit harder, and the next, harder *still*.",
+   "picture": "the mechanism (L3, ours wording): the reverse follow again, the camera drifting back car by car from the hatchback: each brake light behind comes on a beat later and BRIGHTER/LONGER than the one in front (glow radius grows, each one a slightly lower click in pitch); the gaps compress into a bunching concertina. The meter climbs 1, 2, 4, 7, 9 on the clicks (R1)"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "A few cars back, someone stops dead behind nothing at *all*.",
+   "picture": "the standstill (L4): the camera settles low on a cream van that rolls to a complete stop, its driver (face through the windscreen) leaning sideways to look past the car ahead: open road beyond it, then that car moves off. The meter holds 9. A short tyre squeak; the music thins under 'nothing at all'"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "meet the *culprit*"
+   ],
+   "say": "On a circle, your own jam comes round to *collect* you.",
+   "picture": "turn 1 (L2, L7): overhead, fast: the red knot crawls BACKWARDS around the ring while the cars run forwards, and the mustard hatchback laps round towards it; the camera drops to the hatchback's windscreen: the driver sees red ahead, eyes wide, then the slow resigned blink (the hero's reaction carries the gag muted); its own brake lights join the knot. 'meet the culprit' sits by the hatchback, an arrow-free label"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "no obstacle.",
+    "just a *wave*."
+   ],
+   "say": "That's the cause: one small slowdown, made bigger by every driver *behind*.",
+   "picture": "THE ANSWER (L1, L3): overhead of the whole ring; the brake lights draw the wave as a single red band thickening as it travels backwards; for the line the camera rides the band backward round a quarter of the ring (the signature move, now readable). The answer is said once, plainly; retellable alone"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "The paper's verdict: a bottleneck's only the *trigger*.",
+   "picture": "her nerd aside (L14, S1 abstract): the camera skims low over the empty side of the ring; a single orange traffic cone pops up on the asphalt with a soft knock, the red band reaches it, and the cone is plainly NOT where the band began (it formed behind it, upstream); the cone fades. Source cue on through b10"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "how many *calm* cars?"
+   ],
+   "say": "Another team tried the fix. My bet? Half the *ring*.",
+   "picture": "the guess (L8, L12): a second ring (paler concrete, a different field, small tag 'another team, 2018'), 22 cars, the red wave already running; beside it the meter label flips to 'calm cars' and shows '?'; on 'half', eleven cars get a soft white outline one by one (her bet, drawn), each with a light tick; the music rises"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no voice; the eleven outlines flicker off together; a slow push-in on ONE plain white car in the ring; the music cuts to silence on the last half-beat so the number slams in"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "*1* steady car"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L9): snap-in; the plain white car (no face, no make, R2) glows white at its edges; the meter reads 'steady cars' 1 and the square hops with the 'Whaaaat?'; behind it, the red wave in the ring flickers, already thinner. The voice rests"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "One. I lost by ten *cars*.",
+   "picture": "her reaction, a correction of her own bet (L12 ours): ten of the eleven ghost outlines from b11 reappear and pop out one by one with ten light ticks (the arithmetic, drawn), leaving the white car alone"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "holds its *speed*"
+   ],
+   "say": "Everyone behind it stopped stopping. The waves just died *out*.",
+   "picture": "the mechanism of the fix (L10): the reverse follow one last time, now behind the white car: it rolls on at an even speed and lets the gap ahead open and close (no brake light), and behind it each car's brake light comes on dimmer and shorter than the last, then not at all; the red band thins to nothing. The meter label returns to 'brake lights on' and falls 9 to 0 (R1)"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "I read every paper to the fuel *table*.",
+   "picture": "the follow line (her nerdiness, true about the channel): overhead, the smooth ring; above each car a small fuel gauge draws itself, needles at rest. No plate (the line is the follow)"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "Up to forty percent less *fuel*.",
+   "picture": "turn 2, the scale-up (L11): all 22 gauges twitch at once and settle higher in unison with a single chord; no number on screen (one number per film; the 40% is spoken only)"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "One calm car, for everybody behind it. Lovely, *actually*.",
+   "picture": "the leak (plain, the deadpan drops; L9, L10): low behind the white car, golden light, the smooth ring of cars ahead and behind; the hatchback's driver, two cars back, finally relaxed, eyes half-closed in the sun. 'actually' gets no hit"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "the seam: the camera lowers to bumper height at the front of a fresh red knot on the first ring (the white car is gone: the replay is the uncontrolled ring); the ring's far side Bayer-dithers into frame one's empty road ahead; the knot rebuilt car for car as in frame one, the hatchback third; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b20",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why do traffic jams appear out of nowhere? (eval-h06)\n\nEvery claim the film makes, on screen or spoken, with its source. Grades: **A** read in the primary source\nitself (quote given); **B** from the publisher's or university's own release about the primary source, not yet\nread in the paper's body; **ours** = our arithmetic on ledger numbers or our plain wording of a sourced\nsentence; **recon** = a reconstruction drawn for the film, labelled, never a claim. Checked 2026-12-04.\n\n## Sources\n\n- **S1** Sugiyama Y., Fukui M., Kikuchi M., Hasebe K., Nakayama A., Nishinari K., Tadaki S., Yukawa S.,\n  \"Traffic jams without bottlenecks: experimental evidence for the physical mechanism of the formation of a\n  jam\", *New Journal of Physics* 10 (2008) 033001, doi 10.1088/1367-2630/10/3/033001 (open access).\n  Read: the abstract (iopscience.iop.org). The body PDF could not be read in this session; see Open items.\n- **S2** Institute of Physics press release on S1, 4 March 2008 (EurekAlert news release 677375; carried by\n  ScienceDaily 080304075707 and phys.org 2008-03). The publisher's own description of the experiment.\n- **S3** Stern R. E., Cui S., Delle Monache M. L., Bhadani R., Bunting M., Churchill M., Hamilton N., Haulcy R.,\n  Pohlmann H., Wu F., Piccoli B., Seibold B., Sprinkle J., Work D. B., \"Dissipation of stop-and-go waves via\n  control of autonomous vehicles: Field experiments\", *Transportation Research Part C* 89 (2018) 205-221;\n  preprint arXiv:1705.01693. Read: the abstract and the v1 HTML (sections 1.2 and 2.1 verbatim).\n\n## Claims\n\n| ID | Claim in the film | Where | Source and quote | Grade |\n|---|---|---|---|---|\n| L1 | A jam can form with no obstacle, no bottleneck, no crash ahead | b1 plate, b1 line, b4 plate, b9 | S1 abstract: \"a bottleneck is only a trigger and not the essential origin of a traffic jam\"; the experiment is a circuit with no bottleneck (title: \"Traffic jams without bottlenecks\") | A |\n| L2 | The jam moves backwards while the cars move forwards | b2 plate, b3 line, b8 | S1 abstract: \"all the vehicles are moving ... with the same velocity. Finally, a jam cluster appears and propagates backward like a solitary wave with the same speed as that of a jam cluster on a highway.\" Cars never reverse; \"backwards\" is the jam's motion | A |\n| L3 | A tiny slowdown grows as it passes back down the line (\"brakes a bit harder, and the next, harder still\") | b5, b6, b9 | S1 abstract: \"Even a tiny fluctuation grows larger and then the homogeneous movement cannot be maintained.\" The line's \"harder, harder still\" is our plain wording of \"grows larger\" | A + ours (wording) |\n| L4 | Some cars come to a full stop with nothing in front of them | b7 | S2: the effect of a driver altering speed \"reverberated around the track and led to brief standstills\" | B |\n| L5 | The experiment: 22 cars on a circular track (230 m round), drivers asked to hold a steady 30 km/h | b4 plate (\"22 cars\"), b4 line (\"told to hold thirty\") | S2: 22 drivers spaced around a 230-metre track, asked to proceed as steadily as possible at 30 km/h | B (confirm in S1 body before lock) |\n| L6 | The team was in Japan (\"physicists in Japan\") | b4 line | S1 author affiliations (Nagoya University and other Japanese universities); S2 | B |\n| L7 | On a circle, the jam comes back round to the car that started it | b8 plate and line | Follows from L2 on a closed loop: a backward-moving cluster on a ring returns to every position. Our reading of S1's set-up; on a straight road it would not come back, and the film says \"on a circle\" | ours (from L2) |\n| L8 | Another team tried to remove the wave | b11 line | S3 (a different team, a different ring: \"a single-lane circular track ... (260 meter circumference) with 21 to 22 vehicles\", sec. 2.1) | A |\n| L9 | **THE NUMBER: 1 steady car** dissolved the stop-and-go waves | b13 plate, meter payoff, b14 | S3 sec. 2.1: \"We underscore that *only one* vehicle is ever controlled to dampen the traffic wave, either via automation of the vehicle velocity or through the trained driver.\" Abstract: waves \"can be dampened by controlling the velocity of a single vehicle in the flow\" | A |\n| L10 | The steady car did it by controlling its speed, and the waves died out behind it | b15 | S3 abstract (as L9): \"controlling the velocity of a single vehicle\". \"Died out\" = the paper's \"dampen\"/\"dissipation\" | A |\n| L11 | Up to forty percent less fuel | b17 line (spoken only, never a plate) | S3 sec. 1.2: \"the Lagrangian control results in up to 40% less fuel consumption, and a throughput increase of up to 15%\" | A |\n| L12 | Her bet: \"half the ring\"; \"I lost by ten cars\" | b11, b14 | Ours: the film's ring has 22 cars (L13); half is 11; 11 - 1 = 10. (S3's rings were 21-22 cars, so on a 21-car ring it would be 9.5) | ours |\n| L13 | Ring size in the film's ring shot: 22 cars | b4, b8, b15 pictures | S2 (Sugiyama's 22); S3's ring is 21-22 cars, so one ring of 22 serves both, the size accurate for both | B / A |\n| L14 | The paper's verdict: \"a bottleneck's only the trigger\" | b10 line | S1 abstract verbatim: \"a bottleneck is only a trigger and not the essential origin of a traffic jam\". Spoken as a close paraphrase introduced as \"the paper's verdict\", never as a direct quote on screen | A |\n\n## Reconstructions (labelled, never claims)\n\n- **R1** The motion of every car, the brake lights and the \"brake lights on\" meter come from our own baked\n  car-following simulation of a 22-car ring, drawn to show L2-L4. Its counts are illustrative; the meter's\n  label carries \"our sim\" in the plan, and no on-screen number except \"22 cars\" and \"1\" comes from it.\n- **R2** The steady car is drawn as a plain white car; S3's vehicle make, colour and sensors are not used.\n- **R3** The hero (the mustard hatchback's driver, face through the windscreen) is invented for the film; no\n  real driver in S1 or S3 is depicted or named.\n\n## Cut (true but not used)\n\n- The jam's backward speed, about 20 km/h, \"the same as on real roads\": found only in press coverage\n  quoting Sugiyama, not in the abstract; S1 says only \"the same speed as that of a jam cluster on a highway\".\n  Off screen until read in the S1 body.\n- S3's run-by-run fuel results (42.5%, 22.1%, 28.1%) and the braking and velocity spread reductions (74-81%):\n  read only through a summary of section 4.2, not verbatim. To the caption only after checking.\n- The throughput increase of up to 15% (S3 sec. 1.2): true, cut for one idea per beat.\n- The experiment's date (run in 2001 per a Japanese conference report, published 2008): not needed.\n- Advice to the viewer on how to drive (\"be the steady one\"): S3 tests a controlled or trained vehicle, not\n  everyday drivers; the film doesn't give driving advice.\n\n## Open items before lock\n\n1. Read S1's body (the PDF would not open here) to confirm L5 (22 cars, 230 m, 30 km/h) at grade A.\n2. Confirm in S3's section 4 which experiments ran 22 vehicles (L13).\n",
+ "read_from": "beats.json"
+}

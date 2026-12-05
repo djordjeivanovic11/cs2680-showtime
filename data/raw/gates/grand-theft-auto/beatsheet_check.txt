@@ -1,0 +1,22 @@
+# Beat sheet: why is stealing a car "grand theft auto"?
+
+13 beats · 72.50 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.63 (9) | why is stealing a car / *grand theft auto*? |  | frame one: a drive-in car park at night under amber lamps, seen from the screen's side: two rows of parked cars with sleepy headlamp faces lit by the flicker of the film; the camera cranes up and back to show the whole lot, the palms, the projection hut and its beam, and a round ring clock on a pylon that starts to drain |
+| b2 | 5.63 | 8.13 (13) |  |  | the whole lot from high up, the ring draining above it; cut to the ring close: a car shape inside it, moths in its light, the edge running down |
+| b3 | 13.75 | 6.25 (10) |  |  | over the cars' roofs to the big screen: a game pad on it; the film gate flickers and the pad becomes a charge sheet with one line lit (labels: charge, grand theft, auto); the small ring keeps running in the screen's corner |
+| b4 | 20.00 | 8.13 (13) | california penal code *487* |  | the screen: a law book opens, lines of text run down the page as a list, the camera pushes in and one entry lights up (label: an automobile); the front row's eyes follow it |
+| b5 | 28.13 | 6.88 (11) | florida: a *felony* |  | low between two cars looking up at the screen past the palms: the page turns, a new entry lights (label: a motor vehicle), a stamp comes down on it (label: third degree) |
+| b6 | 35.00 | 4.38 (7) |  |  | back to the high view of the whole lot, every car where it was; the ring is nearly empty, the lamps hum, the last seconds tick |
+| b7 | 39.38 | 3.13 (5) | a car stolen / every *37* seconds |  | the ring runs out: the teal sedan in the front row blinks and is gone, its bay empty under the lamp; the square hops. Cut close: the cars either side snap awake and stare at the gap |
+| b8 | 42.50 | 6.88 (11) | *850,708* stolen / in 2024 |  | the camera climbs until the drive-in is one block in a car park that runs to the horizon, 8,507 dots of 100 cars each; lamp by lamp the dots go out in a wave (labels: 1 dot = 100 cars, a year, sped up) |
+| b9 | 49.38 | 5.63 (9) | thefts down *17%* / biggest drop in 40 years |  | the second turn: the wave stops short. The camera glides to the far block that is still full and still lit, the cars the year before would have lost (label: 170,021 fewer than 2023) |
+| b10 | 55.00 | 6.25 (10) | named in *1997* |  | the screen again: the charge sheet folds into the game pad; cut to the side of the lot, real palms moving over the cars in warm light, the ring still draining behind them |
+| b11 | 61.25 | 6.88 (11) | a real charge, / every *37* seconds |  | the high view of the lot with its one empty bay, the ring a third gone; the camera cranes down the way it came, towards the two front rows |
+| b12 | 68.13 | 0.63 (1) |  |  | back to frame one's framing exactly (the loop) |
+| b13 | 68.75 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

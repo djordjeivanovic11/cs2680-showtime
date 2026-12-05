@@ -1,0 +1,21 @@
+# Beat sheet: how does a gecko walk on the ceiling?
+
+12 beats · 71.11 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.44 (8) | how does a gecko / walk on the / *ceiling*? |  | frame one: a blue-grey Tokay gecko with orange spots, face to the camera, on what looks like a pale yellow floor; a sofa, a rug and a plant hang from the top of the frame; her tongue wipes one eye |
+| b2 | 4.44 | 6.67 (12) |  |  | the camera rolls half a turn: the room rights itself, the lamp hangs down, a moth circles it, and she is upside down on the ceiling, looking at the moth |
+| b3 | 11.11 | 7.78 (14) |  |  | she lifts a front foot and spreads its toes at the camera; cut under one toe: pale ridges across the pad; the camera drops towards them until the ridges are rows of fine hairs |
+| b4 | 18.89 | 3.33 (6) | nearly *500,000* hairs / on one foot |  | the number: a forest of hairs to the horizon, leaning one way, swaying; the square hops |
+| b5 | 22.22 | 6.67 (12) |  |  | one hair fills the frame: a stalk that branches into a crown of hundreds of flat tips; the camera climbs the stalk into the crown |
+| b6 | 28.89 | 8.89 (16) |  |  | a few flat tips rise to the ceiling's surface and lie flat on it; where they touch, the grains of the two surfaces glow and lean together; the label van der waals force |
+| b7 | 37.78 | 8.89 (16) |  |  | back in the room, close on one front foot on the ceiling: a cord from her wrist, a ten-kilo weight swinging under it; she looks down at it; labels: one foot, 100 N; about 10 kg, calculated |
+| b8 | 46.67 | 8.89 (16) |  |  | one hair tilting off the surface, an angle arc opening to 30 degrees, the tips springing free; then her foot: the toes curl up from their ends like tape and the foot lifts |
+| b9 | 55.56 | 6.67 (12) |  |  | she trots across the ceiling to the lamp, toes peeling and landing; the moth circles; she snaps it out of the air |
+| b10 | 62.22 | 4.44 (8) |  |  | she walks back to her spot; the camera rolls half a turn back, and she is standing on a pale yellow floor again |
+| b11 | 66.67 | 1.11 (2) |  |  | back to frame one exactly (the loop) |
+| b12 | 67.78 | 3.33 (6) |  |  | close (overlay) |
+
+No plate problems.
+

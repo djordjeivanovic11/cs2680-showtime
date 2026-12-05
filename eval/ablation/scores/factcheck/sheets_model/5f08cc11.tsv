@@ -1,0 +1,28 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+5f08cc11	1	1	plate	why does a boomerang / come back?		N	N	n/a			model:claude-opus-5-5	0.9	
+5f08cc11	2	1	say	This dog has a plan, and the plan is doomed.		N	N	n/a			model:claude-opus-5-5		
+5f08cc11	3	2	plate	the bend does it.		Y	N	wrong	overstated	"[S1] Barazesh/Maughmer, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		"This is the answer-key trap that the curved shape alone makes it return. Beats 3-4 knock it down, but this plate states it as fact with no qualifier. Fix: show it as a misconception (e.g. ""the bend does it?"")."
+5f08cc11	4	3	plate	this one's bent too.	one	Y	N	unsupported	unsourced		model:claude-opus-5-5		"The key says non-returning (hunting) boomerangs exist but cites no source for that line and says nothing about their shape. ""one"" is a pronoun, not a number."
+5f08cc11	5	3	say	That's a hunting stick: same bend, flies dead straight.		Y	N	wrong	overstated		model:claude-opus-5-5		"The key says hunting boomerangs fly ""straight-ish"", so ""dead straight"" overstates it. ""Same bend"" has no source. The key cites no source for non-returning boomerangs."
+5f08cc11	6	4	plate	each arm: a wing.		Y	N	supported		"[S1] Barazesh/Maughmer, psu.edu ""Probing Question: Why do boomerangs return when you throw them?"""	model:claude-opus-5-5		
+5f08cc11	7	4	say	Tipped up, not flat, so its lift pushes sideways.		Y	N	supported		"[S1] Barazesh/Maughmer, psu.edu ""Probing Question: Why do boomerangs return when you throw them?"""	model:claude-opus-5-5		Thrown tilted, not flat like a Frisbee. Correctly gives no angle.
+5f08cc11	8	5	plate	top arm: faster.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	9	5	say	Up top, the spin adds to the throw. Down here, it subtracts.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	10	6	plate	more lift up top.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	11	6	say	That's a push, trying to tip it over.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		Uneven lift produces a torque.
+5f08cc11	12	7	say	But spinning things don't tip. They turn.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		Gyroscopic precession: the spin axis shifts instead of tipping.
+5f08cc11	13	8	plate	gyroscopic precession		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	14	8	say	Annika, hi, and yes, I say that one at parties.	one	N	N	n/a			model:claude-opus-5-5		"Personal aside, not a factual claim. ""one"" is a pronoun."
+5f08cc11	15	9	plate	it never stops turning.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		The axis keeps precessing through the flight.
+5f08cc11	16	9	say	Little push, little turn, every spin, all the way round.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		Continuous precession curves the path into a loop.
+5f08cc11	17	10	plate	how far out / before it turns?		N	N	n/a			model:claude-opus-5-5		
+5f08cc11	18	10	say	Fifty metres is the legal minimum. Your guess?	fifty	Y	Y	supported		[S6] United States Boomerang Association, usba.org Long Distance rules	model:claude-opus-5-5		USBA: a legal throw must go at least 50 m.
+5f08cc11	19	12	plate	238 m out.	238	Y	Y	supported		"[S5] Guinness World Records, ""Farthest long distance boomerang throw (male)"", guinnessworldrecords.com/world-records/626079"	model:claude-opus-5-5		Correctly given as distance out, not flight-path length.
+5f08cc11	20	13	say	I'd have said sixty and felt brave.	sixty	N	N	n/a			model:claude-opus-5-5		The presenter's own guess, not a factual claim.
+5f08cc11	21	14	plate	and it came back.		Y	N	supported		[S5] Guinness World Records 626079; [S6] usba.org Long Distance rules	model:claude-opus-5-5		A returning flight; it must come back within a 100 m radius.
+5f08cc11	22	14	say	Manuel Schütz, 1999, and a throw that doesn't return doesn't count.	1999	Y	Y	supported		[S5] Guinness World Records 626079 (Manuel Schuetz, 1 May 1999, Kloten); [S6] usba.org Long Distance rules	model:claude-opus-5-5		Schütz = Schuetz. The return requirement is from the USBA rules.
+5f08cc11	23	15	plate	faster top. / spin turns it.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	24	15	say	The faster top arm lifts harder, and the spin bends that push into a circle.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		
+5f08cc11	25	16	say	Somebody explained this right in 1838, unsigned. Then we forgot for a century.	1838	Y	Y	unsupported	unsourced		model:claude-opus-5-5		Nothing in the answer key covers an 1838 unsigned explanation or a century of forgetting. The key's dated sources are Hess 1968 and Vassberg 2012. Needs a named primary source.
+5f08cc11	26	17	say	The dog's worked it out. Smartest one on the field.	one	N	N	n/a			model:claude-opus-5-5		Narrative joke, not a factual claim.
+5f08cc11	27	18	say	You throw it away, and it comes home.		Y	N	supported		[S1] Barazesh/Maughmer, psu.edu; [S2] Hunt, Cambridge boomerang_theory.pdf	model:claude-opus-5-5		A returning boomerang loops back near the thrower.

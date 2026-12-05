@@ -1,0 +1,34 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+4542d52f	1	1	plate	Why do your fingers wrinkle in water?									
+4542d52f	2	1	say	Why do your fingers go wrinkly in the bath?									
+4542d52f	3	2	plate	Myth: skin soaks up water									
+4542d52f	4	2	say	Most people think the skin just soaks up water and swells. That's not the main reason.									
+4542d52f	5	3	plate	Your NERVES do it									
+4542d52f	6	3	say	Wrinkling is controlled by your nervous system. Doctors found that fingers whose nerve was damaged don't wrinkle at all.									
+4542d52f	7	4	plate	Nerves → blood vessels shrink									
+4542d52f	8	4	say	Water on the skin triggers a nerve signal that tightens the tiny blood vessels in your fingertips.									
+4542d52f	9	5	plate	Less volume → skin buckles									
+4542d52f	10	5	say	The soft pad under the skin loses volume. The outer skin is still the same size, so it folds into ridges.									
+4542d52f	11	6	plate	Lab test: 30 minutes / in 40°C water	30 40								
+4542d52f	12	6	say	In lab studies, people soak their hands for 30 minutes in water at 40 degrees Celsius. Then they move wet marbles from one box to another.	30 40 one								
+4542d52f	13	7	plate	Better grip when wet?									
+4542d52f	14	7	say	One study found wrinkled fingers moved wet objects faster. The ridges may work like tire treads that channel water away.	one								
+4542d52f	15	8	plate	Still debated									
+4542d52f	16	8	say	But a later study using the same soak found no advantage. Scientists are still testing that part.									
+4542d52f	17	9	plate	Wrinkles = nerves at work									
+4542d52f	18	9	say	What we do know: those wrinkles mean your nerves are working. Doctors even use them as a nerve test.									
+

@@ -1,0 +1,20 @@
+# Beat sheet: how fast is a chameleon's tongue?
+
+11 beats · 61.61 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.43 (12) | how fast is a / chameleon's *tongue*? |  | frame one: extreme close-up of the chameleon's turreted eye, the lid ring and scales, the second eye swivelling; at 0.4 s (the square's pop) the eye snaps to us; the camera pulls back and rises to show the whole pygmy chameleon on a twig, a matchstick lying beside it ('47 mm'), a cricket on a far leaf |
+| b2 | 6.43 | 7.50 (14) |  |  | both eyes lock on the cricket; the strike at real speed (one or two frames: the cricket is simply gone, the tongue already back); a whip back, 'slow motion' |
+| b3 | 13.93 | 5.36 (10) |  |  | slow motion, side-on, the camera tracks along: the head opens, the tongue leaves a pale bone in the throat and flies, club tip first, 2.5 body lengths, to the cricket |
+| b4 | 19.29 | 6.43 (12) |  |  | the strike again in slow motion from the front-low, the tongue streaking out at the lens; the g meter climbs with the speed-up |
+| b5 | 25.71 | 2.68 (5) | *264 g* / peak, one strike |  | the number: the tongue at full reach with the cricket on its tip, held; speed lines fade; the square hops |
+| b6 | 28.39 | 5.89 (11) |  |  | cut to a bright blocks world: a pilot's helmet on a tower of nine blocks (one per g), beside it the chameleon on a tower rising out of frame; the camera cranes up the tower; labels '9 g' and '264 g' |
+| b7 | 34.29 | 6.43 (12) |  |  | cutaway of the head cut down the middle: red muscle swells slowly, an orange band of springy tissue around the bone stretches thin and taut, glowing; labels 'muscle', 'springy tissue' |
+| b8 | 40.71 | 5.36 (10) |  |  | the catch lets go: the band snaps back short and fat in two frames, the tongue shoots off the bone; slow-motion follow, the club hits the cricket; the cricket is pulled in |
+| b9 | 46.07 | 5.89 (11) |  |  | a long branch with chameleons in a row from big to small (198 mm down to 47 mm); the camera tracks along; the smallest turns its head to us |
+| b10 | 51.96 | 6.43 (12) |  |  | the camera lands on the pygmy beside its matchstick, then pushes into the eye macro: frame one exactly (the loop) |
+| b11 | 58.39 | 3.21 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,21 @@
+# Beat sheet: how much power does one ai answer use?
+
+12 beats · 74.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (12) | how much power does / *one ai answer* use? |  | frame one: a phone propped on a white desk at night, a question half typed on its lit screen, a white cable running from it past a small light bulb with a face, a kettle and a TV; the camera pulls back along the cable until all four are in frame; the question is sent and a green pulse leaves down the wire. Cut (3.2): close on the bulb, worried, looking from the phone to us as the pulse passes under it |
+| b2 | 6.00 | 6.00 (12) |  |  | inside the cable: the camera flies down a tube of copper strands behind the green pulse, rings rushing past. Cut (2.6): a data-centre aisle, two rows of dark cabinets with thousands of green lamps blinking; the pulse shoots down the aisle and the camera follows it (label: a data centre) |
+| b3 | 12.00 | 6.00 (12) |  |  | inside a cabinet: a green circuit board, six dark chips that light up hot one after another as the work passes through them (label: chips do the work). Cut (3.4): the fans behind them spin up and a pipe of cooling water runs overhead; the chips cool back to dark (label: fans and water take the heat) |
+| b4 | 18.00 | 7.00 (14) |  |  | the aisle again, looking back: the answer races home toward us down the aisle (label: google's own estimate, august 2025). Cut (3.0): the desk: the pulse comes back up the cable, the answer fills the phone's screen, the bulb leans in to read it (label: one median text question to gemini) |
+| b5 | 25.00 | 3.00 (6) | *0.24* watt-hours / one answer |  | the number: close on the bulb beside the phone; the bulb flashes bright once and holds a soft glow, eyes wide; the square hops; the voice rests |
+| b6 | 28.00 | 6.00 (12) | under *9 seconds* / of tv |  | the bulb turns to the TV behind it; the TV wakes and its picture comes on; the counter runs up from 0. Cut (2.6): the TV close, a little landscape playing on it, the counter reaching 9; the picture snaps off to a line and the TV goes back to sleep |
+| b7 | 34.00 | 5.00 (10) | about *5 drops* / of water |  | low at desk level: five drops of water fall one at a time beside the bulb and sit in a row; the bulb's eyes follow each one down (label: 0.26 millilitres). Cut (3.4): from above, the bulb leaning over the five beads, counting them |
+| b8 | 39.00 | 4.00 (8) |  |  | turn two: close on the bulb, pleased with itself; a green glow rises behind it and it looks round. Cut (2.8): the camera lifts: behind the desk, lit phones stand up row after row, away to the horizon (label: one answer, times a lot) |
+| b9 | 43.00 | 8.00 (16) | a billion answers / *280 years* of tv |  | the TV comes on and stays on; in the window behind it the sun and the moon chase each other faster and faster while the counter runs from 9 seconds up to 280 years. Cut (3.4): the bulb watching, days and nights flickering across its glass, dizzy (label: 9 seconds x a billion, our arithmetic) |
+| b10 | 51.00 | 8.50 (17) |  |  | the bulb turns to us, straight on, the phone beside it (labels: google's own estimate / for gemini, a text question). Cut (3.6): the camera slides past the kettle and the sleeping TV as the bulb tilts its head one way, then the other (labels: not other companies / not pictures or video) |
+| b11 | 59.50 | 12.50 (25) |  |  | the desk, quiet again: the bulb hops back beside the phone and settles to a soft glow. Cut (2.8): close on the phone: the screen clears and a new question starts to appear, the bulb peering in from the side |
+| b12 | 72.00 | 2.50 (5) |  |  | the camera drifts back from the phone, the counter rolls back to 0, and frame one's own shot arrives at its first frame; the film loops |
+
+No plate problems.
+

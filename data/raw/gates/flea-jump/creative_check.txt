@@ -1,0 +1,3 @@
+CREATIVITY SCAN films/why-arcade/flea-jump/short.js (skills/creativity): skeleton --------N; CHOICES 0/7; openings 0
+- WARN NO-CHOICES: no `export const CHOICES = { default, collision, ours, constraint, risk, cut, signature }`: name the field's default film, the collision, the choice that is ours, this film's one constraint, its risk, what was cut and the signature a viewer would retell (skills/creativity)
+- WARN STOCK-COMPARISON: b3: "football pitch" is the comparison every explainer reaches for; find the scale the viewer owns in this film's world, or keep it only if it is truly the clearest

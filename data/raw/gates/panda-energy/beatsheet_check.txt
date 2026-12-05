@@ -1,0 +1,23 @@
+# Beat sheet: why are pandas so lazy?
+
+14 beats · 68.94 s · 94 BPM (0.638 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.38 (10) | why are pandas / so *lazy*? |  | frame one: a misty jade bamboo grove; a panda flat on its back on a mossy bank, chewing a stalk held in both paws, one foot twitching; at 0.5 s its arm flops; time-lapse light sweeps while it munches stalk after stalk, the chewed pile grows; it flops back |
+| b2 | 6.38 | 5.75 (9) | meat-eater's *gut* |  | first surprise: the panda sits up chewing; its belly turns x-ray: a short simple gut tube (a carnivore's), bamboo chunks rushing through; the panda looks down at its own belly, puzzled |
+| b3 | 12.13 | 3.83 (6) |  |  | behind the panda: a pile of green, stringy droppings appears with a plop; the panda glances back, unbothered, keeps chewing |
+| b4 | 15.96 | 6.38 (10) |  |  | a line-up of eight pandas pops in one by one (some with a tracking collar), each chewing; a glowing energy column rises beside the hero to the 'normal' mark, then starts to drain |
+| b5 | 22.34 | 4.47 (7) | only *37.7%* of / normal for a / mammal its size |  | the number: the column drains to 37.7% under its ghost outline; the panda looks at it, slow blink, shrugs; the square hops |
+| b6 | 26.81 | 4.47 (7) |  |  | the camera eases round the panda and the half-empty column; the panda pats its belly |
+| b7 | 31.28 | 3.19 (5) |  |  | the panda tips over onto its back, rolls, lies with a stalk on its chest; a slow blink; a leaf lands on its nose |
+| b8 | 34.47 | 6.38 (10) |  |  | turn 2: the panda gets up and ambles along the path; across the clearing a person sits perfectly still on a couch that is oddly standing in the forest; small energy columns over each: the person's is taller; labels 'walking' and 'sitting still'; the panda stops and stares |
+| b9 | 40.85 | 3.19 (5) |  |  | the camera pushes into the panda; its body turns x-ray |
+| b10 | 44.04 | 7.02 (11) |  |  | x-ray pass: up to the neck, a small butterfly gland glows dimly next to a ghost of a brighter one; label 'thyroid' |
+| b11 | 51.06 | 5.75 (9) |  |  | the pass continues down: brain, liver, kidneys each drawn smaller than their ghost outlines; labels pop as each glows |
+| b12 | 56.81 | 5.75 (9) |  |  | pull out of the x-ray to the whole panda, then out to the misty grove; the panda flops back onto the bank with a stalk, as in frame one |
+| b13 | 62.55 | 2.55 (4) |  |  | back to frame one exactly (the loop) |
+| b14 | 65.11 | 3.83 (6) |  |  | close (overlay) |
+
+No plate problems.
+

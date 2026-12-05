@@ -1,0 +1,22 @@
+# Beat sheet: how did ai break an 80-year-old guess?
+
+13 beats · 73.33 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.11 (11) | how did ai break an / *80-year-old guess?* |  | frame one: three chalk dots on a slate-green table, the yellow one with a face in front; three chalk sticks hang over them and drop one by one between the pairs; the counter clicks 1, 2, 3; behind, a lamp, a window at dusk, a clock |
+| b2 | 6.11 | 6.11 (11) | count the pairs / one stick apart |  | more dots roll in, each landing exactly one stick from two or three others; sticks drop; the camera swings round the growing wheel: 5, 7, 9, 12 |
+| b3 | 12.22 | 6.67 (12) | the unit distance / problem, 1946 |  | the camera rises: the wheel of seven small on the wide table; white dots rain down all over it; the yellow dot looks up |
+| b4 | 18.89 | 6.67 (12) | a square grid |  | from above: the dots shuffle into seven rows of seven; one stick turns like a knight's move and fits; chalk strokes run across the grid in four directions and the counter climbs to 120 |
+| b5 | 25.56 | 3.89 (7) | nothing beats it / by much? |  | low across the grid towards the wall: the yellow dot at the corner looks along the rows; the lamp glows; the pendulum swings |
+| b6 | 29.44 | 6.11 (11) | *80 years* |  | the years run on the wall calendar from 1946 to 2026; in the window days and nights whip past; the yellow dot nods off on the grid |
+| b7 | 35.56 | 7.22 (13) | a machine / broke the guess |  | a cool light sweeps the table; the chalk strokes lift off as dust; every dot rises off the slate and the yellow one wakes with a start |
+| b8 | 42.78 | 7.22 (13) | built in / *many dimensions* |  | the dots stack into a turning lattice in the air above the table, then it tips and is pressed flat onto the slate as a new pattern that is not a grid (label: a sketch) |
+| b9 | 50.00 | 5.00 (9) | beats the grid |  | two chalk curves grow across the table: the grid's white one, and a yellow one that bends above it and pulls away; the yellow dot rides the upper curve (label: a sketch) |
+| b10 | 55.00 | 7.22 (13) | *8 of 8* |  | a slate of chalked lines gets three ticks; then eight small slates stand up in a row and each gets a tick as the yellow dot hops past |
+| b11 | 62.22 | 4.44 (8) | true maximum: / *unknown* |  | the slates sink away; the table is wide and empty but for three dots; the yellow one looks up at the dark above the table |
+| b12 | 66.67 | 2.78 (5) |  |  | three sticks float up over the three dots and hang; the counter spins back to zero: frame one's place exactly (the loop) |
+| b13 | 69.44 | 3.89 (7) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,20 @@
+export const BEATS = [
+  { id: "b1", plate: ["*boomerangs* come back.", "how?"] },
+  { id: "b2", plate: ["flat or *upright*?"] },
+  { id: "b3", plate: ["*upright*.", "nearly."] },
+  { id: "b4", plate: ["every arm:", "*lift*"] },
+  { id: "b5", plate: ["lift:", "*sideways*"] },
+  { id: "b6", plate: ["top arm:", "*faster*"] },
+  { id: "b7", plate: ["so it *tips*?"] },
+  { id: "b8", plate: ["it *turns*", "instead"] },
+  { id: "b9", plate: ["a circle", "*home*"] },
+  { id: "b10", plate: ["turns per", "*second*?"] },
+  { id: "b11", plate: [] },
+  { id: "b12", plate: ["*8.1*", "turns a second"] },
+  { id: "b13", plate: [] },
+  { id: "b14", plate: [] },
+  { id: "b15", plate: ["mammoth tusk,", "*23,000* years"] },
+  { id: "b16", plate: [] },
+  { id: "b17", plate: [] },
+];
+export default { beats: BEATS };

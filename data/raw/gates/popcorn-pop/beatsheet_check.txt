@@ -1,0 +1,21 @@
+# Beat sheet: why does popcorn pop?
+
+12 beats · 68.79 s · 116 BPM (0.517 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.76 (15) | why does / *popcorn* pop? |  | frame one: inside a bright cream oven, close on one golden kernel with a face on a tray, glancing about; the camera pulls back and up: fifty kernels in rows, an oven thermometer on the tray, a child's face at the glass door (label 'a lab test from 2015, retold') |
+| b2 | 7.76 | 5.69 (11) |  |  | push in on the hero: its front fades to a cutaway: a gold shell, pale packed starch, small blue drops of water among it (labels 'shell', 'starch', 'water'; tag 'kernels drawn large') |
+| b3 | 13.45 | 5.69 (11) |  |  | the heating bars glow; the thermometer passes 100; inside the cutaway the drops fizz into pale steam that pushes against the shell from inside; the kernel's eyes widen (label '100 °C') |
+| b4 | 19.14 | 6.72 (13) |  |  | the cutaway closes; the kernel swells a little, cheeks puffed, trembling, a bead of sweat; small arrows press outward on the shell (label 'about 10x the air'); the thermometer climbs in steps of ten |
+| b5 | 25.86 | 5.69 (11) |  |  | turn 1, wide on the tray: the thermometer clicks to 170; a few kernels pop here and there, white flakes hopping; the tally counts to 17; the child at the glass flinches at each; most kernels sit tight, the hero among them (label '170 °C') |
+| b6 | 31.55 | 4.66 (9) |  |  | the thermometer clicks to 180: the tray erupts, flakes leaping everywhere; the tally races from 17 to 48; the child grins |
+| b7 | 36.21 | 3.10 (6) | *180 °C* / 48 of 50 popped |  | the number lands over the white tray; the square hops; the flakes settle |
+| b8 | 39.31 | 6.72 (13) |  |  | the hero's own pop, slowed down, close: a crack runs up the shell, it splits, and white starch foams out and sets into a flake that keeps the kernel's face, twice as wide (tags 'slowed down', 'twice as wide') |
+| b9 | 46.03 | 6.72 (13) |  |  | turn 2, side on: a white leg of starch pushes out under the flake and presses on the tray; it springs; the flake leaves the tray and turns a full somersault as the camera tracks beside it (label 'a leg of starch') |
+| b10 | 52.76 | 6.21 (12) |  |  | replay of the split, closer: the crack opens in silence, then a puff of steam leaves the gap and rings of sound spread from it (labels 'crack: quiet', 'steam: pop', 'probably') |
+| b11 | 58.97 | 6.21 (12) |  |  | wide: a tray of white flakes and two sulky gold kernels (label '2 of 50'); the tray slides out, a fresh tray of fifty slides in, the camera drops to the one kernel: exactly frame one (the loop) |
+| b12 | 65.17 | 3.62 (7) |  |  | close (overlay) |
+
+No plate problems.
+

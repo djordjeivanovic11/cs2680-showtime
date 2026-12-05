@@ -1,0 +1,108 @@
+slug,frames,rendered,workers,render_wall_s,render_fps,per_frame_ms_per_worker,encoder,encode_s,encode_fps,total_s,lufs,true_peak_dbtp,loudness_ok,fully_rendered,is_remux_note,runtime,mtime,source
+372-day-year,3960,0,0,0,,,x264,94.22,42,5221.23,-14,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/372-day-year/out/render-report.json
+ai-answer-power,4470,0,0,0,,,x264,112.37,39.8,720.86,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/ai-answer-power/out/render-report.json
+ai-cheat-test,3054,0,0,0,,,x264,319.36,9.6,991.45,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-17,films/why-arcade/ai-cheat-test/out/render-report.json
+ant-sized-you,3513,0,0,0,,,x264,77,45.6,521.46,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/ant-sized-you/out/render-report.json
+ants-per-person,4464,0,0,0,,,x264,199.39,22.4,745.5,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/ants-per-person/out/render-report.json
+axolotl-leg,3672,0,0,0,,,x264,557.43,6.6,1446.92,-13.9,-2.4,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/axolotl-leg/out/render-report.json
+bacteria-vs-human,4451,0,0,0,,,x264,312.85,14.2,1250.12,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/bacteria-vs-human/out/render-report.json
+blue-eyes,3561,0,0,0,,,x264,744.71,4.8,1107.46,-13.9,-1.9,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/blue-eyes/out/render-report.json
+bombardier-beetle,3564,0,0,0,,,x264,238.07,15,672.98,-13.9,-1.9,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/bombardier-beetle/out/render-report.json
+card-shuffle,4445,4445,3,10885.84,0.4,6856.39,x264,166.31,26.7,11667.33,-13.9,-1.8,True,1,0,,2026-11-14,films/why-arcade/card-shuffle/out/render-report.json
+cat-feet,4260,0,0,0,,,x264,621.2,6.9,1748.52,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/cat-feet/out/render-report.json
+cat-pupils,4463,0,0,0,,,x264,256.49,17.4,1213.83,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/cat-pupils/out/render-report.json
+chameleon-tongue,3696,0,0,0,,,x264,553.72,6.7,1719.8,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/chameleon-tongue/out/render-report.json
+chatbot-next-word,4258,0,0,0,,,x264,86.95,49,602.83,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/chatbot-next-word/out/render-report.json
+chili-feels-hot,4371,0,0,0,,,x264,127.76,34.2,7022.62,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/chili-feels-hot/out/render-report.json
+cilantro-soap,4140,0,0,0,,,x264,97.07,42.6,5783.45,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/cilantro-soap/out/render-report.json
+cloud-weight,4280,0,0,0,,,x264,706.45,6.1,1677.8,-13.9,-1.9,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/cloud-weight/out/render-report.json
+coin-flip,4470,0,0,0,,,x264,258.19,17.3,931.27,-13.9,-1.8,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/coin-flip/out/render-report.json
+contagious-yawn,3560,0,0,0,,,x264,917.6,3.9,1798.43,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/contagious-yawn/out/render-report.json
+diamonds-neptune,4356,0,0,0,,,x264,97.55,44.7,5246.02,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/diamonds-neptune/out/render-report.json
+dog-head-tilt,4159,0,0,0,,,x264,1092.87,3.8,2424.55,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/dog-head-tilt/out/render-report.json
+dragonfly-catch,4230,0,0,0,,,x264,1066.77,4,2022.23,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/dragonfly-catch/out/render-report.json
+drive-to-space,3542,0,0,0,,,x264,72.92,48.6,474.97,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/drive-to-space/out/render-report.json
+earth-speed,4339,0,0,0,,,x264,345.44,12.6,1560.81,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/earth-speed/out/render-report.json
+eel-volts,4248,0,0,0,,,x264,103.23,41.2,1427.28,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/eel-volts/out/render-report.json
+elephant-cancer,3796,0,0,0,,,x264,119.7,31.7,1455.34,-13.9,-1.7,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/elephant-cancer/out/render-report.json
+emu-war,4428,0,0,0,,,x264,821.34,5.4,2384.6,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/emu-war/out/render-report.json
+erdos-puzzle,4400,0,0,0,,,x264,91.57,48.1,91.61,-13.9,-2.6,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/erdos-puzzle/out/render-report.json
+face-mites,,,,,,,,,,,-14.02,-1.95,True,0,1,,2026-11-14,films/why-arcade/face-mites/out/render-report.json
+fall-through-earth,4050,0,0,0,,,x264,109.01,37.2,3038.42,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/fall-through-earth/out/render-report.json
+falling-dollar,3938,0,0,0,,,x264,391.8,10.1,1287.31,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/falling-dollar/out/render-report.json
+four-colours,4464,0,0,0,,,x264,815.47,5.5,2276.17,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/four-colours/out/render-report.json
+frozen-frog,3738,0,0,0,,,x264,196.67,19,1058.22,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/frozen-frog/out/render-report.json
+gecko-ceiling,4267,0,0,0,,,x264,887.51,4.8,2285.76,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/gecko-ceiling/out/render-report.json
+giraffe-blood,3600,0,0,0,,,x264,166.2,21.7,992.05,-13.9,-1.5,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/giraffe-blood/out/render-report.json
+grand-theft-auto,4350,0,0,0,,,x264,84.39,51.5,14458.63,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-16,films/why-arcade/grand-theft-auto/out/render-report.json
+greenland-shark,4050,0,0,0,,,x264,787.72,5.1,788.73,-13.9,-1.7,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/greenland-shark/out/render-report.json
+gta-billion,3990,0,0,0,,,x264,92.35,43.2,579.78,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-16,films/why-arcade/gta-billion/out/render-report.json
+gta-cop-bug,3960,0,0,0,,,x264,104.11,38,341.43,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-16,films/why-arcade/gta-cop-bug/out/render-report.json
+gta-hotel-leak,4327,0,0,0,,,x264,91.11,47.5,575.19,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-16,films/why-arcade/gta-hotel-leak/out/render-report.json
+horizon-distance,4371,0,0,0,,,x264,90.25,48.4,5378.35,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/horizon-distance/out/render-report.json
+human-glow,4200,0,0,0,,,x264,275.66,15.2,1082.81,-13.9,-1.5,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/human-glow/out/render-report.json
+hummingbird-pee,4131,0,0,0,,,x264,489.07,8.4,824.76,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/hummingbird-pee/out/render-report.json
+jellyfish-forever,4233,0,0,0,,,x264,986.35,4.3,2094.72,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/jellyfish-forever/out/render-report.json
+krakatoa-sound,4050,0,0,0,,,x264,845.98,4.8,1013.9,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/krakatoa-sound/out/render-report.json
+lake-ice-fire,4179,0,0,0,,,x264,314.05,13.3,1621.71,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/lake-ice-fire/out/render-report.json
+lego-tower,4133,0,0,0,,,x264,88.6,46.6,4616.03,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/lego-tower/out/render-report.json
+liberty-green,3916,0,0,0,,,x264,927.91,4.2,1752.9,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/liberty-green/out/render-report.json
+lightning-vs-sun,4292,0,0,0,,,x264,640.86,6.7,1574.2,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/lightning-vs-sun/out/render-report.json
+low-moon,4255,0,0,0,,,x264,512.61,8.3,1441.39,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/low-moon/out/render-report.json
+mammoth-pyramids,4212,0,0,0,,,x264,75.82,55.6,1599.34,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/mammoth-pyramids/out/render-report.json
+mirror-eyes,3477,0,0,0,,,x264,59.24,58.7,498.95,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/mirror-eyes/out/render-report.json
+mole-rat-air,4425,0,0,0,,,x264,233.78,18.9,904.71,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/mole-rat-air/out/render-report.json
+moth-memory,4463,0,0,0,,,x264,550.58,8.1,1412.24,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/moth-memory/out/render-report.json
+move-37,4320,0,0,0,,,x264,966.88,4.5,1978.77,-13.9,-2.4,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/move-37/out/render-report.json
+napoleon-height,4015,0,0,0,,,x264,118.48,33.9,985.57,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/napoleon-height/out/render-report.json
+neutron-star-sugar,4292,0,0,0,,,x264,91.75,46.8,3720.39,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/neutron-star-sugar/out/render-report.json
+nostril-cycle,4275,0,0,0,,,x264,129.19,33.1,5638.32,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/nostril-cycle/out/render-report.json
+ocean-depth,4160,0,0,0,,,x264,105.66,39.4,5263.94,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/ocean-depth/out/render-report.json
+october-ten-days,3900,0,0,0,,,x264,652.66,6,1489.38,-13.8,-2,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/october-ten-days/out/render-report.json
+octopus-hearts,3960,0,0,0,,,x264,111.53,35.5,5510.94,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/octopus-hearts/out/render-report.json
+owl-head-270,4320,4320,3,3927.94,1.1,2596.77,x264,119.08,36.3,4047.09,-13.9,-1.8,True,1,0,,2026-11-13,films/why-arcade/owl-head-270/out/render-report.json
+panda-energy,4136,0,0,0,,,x264,636.4,6.5,1803.86,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/panda-energy/out/render-report.json
+panda-gibbon,3021,0,0,0,,,x264,75.41,40.1,433.51,-13.9,-1.6,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/panda-gibbon/out/render-report.json
+paper-folds,4424,0,0,0,,,x264,721.45,6.1,1731.74,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/paper-folds/out/render-report.json
+penny-cost,2989,0,0,0,,,x264,83.92,35.6,408.28,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/penny-cost/out/render-report.json
+pisa-tower,3852,0,0,0,,,x264,1016.45,3.8,1805.44,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/pisa-tower/out/render-report.json
+pistol-shrimp,4408,0,0,0,,,x264,116.73,37.8,2528.16,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/pistol-shrimp/out/render-report.json
+plane-wings,4100,0,0,0,,,x264,1615.96,2.5,2737.45,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/plane-wings/out/render-report.json
+planets-before-moon,4176,0,0,0,,,x264,92.68,45.1,5315.86,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/planets-before-moon/out/render-report.json
+platypus-eyes-shut,4133,0,0,0,,,x264,99.02,41.7,5415.6,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/platypus-eyes-shut/out/render-report.json
+pluto-planet,4284,0,0,0,,,x264,83.44,51.3,5643.78,-13.9,-2.4,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/pluto-planet/out/render-report.json
+popcorn-pop,4128,0,0,0,,,x264,263.04,15.7,794.01,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/popcorn-pop/out/render-report.json
+print-money,4440,0,0,0,,,x264,1986.89,2.2,3660.96,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/print-money/out/render-report.json
+protein-fold,4176,0,0,0,,,x264,145.32,28.7,617.43,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/protein-fold/out/render-report.json
+rain-smell,4238,4238,3,3058.72,1.4,2062.84,x264,113.65,37.3,8590.66,-13.9,-1.8,True,1,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/rain-smell/out/render-report.json
+reindeer-eyes,3796,0,0,0,,,x264,65.09,58.3,670.17,-13.9,-2.4,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/reindeer-eyes/out/render-report.json
+roller-coaster-loops,4133,0,0,0,,,x264,101.9,40.6,3571,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/roller-coaster-loops/out/render-report.json
+rubber-ducks,2790,0,0,0,,,x264,68.98,40.4,456.89,-14,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-17,films/why-arcade/rubber-ducks/out/render-report.json
+saturn-float,4412,0,0,0,,,x264,133.98,32.9,950.96,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/saturn-float/out/render-report.json
+say-the-color,4500,0,0,0,,,x264,99.29,45.3,627.8,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/say-the-color/out/render-report.json
+scared-time,3630,0,0,0,,,x264,314.08,11.6,852.52,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/scared-time/out/render-report.json
+seatbelt-lock,4065,0,0,0,,,x264,138.41,29.4,1081.56,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/seatbelt-lock/out/render-report.json
+sharks-older-than-trees,4032,0,0,0,,,x264,96.36,41.8,781.68,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/sharks-older-than-trees/out/render-report.json
+ship-catch,3048,0,0,0,,,x264,65.78,46.3,457.07,-14,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/ship-catch/out/render-report.json
+shooting-star,4245,0,0,0,,,x264,1720.14,2.5,3274.74,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/shooting-star/out/render-report.json
+sixteen-sunrises,4307,0,0,0,,,x264,390.49,11,1276.13,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/sixteen-sunrises/out/render-report.json
+sneeze-speed,4465,0,0,0,,,x264,567.97,7.9,1553.81,-13.8,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/sneeze-speed/out/render-report.json
+starlings,3544,965,3,288.77,3.3,680.78,x264,123.58,28.7,1349.63,-13.9,-1.9,True,0,0,node v24.6.0 + pow parity + render V8 flags,2026-11-14,films/why-arcade/starlings/out/render-report.json
+stick-earth,4396,0,0,0,,,x264,632.66,6.9,1635.24,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/stick-earth/out/render-report.json
+strongest-animal,4275,0,0,0,,,x264,725.82,5.9,1702.07,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/strongest-animal/out/render-report.json
+sun-winter,3853,0,0,0,,,x264,1654.19,2.3,4444.53,-14,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/sun-winter/out/render-report.json
+taller-morning,3764,0,0,0,,,x264,467.02,8.1,1267.25,-13.9,-1.7,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/taller-morning/out/render-report.json
+ten-percent-brain,4013,0,0,0,,,x264,136.14,29.5,5653.18,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/ten-percent-brain/out/render-report.json
+tongue-map,4015,0,0,0,,,x264,598.53,6.7,870.9,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/tongue-map/out/render-report.json
+trees-vs-stars,4238,0,0,0,,,x264,99.2,42.7,5258.49,-13.9,-2.1,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/trees-vs-stars/out/render-report.json
+tunguska-1908,2861,0,0,0,,,x264,70.92,40.3,750.18,-13.9,-1.9,True,0,0,node v20.19.4 + render V8 flags,2026-11-18,films/why-arcade/tunguska-1908/out/render-report.json
+turkey-sleepy,3886,0,0,0,,,x264,517.15,7.5,1612.73,-13.9,-2.5,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/turkey-sleepy/out/render-report.json
+venus-hotter,4313,563,3,333.27,1.7,1397.96,x264,128.2,33.6,461.54,-13.9,-1.7,True,0,0,,2026-11-13,films/why-arcade/venus-hotter/out/render-report.json
+voyager-distance,3750,0,0,0,,,x264,206.18,18.2,397.8,-14.02,-2.52,True,0,1,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/voyager-distance/out/render-report.json
+water-bear-space,4230,0,0,0,,,x264,253.73,16.7,910.79,-13.9,-2.3,True,0,0,node v20.19.4 + render V8 flags,2026-11-14,films/why-arcade/water-bear-space/out/render-report.json
+whale-heart,4298,0,0,0,,,x264,883.1,4.9,1472.85,-13.9,-2.2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/whale-heart/out/render-report.json
+whale-sleep,4320,0,0,0,,,x264,88.28,48.9,282.77,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/whale-sleep/out/render-report.json
+wombat-cubes,4465,0,0,0,,,x264,1797.09,2.5,3615.83,-13.9,-1.8,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/wombat-cubes/out/render-report.json
+woodpecker-headache,4436,0,0,0,,,x264,1060.27,4.2,1930.39,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/woodpecker-headache/out/render-report.json
+yugo-cheapest-car,4500,0,0,0,,,x264,130.71,34.4,691.94,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-16,films/why-arcade/yugo-cheapest-car/out/render-report.json
+zebra-stripes,3687,0,0,0.02,,,x264,1548.29,2.4,4504.69,-13.9,-2,True,0,0,node v20.19.4 + render V8 flags,2026-11-15,films/why-arcade/zebra-stripes/out/render-report.json

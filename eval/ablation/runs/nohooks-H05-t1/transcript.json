@@ -1,0 +1,137 @@
+{
+ "run_id": "nohooks-H05-t1",
+ "arm": "nohooks",
+ "qid": "H05",
+ "trial": 1,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "why do onions make you cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "what's the onion",
+    "*doing* to you?"
+   ],
+   "say": "Nobody's sad here. This eye's been *gassed*.",
+   "picture": "frame one (L6): one human eye fills the frame, lit from below by a warm under-cabinet strip, iris teal, the wet cornea catching a specular highlight; a tear wells on the lower lid; in the eye's curved reflection, small and bright, a blade drops through a copper onion on a board (the promise on frame one: eye + onion + blade); the tear spills on 'gassed' (her flat contradiction: the tear looks like sadness, it's chemistry; the title and captions carry 'why do onions make you cry?' for search); no brow, no face beyond the lids"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "I'm Annika, and I'm on the onion's *side*.",
+   "picture": "the camera falls DOWN through the reflection into the real board below (the first move of the vertical axis): the onion, halved, its layers flinching apart for a frame at the cut (the hero's reaction), the blade lifting out of the top of frame; the camera keeps descending into the gold cut face, the layers rising past like terraces"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Each cell keeps an enzyme and its fuel apart. The knife pops the *wall*.",
+   "picture": "inside one onion cell (L5; labelled 'model', a reconstruction): a big glassy vacuole bubble holds slow amber discs labelled 'alliinase'; outside it, in the cytoplasm, pale beads labelled 'isoalliin' drift; the blade's edge crashes down through the top of the frame and the vacuole membrane tears on 'wall' (a wet pop); amber discs spill out among the beads"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "Out comes sulfenic acid, which can't sit *still*.",
+   "picture": "a disc clamps a bead and snips it (L1, L5); out pops a small jittery molecule that will not hold its shape, vibrating in place, labelled 'sulfenic acid'; dozens more pop around it"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Left alone, it pairs up into onion *flavour*.",
+   "picture": "the camera holds while two jittery molecules bump and lock into a calm pair that glows warm gold (L5b, L4), labelled 'thiosulfinates: flavour'; the cell's floor shows a fork: the left road (gold) where the pairs drift off"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "a second *enzyme*"
+   ],
+   "say": "But the onion keeps a second enzyme to grab it *first*.",
+   "picture": "turn 1 (L1): at the fork's right road a different enzyme, a teal clamp shape, snatches a jittery molecule before it can pair, on 'first' (a hard clack); it reshapes it into a pale wisp labelled 'propanethial S-oxide' (L2) that starts to rise; the gold pairs on the left road thin out"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "Shinsuke Imai's team found it in two thousand two: lachrymatory factor *synthase*.",
+   "picture": "the nerd beat (L1): the teal clamp freezes and a hand-lettered specimen tag swings onto it, 'lachrymatory factor synthase', with a small line 'imai et al., nature, 2002'; behind, ghosted in pencil-white, a lab column drips a single fraction (the 2002 separation, drawn as a schematic, no people); the clamp unfreezes and keeps making wisps"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "It makes a vapour that drifts straight into your *eye*.",
+   "picture": "the camera turns to go UP (L2): wisps rise out of the cell, out of the cut face, off the board; the camera climbs with one wisp through the dark kitchen air, the onion shrinking below, until the giant wet eye of frame one rises into view from above like a lit shore; the wisp touches the cornea on 'eye'"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "Nerves there call it burning, so your tear glands flush it *out*.",
+   "picture": "close on the cornea's surface (L6; a diagram, no receptor named): fine nerve endings under the clear surface light up orange where the wisp lands, a pulse runs off-frame, and from the corner of the eye a tide of tear rolls across and washes the wisp away on 'out'; label 'nerves'"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "tear enzyme,",
+    "turned *down*"
+   ],
+   "say": "Colin Eady's team turned the tear-maker down. I'd have settled for *ten times*.",
+   "picture": "back DOWN to the board (L3, L7): a new onion, labelled small 'new zealand, 2008'; inside its cut face (picture-in-picture circle, the cell model) the teal clamps are dimmed to faint outlines; the meter wakes at 1 and starts to count; her bet ('ten times') appears as a tiny pencil '10\u00d7?' beside the meter, the hero onion's layers loosening (it relaxes)"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "up to *1,544*\u00d7",
+    "less tear enzyme"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L3), no voice, the risk: the meter runs past the pencil '10\u00d7?' (which is struck out with one stroke) and lands on 1,544 as the square hops and the 'Whaaaat?' plays; the music drops out for the count; inside the cell the clamps fade almost to nothing and the jittery molecules pair up into gold on the left road instead"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Fifteen hundred and forty-four. Not a tweak. A *grudge*.",
+   "picture": "her reaction (corrects her own bet): the struck '10\u00d7?' tag drops off the meter and spins away down to the board; the camera holds on the calm onion half; no new fact"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "one enzyme",
+    "makes the *gas*"
+   ],
+   "say": "Onions make you cry because one enzyme turns a cut into a gas that stings your *eyes*.",
+   "picture": "THE ANSWER (L1, L2, L6), the whole chain in one rising tilt: knife, cell, clamp, wisp, eye, drawn as one lit column bottom to top (the vertical axis summed); each stage glows as the line passes it; the plate holds; the answer line is plain"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "Turned down, the cut onions smelled sweeter and *milder*.",
+   "picture": "turn 2 (L4, L4b): down at the board the low-tear onion's cut face gives off gold pairs instead of pale wisps, a warm glow rising instead of a wisp; the eye at the top of frame stays dry, the lower lid level, no tear"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "tears or *flavour*"
+   ],
+   "say": "Tears and flavour, from one molecule. That's lovely, *actually*.",
+   "picture": "her leak, sincere (L1, L4): back at the fork, one jittery molecule sits exactly at the split, the gold road to the left and the teal road to the right both lit; it hangs there one beat longer than is comfortable"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "I'm here for enzymes with one *job*.",
+   "picture": "the follow line, her nerd delight: the teal clamp from b7, specimen tag still hanging, clacks once by itself and goes still"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "So don't blame the knife. The onion *meant* it.",
+   "picture": "the share line and the seam: the camera rises one last time with a single wisp from the ordinary onion on the board up to the eye, the eye arrives in frame one's pose (lit from below, specular in place, the blade's reflection mid-drop) with the tear welling but not yet spilled, so the loop replays the spill on 'gassed'; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why do onions make you cry? (eval-h05)\n\nEvery claim the film says, shows or labels, with its source. Grades: **A** primary source read at abstract level or better;\n**B** primary source known by citation but not yet read in full here, or a good secondary; **C** to verify before lock.\n\"Ours\" marks our own arithmetic or framing. Read 2026-12-04. The full texts behind PubMed/PMC were blocked to automated\nfetches (captcha, cookie gate) during research, so the abstract-level wording below came through search-index summaries of\nthe abstracts; **before beat-sheet lock, open PMC2492635 and the Nature page in a browser and confirm L1, L3 and L4 word for word.**\n\n## The number\n\n**L3. Up to 1,544-fold less tear enzyme.** Silencing the onion's lachrymatory factor synthase (LFS) gene by RNA interference\nreduced LFS activity \"by up to 1,544-fold\", and wounded onions then produced significantly less of the tear-inducing\nlachrymatory factor.\n- Source: Eady CC, Kamoi T, Kato M, Porter NG, Davis S, Shaw M, Kamoi A, Imai S. \"Silencing onion lachrymatory factor synthase\n  causes a significant change in the sulfur secondary metabolite profile.\" *Plant Physiology* 147(4):2096-2106 (2008).\n  PMC2492635. Abstract.\n- Grade: A (abstract). It is the film's one exact number.\n- Film use: plate \"up to *1,544*\u00d7\" / \"less tear enzyme\" (b11); meter counts 1 to 1,544 under \"times less tear enzyme\"; spoken\n  \"Fifteen hundred and forty-four\" (b12). **\"Up to\" must stay on the plate**: 1,544 is the best line, not every line.\n  It measures enzyme *activity*, not tears: never \"1,544 times fewer tears\".\n\n## The mechanism\n\n**L1. A second enzyme makes the tear compound (2002).** Before Imai's team, the tear compound was thought to form by itself\nafter alliinase broke down the onion's sulfur precursor. They separated a distinct enzyme, lachrymatory factor synthase, and\nfound the tear compound only when purified alliinase, the precursor (trans-S-1-propenyl-L-cysteine sulfoxide, PRENCSO,\nalso called isoalliin) and LFS were all present.\n- Source: Imai S, Tsuge N, Tomotake M, Nagatome Y, Sawada H, Nagata T, Kumagai H. \"An onion enzyme that makes the eyes\n  water.\" *Nature* 419:685 (2002). doi:10.1038/419685a. (One-page brief communication; PubMed 12384686.)\n- Grade: A (abstract-level summaries; confirm the page in a browser).\n- Film use: b6 \"a second enzyme to grab it first\"; b7 \"Shinsuke Imai's team found it in two thousand two: lachrymatory factor\n  synthase\" (Imai is first author; \"team\" covers the seven authors). The plate \"a second *enzyme*\" (b6).\n\n**L2. The tear compound is a volatile gas-phase irritant: (Z)-propanethial S-oxide (syn-propanethial-S-oxide).** LFS turns\n1-propenyl sulfenic acid into propanethial S-oxide, the volatile compound behind the eye irritation of chopping onions.\n- Source: Silvaroli JA, Pleshinger MJ, Banerjee S, Kiser PD, Golczak M. \"Enzyme That Makes You Cry: Crystal Structure of\n  Lachrymatory Factor Synthase from *Allium cepa*.\" *ACS Chemical Biology* 12(9) (2017). PubMed 28708375. Abstract; and L1.\n- Grade: A (abstract-level).\n- Film use: b4 label \"sulfenic acid\"; b6-b8 label \"propanethial S-oxide\" drawn small on the vapour; b8 \"It makes a vapour\n  that drifts straight into your eye.\"\n\n**L4. Without LFS, the sulfenic acid goes to flavour molecules instead.** In the silenced onions, a colorimetric assay showed the\nbreakdown pathway had shifted, so more 1-propenyl sulfenic acid became di-1-propenyl thiosulfinate (a compound not reported\nin onion before).\n- Source: Eady et al. 2008 (L3), abstract.\n- Grade: A (abstract).\n- Film use: b5 \"Left alone, it pairs up into onion flavour\" (a thiosulfinate forms from two sulfenic acid molecules, L5b);\n  b15 \"Tears and flavour, from one molecule\": both the tear compound and the thiosulfinates come from the same 1-propenyl\n  sulfenic acid (L1, L4). \"One molecule\" means one kind of molecule, the shared intermediate; ours, as framing.\n\n**L4b. The silenced onions smelled sweeter and milder.** The same programme's thesis reports a sweeter, milder onion odour in\nsilenced lines and attributes the low-LF onion's distinct flavour notes to raised volatile sulfur compounds.\n- Source: Lincoln University (NZ) research archive, 2008 thesis on LFS silencing in onion (Eady group; record\n  researcharchive.lincoln.ac.nz/items/03b9d328-5518-49fc-b46f-c1addeb0003f).\n- Grade: B (thesis abstract, through a search summary). **Confirm the words \"sweeter\" and \"milder\" in the thesis before lock;\n  if not there, b14's line becomes \"With it turned down, the cut onions made more flavour molecules\" (L4, grade A).**\n- Film use: b14 \"Turned down, the cut onions smelled sweeter and milder.\"\n\n**L5. An intact cell keeps the enzyme and its fuel apart; cutting breaks the barrier.** In onion bulb cells the enzyme alliinase\nsits in the vacuole and the sulfur precursors (alkyl cysteine sulfoxides) in the cytoplasm; damage mixes them.\n- Source: Lancaster JE, Collin HA. \"Presence of alliinase in isolated vacuoles and of alkyl cysteine sulphoxides in the\n  cytoplasm of bulbs of onion (*Allium cepa*).\" *Plant Science Letters* 22:169-176 (1981). Corroborated (secondary): Royal\n  Society of Chemistry Education, \"Magnificent molecules: propanethial S-oxide\" (edu.rsc.org).\n- Grade: B (citation known; not read here). Verify volume and pages.\n- Film use: b3 \"Each cell keeps an enzyme and its fuel apart. The knife pops the wall.\" Labels \"alliinase\" (in the vacuole\n  bubble) and \"isoalliin\" (the precursor). \"Fuel\" and \"wall\" are our plain words: the literal truth (vacuole membrane, enzyme,\n  precursor) is drawn and labelled in the same beat. The wall that pops is the vacuole's membrane; the picture shows that\n  membrane, not the cell wall.\n\n**L5b. Sulfenic acids pair up into thiosulfinates, the fresh-cut flavour compounds of alliums.** Two sulfenic acid molecules\ncondense into a thiosulfinate; thiosulfinates carry the sharp fresh flavour of cut onion and garlic (allicin in garlic is one).\n- Source: Block E. *Garlic and Other Alliums: The Lore and the Science.* Royal Society of Chemistry, 2010 (chapters on the\n  chemistry of cut alliums). Consistent with L4.\n- Grade: B.\n- Film use: b5 (spoken), label \"thiosulfinates\" on the left road of the fork.\n\n**L6. Nerves on the eye's surface read the irritant as burning and set off reflex tears.** Free nerve endings in the cornea\nrespond to chemical irritants; their signal is felt as irritation or burning and drives reflex tearing from the lacrimal\nglands.\n- Source: Belmonte C, Acosta MC, Gallar J. \"Neural basis of sensation in intact and injured corneas.\" *Experimental Eye\n  Research* 78(3):513-525 (2004). Secondary for the onion link specifically: RSC Education (L5) and Scientific American,\n  \"What is the chemical process that causes my eyes to tear when I peel an onion?\"\n- Grade: B (the general physiology is primary; no primary paper read here ties propanethial S-oxide to a named corneal\n  receptor, so the film names no receptor).\n- Film use: b9 \"Nerves there call it burning, so your tear glands flush it out.\" Never \"sulfuric acid in your eye\" (a common\n  field claim we could not source; logged as a cut).\n\n## The people\n\n**L7. Colin Eady's team did the silencing.** Colin C. Eady (New Zealand Institute for Crop & Food Research) is first author of\nL3, with Shinsuke Imai's House Foods group as co-authors.\n- Source: L3 author list; ScienceDaily, \"Tearless onions\" (Feb 2008, sciencedaily.com/releases/2008/02/080202115345.htm).\n- Grade: A for the author list.\n- Film use: b10 \"Colin Eady's team turned the tear-maker down\"; label \"new zealand, 2008\".\n\n**L8. Imai's team won the 2013 Ig Nobel Prize in Chemistry** \"for discovering that the biochemical process by which onions make\npeople cry is even more complicated than scientists previously realized.\"\n- Source: Improbable Research, Ig Nobel Prize winners, 2013 (improbable.com/ig/winners/); also APS News, Oct 2013.\n- Grade: A (the prize-giver's own list).\n- Film use: cut from the spoken lines (density); a tiny prize medal in the lab corner of b7 is optional, unlabelled; caption\n  use allowed.\n\n## Said in the film with no fact behind it (opinion and jokes; they add no fact)\n\n- b1 \"Nobody's sad here. This eye's been gassed.\": the tears are reflex, not emotion (L6); \"gassed\" = reached by a volatile\n  irritant (L2). Framing, ours.\n- b2 \"I'm on the onion's side\": her stance.\n- b4 \"which can't sit still\": sulfenic acid is a short-lived reactive intermediate (L1, L4, L5b: it is quickly converted one\n  way or the other). Plain-words framing.\n- b10 \"I'd have settled for ten times\": her bet; no claim.\n- b12 \"Not a tweak. A grudge.\": her reaction; no claim about the scientists' motives (a joke, benign).\n- b17 \"The onion meant it\": her stance, a joke on her b2 side-taking. Why onions make LF at all (defence against being eaten)\n  is widely proposed but we hold no primary source for it, so the film never states a purpose. Logged as a cut.\n\n## Pictures that are reconstructions\n\n- The cell interior (vacuole bubble, beads of precursor, the fork with two roads) is a diagram, drawn as one; labelled\n  \"model\" in b3.\n- Molecule shapes are stylised, never ball-and-stick claims of real geometry beyond atom counts.\n",
+ "read_from": "beats.json"
+}

@@ -1,0 +1,89 @@
+{
+ "run_id": "alone-H03-t3",
+ "arm": "alone",
+ "qid": "H03",
+ "trial": 3,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "Why Does a Boomerang Come Back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why does a boomerang come back?"
+   ],
+   "say": "You throw it away, and it flies right back to you. Why?",
+   "picture": "Open field, vertical frame. A thrower holding a returning boomerang throws it toward the camera's right. It curves across the sky in a wide loop and lands back in their hand. Slow-motion at the catch."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Not magic: it's wings"
+   ],
+   "say": "Because a boomerang isn't really a stick. It's two wings joined together.",
+   "picture": "Close-up of the boomerang turning in a hand. Each of the two arms is highlighted in a different color. A cut-away cross-section of one arm shows a curved top and flat underside, like an airplane wing."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "Throw it upright",
+    "not flat"
+   ],
+   "say": "You throw it almost upright, not flat like a Frisbee, and give it a strong spin.",
+   "picture": "Side-by-side: on the left, a flat Frisbee-style throw is crossed out in red. On the right, a near-vertical throw with a hard wrist flick, with a curved arrow showing the spin."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Top wing: faster",
+    "Bottom wing: slower"
+   ],
+   "say": "Now watch the spin. The arm at the top is turning forward, the same way the boomerang is flying, so it hits the air faster. The arm at the bottom is turning backward, so it hits the air slower.",
+   "picture": "Slow-motion side view of the spinning boomerang in flight. A long arrow over the top arm reads FAST and a short arrow under the bottom arm reads SLOW. The forward direction of flight is shown by a big arrow."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "Faster wing = more lift"
+   ],
+   "say": "A wing moving faster makes more lift. So the top pushes harder than the bottom, and that tries to tip the boomerang over.",
+   "picture": "Same slow-motion shot. A big lift arrow on the top half, a small one on the bottom half. A curved arrow shows the twist trying to tip the boomerang onto its side."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "90\u00b0"
+   ],
+   "say": "But it's spinning, and a push on a spinning object shows up ninety degrees around the spin. So instead of tipping over, it slowly turns.",
+   "picture": "A spinning bicycle wheel hung from one end of its axle on a rope. Instead of falling, the wheel swings slowly sideways in a circle. A 90\u00b0 angle is drawn between the push arrow and the direction the wheel turns."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "Turns a bit every spin"
+   ],
+   "say": "Every spin, its axis turns a little more, and the boomerang keeps steering left, like a bike leaning into a curve.",
+   "picture": "Overhead drone shot of the field. A glowing line traces the boomerang's path as it bends around in a circle. Small arrows along the line show the spin axis turning step by step."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "Full circle",
+    "back to you"
+   ],
+   "say": "Keep turning long enough and it draws a full circle, right back to where it started.",
+   "picture": "Same overhead shot as the path closes into a loop that ends at the thrower. Cut to ground level: the boomerang drops gently into their hands."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "Faster top wing + spin",
+    "= it comes back"
+   ],
+   "say": "Faster top wing, plus spin, equals a boomerang that comes home. Your turn.",
+   "picture": "The thrower holds up the boomerang, then throws again. Freeze frame mid-flight with the FAST/SLOW arrows and the 90\u00b0 symbol overlaid as a recap."
+  }
+ ],
+ "own_sources": "- A boomerang's two blades act like airplane wings, curved on top and flat underneath, and the blade moving forward goes through the air faster and makes more lift than the other one: Solmaz Barazesh, quoting Mark D. Maughmer (Penn State aerospace engineering), 'Probing Question: Why do boomerangs return when you throw them?', Penn State News, 2008, https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them\n- Gyroscopic precession: a force on a spinning object acts 90 degrees around its direction of rotation, so the boomerang's axis shifts a little with each spin and it curves back to the thrower: Solmaz Barazesh, quoting Mark D. Maughmer (Penn State aerospace engineering), 'Probing Question: Why do boomerangs return when you throw them?', Penn State News, 2008, https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them\n- A boomerang is thrown tilted, not flat like a Frisbee: Solmaz Barazesh, quoting Mark D. Maughmer (Penn State aerospace engineering), 'Probing Question: Why do boomerangs return when you throw them?', Penn State News, 2008, https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them\n- The top end makes more lift because it moves faster through the air, and the resulting torque makes the angular momentum precess, so the boomerang flies around a returning path: Carl R. Nave, 'Boomerang as Vector Rotation Example', HyperPhysics, Georgia State University, n.d., https://hyperphysics.gsu.edu/hbase/brng.html",
+ "read_from": "answer.json"
+}

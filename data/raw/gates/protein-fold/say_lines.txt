@@ -1,0 +1,9 @@
+This string of beads is a protein, and it does nothing until it folds.
+It crumples into one exact shape, and that shape is what lets it work.
+Working out that shape in a lab took months, sometimes years, for a single protein.
+After fifty years, labs had measured about a hundred thousand, while far more proteins were known only as a list of beads.
+In 2020, a program trained on those solved shapes showed it could predict new ones from the order of the beads.
+It lines up one protein from many species. When two beads change together across them, those two usually touch.
+In 2022, its makers ran it on nearly every protein science had on file.
+They're predictions, not lab measurements, and each one comes with a score for how sure the program is.
+Anyone can now look up the predicted shape of almost any protein.

@@ -1,0 +1,21 @@
+export const BEATS = [
+  { id: "b1", plate: ["thrown away.", "why *back*?"] },
+  { id: "b2", plate: ["not flat.", "on its *side*."] },
+  { id: "b3", plate: [] },
+  { id: "b4", plate: ["top arm:", "*faster* air"] },
+  { id: "b5", plate: ["more *lift*", "up top"] },
+  { id: "b6", plate: ["so it should *tip*."] },
+  { id: "b7", plate: ["pushed over,", "it *turns*."] },
+  { id: "b8", plate: ["so it flies", "a *circle*"] },
+  { id: "b9", plate: ["throw it *harder*?"] },
+  { id: "b10", plate: ["harder throw,", "*same* circle."] },
+  { id: "b11", plate: ["farthest out", "and *back*?"] },
+  { id: "b12", plate: [] },
+  { id: "b13", plate: ["*238* metres. and back."] },
+  { id: "b14", plate: [] },
+  { id: "b15", plate: ["heavy arms,", "*less* lift"] },
+  { id: "b16", plate: [] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+];
+export default { beats: BEATS };

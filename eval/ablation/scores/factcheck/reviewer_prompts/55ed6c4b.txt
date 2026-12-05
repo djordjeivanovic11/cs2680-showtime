@@ -1,0 +1,43 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+55ed6c4b	1	1	plate	why do your / fingers wrinkle / in water?									
+55ed6c4b	2	1	say	Half an hour in a warm bath, and your fingertips turn to raisins.									
+55ed6c4b	3	2	plate	cut nerve									
+55ed6c4b	4	2	say	Weird part: if the nerve to a finger is cut, that finger stays smooth.									
+55ed6c4b	5	3	say	So it's your nerves doing this, not just the water.									
+55ed6c4b	6	4	plate	sweat pores									
+55ed6c4b	7	4	say	Water likely seeps in through your sweat pores, and nerves notice.									
+55ed6c4b	8	5	plate	blood vessels / tighten									
+55ed6c4b	9	5	say	They tell the tiny blood vessels in your fingertip to squeeze.									
+55ed6c4b	10	6	plate	skin buckles									
+55ed6c4b	11	6	say	The fingertip shrinks a little, and the skin on top buckles in.									
+55ed6c4b	12	7	plate	no water									
+55ed6c4b	13	7	say	A numbing cream that tightens those vessels wrinkles fingers without any soaking.									
+55ed6c4b	14	8	plate	nerves shrink / the fingertip									
+55ed6c4b	15	8	say	Wrinkles are your nerves squeezing your fingertips from the inside.									
+55ed6c4b	16	9	plate	but why?									
+55ed6c4b	17	9	say	Why bother? The grooves look like channels that drain water away.									
+55ed6c4b	18	10	say	So a lab timed people moving wet marbles.									
+55ed6c4b	19	11	plate	12% faster / wet marbles	12								
+55ed6c4b	20	11	say	Dry marbles? No difference.									
+55ed6c4b	21	12	plate	no speed-up									
+55ed6c4b	22	12	say	Then a lab in Berlin repeated it with forty people. Scientists are still arguing.	forty								
+55ed6c4b	23	13	say	I'm Annika. A new why, every day.									
+55ed6c4b	24	14	plate	same folds									
+55ed6c4b	25	14	say	Soak again tomorrow: in a small study, the folds came back in the same places.									
+55ed6c4b	26	15	plate	why do your / fingers wrinkle / in water?									
+55ed6c4b	27	15	say	Probably because the vessels underneath stay put.									
+

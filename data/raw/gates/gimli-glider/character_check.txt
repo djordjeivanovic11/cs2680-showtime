@@ -1,0 +1,2 @@
+CHARACTER SCAN films/why-arcade/gimli-glider/short.js (skills/character): 15 lines; first person 3, stance 1, reaction 1, plain statements 11/15, length CV 0.26
+No empty-narrator tells. The scan is the floor: the fresh reviewer decides whether she is somebody.

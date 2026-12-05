@@ -1,0 +1,39 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+259a14cb	1	1	plate	why do we hiccup?									
+259a14cb	2	1	say	Annika here. That's your hiccup, coming out of a tadpole.									
+259a14cb	3	2	say	It starts down here: your diaphragm yanks, like you're about to gasp.									
+259a14cb	4	3	plate	a gulp of air?									
+259a14cb	5	3	say	I'd have bet good money it's swallowed air.									
+259a14cb	6	4	plate	hic = vocal cords / snapping shut									
+259a14cb	7	4	say	Nope. Watch the throat.									
+259a14cb	8	5	plate	pull to shut: / how long?									
+259a14cb	9	5	say	Somebody actually timed that gap. Guess before the counter does.									
+259a14cb	10	6	plate	35 milliseconds	35								
+259a14cb	11	7	say	That's two frames of this video. Two.	two two								
+259a14cb	12	8	say	So almost no air gets in. A breath, cancelled mid-sip.									
+259a14cb	13	9	plate	so why keep it?									
+259a14cb	14	9	say	Strange thing to keep. Unless you're a tadpole.									
+259a14cb	15	10	say	A tadpole pumps water over its gills, glottis shut, so its lungs stay dry.									
+259a14cb	16	11	plate	gill breathing, left over									
+259a14cb	17	11	say	Your hiccup is probably that same move, firing in a body with no gills.									
+259a14cb	18	12	plate	about 9 weeks	9								
+259a14cb	19	12	say	You did it in the womb, too, at nine weeks. With no air.	nine								
+259a14cb	20	13	say	That's a 2003 paper's best guess, and they spell it h-i-c-c-o-u-g-h. Rivals say it's for burping babies.	2003								
+259a14cb	21	14	plate	hiccups: probably / tadpole breathing									
+259a14cb	22	14	say	Me? I'm with the tadpole. The pond never quite left.									
+259a14cb	23	15	say	Bless you. Wrong reflex, I know.									
+

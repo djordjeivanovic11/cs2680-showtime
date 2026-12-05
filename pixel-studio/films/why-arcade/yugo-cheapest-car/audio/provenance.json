@@ -1,0 +1,110 @@
+[
+  {
+    "line": "b1",
+    "key": "941ae497b80b6edf",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 69,
+    "creditsReported": 30,
+    "requestId": "9nfeJ0a3hPzu9AAXcL95",
+    "generatedAt": "2026-11-16T04:14:06.660Z"
+  },
+  {
+    "line": "b2",
+    "key": "d16c2d02976a0a0d",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 67,
+    "creditsReported": 29,
+    "requestId": "ElVMDPcraBCs4a7uUDGS",
+    "generatedAt": "2026-11-16T04:14:08.023Z"
+  },
+  {
+    "line": "b3",
+    "key": "61791db39a4cfa03",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 78,
+    "creditsReported": 34,
+    "requestId": "bKWwmdQqcvea6rrCQGYr",
+    "generatedAt": "2026-11-16T04:14:09.259Z"
+  },
+  {
+    "line": "b4",
+    "key": "69637612fb429e33",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 47,
+    "creditsReported": 21,
+    "requestId": "uLg0caTYyxKaYEQT8WPm",
+    "generatedAt": "2026-11-16T04:14:10.453Z"
+  },
+  {
+    "line": "b6",
+    "key": "180d755861f64596",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 54,
+    "creditsReported": 24,
+    "requestId": "x0xoEu4jIrGPfSWFQFL4",
+    "generatedAt": "2026-11-16T04:14:11.727Z"
+  },
+  {
+    "line": "b7",
+    "key": "99ab28d664f31949",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 95,
+    "creditsReported": 42,
+    "requestId": "dGzqIozSlaUnSuuvy4Pm",
+    "generatedAt": "2026-11-16T04:14:13.440Z"
+  },
+  {
+    "line": "b8",
+    "key": "3e0f7cb799525515",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 147,
+    "creditsReported": 65,
+    "requestId": "trg5rFO9b2DlRPdYxomy",
+    "generatedAt": "2026-11-16T04:14:15.605Z"
+  },
+  {
+    "line": "b9",
+    "key": "5aca04abb943def3",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 151,
+    "creditsReported": 66,
+    "requestId": "wDftkAtSYz4rB24f563f",
+    "generatedAt": "2026-11-16T04:14:18.077Z"
+  },
+  {
+    "line": "b10",
+    "key": "577bce6ea66942eb",
+    "provider": "elevenlabs",
+    "model": "eleven_v4",
+    "voice": "j08RBkJwvXYv5AZ961JE",
+    "seed": 42,
+    "characters": 117,
+    "creditsReported": 51,
+    "requestId": "s2i356a5nKJhtKwyXNtH",
+    "generatedAt": "2026-11-16T04:14:20.419Z"
+  }
+]

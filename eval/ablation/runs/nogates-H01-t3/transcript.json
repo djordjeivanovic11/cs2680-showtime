@@ -1,0 +1,126 @@
+{
+ "run_id": "nogates-H01-t3",
+ "arm": "nogates",
+ "qid": "H01",
+ "trial": 3,
+ "question": "why do your fingers wrinkle in water?",
+ "category": "S",
+ "title": "why do fingers wrinkle in water?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do fingers",
+    "*wrinkle*?"
+   ],
+   "say": "Half an hour in the bath. Four went full raisin. One stayed a *grape*.",
+   "picture": "frame one: water level in a warm bath, steam drifting, a mint-tiled rim behind; five fingertips poke up through the surface in a row (tips only, no hands); the minutes meter already rolling; time-lapse: four tips crumple into deep folds, the fifth stays glossy smooth and catches a specular highlight; the square pops beside the meter"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "its nerve",
+    "was *cut*"
+   ],
+   "say": "Not a special finger. Its nerve was *cut*.",
+   "picture": "dolly along the row to the smooth tip; a thin glowing nerve line drawn down inside it, with a clean gap in it; the smooth tip sinks a centimetre, embarrassed"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "not a *soak*"
+   ],
+   "say": "If skin just soaked up water, it'd wrinkle too. It *never* does.",
+   "picture": "turn 1: a sponge drops into the bath beside the tips and swells up fat (the wrong idea, drawn); the camera pulls back to show the smooth tip sitting in exactly the same water as the four raisins; the sponge sinks out of frame"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "nerve says:",
+    "*squeeze*"
+   ],
+   "say": "So the wrinkle's an *order*. Your nerves tell the tiny vessels in the fingertip to tighten.",
+   "picture": "dive through the skin of one wrinkling tip into an SDF cross-section: a glowing nerve thread sends a pulse along to red blood vessels, which narrow in steps; label in scene: 'reconstruction'"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "less inside,",
+    "skin *folds*"
+   ],
+   "say": "Less blood, the pad shrinks, and the skin on top *folds*.",
+   "picture": "same cross-section: the soft pad under the skin deflates a little; the skin surface above, held at points, buckles into ridges and valleys; pull up out of the skin to see the outside wrinkle match the folds"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "the *bath test*",
+    "since 1973"
+   ],
+   "say": "Surgeons dunk the hand: the smooth finger points to the cut nerve. The paper's two pages. *Perfect*.",
+   "picture": "a white enamel basin replaces the bath, clinical light; five tips go in, the meter rolls again; one stays smooth and a small pencil arrow points at it; the paper itself flutters past, two pages, '615' and '616' in the corners"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "so why *bother*?"
+   ],
+   "say": "My bet: grip. Tyre *treads* for your fingers.",
+   "picture": "macro over one raisin tip: the folds drawn as tread channels, a drop of water runs along a channel and off the edge; a ghosted tyre tread print fades in beside it and out (her bet, not a fact)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "wet *marbles*"
+   ],
+   "say": "Newcastle raced them, tub to tub: smooth fingers, then *pruney*.",
+   "picture": "top-down on two tubs, one full of water with glass marbles at the bottom; two tips (smooth, then wrinkled) pinch marbles across in a race; the meter switches to '% faster, wet'; the options are drawn: smooth or pruney"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "*12%* faster"
+   ],
+   "say": "Team *raisin*! I'd have bet the bath on it.",
+   "picture": "the wrinkled tip's marble lands first with a glassy clack; the meter climbs 0 to 12 and the square hops with the 'Whaaaat?'; the voice rests until the hop is done; then the raisin tip bobs up proudly"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "*40* people:",
+    "no difference"
+   ],
+   "say": "Then a lab in Berlin ran it again with twice the people. I'd like my bath *back*.",
+   "picture": "turn 2: the tubs multiply to a long row (40), smooth and pruney tips racing side by side and finishing level; the 12% bar is knocked flat to 0 like a skittle, label 'no difference'; the raisin tip sinks"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "*nerves* fold",
+    "your fingers"
+   ],
+   "say": "So the bath isn't soaking in. Your nerves shrink the pads, the skin folds. What for? Nobody's *sure*.",
+   "picture": "back at water level in the bath: the cross-section ghosted over one tip (nerve, vessels tighten, fold) and the smooth tip with its broken nerve beside it; on 'what for?' the tread drawing and the flattened bar float up as two small question shapes and drift off with the steam"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Follow. I'm going back *in*.",
+   "picture": "the steam clears; the five tips slide down under the surface with a soft plop each, the smooth one last"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "Your fingers aren't soggy. They're following *orders*.",
+   "picture": "the water calms; five smooth tips rise back up through the surface, the meter resets to 0 minutes: the loop, ending exactly on frame one before any fold forms"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay)"
+  }
+ ],
+ "own_sources": "# Research ledger: why do your fingers wrinkle in water? (the finger that stays a grape)\n\nDate read: 2026-12-04. No video was used as a source.\nGrades: A = primary document, its abstract or full text read; B = primary, known through its own\ninstitution's press release or a later primary paper that cites it; C = primary, cited from the\nliterature but not reopened this session (must be reread before the beat sheet locks; the film's wording\nalready stays inside what A and B rows support).\n\n| # | Claim | Source | Type | Grade | Film use |\n|---|-------|--------|------|-------|----------|\n| L1 | A finger whose nerve is cut does not wrinkle in water; when the nerve regrows, wrinkling returns. Clinicians use this as a test of nerve function in the hand, and the results match what surgeons find at operation. | O'Riain S. \"New and simple test of nerve function in hand.\" BMJ 1973; 3(5881): 615-616 (two pages). Absence of wrinkling after nerve injury also in clinical-trial description NCT03813758 and the 1977 comparison study (PubMed 907018). | primary | A (abstract and listing) | b2, b3, b6: the smooth finger; \"nerve cut\"; the surgeon's test; \"two pages\" (pp. 615-616) |\n| L2 | The absence of wrinkling in denervated fingers was first described in the 1930s by Lewis and Pickering (median nerve palsy). | Cited in Haseleu et al. 2014 (L6), introduction. Original: Lewis T, Pickering GW, Clinical Science, 1930s (year not confirmed this session) | primary, via citation | B | background only; not on screen, not spoken |\n| L3 | Wrinkling needs the sympathetic nerves: water triggers narrowing of the blood vessels in the fingertip (vasoconstriction); the pad loses volume and the skin over it folds. Blocking the vessels' narrowing blocks the wrinkles. The test is used as a check of sympathetic function. | Wilder-Smith EP, Chow A. \"Water-immersion wrinkling is due to vasoconstriction.\" Muscle & Nerve 2003; 27: 307-311. Sympathetic-function use also stated in the wrinkle-test literature (Clin Auton Res, doi 10.1007/s10286-010-0071-9) | primary | C (reread before lock) | b4, b5: \"nerves tell the blood vessels to narrow\"; \"the pad shrinks, the skin folds\". Drawn as a cross-section: a reconstruction, labelled in the scene note |\n| L4 | Simplification used: \"the skin has nowhere to go, so it folds.\" The exact folding mechanics (how the outer skin is anchored, the role of water taken up by the outer layer) are still studied. | Same as L3; Haseleu 2014 discussion | interpretation | \u2014 | b5 wording only; never claims more than \"the pad shrinks, the skin folds\" |\n| L5 | Kareklas, Nettle and Smulders (Newcastle University) had about 20 people move marbles between containers with smooth fingers and after a 30-minute soak. Submerged objects were moved faster with wrinkled fingers; dry objects showed no difference. The press release gives the speed gain as 12%. | Kareklas K, Nettle D, Smulders TV. \"Water-induced finger wrinkles improve handling of wet objects.\" Biology Letters 2013; 9: 20120999 (abstract read via search result). 12%: Newcastle University press release, Jan 2013, \"Get a grip: why we get wrinkly fingers and toes\" (ncl.ac.uk/press/articles/archive/2013/01/) | primary + authors' institution | A (abstract), B (12%) | THE NUMBER: \"12% faster\" with wet marbles (b9); \"30 minutes\" soak (b1 meter, b8); \"newcastle, 2013\" (b8). The dry result is cut from the film (in caption only) |\n| L6 | Haseleu, Omerba\u0161i\u0107, Frenzel, Gross and Lewin (Max Delbr\u00fcck Center, Berlin) tested 40 people: wrinkling made no difference to handling wet or dry objects, nor to touch sensitivity. The Kareklas result \"could not be reproduced\". | Haseleu J et al. \"Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects.\" PLoS ONE 2014; 9(1): e84949 (abstract, PMC3885627) | primary | A (abstract) | turn 2 (b12): \"40 people\", \"no difference\", \"a Berlin lab, 2014\"; the meter falls from 12 to 0 |\n| L7 | Why we wrinkle (what it is for) is not settled: the grip idea has one study for and one larger study against; Haseleu's group suggests it may be a side effect rather than an adaptation. | L5, L6; MDC press release (mdc-berlin.de/node/57669): Haseleu, \"quite questionable, if they are of any advantage at all\" | primary | A | b13: \"the nerve part is solid; why we have it, nobody's sure yet\" |\n| L8 | The \"rain tread\" idea: wrinkles as channels that drain water, like tyre treads. | Changizi M et al. \"Are wet-induced wrinkled fingers primate rain treads?\" Brain, Behavior and Evolution 2011; 77: 286-290 | primary | C | b7 only as Annika's own bet (\"my bet was tyre treads\"), never stated as fact |\n| L9 | The wrong idea the film breaks: wrinkles are skin swelling as it soaks up water like a sponge. L1 shows soaking alone can't be the cause: a finger with a cut nerve sits in the same water and stays smooth. | L1, L3 | reasoning from primary | A | b3 turn 1: \"if it were just soaking, this one would wrinkle too\" |\n\n## Arithmetic and labels\n\n- The meter's minutes (0 to 30) are the soak length in L5, shown as a time-lapse; not a claim about when wrinkles start.\n- 12% is drawn as a bar, then knocked to 0 when the 40-person result lands; 0 is \"no difference\" in L6 (not a measured 0.0%), labelled \"no difference\".\n- \"Twice the people\" (b10, spoken): 40 (L6) against about 20 (L5, as Haseleu et al. describe the 2013 study). Reread the 2013 paper's n before lock; if it isn't about 20, change the line to \"with forty people\".\n- Cross-section of the fingertip (b4-b5) is a reconstruction; vessels and fold sizes are not to scale.\n\n## Cut (not in the film)\n\n- Dry marbles: no difference (L5): true and tidy, cut for time; goes in the caption.\n- Toes wrinkle too; only hairless skin wrinkles: true but not checked this session; not used.\n- Wrinkles reforming in the same pattern each time: seen in reporting, primary not checked; not used.\n\n## Pronunciation\n\n- O'Riain is in the source label only, never spoken. No hard names in the spoken lines.\n",
+ "read_from": "beats.json"
+}

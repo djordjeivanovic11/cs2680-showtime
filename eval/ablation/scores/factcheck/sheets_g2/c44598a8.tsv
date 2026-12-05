@@ -1,0 +1,20 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+c44598a8	1	1	plate	traffic jams / out of nowhere?									
+c44598a8	2	1	say	You crawl, you stop, then it just clears. No crash. Nothing.									
+c44598a8	3	2	say	That jam was never parked there. It was rolling backwards, into you.									
+c44598a8	4	3	plate	22 cars / 230 m loop / no bottleneck	22 230								
+c44598a8	5	3	say	In Japan, scientists sent cars round a little loop, every driver told to hold thirty.	thirty								
+c44598a8	6	4	say	At first, perfect. Then someone eases off, just a touch.									
+c44598a8	7	5	say	The driver behind brakes a bit harder. The next, harder again.									
+c44598a8	8	6	say	A few cars back, someone's stopped dead. Nobody hit anything.									
+c44598a8	9	7	plate	too close / + one small slowdown	one								
+c44598a8	10	7	say	That's the whole jam. Pack cars close enough, and a tiny slowdown grows each time it's passed back.									
+c44598a8	11	8	say	And the jam itself? Cars leave the front, new ones join the back, so it slides backwards.									
+c44598a8	12	9	plate	20 km/h / backwards	20								
+c44598a8	13	9	say	About the speed real highway jams roll backwards.									
+c44598a8	14	10	say	I'm Annika. One everyday why, every day.	one								
+c44598a8	15	11	say	Then US researchers put a computer on the pedals of one car in twenty-one.	one twenty one								
+c44598a8	16	12	plate	one steady car	one								
+c44598a8	17	12	say	It just held the average speed, and the waves nearly vanished.									
+c44598a8	18	13	say	Next time one melts away, you just drove out its front.	one								
+c44598a8	19	14	plate	traffic jams / out of nowhere?									

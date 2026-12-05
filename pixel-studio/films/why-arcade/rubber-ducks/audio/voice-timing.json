@@ -1,0 +1,879 @@
+{
+ "lines": [
+  {
+   "id": "b1",
+   "text": "Thousands of rubber ducks, adrift in the middle of the Pacific.",
+   "start": 0.45,
+   "end": 3.573,
+   "estimated": true,
+   "emph": [
+    "ducks,"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3,
+   "words": [
+    {
+     "w": "Thousands",
+     "start": 0.45,
+     "end": 0.962
+    },
+    {
+     "w": "of",
+     "start": 1.026,
+     "end": 1.154
+    },
+    {
+     "w": "rubber",
+     "start": 1.218,
+     "end": 1.41
+    },
+    {
+     "w": "ducks,",
+     "start": 1.474,
+     "end": 2.114,
+     "emph": true
+    },
+    {
+     "w": "adrift",
+     "start": 2.178,
+     "end": 2.69
+    },
+    {
+     "w": "in",
+     "start": 2.754,
+     "end": 2.818
+    },
+    {
+     "w": "the",
+     "start": 2.85,
+     "end": 2.882
+    },
+    {
+     "w": "middle",
+     "start": 3.01,
+     "end": 3.202
+    },
+    {
+     "w": "of",
+     "start": 3.266,
+     "end": 3.33
+    },
+    {
+     "w": "the",
+     "start": 3.394,
+     "end": 3.426
+    },
+    {
+     "w": "Pacific.",
+     "start": 3.458,
+     "end": 4.162
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "A storm in January nineteen ninety-two knocked their container off a ship.",
+   "start": 4.15,
+   "end": 7.543,
+   "estimated": true,
+   "emph": [
+    "storm"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.97,
+   "words": [
+    {
+     "w": "A",
+     "start": 4.15,
+     "end": 4.214
+    },
+    {
+     "w": "storm",
+     "start": 4.278,
+     "end": 4.598,
+     "emph": true
+    },
+    {
+     "w": "in",
+     "start": 4.662,
+     "end": 4.726
+    },
+    {
+     "w": "January",
+     "start": 4.79,
+     "end": 5.238
+    },
+    {
+     "w": "nineteen",
+     "start": 5.366,
+     "end": 5.622
+    },
+    {
+     "w": "ninety-two",
+     "start": 5.686,
+     "end": 6.262
+    },
+    {
+     "w": "knocked",
+     "start": 6.454,
+     "end": 6.71
+    },
+    {
+     "w": "their",
+     "start": 6.774,
+     "end": 6.902
+    },
+    {
+     "w": "container",
+     "start": 7.126,
+     "end": 7.35
+    },
+    {
+     "w": "off",
+     "start": 7.478,
+     "end": 7.606
+    },
+    {
+     "w": "a",
+     "start": 7.638,
+     "end": 7.67
+    },
+    {
+     "w": "ship.",
+     "start": 7.734,
+     "end": 8.246
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "They weren't all ducks. There were beavers, turtles and frogs too.",
+   "start": 8.15,
+   "end": 11.273,
+   "estimated": true,
+   "emph": [
+    "beavers,"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.9,
+   "words": [
+    {
+     "w": "They",
+     "start": 8.15,
+     "end": 8.278
+    },
+    {
+     "w": "weren't",
+     "start": 8.31,
+     "end": 8.534
+    },
+    {
+     "w": "all",
+     "start": 8.598,
+     "end": 8.726
+    },
+    {
+     "w": "ducks.",
+     "start": 8.79,
+     "end": 9.302
+    },
+    {
+     "w": "There",
+     "start": 9.43,
+     "end": 9.494
+    },
+    {
+     "w": "were",
+     "start": 9.59,
+     "end": 9.686
+    },
+    {
+     "w": "beavers,",
+     "start": 9.75,
+     "end": 10.326,
+     "emph": true
+    },
+    {
+     "w": "turtles",
+     "start": 10.358,
+     "end": 10.774
+    },
+    {
+     "w": "and",
+     "start": 10.838,
+     "end": 10.902
+    },
+    {
+     "w": "frogs",
+     "start": 11.03,
+     "end": 11.414
+    },
+    {
+     "w": "too.",
+     "start": 11.478,
+     "end": 11.99
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Nobody went after them, so the wind and the water carried them off for months.",
+   "start": 11.65,
+   "end": 15.854,
+   "estimated": true,
+   "emph": [
+    "months."
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.44,
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 11.65,
+     "end": 12.034
+    },
+    {
+     "w": "went",
+     "start": 12.098,
+     "end": 12.162
+    },
+    {
+     "w": "after",
+     "start": 12.226,
+     "end": 12.482
+    },
+    {
+     "w": "them,",
+     "start": 12.61,
+     "end": 12.93
+    },
+    {
+     "w": "so",
+     "start": 12.994,
+     "end": 13.122
+    },
+    {
+     "w": "the",
+     "start": 13.154,
+     "end": 13.186
+    },
+    {
+     "w": "wind",
+     "start": 13.25,
+     "end": 13.57
+    },
+    {
+     "w": "and",
+     "start": 13.634,
+     "end": 13.698
+    },
+    {
+     "w": "the",
+     "start": 13.73,
+     "end": 13.762
+    },
+    {
+     "w": "water",
+     "start": 13.89,
+     "end": 14.146
+    },
+    {
+     "w": "carried",
+     "start": 14.274,
+     "end": 14.594
+    },
+    {
+     "w": "them",
+     "start": 14.658,
+     "end": 14.722
+    },
+    {
+     "w": "off",
+     "start": 14.786,
+     "end": 14.978
+    },
+    {
+     "w": "for",
+     "start": 15.106,
+     "end": 15.234
+    },
+    {
+     "w": "months.",
+     "start": 15.362,
+     "end": 16.066,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "Then they started washing up on the beaches of Alaska.",
+   "start": 16.15,
+   "end": 19.003,
+   "estimated": true,
+   "emph": [
+    "Alaska."
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.71,
+   "words": [
+    {
+     "w": "Then",
+     "start": 16.15,
+     "end": 16.342
+    },
+    {
+     "w": "they",
+     "start": 16.406,
+     "end": 16.47
+    },
+    {
+     "w": "started",
+     "start": 16.534,
+     "end": 16.79
+    },
+    {
+     "w": "washing",
+     "start": 16.854,
+     "end": 17.174
+    },
+    {
+     "w": "up",
+     "start": 17.238,
+     "end": 17.366
+    },
+    {
+     "w": "on",
+     "start": 17.43,
+     "end": 17.494
+    },
+    {
+     "w": "the",
+     "start": 17.526,
+     "end": 17.558
+    },
+    {
+     "w": "beaches",
+     "start": 17.622,
+     "end": 17.878
+    },
+    {
+     "w": "of",
+     "start": 17.942,
+     "end": 17.974
+    },
+    {
+     "w": "Alaska.",
+     "start": 18.006,
+     "end": 18.838,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "Oceanographer Curtis Ebbesmeyer knew the night and place they fell in, so each find mapped the water.",
+   "start": 19.15,
+   "end": 23.895,
+   "estimated": true,
+   "emph": [
+    "mapped"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.04,
+   "words": [
+    {
+     "w": "Oceanographer",
+     "start": 19.15,
+     "end": 19.79
+    },
+    {
+     "w": "Curtis",
+     "start": 19.854,
+     "end": 20.174
+    },
+    {
+     "w": "Ebbesmeyer",
+     "start": 20.238,
+     "end": 20.814
+    },
+    {
+     "w": "knew",
+     "start": 20.942,
+     "end": 21.07
+    },
+    {
+     "w": "the",
+     "start": 21.134,
+     "end": 21.198
+    },
+    {
+     "w": "night",
+     "start": 21.262,
+     "end": 21.454
+    },
+    {
+     "w": "and",
+     "start": 21.518,
+     "end": 21.582
+    },
+    {
+     "w": "place",
+     "start": 21.71,
+     "end": 21.966
+    },
+    {
+     "w": "they",
+     "start": 22.062,
+     "end": 22.158
+    },
+    {
+     "w": "fell",
+     "start": 22.254,
+     "end": 22.35
+    },
+    {
+     "w": "in,",
+     "start": 22.446,
+     "end": 22.862
+    },
+    {
+     "w": "so",
+     "start": 22.958,
+     "end": 23.054
+    },
+    {
+     "w": "each",
+     "start": 23.118,
+     "end": 23.31
+    },
+    {
+     "w": "find",
+     "start": 23.374,
+     "end": 23.694
+    },
+    {
+     "w": "mapped",
+     "start": 23.822,
+     "end": 24.078,
+     "emph": true
+    },
+    {
+     "w": "the",
+     "start": 24.11,
+     "end": 24.142
+    },
+    {
+     "w": "water.",
+     "start": 24.206,
+     "end": 24.782
+    }
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "Run a current model from the spill, and its paths ended on those same beaches.",
+   "start": 24.15,
+   "end": 28.354,
+   "estimated": true,
+   "emph": [
+    "ended"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.78,
+   "words": [
+    {
+     "w": "Run",
+     "start": 24.15,
+     "end": 24.342
+    },
+    {
+     "w": "a",
+     "start": 24.374,
+     "end": 24.406
+    },
+    {
+     "w": "current",
+     "start": 24.47,
+     "end": 24.726
+    },
+    {
+     "w": "model",
+     "start": 24.79,
+     "end": 24.982
+    },
+    {
+     "w": "from",
+     "start": 25.046,
+     "end": 25.11
+    },
+    {
+     "w": "the",
+     "start": 25.174,
+     "end": 25.238
+    },
+    {
+     "w": "spill,",
+     "start": 25.302,
+     "end": 25.814
+    },
+    {
+     "w": "and",
+     "start": 25.846,
+     "end": 25.878
+    },
+    {
+     "w": "its",
+     "start": 25.974,
+     "end": 26.07
+    },
+    {
+     "w": "paths",
+     "start": 26.134,
+     "end": 26.454
+    },
+    {
+     "w": "ended",
+     "start": 26.518,
+     "end": 26.774,
+     "emph": true
+    },
+    {
+     "w": "on",
+     "start": 26.838,
+     "end": 26.902
+    },
+    {
+     "w": "those",
+     "start": 26.966,
+     "end": 27.158
+    },
+    {
+     "w": "same",
+     "start": 27.222,
+     "end": 27.414
+    },
+    {
+     "w": "beaches.",
+     "start": 27.478,
+     "end": 28.182
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "It's the water. It turns in a giant circle up there, and the toys rode it round and round.",
+   "start": 31.65,
+   "end": 36.935,
+   "estimated": true,
+   "emph": [
+    "circle"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.62,
+   "words": [
+    {
+     "w": "It's",
+     "start": 31.65,
+     "end": 31.81
+    },
+    {
+     "w": "the",
+     "start": 31.842,
+     "end": 31.906
+    },
+    {
+     "w": "water.",
+     "start": 31.97,
+     "end": 32.418
+    },
+    {
+     "w": "It",
+     "start": 32.674,
+     "end": 32.738
+    },
+    {
+     "w": "turns",
+     "start": 32.802,
+     "end": 33.058
+    },
+    {
+     "w": "in",
+     "start": 33.09,
+     "end": 33.122
+    },
+    {
+     "w": "a",
+     "start": 33.186,
+     "end": 33.314
+    },
+    {
+     "w": "giant",
+     "start": 33.378,
+     "end": 33.698
+    },
+    {
+     "w": "circle",
+     "start": 33.826,
+     "end": 34.082,
+     "emph": true
+    },
+    {
+     "w": "up",
+     "start": 34.146,
+     "end": 34.21
+    },
+    {
+     "w": "there,",
+     "start": 34.274,
+     "end": 34.722
+    },
+    {
+     "w": "and",
+     "start": 34.786,
+     "end": 34.85
+    },
+    {
+     "w": "the",
+     "start": 34.882,
+     "end": 34.914
+    },
+    {
+     "w": "toys",
+     "start": 34.978,
+     "end": 35.298
+    },
+    {
+     "w": "rode",
+     "start": 35.362,
+     "end": 35.49
+    },
+    {
+     "w": "it",
+     "start": 35.554,
+     "end": 35.618
+    },
+    {
+     "w": "round",
+     "start": 35.746,
+     "end": 36.066
+    },
+    {
+     "w": "and",
+     "start": 36.13,
+     "end": 36.258
+    },
+    {
+     "w": "round.",
+     "start": 36.322,
+     "end": 36.962
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "A new why every day.",
+   "start": 37.1,
+   "end": 38.601,
+   "estimated": true,
+   "emph": [
+    "why"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.78,
+   "words": [
+    {
+     "w": "A",
+     "start": 37.1,
+     "end": 37.228
+    },
+    {
+     "w": "new",
+     "start": 37.292,
+     "end": 37.42
+    },
+    {
+     "w": "why",
+     "start": 37.548,
+     "end": 37.932,
+     "emph": true
+    },
+    {
+     "w": "every",
+     "start": 38.124,
+     "end": 38.38
+    },
+    {
+     "w": "day.",
+     "start": 38.444,
+     "end": 38.956
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Ten years on, people were still finding them.",
+   "start": 39.1,
+   "end": 41.412,
+   "estimated": true,
+   "emph": [
+    "finding"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.2,
+   "words": [
+    {
+     "w": "Ten",
+     "start": 39.1,
+     "end": 39.292
+    },
+    {
+     "w": "years",
+     "start": 39.356,
+     "end": 39.548
+    },
+    {
+     "w": "on,",
+     "start": 39.612,
+     "end": 39.996
+    },
+    {
+     "w": "people",
+     "start": 40.124,
+     "end": 40.252
+    },
+    {
+     "w": "were",
+     "start": 40.348,
+     "end": 40.444
+    },
+    {
+     "w": "still",
+     "start": 40.604,
+     "end": 40.764
+    },
+    {
+     "w": "finding",
+     "start": 40.828,
+     "end": 41.148,
+     "emph": true
+    },
+    {
+     "w": "them.",
+     "start": 41.276,
+     "end": 41.66
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "Thousands were never found, and out on the open ocean the sun keeps breaking them down.",
+   "start": 41.6,
+   "end": 46.074,
+   "estimated": true,
+   "emph": [
+    "breaking"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.2,
+   "words": [
+    {
+     "w": "Thousands",
+     "start": 41.6,
+     "end": 42.112
+    },
+    {
+     "w": "were",
+     "start": 42.176,
+     "end": 42.304
+    },
+    {
+     "w": "never",
+     "start": 42.432,
+     "end": 42.624
+    },
+    {
+     "w": "found,",
+     "start": 42.688,
+     "end": 43.392
+    },
+    {
+     "w": "and",
+     "start": 43.456,
+     "end": 43.52
+    },
+    {
+     "w": "out",
+     "start": 43.584,
+     "end": 43.712
+    },
+    {
+     "w": "on",
+     "start": 43.744,
+     "end": 43.776
+    },
+    {
+     "w": "the",
+     "start": 43.84,
+     "end": 43.904
+    },
+    {
+     "w": "open",
+     "start": 43.968,
+     "end": 44.16
+    },
+    {
+     "w": "ocean",
+     "start": 44.224,
+     "end": 44.608
+    },
+    {
+     "w": "the",
+     "start": 44.8,
+     "end": 44.928
+    },
+    {
+     "w": "sun",
+     "start": 44.992,
+     "end": 45.248
+    },
+    {
+     "w": "keeps",
+     "start": 45.312,
+     "end": 45.504
+    },
+    {
+     "w": "breaking",
+     "start": 45.632,
+     "end": 45.888,
+     "emph": true
+    },
+    {
+     "w": "them",
+     "start": 45.952,
+     "end": 46.016
+    },
+    {
+     "w": "down.",
+     "start": 46.08,
+     "end": 46.656
+    }
+   ]
+  }
+ ],
+ "pace": 3.26,
+ "tempo": 1.25,
+ "speed": 1.12,
+ "note": "the narrator's lines on the film's clock (from the beat plan and the measured line lengths); words: per-word start/end on the film's clock, from the take's ElevenLabs alignment (wordTiming aligned) or spread over the take's speech by characters (estimated); emph marks *stressed* words"
+}

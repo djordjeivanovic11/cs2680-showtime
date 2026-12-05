@@ -1,0 +1,147 @@
+{
+ "film": "films/why-arcade/pistol-shrimp",
+ "frame": {
+  "t": 31,
+  "index": 1860,
+  "fps": 60,
+  "beat": "b5",
+  "sequence": "s05-bubble"
+ },
+ "files": {
+  "layers/01-depth.png": {
+   "layer": "depth",
+   "how": "Distance along each pixel's view ray to the first surface (sphere-traced signed distance fields, kit/sdf.js render3d, plus the analytic sand plane and sphere sets); near = light, far = dark, sky = ink. Colour ramp chosen for the image, log scale 5-70 scene units.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/02-normals.png": {
+   "layer": "normals",
+   "how": "Surface normal per pixel (x,y,z mapped to r,g,b), from the tetrahedron gradient of each SDF in render3d. Sky = ink.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/03-albedo.png": {
+   "layer": "albedo",
+   "how": "Material colour only: each object's material(h) function (procedural noise textures on shrimp, coral, rocks, sand) with no light. Sky is the film's underwater sky gradient.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/04-key-light.png": {
+   "layer": "key-light",
+   "how": "Key light and sky/ground ambient, quantised to 3 cel bands with Bayer-dithered seams, with soft SDF shadows and ambient occlusion (render3d shadePass). No specular, rim, emission, fog or outline yet.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/05-rim-specular.png": {
+   "layer": "rim-specular",
+   "how": "Adds the specular highlight (half-vector, Bayer-thresholded spot) and the rim light (a thin lit edge from behind, also Bayer-thresholded).",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/06-emission-fog.png": {
+   "layer": "emission-fog",
+   "how": "Adds emitted light (the caustic net of sunlight on the sand, the glow inside the bubble) and the stepped, dithered water fog by distance. This is the full shading pass.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/07-outline.png": {
+   "layer": "outline",
+   "how": "Adds the ink outline (depth-jump and crease edges darkened and tinted). This is render3d's finished output (64 levels per channel).",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/08-post-2d.png": {
+   "layer": "post-2d",
+   "how": "Adds the film's 2D passes drawn on the logical canvas after the 3D render: god rays (kit/sdf-underwater.js). No bloom, vignette or frame ink yet.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/09-bloom-vignette.png": {
+   "layer": "bloom-vignette",
+   "how": "Adds bloom (kit/lit.js), vignette (kit/lit.js) and the film's top/bottom ink darkening (scenes/common.js frameInk). This is the sequence's finished logical picture, before the house grade.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/10-house-grade.png": {
+   "layer": "house-grade",
+   "how": "kit/grade.js makeGrade with the film's short.grade ({\"hue\":178,\"pull\":0.1,\"keep\":[8,25,48],\"keepWidth\":30,\"satCap\":0.92,\"vibrance\":0.2,\"gamma\":0.97,\"shadow\":0.3,\"shadowEnd\":0.24,\"lift\":0.08}): warm ink shadows, paper highlights, saturation cap, one dominant hue. Exactly the 360x640 picture the renderer upscales.",
+   "logical": "360x640",
+   "saved_at": "x5 nearest neighbour (1800x3200)"
+  },
+  "layers/11-composite-1080x1920.png": {
+   "layer": "composite",
+   "how": "render/composite.mjs: the graded picture upscaled x3 nearest neighbour to 1080x1920, then kit/shortbrand.js draws the crisp vector type (Instrument Sans plate, Geist Mono live number), the ? mark with its vermilion square and the film's vector art layer (scenes/art.js) at output resolution with @napi-rs/canvas. Same function the renderer calls per frame.",
+   "saved_at": "1080x1920 native"
+  },
+  "pixels/dither-off.png": {
+   "how": "Key-light stage of the same frame (as layers/04, before grade) with the Bayer 8x8 threshold removed from render3d's stepped light bands: hard cel edges.",
+   "crop_logical": {
+    "x": 120,
+    "y": 200,
+    "w": 64,
+    "h": 64
+   },
+   "scale": 24
+  },
+  "pixels/dither-on.png": {
+   "how": "Key-light stage as shipped (layers/04, same crop): the band seams use the Bayer 8x8 ordered-dither threshold.",
+   "crop_logical": {
+    "x": 120,
+    "y": 200,
+    "w": 64,
+    "h": 64
+   },
+   "scale": 24
+  },
+  "pixels/logical-360x640-x5.png": {
+   "how": "The graded 360x640 logical frame, every logical pixel drawn as a 5x5 block (nearest neighbour). The vermilion box marks the inset.",
+   "inset_logical": {
+    "x": 73,
+    "y": 211,
+    "w": 40,
+    "h": 40
+   }
+  },
+  "pixels/inset-40x40-grid.png": {
+   "how": "40x40 logical pixels from the box, each drawn 40x40 with a grid line between pixels: 1,600 countable pixels.",
+   "inset_logical": {
+    "x": 73,
+    "y": 211,
+    "w": 40,
+    "h": 40
+   }
+  },
+  "pixels/composite-1080x1920.png": {
+   "how": "The finished output frame (x3 upscale + vector type, number, mark and art layer), as written to the video."
+  },
+  "pixels/panel.png": {
+   "how": "logical-360x640-x5 | inset-40x40-grid | composite (composite smoothly scaled from 1080x1920 to 1800x3200 for layout only)."
+  },
+  "code/frame.png": {
+   "how": "Composite at t = 31 s (beat b5); the frame the excerpt draws."
+  },
+  "code/excerpt.txt": {
+   "how": "Verbatim: the b5 beat from short.js (plate and say; scene note omitted) and the draw function of scenes/s05-bubble.js (long lines truncated with ...)."
+  },
+  "code/excerpt-short.txt": {
+   "how": "Shortened for print: the b5 beat with the first sentence of its say line, and the reefShot call from s05-bubble.js with the near/flash options left out. At this time (before CUT5A = 3.0 s into b5) the camera is swellCam."
+  },
+  "code/panel.png": {
+   "how": "excerpt-short.txt typeset in Geist Mono beside the frame (optional; the poster may typeset excerpt-short.txt itself)."
+  },
+  "time/strip.png": {
+   "how": "The eight composites of time/frames.json side by side, each scaled from 1080x1920 to 540x960."
+  },
+  "sdf/shrimp-lit.png": {
+   "how": "The film's shrimp SDF (scenes/shrimp.js, the hero frame's pose turned side-on) rendered alone by kit/sdf.js render3d with the film's LIGHT, lit() material wrapper and OUTLINE on a flat ink background; 640x360 logical, x5. Near-orthographic camera (distance 60, narrow lens)."
+  },
+  "sdf/shrimp-distance-field.png": {
+   "how": "The same shrimp map(x, y, z), sphere-traced along parallel rays on the lit view's axis, in the same frame. Outside the silhouette: the closest each ray came to the surface (minimum signed distance along the ray), drawn as teal contour steps every 0.2 scene units (about 2 mm at the film's 1 unit = 1 cm scale) that fade to ink with distance. Paper line: rays that passed within 0.03 units. Warm: rays that hit, banded by hit depth (8 bands, nearer = brighter). This is the quantity the renderer's sphere tracer steps by. The straight vertical seam is real: the film's map() only evaluates the abdomen and tail where z < 0.6 in body coordinates, because a sphere tracer only needs distances that are exact near the surface and never too large. Colours chosen for the image."
+  }
+ },
+ "verify": {
+  "rebuilt_equals_renderer": true,
+  "differing_bytes": 0,
+  "note": "layers/10 (flags off, film's sequence render + film's grade) compared byte for byte with render/composite.mjs picture(f)"
+ }
+}

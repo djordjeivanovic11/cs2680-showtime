@@ -1,0 +1,38 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e3172c30	1	1	plate	Why do onions make you cry?									
+e3172c30	2	1	say	Why does chopping an onion make you cry?									
+e3172c30	3	2	plate	A whole onion = no tears									
+e3172c30	4	2	say	A whole onion won't do it. You can hold one up to your eye and nothing happens.	one								
+e3172c30	5	3	plate	Cutting breaks open cells									
+e3172c30	6	3	say	The trouble starts when the knife breaks open the onion's cells.									
+e3172c30	7	4	plate	Inside: sulfur fuel + enzymes / Kept apart until you cut									
+e3172c30	8	4	say	Inside, sulfur compounds and enzymes are normally kept apart. Cutting mixes them together.									
+e3172c30	9	5	plate	Enzyme #1: alliinase	1								
+e3172c30	10	5	say	The first enzyme, alliinase, breaks the sulfur compounds into reactive pieces.									
+e3172c30	11	6	plate	Enzyme #2: tear-factor synthase	2								
+e3172c30	12	6	say	Then a second enzyme, discovered in 2002, turns those pieces into the tear-making gas.	2002								
+e3172c30	13	7	plate	It takes / 2 enzymes	2								
+e3172c30	14	7	say	That's the answer: it takes two enzymes working one after the other.	two one								
+e3172c30	15	8	plate	Gas: syn-propanethial-S-oxide									
+e3172c30	16	8	say	The gas is called syn-propanethial-S-oxide. It drifts up from the cutting board toward your face.									
+e3172c30	17	9	plate	Eyes sense it → tears wash it away									
+e3172c30	18	9	say	Nerves in your eyes sense the irritant, and your tear glands flush it out.									
+e3172c30	19	10	plate	Block enzyme #2 → fewer tears?	2								
+e3172c30	20	10	say	The researchers suggested that switching off that second enzyme could give us an onion that doesn't make you cry.									
+e3172c30	21	11	plate	Onion tears = 2 enzymes / Source: Imai et al., Nature 2002	2 2002								
+e3172c30	22	11	say	So onion tears come from two enzymes and one gas. Follow for more everyday science.	two one								
+

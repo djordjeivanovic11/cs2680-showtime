@@ -1,0 +1,21 @@
+# Beat sheet: do you glow in the dark?
+
+12 beats · 70.00 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.50 (12) | do you *glow* / in the dark? |  | frame one: a dark lab, a man sits bare to the waist in a chair, his face glowing warm (cheeks brightest), flecks of light drifting off it toward a big camera whose row of exposure lamps is filling in the foreground; he blinks at 0.4 s; cut to his face, close |
+| b2 | 7.50 | 5.63 (9) |  |  | close: he lifts a hand and looks at it; the hand glows faintly, the face more; flecks of light lift off the cheek |
+| b3 | 13.13 | 5.63 (9) |  |  | lights on: the whole lab, warm and bright; the man in the chair, the camera on its stand facing him, cold mist falling off its frosted head; cut close on the camera, the man behind it; label 'chilled camera' |
+| b4 | 18.75 | 5.00 (8) |  |  | the door seals, the lights cut to black; the exposure lamps on the camera fill one by one as the wall clock's hand sweeps twenty minutes; single flecks of light cross from his face to the lens |
+| b5 | 23.75 | 6.25 (10) |  |  | the camera's picture: grain gathers into his face out of black; labels 'cheeks', 'neck', 'forehead' as each comes up |
+| b6 | 30.00 | 5.63 (9) |  |  | a line wipes across the same view: on one side the heat picture (the sides of the neck brightest, the face plain), on the other the light picture (the cheeks); labels 'heat', 'light' |
+| b7 | 35.63 | 5.63 (9) |  |  | beside him a tall light gauge: the top ring is the faintest light an eye can see; the column of light inside drops past three more rings, ten times fainter at each, to the bottom where his glow sits; his drawn glow dims with it; the number runs 1, 10, 100, 1,000 |
+| b8 | 41.25 | 3.13 (5) | *1,000x* / too faint to see |  | the number holds: low and close on the ember at the gauge's bottom ring, his face beside it; he looks from it to us |
+| b9 | 44.38 | 8.13 (13) |  |  | push in on his cheek: under the skin small restless sparks dart about; each time one strikes, a fleck of light flashes and leaves the skin; labels 'free radicals', 'light' |
+| b10 | 52.50 | 6.88 (11) |  |  | the wall clock runs from ten in the morning to four in the afternoon; he glances back at it, and his glow swells to double; labels 'morning', 'late afternoon' |
+| b11 | 59.38 | 6.88 (11) |  |  | back in the chair in the dark; he looks at us, smiles and waves; the dark room from the high corner; then frame one's view and pose |
+| b12 | 66.25 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

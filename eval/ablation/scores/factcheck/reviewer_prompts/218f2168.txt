@@ -1,0 +1,42 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+218f2168	1	1	plate	fingers in water: / why the wrinkles?									
+218f2168	2	1	say	Half an hour in warm water, and this fingertip grew contour lines.									
+218f2168	3	2	plate	the elbow? / smooth.									
+218f2168	4	2	say	Same bath, and the elbow didn't even try.									
+218f2168	5	3	plate	not swelling									
+218f2168	6	3	say	Annika here. Spoiler: it isn't soggy skin. It's squeezed.									
+218f2168	7	4	say	Lewis and Pickering, 1936: a finger with a damaged nerve stays smooth.	1936								
+218f2168	8	5	plate	vessels narrow									
+218f2168	9	5	say	Your nerves narrow the blood vessels in the fingertip, and the pad shrinks.									
+218f2168	10	6	say	The skin on top has nowhere to go, so it folds.									
+218f2168	11	7	plate	hands and feet / only									
+218f2168	12	7	say	Only hairless skin does it. The elbow was never invited.									
+218f2168	13	8	plate	nerves, not water									
+218f2168	14	8	say	So it isn't water getting in. It's your nerves pulling the pad in.									
+218f2168	15	9	plate	what's it for?									
+218f2168	16	9	say	So, on purpose. For what?									
+218f2168	17	10	plate	newcastle, 2013	2013								
+218f2168	18	10	say	Twenty volunteers, thirty-nine marbles and, my favourite, six lead fishing weights, every one pinched through a little square hole.	twenty thirty nine six one								
+218f2168	19	11	plate	wrinkled vs smooth, / underwater									
+218f2168	20	11	say	My bet? Twice as fast.									
+218f2168	21	12	plate	12% less time	12								
+218f2168	22	13	say	Huh. Okay, not twice. And dry marbles? No difference at all.									
+218f2168	23	14	plate	berlin, 2014: / no difference	2014								
+218f2168	24	14	say	Then a second lab tried forty people, and the edge vanished.	forty								
+218f2168	25	15	say	I always read the paper that disagrees.									
+218f2168	26	16	say	So far, a split decision. Your fingers wrinkle anyway.									
+

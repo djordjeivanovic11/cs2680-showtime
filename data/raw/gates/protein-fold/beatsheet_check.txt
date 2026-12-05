@@ -1,0 +1,20 @@
+# Beat sheet: how did ai fold 200 million proteins?
+
+11 beats · 69.60 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | how did ai fold / *200 million* proteins? |  | frame one: inside a cell, teal water with drifting specks and soft far shapes; a coral string of beads with a face on its first bead floats loose and wriggles; the camera pulls back from the face to show the whole string |
+| b2 | 6.00 | 6.00 (10) |  |  | the string zips itself up, bead by bead, into a compact knot: a coil and a hairpin; it drifts to a cradle of the same outline, drops in and the cradle lights; labels 'one shape', 'now it works' |
+| b3 | 12.00 | 6.00 (10) |  |  | a lab bench in the dark: the knot stands on a pin, a thin beam passes through it and throws a pattern of dots on a plate; a wall calendar crosses off its days and turns its pages; the meter ticks 1, 2, 3; label 'months to years, each' |
+| b4 | 18.00 | 8.40 (14) |  |  | the camera tracks along a long shelf of solved knots under lamps, row after row filling; the meter runs to 100,000; labels 'since 1971', 'about 100,000 measured' |
+| b5 | 26.40 | 7.80 (13) | *alphafold* |  | turn one: a ring of lamps in dark water; solved knots fly in and the lamps come on one after another; a loose string swims up to the ring, goes through bead by bead, and comes out the far side already folded; labels 'shown the solved ones', 'in: the order of the beads', 'out: a shape' |
+| b6 | 34.20 | 7.80 (13) |  |  | five straight strings stacked in rows, the same protein from five creatures; two columns of beads change colour together from row to row; a line joins the two columns; cut to the folded knot, where those two beads touch and glow; labels 'change together', 'sit together' |
+| b7 | 42.00 | 6.00 (10) |  |  | a river of loose strings pours through the ring and folded knots stream out the far side into the distance; the meter spins up; label '2022' |
+| b8 | 48.00 | 3.60 (6) | *200 million* / shapes, predicted |  | the number: a field of folded knots to the horizon, the hero knot in front, eyes wide; the square hops |
+| b9 | 51.60 | 7.20 (12) |  |  | one knot close: most beads solid coral, a loose tail of pale wobbling beads; labels 'predicted', 'sure', 'less sure' |
+| b10 | 58.80 | 7.20 (12) | *free* |  | turn two: the short lab shelf in front on the left, the endless field behind; the knots lift and drift towards the camera; the hero knot floats up in front, smiling; labels '100,000 measured', '200 million predicted' |
+| b11 | 66.00 | 3.60 (6) |  |  | close: the hero lets go of its shape and floats loose again, a string of beads in the cell: frame one again |
+
+No plate problems.
+

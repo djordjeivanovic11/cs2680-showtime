@@ -1,0 +1,20 @@
+# Beat sheet: how does a giraffe pump blood uphill?
+
+11 beats · 60.00 s · 92 BPM (0.652 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.57 (7) | how does a giraffe / pump blood *uphill*? |  | frame one: a low camera at the giraffe's feet looks up the whole length of a tawny reticulated giraffe against a cobalt sky, the head far above, chewing an acacia twig; the meter reads 64 at the head; the camera cranes down the neck to the chest while a ladder of two one-metre rungs is drawn up the neck beside it |
+| b2 | 4.57 | 7.17 (11) |  |  | the near half of the body slides away (cutaway): the seven neck bones, the artery from the heart to the head; blood beads climb the artery against a weight, each rung is marked '+77 per metre', the meter climbs as the camera follows the artery down to the heart |
+| b3 | 11.74 | 5.22 (8) |  |  | the camera settles on the heart in its pocket in the chest; the artery pulses; the meter reaches its top |
+| b4 | 16.96 | 3.91 (6) | *200-250* mmHg / at the heart |  | the number: the heart fills the frame, beating once, the square hops (voice rests) |
+| b5 | 20.87 | 3.26 (5) |  |  | the camera pulls back through the cutaway to the whole giraffe; a label grows beside the heart: over 2x most mammals |
+| b6 | 24.13 | 8.48 (13) |  |  | a giant cross-section of the left ventricle: a thick red wall, a small chamber that squeezes shut and refills; labels thick wall, small chamber; a slow orbit |
+| b7 | 32.61 | 7.83 (12) |  |  | two glossy bars on the dusty plain, 16% and 9%, each with a small red heart on top; the giraffe's rises first, then the normal mammal's |
+| b8 | 40.44 | 6.52 (10) |  |  | a front leg in close side view, the skin pulls tight (label tight skin), fluid beads sink down inside and are pressed back up |
+| b9 | 46.96 | 7.17 (11) |  |  | a waterhole: the giraffe splays its front legs, the neck swings down, the head dips to the water and drinks; the camera tracks the long swing; then the head lifts |
+| b10 | 54.13 | 1.96 (3) |  |  | back to frame one exactly (the loop): the head high against the sky, chewing |
+| b11 | 56.09 | 3.91 (6) |  |  | close (overlay) |
+
+No plate problems.
+

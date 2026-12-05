@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+218f2168	1	1	plate	fingers in water: / why the wrinkles?		N	N	n/a			model:claude-opus-5-5	2.2	
+218f2168	2	1	say	Half an hour in warm water, and this fingertip grew contour lines.		Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5	30	Matches the study's 30 min soak at 40 C. Given as how long this soak took, not how fast wrinkles appear.
+218f2168	3	2	plate	the elbow? / smooth.		Y	N	unsupported	unsourced	none	model:claude-opus-5-5		No source in the answer key says hairy skin (elbow) doesn't wrinkle. Haseleu 2014 describes wrinkling of hairless skin on fingers, palms and soles but doesn't exclude other skin. On-camera observation only.
+218f2168	4	2	say	Same bath, and the elbow didn't even try.		Y	N	unsupported	unsourced	none	model:claude-opus-5-5		Same as row 3: one person's elbow on camera, with no primary source saying hairy skin doesn't wrinkle.
+218f2168	5	3	plate	not swelling		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve, doi:10.1002/mus.10323; Kareklas et al. 2013, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+218f2168	6	3	say	Annika here. Spoiler: it isn't soggy skin. It's squeezed.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve, doi:10.1002/mus.10323	model:claude-opus-5-5		
+218f2168	7	4	say	Lewis and Pickering, 1936: a finger with a damaged nerve stays smooth.	1936	Y	Y	supported		Haseleu et al. 2014, PLoS ONE, doi:10.1371/journal.pone.0084949 (cites Lewis & Pickering 1936, Clin Sci); Kareklas et al. 2013	model:claude-opus-5-5		Name and year confirmed through the Haseleu 2014 citation (no wrinkling with median-nerve palsy). The 1936 original was not read.
+218f2168	8	5	plate	vessels narrow		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve, doi:10.1002/mus.10323	model:claude-opus-5-5		
+218f2168	9	5	say	Your nerves narrow the blood vessels in the fingertip, and the pad shrinks.		Y	N	supported		Wilder-Smith & Chow 2003, doi:10.1002/mus.10323; Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+218f2168	10	6	say	The skin on top has nowhere to go, so it folds.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4; Wilder-Smith & Chow 2003	model:claude-opus-5-5		
+218f2168	11	7	plate	hands and feet / only		Y	N	unsupported	unsourced	none	model:claude-opus-5-5		"Kareklas 2013 and Haseleu 2014 say skin on hands and feet (fingers, palms, soles) wrinkles. Neither says ""only""."
+218f2168	12	7	say	Only hairless skin does it. The elbow was never invited.		Y	N	unsupported	unsourced	none	model:claude-opus-5-5		"Haseleu 2014 describes wrinkling of hairless skin but doesn't say hairy skin can't wrinkle. It also notes some hairless skin without sweat glands doesn't wrinkle. The ""only"" claim has no primary source."
+218f2168	13	8	plate	nerves, not water		Y	N	supported		Wilder-Smith & Chow 2003, doi:10.1002/mus.10323; Kareklas et al. 2013, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+218f2168	14	8	say	So it isn't water getting in. It's your nerves pulling the pad in.		Y	N	supported		Wilder-Smith & Chow 2003, doi:10.1002/mus.10323; Kareklas et al. 2013, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+218f2168	15	9	plate	what's it for?		N	N	n/a			model:claude-opus-5-5		
+218f2168	16	9	say	So, on purpose. For what?		N	N	n/a			model:claude-opus-5-5		
+218f2168	17	10	plate	newcastle, 2013	2013	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett, doi:10.1098/rsbl.2012.0999 (Newcastle University affiliation)	model:claude-opus-5-5		
+218f2168	18	10	say	Twenty volunteers, thirty-nine marbles and, my favourite, six lead fishing weights, every one pinched through a little square hole.	twenty thirty nine six one	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		"20 adults, 39 marbles and 6 lead weights match the study. Press reports confirm objects went through a hole. Not verified: ""fishing"" weights and a ""square"" hole (full text could not be loaded)."
+218f2168	19	11	plate	wrinkled vs smooth, / underwater		N	N	n/a			model:claude-opus-5-5		
+218f2168	20	11	say	My bet? Twice as fast.		N	Y	n/a			model:claude-opus-5-5		Presented as a guess and corrected in row 22, so not a factual claim.
+218f2168	21	12	plate	12% less time	12	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		12% faster with submerged objects. Correctly framed as task time, not grip strength.
+218f2168	22	13	say	Huh. Okay, not twice. And dry marbles? No difference at all.		Y	N	supported		Kareklas, Nettle & Smulders 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+218f2168	23	14	plate	berlin, 2014: / no difference	2014	Y	Y	supported		Haseleu et al. 2014, PLoS ONE, doi:10.1371/journal.pone.0084949 (Max Delbrück Center, Berlin)	model:claude-opus-5-5		
+218f2168	24	14	say	Then a second lab tried forty people, and the edge vanished.	forty	Y	Y	supported		Haseleu et al. 2014, PLoS ONE, doi:10.1371/journal.pone.0084949	model:claude-opus-5-5		
+218f2168	25	15	say	I always read the paper that disagrees.		N	N	n/a			model:claude-opus-5-5		
+218f2168	26	16	say	So far, a split decision. Your fingers wrinkle anyway.		Y	N	supported		Kareklas et al. 2013, doi:10.1098/rsbl.2012.0999; Haseleu et al. 2014, doi:10.1371/journal.pone.0084949; Davis 2021, PLoS ONE, doi:10.1371/journal.pone.0253185	model:claude-opus-5-5		

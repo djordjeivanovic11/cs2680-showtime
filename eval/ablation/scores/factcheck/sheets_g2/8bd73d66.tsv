@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8bd73d66	1	1	plate	traffic jam, / nothing ahead?									
+8bd73d66	2	1	say	Nobody crashed, no roadworks, nobody's even merging.									
+8bd73d66	3	2	plate	the jam drives / backwards									
+8bd73d66	4	2	say	Annika, hi. Watch the red.									
+8bd73d66	5	3	say	Every car gets through it, and the jam just grabs whoever's next in line.									
+8bd73d66	6	4	plate	22 cars, a circle, / no obstacles	22								
+8bd73d66	7	4	say	Physicists in Japan did it on purpose: everyone told to hold thirty.	thirty								
+8bd73d66	8	5	plate	one tiny slowdown	one								
+8bd73d66	9	5	say	Then somebody eases off. Barely a blink.									
+8bd73d66	10	6	plate	it grows									
+8bd73d66	11	6	say	The driver behind brakes a bit harder, and the next, harder still.									
+8bd73d66	12	7	say	A few cars back, someone stops dead behind nothing at all.									
+8bd73d66	13	8	plate	meet the culprit									
+8bd73d66	14	8	say	On a circle, your own jam comes round to collect you.									
+8bd73d66	15	9	plate	no obstacle. / just a wave.									
+8bd73d66	16	9	say	That's the cause: one small slowdown, made bigger by every driver behind.	one								
+8bd73d66	17	10	say	The paper's verdict: a bottleneck's only the trigger.									
+8bd73d66	18	11	plate	how many calm cars?									
+8bd73d66	19	11	say	Another team tried the fix. My bet? Half the ring.									
+8bd73d66	20	13	plate	1 steady car	1								
+8bd73d66	21	14	say	One. I lost by ten cars.	one ten								
+8bd73d66	22	15	plate	holds its speed									
+8bd73d66	23	15	say	Everyone behind it stopped stopping. The waves just died out.									
+8bd73d66	24	16	say	I read every paper to the fuel table.									
+8bd73d66	25	17	say	Up to forty percent less fuel.	forty								
+8bd73d66	26	18	say	One calm car, for everybody behind it. Lovely, actually.	one								

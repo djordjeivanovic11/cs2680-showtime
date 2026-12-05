@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "words": 158,
+    "minutes (est.)": 1.1,
+    "sentences": 21,
+    "mean sentence length": 7.5,
+    "sd/mean": 0.54,
+    "sentences of 3 words or fewer": "19%",
+    "sentences of 16 words or more": "0%",
+    "sentences opening with So": "14%",
+    "questions per minute": 0.0,
+    "questions answered in the next sentence, no pause": "0 of 0",
+    "self-answered questions per minute": 0.0,
+    "moves (uses/allowance)": {
+      "contrast": "1/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "1/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "7.5",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "4 of 21",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "0 of 21",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "3 of 21",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "run of 3 sentences of 5 words or fewer (staccato stack)",
+      "text": "That should tip it over. It doesn't. Spinning things are stubborn.",
+      "detail": ""
+    }
+  ]
+}

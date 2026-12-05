@@ -1,0 +1,21 @@
+# Beat sheet: why does a platypus hunt eyes shut?
+
+12 beats · 68.89 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.67 (12) | why does a platypus / hunt *eyes shut*? |  | frame one: a platypus plunging down through brown river water toward us in a trail of bubbles, eyes squeezing shut, the stripes of dots on its bill already alight; it levels out over the gravel and the camera swings to its side |
+| b2 | 6.67 | 6.67 (12) |  |  | close on its face in profile: the eye is a tight crease, the ear groove behind it is a shut seam, the nostrils on the bill are closed, each named in turn ('eyes shut', 'ears shut', 'nose shut'); cut wide into the murk, where it is a small shape rowing past sunken stones |
+| b3 | 13.33 | 5.56 (10) |  |  | low on the gravel looking up at the bill as it passes over a shrimp that darts away; cut to a high three-quarter on the bill, its dots glinting |
+| b4 | 18.89 | 6.67 (12) |  |  | straight down on the bill, filling the frame: the dots light stripe by stripe from the middle out as the count starts to run; cut to the side, the lit stripes seen along the bill |
+| b5 | 25.56 | 3.33 (6) |  |  | front three-quarter, pushing in: the last stripes fill to the bill's edge while the count races |
+| b6 | 28.89 | 4.44 (8) | *40,000* / sensors |  | the number lands: the whole bill blazes once and the platypus rears back a little, startled by its own bill; the square hops with 'Whaaaat?'; slow orbit round the lit bill |
+| b7 | 33.33 | 8.33 (15) |  |  | a shrimp on the gravel by a stone, legs working: with each twitch a faint dotted ring spreads from it through the water; the platypus rows in from the gloom behind, eyes shut |
+| b8 | 41.67 | 4.44 (8) |  |  | close on the shrimp: its tail snaps under it and a bright ring bursts out; cut wide: the ring crosses the water toward the bill |
+| b9 | 46.11 | 6.11 (11) |  |  | from above: the ring washes over the bill and its stripes light one after another from the shrimp's side; the head snaps round toward the shrimp, then the body follows |
+| b10 | 52.22 | 6.11 (11) |  |  | it lunges, bill open, and the shrimp is gone in a puff of silt; close on its face, eyes still shut, a cheek bulging |
+| b11 | 58.33 | 7.22 (13) |  |  | it rises through the shafts of light and breaks the surface at dusk: eyes open, floating and chewing among the reeds, rings spreading; then it ducks under again |
+| b12 | 65.56 | 3.33 (6) |  |  | close (overlay): the dive again, dissolving into the opening frame |
+
+No plate problems.
+

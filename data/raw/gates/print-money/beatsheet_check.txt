@@ -1,0 +1,26 @@
+# Beat sheet: why can't we just print more money?
+
+17 beats · 74.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (12) | why can't we just / *print* more money? |  | frame one: the bakery counter, the loaf, the baker slaps a new price sticker (meter 1 to 2) |
+| b2 | 6.00 | 6.50 (13) | zimbabwe, *2008* |  | whip to the printing press: it wakes (gauge eyes open), rollers spin, the first notes shoot out |
+| b3 | 12.50 | 4.00 (8) |  |  | notes rain over the market; the customer's one stack becomes two, she grins |
+| b4 | 16.50 | 2.00 (4) |  |  | the crowd rushes the counter with twice the cash; the baker's eyes go wide |
+| b5 | 18.50 | 3.00 (6) |  |  | the shelf: the baker counts the same six loaves; the cash piles up on the counter |
+| b6 | 21.50 | 6.50 (13) |  |  | turn 1: slap, a new sticker (meter 2 to 4); the customer's grin drops |
+| b7 | 28.00 | 5.00 (10) |  |  | one note slides across the counter; the loaf is cut in half: one note, half a loaf |
+| b8 | 33.00 | 3.00 (6) |  |  | the press goes wild, brows down, a geyser of notes; meter 4 to 16 |
+| b9 | 36.00 | 4.00 (8) |  |  | neighbours wheel barrows of notes to the counter; the stickers stack on the loaf; meter to 128 |
+| b10 | 40.00 | 2.00 (4) |  |  | the market goes quiet; the camera cranes up into the sky (the hush) |
+| b11 | 42.00 | 4.00 (8) |  |  | the market from above as the sun sets; the meter resets to prices x1 |
+| b12 | 46.00 | 3.50 (7) |  |  | the day clock: the sun races over the stall, at each sunrise a new sticker (x2 ... x1,024) |
+| b13 | 49.50 | 6.00 (12) |  |  | the press prints one giant note; its fourteen zeros pop one by one |
+| b14 | 55.50 | 3.50 (7) | prices doubled / every *24.7 hours* |  | the number lands; the meter freezes at x1,048,576, the square hops |
+| b15 | 59.00 | 5.50 (11) |  |  | a mountain of notes beside one small loaf on the counter |
+| b16 | 64.50 | 5.50 (11) |  |  | the press sputters and sleeps; the stickers peel off the same loaf; back to the counter (frame one); the meter rewinds to 1 |
+| b17 | 70.00 | 4.00 (8) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,13 @@
+Shuffle a deck of cards with me.
+The order you end up with has probably never existed before.
+That sounds wrong, because people shuffle cards every day.
+But the first card can be any one of the fifty-two.
+For each of those, the second card can be any of the fifty-one left.
+You keep multiplying like that, all the way down to the last card.
+Suppose everyone alive today had shuffled a deck every second since the Big Bang.
+They'd still have made less than one in a trillion trillion trillion of the possible orders.
+That only holds if the deck is shuffled well.
+If the deck starts in order and you riffle it once, both halves keep their old order.
+Dave Bayer and Persi Diaconis showed it takes about seven riffles before the old order is mostly gone.
+After seven good riffles, your deck is probably in an order nobody has held before.
+Go on, shuffle again.

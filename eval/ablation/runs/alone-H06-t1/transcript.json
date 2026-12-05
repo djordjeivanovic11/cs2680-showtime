@@ -1,0 +1,98 @@
+{
+ "run_id": "alone-H06-t1",
+ "arm": "alone",
+ "qid": "H06",
+ "trial": 1,
+ "question": "why do traffic jams appear out of nowhere?",
+ "category": "S",
+ "title": "Why Traffic Jams Appear Out of Nowhere",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why do traffic jams appear",
+    "out of nowhere?"
+   ],
+   "say": "You're stuck on the highway. Then the traffic clears, and there was never a crash, a lane closure or anything else in the way. So why did you stop?",
+   "picture": "Drone shot looking straight down on a busy highway. A dense band of red brake lights crawls along while the road ahead is completely empty. A small question mark pulses over the empty road."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Scientists tested it",
+    "Japan, 2008"
+   ],
+   "say": "In 2008, researchers in Japan tested this with an experiment.",
+   "picture": "Wide overhead view of a flat open lot with a white painted circle. Cars are lined up evenly around the circle. The 2008 label slides in at the bottom."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "22 cars",
+    "230 m circle"
+   ],
+   "say": "They put 22 cars on a circular track 230 metres around. There were no junctions, no lane closures and no obstacles.",
+   "picture": "Top-down animation of the circle. A counter ticks up from 1 to 22 as identical car icons appear, evenly spaced. A dashed line traces the circle and the label '230 m' appears beside it."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Rule: hold 30 km/h"
+   ],
+   "say": "Every driver was told to hold a steady 30 kilometres an hour.",
+   "picture": "Close-up of a dashboard speedometer with the needle at 30 km/h. Then back to the overhead view, where all 22 cars circle smoothly with equal gaps, shown as green dots."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "One tiny brake\u2026"
+   ],
+   "say": "But nobody drives perfectly. One driver brakes a little, just for a second.",
+   "picture": "Overhead view. One car turns from green to yellow and its gap to the car behind shrinks slightly. A small brake-light flash marks it."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "\u2026the next brakes harder"
+   ],
+   "say": "The driver behind reacts a moment late, so they brake a bit harder. The next driver brakes harder again.",
+   "picture": "Close-ups of three rear bumpers in a row. Each brake light comes on a little later and a little brighter than the one before. On the overhead map, the yellow turns to orange and then red as it passes from car to car."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "JAM",
+    "0 obstacles"
+   ],
+   "say": "Soon the cars at the back come to a full stop, even though nothing is blocking the road.",
+   "picture": "Real-style overhead footage of the circle. A tight red cluster of stopped cars sits on one side of the track while the far side has wide empty gaps. An arrow points at the cluster with the label 'JAM' and the words '0 obstacles'."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "The jam moves BACKWARD"
+   ],
+   "say": "Here's the odd part. The cars keep driving forward, but the jam itself slides backward around the track, like a wave.",
+   "picture": "Time-lapse overhead view. Car icons move clockwise while the red jam cluster drifts counter-clockwise. Two arrows show the directions: a green clockwise arrow labelled 'cars' and a red counter-clockwise arrow labelled 'jam'."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "Too close = jam"
+   ],
+   "say": "The researchers found the cause: when cars are packed closely enough, a small mistake grows instead of fading out. On a real highway, that's your jam out of nowhere.",
+   "picture": "Split screen. On the left, a few widely spaced cars: one brakes and the yellow fades away within two cars. On the right, tightly packed cars: one brakes and the red grows down the whole line."
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "Leave a gap.",
+    "Brake gently."
+   ],
+   "say": "Your fix: leave a gap in front of you and brake gently. That gives a small slowdown space to fade out.",
+   "picture": "Highway seen from the driver's seat. A wide, glowing gap opens ahead of the car. Ahead, the brake lights blink once and go out, and the traffic keeps flowing."
+  }
+ ],
+ "own_sources": "- Traffic jams can form with no bottleneck once there are enough cars close together; the jam cluster moves backward like a wave (as it does on highways). This experiment was published in 2008 by researchers in Japan.: Sugiyama Y., Fukui M., Kikuchi M., Hasebe K., Nakayama A., Nishinari K., Tadaki S., Yukawa S., 'Traffic jams without bottlenecks\u2014experimental evidence for the physical mechanism of the formation of a jam', New Journal of Physics 10, 033001, 2008, https://doi.org/10.1088/1367-2630/10/3/033001\n- 22 cars on a circular track 230 m around, with drivers told to drive steadily at 30 km/h; the jam emerged anyway.: Institute of Physics (publisher of New Journal of Physics), press release on Sugiyama et al. 2008, republished by ScienceDaily as 'Shockwave Traffic Jams Recreated For First Time', 4 March 2008, https://www.sciencedaily.com/releases/2008/03/080304075707.htm; original study: Sugiyama et al. 2008, https://doi.org/10.1088/1367-2630/10/3/033001",
+ "read_from": "answer.json"
+}

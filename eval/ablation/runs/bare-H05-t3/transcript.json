@@ -1,0 +1,97 @@
+{
+ "run_id": "bare-H05-t3",
+ "arm": "bare",
+ "qid": "H05",
+ "trial": 3,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "why do onions make you cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do onions",
+    "make you *cry*?"
+   ],
+   "say": "One cut, and you're crying over an onion that never did anything to you.",
+   "picture": "frame one, already moving: macro at board level, a knife edge (no hand in shot) has just broken the glossy red-violet skin of a halved red onion; a fan of fine droplets bursts toward the camera in slow motion, lit amber from the kitchen window behind; the meter reads 40 and falls as the droplets slow in the air; cut to the hero: a cook's face filling the frame, eyes already welling, one tear tipping over the lower lid, a blink and a wince (reference photos: cut red onion, watering eye)"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "I'm Annika. Every onion cell keeps a sulfur compound in its fluid, and an enzyme sealed in a sac.",
+   "picture": "the camera dives into the cut face of one onion layer, through the translucent wall of a single glowing cell: inside, small yellow sulfur molecules drift in the amber fluid; in the middle a big clear sac (the vacuole) holds a few violet enzyme shapes pressing at its skin (labels: sulfur compound, enzyme); cut to the cell from outside, a whole wall of them stacked like glass bricks, all calm"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Your knife rips both open, and the enzyme splits the sulfur compound apart.",
+   "picture": "the steel edge comes through the cell wall like a falling wall of light; the sac tears, the violet enzymes spill into the fluid and grab the yellow molecules; each one snaps in two with a spark (label: split); cut wider: a row of cells along the blade's path tearing open one after another"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "*not* on",
+    "its own"
+   ],
+   "say": "For decades, chemists thought the next step happened by itself. Then a Japanese team found a second enzyme doing it.",
+   "picture": "the split halves drift and nothing happens, the scene dimming a little; then a second, differently shaped enzyme (green, so it reads apart from the first) swims in out of the dark, catches a fragment and folds it; cut to close on it working, fragment after fragment (label: second enzyme)"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "It builds propanethial S-oxide, the chemical that makes you cry, and it drifts up as a gas.",
+   "picture": "each folded fragment lets go as a small glowing red-violet gas molecule; they rise out of the torn cells, up through the cut face and out into the kitchen air; cut out to real scale: a faint shimmering haze lifting off the board toward the cook's face above, the cook still blinking (label: propanethial S-oxide)"
+  },
+  {
+   "id": "b6",
+   "plate": [],
+   "say": "But the blade does one more thing. The skin stretches, holds, then bursts.",
+   "picture": "high-speed look, side on at board level: the blade presses the onion's outer layer, the skin dimples and stretches, tight and shining; a held breath of stillness; it fails all at once: a fast jet of droplets fans out low and wide, then threads of juice stretch and break into a second, slower cloud of drops; the meter climbs from 0 as the jet leaves"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "up to *40*",
+    "metres a second"
+   ],
+   "say": "That's droplets of onion juice leaving the cut at nearly ninety miles an hour.",
+   "picture": "the number lands and the voice rests: the burst frozen at its widest, every droplet lit and trailing a short motion streak, the meter at 40; then the frame unfreezes and the mist climbs slowly upward past the camera toward the cook's face (labels: droplets)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "your eye",
+    "*rinses* it out"
+   ],
+   "say": "Meanwhile, the gas hits pain nerves on the surface of your eye, so your eye floods with tears to wash it away.",
+   "picture": "close on the cook's eye, huge in frame: the red-violet gas molecules settle on the clear front of the eye; under its surface a mesh of fine nerve endings lights up where they land (label: cornea); the light runs back along the nerve; cut to the lower lid filling, tears welling up and rolling, washing the molecules off the surface"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "Want less spray? Use a sharp knife and cut slowly. Blunt, fast cuts throw far more droplets.",
+   "picture": "split frame side on at board level, the same high-speed look as b6: left, a dull knife chops fast and a thick fan of droplets erupts; right, a gleaming sharp knife slides slowly and only a few slow drops lift; cut to the sharp blade finishing its stroke clean (labels: blunt, sharp)"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "*tearless*",
+    "onion"
+   ],
+   "say": "Researchers in Japan even made an onion with about seven times less of that gas. Testers weren't moved to tears. You, sadly, still will be.",
+   "picture": "a pale gold tearless onion on its own board, cut in half: only a thin wisp of gas rises; the cook leans in, sniffs, raises an eyebrow, dry-eyed and smug; on 'You, sadly' the cook turns back to the ordinary red onion still waiting on the first board, blade already above it"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "why do onions",
+    "make you *cry*?"
+   ],
+   "say": "",
+   "picture": "the opening shot again: the blade comes down through the red onion's skin, the burst starts, the meter is back at 40, so the last frame is frame one"
+  }
+ ],
+ "own_sources": "# Research ledger: why do onions make you cry?\n\nDate read: 2026-12-03. One film, one exact number: droplets of onion juice leave the cut at **up to 40 m/s** (Wu et al. 2025).\n\n\"Checked\" says how far each source was read this session: **full text** (the paper's own words were read), **abstract** (abstract or indexed summary only), **citation** (the reference was confirmed to exist and what later papers attribute to it, but its text was not opened). Every row below **abstract** or **citation** must be re-read in full before the voice is generated.\n\n| # | Claim used in narration, on a plate or in the picture | Where in the film | Source (primary first) | Checked | Confidence |\n|---|---|---|---|---|---|\n| L1 | Inside an intact onion cell, the sulfur compound (the flavour precursor, 1-propenyl cysteine sulfoxide, \"isoalliin\") sits in the cell's fluid (cytoplasm), and the enzyme alliinase is kept apart from it in the vacuole, a separate sealed sac. They meet only when the cell is broken. | b2 voice and picture; plates \"sulfur\", \"enzyme\" | Lancaster, J.E. & Collin, H.A. (1981). \"Presence of alliinase in isolated vacuoles and of alkyl cysteine sulphoxides in the cytoplasm of bulbs of onion (*Allium cepa*).\" *Plant Science Letters* 22: 169-176 (Elsevier, 1 Aug 1981; record https://scilit.com/publications/8f24bff5df8cfe8679b13261f436040e) | citation (title states the finding; later reviews cite it for exactly this compartmentation) | high |\n| L2 | Cutting breaks the cells; alliinase then splits the sulfur compound (into 1-propenesulfenic acid, plus pyruvate and ammonia). | b3 voice and picture | Imai, S., Tsuge, N., Tomotake, M., et al. (2002). \"Plant biochemistry: An onion enzyme that makes the eyes water.\" *Nature* 419: 685. https://doi.org/10.1038/419685a (PubMed 12384686) | abstract (Brief Communication, no PubMed abstract; read through indexed summaries) | high |\n| L3 | The tear-making chemical was long thought to form from that product spontaneously; Imai et al. showed a second, previously unknown enzyme, lachrymatory-factor synthase (LFS), makes it. Garlic alliinase alone did not produce it. | b4 voice (\"For decades, chemists thought the next step happened by itself. Then a Japanese team found a second enzyme doing it.\"); plate \"*not* on its own\"; source cue \"imai et al. \u00b7 nature 2002\" | Imai et al. 2002 (as L2). Structural follow-up confirming the enzyme (2017): \"Enzyme That Makes You Cry: Crystal Structure of Lachrymatory Factor Synthase from *Allium cepa*.\" *ACS Chemical Biology* (PubMed 28708375) | abstract | high |\n| L4 | The chemical LFS makes is (Z)-propanethial S-oxide (syn-propanethial-S-oxide), the onion's lachrymatory (tear-making) factor; it is volatile, so it rises off the board as a gas. | b5 voice (\"It builds propanethial S-oxide, the chemical that makes you cry, and it drifts up as a gas.\"); picture label | Imai et al. 2002 (LF made by LFS); structure: Block, E., Penn, R.E. & Revelle, L.K. (1979). \"Structure and origin of the onion lachrymatory factor. A microwave study.\" *J. Am. Chem. Soc.* 101 (1979) (citation from memory, not found this session: re-check before voicing). Volatility as stated in Wu et al. 2025 introduction (\"in addition to such chemicals being volatile\") | Imai abstract; Block citation only; Wu full text | high |\n| L5 | When the blade presses, the onion's skin (epidermis) stretches and stores energy, the tissue under it is pressurised, then the skin fails all at once and droplets burst out: \"an initial high-speed ejection driven by internal pressurization of the onion first-layer, followed by slower ligament fragmentation in air.\" | b6 voice (\"The skin stretches, holds, then bursts.\"); b6 picture (two stages: a fast jet, then threads breaking into drops) | Wu, Z., Hooshanginejad, A., Wang, W., Hui, C.-Y. & Jung, S. (2025). \"Droplet Outbursts from Onion Cutting.\" arXiv:2505.06016 (9 May 2025); published in *PNAS*, 7 Oct 2025, doi:10.1073/pnas.2512779122 (per Cornell's release; the PNAS page itself was not opened) | full text (arXiv HTML, first ~60%; abstract and conclusions verbatim) | high |\n| L6 | **The number.** Droplets \"are ejected from the fracture site immediately upon onion rupture, with an initial velocity of 1.0 \u2013 40 m/s.\" 40 m/s is the top of the range (the fastest, bluntest cuts), so the plate says **\"up to 40\"**. It is the droplets' launch speed, not the blade's (blades were tested at 0.44-2.03 m/s; cooks cut at about 0.1-1 m/s). | b7 plate \"up to *40* / metres a second\", source cue \"wu et al. \u00b7 pnas 2025\"; meter payoff 40 m/s; b1 tease | Wu et al. 2025 (as L5), Results. Corroborated by Cornell Chronicle, \"'Mist opportunity' reveals how onions make cooks cry\" (Oct 2025): \"Onion mists can eject from the skin at speeds of up to 40 meters per second.\" https://news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry | full text | high |\n| L7 | 40 m/s = 144 km/h = 89.5 mph, so the voice says \"nearly ninety miles an hour\". | b7 voice | Arithmetic on L6 (40 \u00d7 3.6 = 144 km/h; 144 / 1.609 = 89.5 mph) | derived | high |\n| L8 | The mist rises \"up to two-thirds of a meter into the air\": from a counter that is about face height for a standing cook's mist plume. Used in the **picture only** (the mist climbs toward the cook's face); not said. | b6-b7 picture | Cornell Chronicle (as L6). Not found in the arXiv text read; treat as the authors' figure reported by their university. | full text of the release | medium |\n| L9 | Blunter or faster blades make more droplets and faster ones; sharp blades make \"not only fewer but also slower droplets\". Droplet count rose up to forty-fold from the sharpest to the bluntest blade tested (edge radius 0.91 to 13.3 \u03bcm) and about fourfold as cutting speed rose from 0.44 to 2.03 m/s. Cornell's advice: \"Cut onions slowly with a sharpened blade.\" | b9 voice (\"Want less spray? Use a sharp knife and cut slowly. Blunt, fast cuts throw far more droplets.\"); picture labels \"blunt\", \"sharp\" | Wu et al. 2025, abstract and conclusions; Cornell Chronicle for the advice wording | full text | high |\n| L10 | The lachrymatory factor is what makes eyes water: it is named for it (Imai et al.), and onions that make about 7.5 times less of it were not perceived as tear-inducing by a 20-person sensory panel (L13). | b5, b8 voice | Imai et al. 2002; Kato et al. 2016 (L13) | abstract | high |\n| L11 | The eye waters by reflex: chemical irritation of the **cornea** (the eye's clear front surface) excites its sensory nerve endings, chiefly polymodal nociceptors (pain-sensing nerves), and that raises tear secretion; the same stimuli on the conjunctiva did not. Tears dilute and wash the irritant off. | b8 voice (\"Meanwhile, the gas hits pain nerves on the surface of your eye, so your eye floods with tears to wash it away.\"); plate \"your eye / *rinses* it out\"; picture label \"cornea\" | Acosta, M.C., Peral, A., Luna, C., Pintor, J., Belmonte, C. & Gallar, J. (2004). \"Tear secretion induced by selective stimulation of corneal and conjunctival sensory nerve fibers.\" *Investigative Ophthalmology & Visual Science* 45 (2004); six healthy subjects, Schirmer test, gas esthesiometer. https://docta.ucm.es/handle/20.500.14352/51962 | abstract | high for the reflex; see note 2 |\n| L12 | 2002 is the year of the second-enzyme paper; the team was in Japan. | b4 voice (\"a Japanese team\"), source cue | Imai et al. 2002 author list (IDEAS/RePEc record). Affiliation (House Foods Corporation, Japan) is from memory of the paper and was **not** confirmed this session; the voice says only \"a Japanese team\". | citation | medium (re-check the affiliation line) |\n| L13 | Researchers in Japan bred an onion (neon-ion-beam irradiation of seed of the Japanese cultivar 'Super Kitamomiji', so not genetically engineered) whose lachrymatory-factor production was about **7.5-fold lower** than a normal onion's; crushed bulbs were not perceived as tear-inducing or pungent by 20 sensory panelists. Voice rounds down: \"about seven times less\". | b10 voice (\"Researchers in Japan even made an onion with about seven times less of that gas. Testers weren't moved to tears.\"); plate \"*tearless* onion\"; source cue \"kato et al. \u00b7 sci rep 2016\" | Kato, M. et al. (2016). \"Production and characterization of tearless and non-pungent onion.\" *Scientific Reports* 6: 23779. https://doi.org/10.1038/srep23779 (PMC4822150) | abstract (indexed summary; PMC served a captcha and nature.com a login page, so the full text was not read) | medium: re-read the full text for the fold figure, the panel size and the authors' country before voicing |\n\n## Notes and limits (the film must respect these)\n\n1. **The droplets are not proven to carry the tear chemical.** Wu et al. measured the physics (counts, speeds, sizes) only; they cite Kohman's old suggestion that hovering droplets carrying the chemicals \"may be the true culprit, though evidence was lacking\". Cornell's release says the study explains \"how the sulfur compounds reach the eyes\", which is stronger than the paper. So the film says the gas does the stinging (b5, b8), the spray is \"droplets of onion juice\" (b7), and the only advice (b9) is about **less spray**, not \"fewer tears\". Never say \"the droplets make you cry\" or \"a sharp knife stops the tears\".\n2. **The nerve step is general physiology, not an onion experiment.** Acosta et al. stimulated the cornea with CO2, cold and air jets, not with the onion's chemical. No primary study read this session records corneal nerve firing to propanethial S-oxide itself (TRPA1 is often named in popular articles, but no primary source for the onion compound was found, so the film does not name the receptor). The voice says \"pain nerves on the surface of your eye\", which the reflex literature supports for chemical irritants generally.\n3. **One number.** The film's one exact sourced number is **up to 40 m/s**. \"Nearly ninety miles an hour\" is its unit conversion (L7); \"about seven times less\" (L13) and \"far more droplets\" (L9) are said, never plated, and never on the meter.\n4. **\"Up to\" is part of the number.** Most droplets are slower (1.0-40 m/s range); 40 is the fastest launch. The plate keeps \"up to\"; the meter label at the freeze reads \"fastest drops\".\n5. **The meter's decay** in b1 (40 down to 0 within about a second and a half) draws the paper's observation that droplets launch fast and are slowed by air drag; its exact curve is illustrative, not a measured trace.\n6. **Reconstruction.** The kitchen, the cook, the cell interior and the molecules are drawn. The cell picture shows the vacuole as one large sac and the enzyme as a few marked shapes: a teaching picture of L1, not a micrograph.\n7. **Not in the film** (checked or considered, left out): why the onion evolved this (a defence against animals is the usual explanation, but no primary source was read this session); fridge-chilling and cutting under water (no primary source read); the 2013 Ig Nobel for the LFS work (true but off the question).\n",
+ "read_from": "beats.json"
+}

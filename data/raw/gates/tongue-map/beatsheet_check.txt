@@ -1,0 +1,22 @@
+# Beat sheet: why is the tongue map wrong?
+
+13 beats · 66.92 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.92 (12) | why is the / *tongue map* wrong? |  | frame one: a kid in a turquoise-tiled kitchen, close, tongue stuck out toward us, a white salt grain already falling onto the tongue tip; it lands, a blue 'salty' spark; the head tilts and a second grain lands on the side edge, another blue spark |
+| b2 | 6.92 | 6.35 (11) |  |  | whip to a school wall: a poster of a tongue diagram; the four zones paint in from the tip (sweet yellow, salty blue, sour green, bitter violet) with a wooden pointer tapping each; labels sweet, salty, sour, bitter |
+| b3 | 13.27 | 4.62 (8) |  |  | the zones dissolve into confetti dots of all five colours over the whole tongue; the camera pulls back; the live meter counts 0 to 5 tastes per spot |
+| b4 | 17.89 | 6.92 (12) |  |  | graph-paper desk, a small tongue diagram with dropper points touching several spots, five bars beside it of nearly equal height; label '1901' |
+| b5 | 24.81 | 6.92 (12) |  |  | the bars' axis numbers vanish and the bars stretch into big differences; the zones paint on the tongue diagram; label '1942' |
+| b6 | 31.73 | 2.88 (5) |  |  | a shelf of textbooks, each with the same tongue map on its cover, pops in one after another, the camera pulling back |
+| b7 | 34.62 | 5.19 (9) |  |  | the turquoise stage: the tongue diagram with a faint warm glow along the edges and the tip; label 'a little more sensitive' |
+| b8 | 39.81 | 8.08 (14) |  |  | dive: the tongue surface with its dots, then through a papilla into a cut-open taste bud; the cells in five colours light one by one; label 'taste cells' |
+| b9 | 47.88 | 6.35 (11) |  |  | one cell greys and shrinks while a clock ticks; the live meter counts hours up to 250 |
+| b10 | 54.23 | 2.88 (5) | *250 hours* / average taste cell life, rats |  | the number: the meter holds 250 hours; the spent cell is held greyed; the square hops |
+| b11 | 57.12 | 4.62 (8) |  |  | the spent cell slides up and out through the pore; a new cell grows from the base in the same colour |
+| b12 | 61.73 | 2.31 (4) |  |  | back to the kid: tongue out, the salt grain falling onto the tip: frame one exactly (the loop) |
+| b13 | 64.04 | 2.88 (5) |  |  | close (overlay) |
+
+No plate problems.
+

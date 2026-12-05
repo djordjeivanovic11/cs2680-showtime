@@ -1,0 +1,117 @@
+{
+ "title": "Why Do Traffic Jams Appear Out of Nowhere?",
+ "beats": [
+  {
+   "plate": [
+    "Why do traffic jams appear",
+    "out of nowhere?"
+   ],
+   "say": "You're on the highway. No crash, no roadwork, no lane closing. Then suddenly you're stopped. Why?",
+   "picture": "Driver's view on a wide, clear highway, then brake lights flare ahead and the car slows to a full stop. Nothing blocks the road except other cars."
+  },
+  {
+   "plate": [
+    "2008 experiment",
+    "Nagoya, Japan"
+   ],
+   "say": "In 2008, physicists in Japan tested this. They took away everything that could cause a jam.",
+   "picture": "Overhead view of a flat, empty test field with a large circle painted on it. The labels 'no lanes merging', 'no exits', 'no obstacles' appear and get crossed out one at a time."
+  },
+  {
+   "plate": [
+    "22 cars",
+    "230 m circle",
+    "30 km/h"
+   ],
+   "say": "They put 22 cars on a circular track 230 meters around and asked every driver to keep a steady 30 kilometers per hour.",
+   "picture": "Animated top-down circle with 22 identical car icons spaced evenly. The icons move together at the same speed, all the same color (green)."
+  },
+  {
+   "plate": [
+    "Perfect flow\u2026",
+    "for a while"
+   ],
+   "say": "At first, it works. Even gaps, smooth flow.",
+   "picture": "The 22 icons glide around the circle, evenly spaced. A small gap ruler between two cars shows that every gap is the same."
+  },
+  {
+   "plate": [
+    "One driver",
+    "brakes a little"
+   ],
+   "say": "Then one driver gets a bit too close and taps the brake. Just a little.",
+   "picture": "Zoom in on one car as its gap shrinks. A small red brake flash appears and that car turns yellow for a moment."
+  },
+  {
+   "plate": [
+    "The driver behind",
+    "brakes harder"
+   ],
+   "say": "The driver behind reacts a moment late, so they brake a bit harder. The next one brakes harder still.",
+   "picture": "A chain of cars behind the first one lights up yellow, then orange, then red, one after another. Each brake flash gets bigger, and the icons bunch together."
+  },
+  {
+   "plate": [
+    "Full stop",
+    "No bottleneck"
+   ],
+   "say": "A few cars later, someone has to stop completely. A jam forms out of nothing.",
+   "picture": "A tight red cluster of about six stopped cars on the circle. The cars ahead of the cluster pull away green, and the open road is visible on both sides of it."
+  },
+  {
+   "plate": [
+    "The jam",
+    "moves BACKWARD"
+   ],
+   "say": "And here's the strange part. Cars leave the front of the jam while new cars join at the back, so the jam itself drifts backward, against the traffic.",
+   "picture": "Time-lapse of the circle. Each car moves forward (white arrows clockwise), but the red cluster slowly moves counter-clockwise (a big red arrow). Cars come out green at the front and arrive red at the back."
+  },
+  {
+   "plate": [
+    "Phantom jam",
+    "= a wave"
+   ],
+   "say": "Physicists call it a phantom jam. It's a wave that travels through the traffic, not a thing on the road.",
+   "picture": "Split screen: on the left, the circle with the backward-moving cluster. On the right, a real highway seen from a drone, where a band of brake lights slides backward through the moving traffic."
+  },
+  {
+   "plate": [
+    "Too many cars",
+    "+ slow reactions"
+   ],
+   "say": "Put enough cars close together, add human reaction time, and one small tap on the brakes can grow into a full stop.",
+   "picture": "A bar fills up labeled 'cars per km'. When it passes a marked line, the evenly spaced green circle breaks into a red cluster on its own."
+  },
+  {
+   "plate": [
+    "Leave a gap",
+    "Don't tailgate"
+   ],
+   "say": "What helps? Keep a bigger gap. Then you can ease off instead of slamming the brakes, and the wave dies out with you.",
+   "picture": "The same chain of cars, but one car in the middle keeps a wide gap. The red brake wave reaches it, fades to yellow, then green, and the cars behind keep rolling."
+  },
+  {
+   "plate": [
+    "22 cars.",
+    "No obstacle.",
+    "Still a jam."
+   ],
+   "say": "Twenty-two cars, no obstacle, and they still made a traffic jam. Sometimes the cause of the jam is just us.",
+   "picture": "Back to the overhead circle, with a red cluster slowly drifting backward around the loop. The camera pulls up and away."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "In a 2008 experiment, 22 cars on a circular track 230 m around, with drivers asked to cruise at 30 km/h, formed a traffic jam with no bottleneck",
+   "source": "Sugiyama Y., Fukui M., Kikuchi M., Hasebe K., Nakayama A., Nishinari K., Tadaki S., Yukawa S., 'Traffic jams without bottlenecks\u2014experimental evidence for the physical mechanism of the formation of a jam', New Journal of Physics 10, 033001, 2008, https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001"
+  },
+  {
+   "claim": "The jam moves backward against the traffic like a solitary wave, and a bottleneck is only a trigger, not the essential cause of a jam",
+   "source": "Sugiyama Y. et al., 'Traffic jams without bottlenecks\u2014experimental evidence for the physical mechanism of the formation of a jam', New Journal of Physics 10, 033001, 2008 (abstract), https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001"
+  },
+  {
+   "claim": "Confirmation of the setup (22 cars, 230 m circumference, 30 km/h) and of the brief standstills",
+   "source": "Institute of Physics press release via ScienceDaily, 'Shockwave Traffic Jams Recreated For First Time', 2008, https://sciencedaily.com/releases/2008/03/080304075707.htm"
+  }
+ ]
+}

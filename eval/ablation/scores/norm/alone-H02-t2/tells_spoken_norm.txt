@@ -1,0 +1,73 @@
+{
+  "metrics": {
+    "words": 201,
+    "minutes (est.)": 1.3,
+    "sentences": 23,
+    "mean sentence length": 8.7,
+    "sd/mean": 0.58,
+    "sentences of 3 words or fewer": "17%",
+    "sentences of 16 words or more": "9%",
+    "sentences opening with So": "9%",
+    "questions per minute": 1.49,
+    "questions answered in the next sentence, no pause": "2 of 2",
+    "self-answered questions per minute": 1.49,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "2/2",
+      "meta": "0/1",
+      "real-x": "1/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "8.7",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "4 of 23",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "2 of 23",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "2 of 23",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 1 spoken question a minute",
+      "text": "2 in 1.3 min",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "But why does your body do this? It starts here, with the diaphragm, the dome-shaped muscle under your lungs that pulls air in. | So why do we even have this ref",
+      "detail": "2 in 1.3 min"
+    }
+  ]
+}

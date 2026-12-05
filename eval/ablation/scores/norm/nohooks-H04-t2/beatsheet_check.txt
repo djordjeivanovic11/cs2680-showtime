@@ -1,0 +1,24 @@
+# Beat sheet: why don't spiders stick to their own webs?
+
+15 beats · 62.50 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (8) | same web. / *she* doesn't stick? |  | frame one (L12 reconstruction, L13): dawn in a leaf-green forest edge; a big orb web fills the frame, glue beads on the spiral catching low gold light; lower left a blowfly is stuck in the spiral, buzzing, its wings snagged (the only fast motion); upper right the golden silk orb-weaver (long banded legs, silver-and-yellow body, eight dark eyes) steps toward it across the web, leg after leg, easy; the square sits beside the meter at 0; one place to look: the fly struggles, she walks |
+| b2 | 5.00 | 6.25 (10) |  |  | the default answer (L2, L3): the camera turns with her as she walks; under her feet the spokes light up dull and dry, labelled 'dry', the spiral's beads glisten, labelled 'glue'; each of her steps lands on a spoke, ticked softly; she pauses at the hub, palps twitching, looking smug |
+| b3 | 11.25 | 6.25 (10) | building it? |  | turn 1 (L1, L4, L6): dither to the night before, the same frame, only spokes and frame threads, no spiral; she circles from the rim inward and the camera rolls with her (the film's camera move: a turning follow); her fourth leg draws the fresh glue line out of her spinnerets and presses it onto each spoke she crosses; every press lights a small spark on the leg and the meter counts it, slowly at first |
+| b4 | 17.50 | 2.50 (4) | how many *touches*? |  | the guess (participation, L4): the spiral fills in fast, loop after loop, the meter racing through the hundreds; the leg a blur of presses; the music builds and cuts out under the last word |
+| b5 | 20.00 | 3.75 (6) | about *1,500* / per back leg, per web |  | THE NUMBER (L5): the last loop goes on; the whole finished spiral glows once, every glue bead she touched lit at once along the back leg's path; the meter lands on 'about 1,500' and the square hops; she hangs at the hub, the web complete behind her, the first dawn light coming in |
+| b6 | 23.75 | 2.50 (4) |  |  | her reaction (corrects her b2 bet): back to the dawn web of frame one; the 'dry' label from b2 slides off a spoke and drops out of frame; the fly is still buzzing in the corner |
+| b7 | 26.25 | 5.00 (8) |  |  | mechanism 1 (L7): the camera turns in close along her back leg as it touches a glue bead; the leg is a thicket of hairs, each splitting into branches; the bead touches only three or four branch tips (they light where they touch); label 'branched hairs' |
+| b8 | 31.25 | 5.63 (9) |  |  | the literal truth after the picture (L7): one hair close; the bead slides down it toward the pointed end and drops off, falling past the spiral below; label 'drip tip'; the leg lifts clean; no comparison: the hair itself is the picture |
+| b9 | 36.88 | 3.75 (6) |  |  | mechanism 2 (L8): wider again, she walks a few steps along the spiral to the fly; each foot sets down at the tip and lifts off at a steep angle, the glue thread stretching for a moment and letting go; no timing figure |
+| b10 | 40.63 | 6.25 (10) | coat washed off: / sticks *harder* |  | turn 2 (L9): beside the web, one leg (drawn alone, the test as the scientists did it, not the spider herself) passes through a falling drop of clear solvent, and a faint sheen washes off it like a film; pressed onto a glue line, it now pulls the line out long before it tears free; then the unwashed leg on the next line lets go at once; labels 'washed' and 'normal' |
+| b11 | 46.88 | 5.00 (8) |  |  | her nerd delight (L10): back on the web; she grooms one leg through her mouthparts, and a small hand-drawn '?' in paper-white hangs over the leg (the open question: the picture shows grooming as a guess, labelled 'not tested'); never shows the coat coming from anywhere |
+| b12 | 51.88 | 4.38 (7) | hairs, footwork, / *non-stick* coat |  | THE ANSWER (L11): three quick cut-ins, one per idea, each from b7-b10's picture (branched hairs, a lifting foot, the sheen), then wide: she reaches the fly |
+| b13 | 56.25 | 2.50 (4) |  |  | the wit after the answer (L12 reconstruction): she stands over the stuck fly; the fly's smooth legs sit flat in the glue; she starts to wrap it, back legs turning it on a silk line; no gore |
+| b14 | 58.75 | 2.50 (4) |  |  | the loop: the camera turns back with her as she walks off along a spoke toward the upper right; the web settles to frame one's light; the fly behind her (re-dithered to frame one's fly, buzzing again) so the last frame matches frame 0 within 6/255 |
+| b15 | 61.25 | 1.25 (2) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+No plate problems.
+

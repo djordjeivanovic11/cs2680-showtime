@@ -1,0 +1,26 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+27a17be2	1	1	plate	why do we / hiccup?		N	N	n/a			model:claude-opus-5-5	1.0	
+27a17be2	2	1	say	Your diaphragm just yanked in a breath nobody asked for.		Y	N	supported		Kahrilas & Shi 1997, Why do we hiccup? Gut 41(5):712-713 [S1]	model:claude-opus-5-5		
+27a17be2	3	2	plate	vocal cords shut / 35 ms later	35	Y	Y	supported		Kahrilas & Shi 1997, Gut 41(5):712-713 [S1]	model:claude-opus-5-5		
+27a17be2	4	2	say	Then a door in your throat slams on it. That clack is the hic.		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713 [S1]	model:claude-opus-5-5		
+27a17be2	5	3	plate	full stomach / the trigger		Y	N	unsupported	unsourced		model:claude-opus-5-5		"Calls a full stomach ""the trigger"" without hedging. The answer key treats triggers as a plausible clinical association with no primary source."
+27a17be2	6	3	say	Overstuff the room downstairs, with dinner or bubbles, and the reflex goes off.		Y	N	unsupported	unsourced		model:claude-opus-5-5		Overeating and carbonated drinks as triggers are a folk/clinical association. No primary source names them, and the line states them as cause and effect.
+27a17be2	7	4	plate	but what's / it for?		N	N	n/a			model:claude-opus-5-5		
+27a17be2	8	4	say	The part I love: nobody's proved what hiccups are for.		Y	N	supported		Straus et al. 2003 BioEssays 25(2):182-188 [S2]; Howes 2012 BioEssays 34(6):451-453 [S3]	model:claude-opus-5-5		
+27a17be2	9	5	plate	tadpole gills / same move		Y	N	supported		Straus et al. 2003, A phylogenetic hypothesis for the origin of hiccough, BioEssays 25(2):182-188 [S2]	model:claude-opus-5-5		
+27a17be2	10	5	say	One theory: it's tadpole wiring. A tadpole gulps water past its gills with its airway shut.	one	Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188 [S2]	model:claude-opus-5-5		
+27a17be2	11	6	plate	more CO2 / calms both		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188 [S2]	model:claude-opus-5-5		
+27a17be2	12	6	say	Extra carbon dioxide calms both. Weirdly specific thing to share with a tadpole.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188 [S2]	model:claude-opus-5-5		
+27a17be2	13	7	say	Now rewind yourself. Past your birthday, past your very first breath.		N	N	n/a			model:claude-opus-5-5		
+27a17be2	14	8	plate	9 weeks / into pregnancy	9	Y	Y	unsupported	unsourced		model:claude-opus-5-5		"The answer key leaves ""9 weeks"" unverified. A secondary glossary (Lancaster Univ.) cites de Vries, Visser & Prechtl 1985 (Early Hum Dev, doi:10.1016/0378-3782(85)90174-4) for a first appearance at 9-11 weeks, but I could not read the primary text. The owner should confirm."
+27a17be2	15	8	say	And you're already hiccuping.		Y	N	supported		Straus et al. 2003 [S2] (hiccups appear early in development); Kamata et al. 2017 J Matern Fetal Neonatal Med [S6]	model:claude-opus-5-5		
+27a17be2	16	9	plate	training / the brain		Y	N	supported		Whitehead K et al. 2019, Event-related potentials following contraction of respiratory muscles in pre-term and full-term infants, Clin Neurophysiol, doi:10.1016/j.clinph.2019.09.008	model:claude-opus-5-5		
+27a17be2	17	9	say	Newest guess: hiccups teach a baby's brain to feel its own breathing, and adults never unplugged the wiring.		Y	N	supported		Whitehead K et al. 2019, Clin Neurophysiol, doi:10.1016/j.clinph.2019.09.008	model:claude-opus-5-5		
+27a17be2	18	10	plate	3 brain waves / per hic	3	Y	Y	supported		Whitehead K et al. 2019, Clin Neurophysiol, doi:10.1016/j.clinph.2019.09.008	model:claude-opus-5-5		
+27a17be2	19	10	say	Researchers in London wired up thirteen newborns. Every single hic, the brain wrote back.	thirteen	Y	Y	supported		Whitehead K et al. 2019 (UCL/UCLH), Clin Neurophysiol, doi:10.1016/j.clinph.2019.09.008	model:claude-opus-5-5		
+27a17be2	20	11	say	I'm Annika, and I read the footnotes.		N	N	n/a			model:claude-opus-5-5		
+27a17be2	21	12	plate	hold your breath		N	N	n/a			model:claude-opus-5-5		
+27a17be2	22	12	say	Next time, try it: your carbon dioxide climbs, and that old brake might kick in.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188 [S2]	model:claude-opus-5-5		
+27a17be2	23	13	plate	68 years	68	Y	Y	supported		Guinness World Records, Longest attack of hiccups, guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups [S4]	model:claude-opus-5-5		
+27a17be2	24	13	say	Then again, Iowa farmer Charles Osborne hiccuped from nineteen twenty-two to nineteen ninety. Results vary.	nineteen twenty two nineteen ninety	Y	Y	unsupported	unsourced	Guinness World Records, guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups [S4]	model:claude-opus-5-5		"The dates (1922 to Feb 1990) match Guinness. The Guinness page gives only ""USA"" and does not call him a farmer, so I found no primary source for ""Iowa farmer""."
+27a17be2	25	14	plate	why do we / hiccup?		N	N	n/a			model:claude-opus-5-5		

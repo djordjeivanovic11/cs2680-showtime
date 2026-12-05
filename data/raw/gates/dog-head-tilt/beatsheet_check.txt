@@ -1,0 +1,23 @@
+# Beat sheet: why do dogs tilt their heads?
+
+14 beats · 69.31 s · 116 BPM (0.517 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.21 (12) | why do dogs / *tilt* their heads? |  | frame one, dog's-eye level: a scruffy terrier on a terracotta rug, ears up, head already starting to tip as the word 'rope!' arrives from off screen; at 0.5 s the square pops and one ear flicks; the tilt deepens with a boing; cut wide: the owner on the sofa, the dog in front, a heap of toys through the doorway |
+| b2 | 6.21 | 6.21 (12) |  |  | a camera on a tripod in the corner (amber rec light); the owner says 'rope!'; the terrier trots through the doorway to the toy room, noses the pile, picks the rope, trots back proudly |
+| b3 | 12.41 | 5.17 (10) |  |  | pull out: a sunny pen of forty small dogs of mixed coats sitting in rows, all facing an owner; 'rope!'; they stare straight ahead, one in the back row tilts for a blink; label '40 dogs'; the meter ticks 0 -> 2 |
+| b4 | 17.59 | 3.10 (6) |  |  | a pug-faced dog in the front row, head dead straight, blinks slowly at the camera; deadpan |
+| b5 | 20.69 | 3.62 (7) |  |  | seven dogs among the forty light up tennis-ball yellow, each with its own small toy popping up beside it; label '7 dogs' |
+| b6 | 24.31 | 4.14 (8) | *43* tilts / in 100 asks |  | the number: 'rope!'; the seven tilt in a wave, boing boing boing; the meter climbs to 43; the square hops; the others stay straight |
+| b7 | 28.45 | 4.14 (8) |  |  | the two tallies: a hundred paw prints for most dogs (2 lit) beside a hundred for the seven (43 lit, filling in a wave) |
+| b8 | 32.59 | 6.72 (13) |  |  | a wall calendar flips three months while the pen of forty hears 'rope!' again and again; then the living room: a plain dog beside the terrier on the rug hears 'rope!', wags, head straight; the terrier tilts and looks at the rope through the doorway; label 'knows rope' |
+| b9 | 39.31 | 6.21 (12) |  |  | turn 2: three month pages; each time the terrier tilts to the same side (its left); beside it two other word-learners each keep their own side; label 'its side' |
+| b10 | 45.52 | 5.69 (11) |  |  | the owner steps to the dog's left and says 'rope!': tilt left; walks round to the right: 'rope!': still tilts left; the owner scratches their head; label 'owner moves' |
+| b11 | 51.21 | 8.28 (16) |  |  | push in on the terrier mid-tilt, ears perked; a thought of the rope glows over its head; then pull out to the seven small yellow dogs among the forty |
+| b12 | 59.48 | 4.66 (9) |  |  | back to dog's-eye level on the rug: the terrier tilts toward the viewer and glows tennis-ball yellow for a moment, like the seven; it settles into frame one |
+| b13 | 64.14 | 2.07 (4) |  |  | back to frame one exactly (the loop) |
+| b14 | 66.21 | 3.10 (6) |  |  | close (overlay) |
+
+No plate problems.
+

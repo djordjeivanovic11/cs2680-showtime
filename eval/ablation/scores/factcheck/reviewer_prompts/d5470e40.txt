@@ -1,0 +1,39 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d5470e40	1	1	plate	why do we hiccup?									
+d5470e40	2	1	say	Brand-new human, and he's already good at this.									
+d5470e40	3	2	say	I'm Annika, and I'd have bet money it's a glitch.									
+d5470e40	4	3	plate	diaphragm / vocal cords									
+d5470e40	5	3	say	His breathing muscle yanks air in, his vocal cords slam shut: hic.									
+d5470e40	6	4	plate	hiccuping since / week nine	nine								
+d5470e40	7	4	say	Except he's been practising since before he'd ever breathed air.									
+d5470e40	8	5	say	Early babies hiccup about one percent of the day. A hobby.	one								
+d5470e40	9	6	plate	13 babies, / brain caps on	13								
+d5470e40	10	6	say	So Kimberley Whitehead's team wired them up, and waited.									
+d5470e40	11	7	plate	3 brain / responses	3								
+d5470e40	12	7	say	Every hic, the brain wrote back.									
+d5470e40	13	8	plate	hiccups / recorded?									
+d5470e40	14	8	say	They kept count. Go on, how many?									
+d5470e40	15	9	plate	1,316 hiccups	1316								
+d5470e40	16	10	say	About a hundred a baby. I'd have lost count at four.	hundred four								
+d5470e40	17	11	plate	brain learns / its diaphragm									
+d5470e40	18	11	say	Their idea: each hic teaches a new brain where its breathing muscle is.									
+d5470e40	19	12	plate	tadpole: / gill pump									
+d5470e40	20	12	say	Tadpoles do the same move: water past the gills, throat shut, lungs dry.									
+d5470e40	21	13	plate	more co₂: / both slow									
+d5470e40	22	13	say	More carbon dioxide calms both. A 2003 paper bets it's the same old pump.	2003								
+d5470e40	23	14	say	So your hiccups are a lesson you started before your first breath.									
+

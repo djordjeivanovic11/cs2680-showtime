@@ -1,0 +1,14 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+be1ab177	1	1	plate	why does a / boomerang / come back?									
+be1ab177	2	1	say	In nineteen ninety-nine, a boomerang flew two hundred and thirty-eight metres out. Then it came back.	nineteen ninety nine two hundred thirty eight								
+be1ab177	3	2	say	You throw it almost upright, not flat, with a hard spin.									
+be1ab177	4	3	say	Each arm is shaped like a small wing, so it makes lift, and upright, lift pushes sideways.									
+be1ab177	5	4	say	The top arm spins forward, the way it's flying, so it meets the air faster. The bottom arm spins backward, slower.									
+be1ab177	6	5	say	More speed, more lift. The top pushes harder, which should tip it over.									
+be1ab177	7	6	say	But it's spinning, and a spinning thing you try to tip turns instead. That's gyroscopic precession.									
+be1ab177	8	7	say	So it keeps turning left, all the way round, back to your hand, in about eight seconds.	eight								
+be1ab177	9	8	say	And throwing harder doesn't make the circle bigger. It flies faster, but it turns faster too.									
+be1ab177	10	9	say	The circle is set by the boomerang itself: its weight, its size, its wings.									
+be1ab177	11	10	plate	238 metres / out and back	238								
+be1ab177	12	10	say	That's more than two football pitches out, and back again.	two								
+be1ab177	13	11	plate	why does a / boomerang / come back?									

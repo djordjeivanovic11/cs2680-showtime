@@ -1,0 +1,68 @@
+{
+ "b1": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-34d2aec5eb7ee5fa.wav",
+  "tempo": 1.25,
+  "dur": 3.663
+ },
+ "b2": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-6719205f3d1fbd1f.wav",
+  "tempo": 1.25,
+  "dur": 4.036
+ },
+ "b3": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-3a7daa9c0bc3dd9e.wav",
+  "tempo": 1.25,
+  "dur": 3.79
+ },
+ "b4": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-e93be72e1007e757.wav",
+  "tempo": 1.25,
+  "dur": 4.356
+ },
+ "b5": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-c735cefc53cbd9e9.wav",
+  "tempo": 1.25,
+  "dur": 2.695
+ },
+ "b6": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-4cc1ef8048996477.wav",
+  "tempo": 1.25,
+  "dur": 5.585
+ },
+ "b7": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-142874fcbab7693c.wav",
+  "tempo": 1.25,
+  "dur": 3.972
+ },
+ "b9": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-df2e91279cd8eadd.wav",
+  "tempo": 1.25,
+  "dur": 5.254
+ },
+ "b10": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-5129604068a6c279.wav",
+  "tempo": 1.25,
+  "dur": 1.798
+ },
+ "b11": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-f952ec674357c461.wav",
+  "tempo": 1.25,
+  "dur": 2.501
+ },
+ "b12": {
+  "kind": "narrator",
+  "file": "films/why-arcade/rubber-ducks/audio/tempo/tempo-d20c928dbd65f54e.wav",
+  "tempo": 1.25,
+  "dur": 5.001
+ }
+}

@@ -1,0 +1,4 @@
+CHARACTER SCAN films/why-arcade/taller-morning/short.js (skills/character): 9 lines; first person 0, stance 1, reaction 1, plain statements 2/9, length CV 0.22
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.22): people talk unevenly; let one line be three words and another run on

@@ -1,0 +1,39 @@
+# Beat sheet: why do fingers wrinkle in water?
+
+19 beats · 64.44 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 2.22 (4) | wet fingers *wrinkle*. / except this one. |  | frame one (L1, L11): camera at the waterline of a deep teal bath, steam catching warm rim light; five fingertip pads break the surface in a row like small islands (only pads and the last knuckle, never a hand), fingerprint ridges lit as contour lines; on the tub floor below, the hero, one big 50 mm glass marble with a face, looks up at them, worried; the meter already reads 0 'minutes in warm water'. From 0.4 s the clock races to 30 while four pads buckle into ridges (time-lapse, the water's caustics flickering faster); the fourth pad stays glassy smooth, a thin pale scar ring at its base. The camera begins a slow track right along the waterline |
+| b2 | 2.22 | 2.22 (4) | so why is it *smooth*? |  | the anomaly (L2): the track settles on the smooth pad, centred; it shines where the others crinkle; the marble swims its eyes from the wrinkled pads to the smooth one; a single water drip lands on the smooth pad and slides straight off (the transient) |
+| b3 | 4.44 | 2.78 (5) | its nerve is *cut*. |  | the twist (L2, L3; reconstruction, no real patient): an x-ray glow runs up inside each finger, a lit nerve thread in every one; in the smooth finger the thread stops dead at the scar ring, a dark gap; the four wrinkled pads' threads pulse warm. Same water, same 30 minutes on the meter: only the wiring differs |
+| b4 | 7.22 | 4.45 (8) | *vasoconstriction* |  | the mechanism, part 1 (L4): the camera holds as a wrinkled pad turns to a cutaway slice, like a cake cut in half: skin on top, the soft pulp under it threaded with tiny red vessels; the nerve thread flashes and the vessels squeeze thin in a ripple from the tip back; the plate word stretches across the slice (show it, then name it). No diagram arrows: the pulp itself moves |
+| b5 | 11.67 | 4.44 (8) | *smaller* pad |  | the mechanism, part 2 (L5): in the slice the pulp visibly loses volume, the lit vessels thin; the skin on top, the same length, buckles down into the ridges we saw from outside; a pale outline of the pad's old fuller shape stays drawn for comparison; then pull back out of the slice to the row of pads |
+| b6 | 16.11 | 3.89 (7) | the *wrinkle test* / bmj, 1973 |  | the nerd aside and her leak (L6): the row of pads rises and dips back into the bath like a check-up; a small white examiner's card slides along the waterline under the pads and stops under the smooth one with a soft tick (no hands, no faces, no clipboard figure); the plate's second line is the citation, small |
+| b7 | 20.00 | 3.89 (7) | so why *bother*? |  | turn 1 (L7): the camera sinks below the surface to the hero: the 50 mm marble slides on the wet tub floor, wobbling, then looks up as two wrinkled pads, thumb and index, close in above it like a crane; the music thins to a question |
+| b8 | 23.89 | 3.33 (6) | newcastle, *2013* |  | the test (L8, L9): a lit lab basin replaces the bath with a Bayer-dither transition (the only place change in the first half); a thermometer bead on the rim reads 40; the meter label flips to 'minutes at 40°c', still 30 (the lab's soak, matching the bath clock); twenty small pairs of fingertips rise from the water in a grid, a tiny crowd, no faces |
+| b9 | 27.22 | 4.44 (8) | 45 wet things, / one *5 cm* hole |  | the task (L10, L11): a tray under 20 cm of water holds 39 marbles of five sizes and six dull lead fishing weights; a wall with one square 5 cm hole; a wrinkled thumb-and-index pinch lifts a marble, passes it through the hole to a second pinch on the other side, drops it in a box; the run speeds up; the hero, the one 50 mm marble, is next and gulps at 'big guy' (a word to the hero; it reacts on screen), then squeezes through the hole in the pinch, just fitting, and pops out the other side |
+| b11 | 31.67 | 3.33 (6) | wrinkled vs smooth: / how much *faster*? |  | the guess (L12 setup): split frame along the waterline: two pinch lanes race the same tray, wrinkled pads left, smooth pads right; two lane timers run; the meter switches to '% less time, wet' at 0 and pulses; her bet ('half the time') is drawn as a faint ghost tick at 50 on the meter's track |
+| b12 | 35.00 | 1.67 (3) |  |  | the held look: no plate, no voice; the two lanes reach their last object; slow push-in on the finish boxes; the music drops out under the end of her question so the number lands into silence |
+| b13 | 36.67 | 3.33 (6) | *12%* less time |  | THE NUMBER (L12): the wrinkled lane's box fills first; the meter snaps to 12 and freezes, her ghost tick at 50 fades out; the square hops with the 'Whaaaat?'; the voice rests; the hero, safe in the finish box, beams, its glass flaring with light |
+| b14 | 40.00 | 2.78 (5) | dry ones: / *no* difference |  | her reaction, the correction of her own bet (L13): the same race replays with dry marbles on a dry tray; the two lanes finish together, a flat tie line drawn across them; the hero in close-up, still glowing, exhales a tiny bubble |
+| b16 | 42.78 | 6.67 (12) | *treads*, maybe |  | THE ANSWER (L14): a Bayer dither from the lab basin back to the bath's waterline, then the cutaway slice once more, quick, vessels clenching and the skin folding; then the wrinkled pad pinches the hero cleanly out of the water, water draining along the ridges (picture only: no drainage claim in words); the 'maybe' on the plate keeps the hedge muted |
+| b17 | 49.44 | 3.89 (7) | berlin, 2014: / *40* people |  | turn 2 (L15, L16 ours): the basin again, now forty small fingertip pairs in a bigger grid; the lane race reruns and the two timers stop on the same frame; the meter label changes to '2013 result, contested' and holds 12; the hero's glow dims a little, it looks from one lane to the other |
+| b18 | 53.33 | 2.78 (5) |  |  | the shrug (L17): two lab basins side by side, one tagged 'newcastle', one 'berlin', the hero balanced on the rim between them, rocking one way, then the other, on 'settled' and 'ask' |
+| b19 | 56.11 | 3.33 (6) |  |  | the follow line, her hello fused with it (late shape): the hero wobbles on the rim on 'wobbles' and rolls down into the bath water; the camera follows it down and back to the waterline |
+| b20 | 59.44 | 3.89 (7) | wrinkles need / working *nerves* |  | the share plate and the seam (L18, L19 picture only): the waterline again; the five pads lift out, drip, and the four wrinkled ones relax smooth (the meter rewinds 30 to 0, label back to 'minutes in warm water'); 'the smooth one' points the eye at the scarred pad; the pads dip back in and the hero settles on the tub floor in frame one's pose, worried again; last frame = frame 0 within 6/255 |
+| b21 | 63.33 | 1.11 (2) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+## Problems
+
+- beat 10 has id "b11", expected "b10"
+- beat 11 has id "b12", expected "b11"
+- beat 12 has id "b13", expected "b12"
+- beat 13 has id "b14", expected "b13"
+- beat 14 has id "b16", expected "b14"
+- beat 15 has id "b17", expected "b15"
+- beat 16 has id "b18", expected "b16"
+- beat 17 has id "b19", expected "b17"
+- beat 18 has id "b20", expected "b18"
+- beat 19 has id "b21", expected "b19"
+

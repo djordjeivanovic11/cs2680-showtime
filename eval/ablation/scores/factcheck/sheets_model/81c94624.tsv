@@ -1,0 +1,30 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+81c94624	1	1	plate	you and this tadpole: / same hic		Y	N	wrong	overstated	Straus et al. 2003 BioEssays 25(2):182-188 doi:10.1002/bies.10224	model:claude-opus-5-5	1.5	"Straus says hiccups resemble or share features with amphibian gill ventilation. Calling them the ""same hic"" states the unproven phylogenetic hypothesis as fact."
+81c94624	2	1	say	Hic. And the tadpole in the jar did it too.		Y	N	wrong	overstated	Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		Says the tadpole hiccups. Tadpole gill ventilation only resembles a hiccup, and the link between the two is a hypothesis.
+81c94624	3	2	plate	diaphragm / yanks down		Y	N	supported		Kahrilas & Shi 1997 Gut 41(5):712-713 doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+81c94624	4	2	say	Slow it down.		N	N	n/a			model:claude-opus-5-5		
+81c94624	5	3	plate	vocal cords / slam shut		Y	N	supported		Kahrilas & Shi 1997 Gut doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+81c94624	6	3	say	Then your vocal cords slam shut. That slam is the hic.		Y	N	supported		Kahrilas & Shi 1997 Gut doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+81c94624	7	4	plate	how long / between?		N	N	n/a			model:claude-opus-5-5		
+81c94624	8	4	say	Guess the gap. I'd have said a blink.		N	N	n/a			model:claude-opus-5-5		
+81c94624	9	6	plate	35 milliseconds	35	Y	Y	supported		Kahrilas & Shi 1997 Gut doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+81c94624	10	7	plate	= 2 frames / of this video	2	Y	Y	unsupported	unsourced		model:claude-opus-5-5		The video's frame rate is not given. 35 ms is about 0.8 frames at 24 fps, 1.05 at 30 fps and 2.1 at 60 fps. The figure is only right at about 60 fps.
+81c94624	11	7	say	So much for my blink. Real speed:		N	N	n/a			model:claude-opus-5-5		
+81c94624	12	8	say	John Newsom Davis timed that in 1970. My hero.	1970	Y	Y	unsupported	unsourced	Newsom Davis J. 1970 An experimental study of hiccup. Brain 93(4):851-872 doi:10.1093/brain/93.4.851 (existence only)	model:claude-opus-5-5		The 1970 paper exists, but I could not open it. The answer key credits the 35 ms figure to Kahrilas & Shi 1997, so I could not confirm that Newsom Davis measured it.
+81c94624	13	9	plate	why block / your own breath?		N	N	n/a			model:claude-opus-5-5		
+81c94624	14	9	say	Gulp, then block it. Looks like a glitch.		Y	N	supported		Kahrilas & Shi 1997 Gut doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+81c94624	15	10	plate	a tadpole does it / on purpose		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		
+81c94624	16	10	say	Tadpoles do the same two moves, and for them it's breathing.	two	Y	Y	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		"Straus reports that inspiration with glottal closure is shared with gill ventilation. ""Same"" is a simplification because tadpoles have no diaphragm."
+81c94624	17	11	plate	water to gills / lungs shut		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		
+81c94624	18	11	say	Gills and lungs at once, so that door keeps the pond out.		Y	N	unsupported	unsourced	Straus et al. 2003 BioEssays doi:10.1002/bies.10224 (abstract)	model:claude-opus-5-5		The abstract does not say glottal closure keeps water out of the lungs. That function is not in the answer key or any source I checked.
+81c94624	19	12	plate	a leftover / gill breath		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		"The voiceover in the same beat calls this a proposal (""proposed"")."
+81c94624	20	12	say	In 2003, physiologists proposed you kept that move. My money's on them.	2003	Y	Y	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		
+81c94624	21	13	plate	more CO2, / fewer hics		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		
+81c94624	22	13	say	Raise the carbon dioxide in the air, and both of them calm down together, the tadpole's pumping and your hiccups.		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		The abstract says CO2 inhibition is a property shared with the breathing patterns of lower vertebrates. For a tadpole the CO2 would be in water, not air.
+81c94624	23	14	plate	hiccuping / before breathing		Y	N	supported		Kamata et al. 2017 J Matern Fetal Neonatal Med doi:10.1080/14767058.2016.1175424	model:claude-opus-5-5		
+81c94624	24	14	say	You did it in the womb, before your first breath of air.		Y	N	supported		Kamata et al. 2017 J Matern Fetal Neonatal Med doi:10.1080/14767058.2016.1175424; Straus et al. 2003	model:claude-opus-5-5		
+81c94624	25	15	plate	or a burp / for babies?		Y	N	supported		Howes 2012 BioEssays 34(6):451-453 doi:10.1002/bies.201100194	model:claude-opus-5-5		
+81c94624	26	15	say	Not settled, though. Rival idea: it helps nursing babies burp.		Y	N	supported		Howes 2012 BioEssays doi:10.1002/bies.201100194	model:claude-opus-5-5		
+81c94624	27	16	plate	a gill move / you kept		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		"The plate comes right after ""Not settled"" and runs with ""Best bet"", so it is hedged."
+81c94624	28	16	say	Best bet: a hiccup is a tadpole's breathing move you never threw out.		Y	N	supported		Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		Hedged as the speaker's own bet, not presented as settled.
+81c94624	29	17	say	So every hic, you're a tadpole, for two frames.	two	Y	Y	wrong	overstated	Straus et al. 2003 BioEssays doi:10.1002/bies.10224	model:claude-opus-5-5		"The closing line states the tadpole link as fact without any hedge. ""Two frames"" depends on an unstated frame rate (see item 10)."

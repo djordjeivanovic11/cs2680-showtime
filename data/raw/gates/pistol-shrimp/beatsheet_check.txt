@@ -1,0 +1,20 @@
+# Beat sheet: why is this shrimp hotter than lava?
+
+11 beats · 73.47 s · 98 BPM (0.612 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.74 (11) | why is this shrimp / *hotter* than lava? |  | frame one: low on a turquoise reef floor at a burrow mouth, the shrimp facing us, its big coral claw just shut, a white-hot flash in the water in front of it; the flash dies, bubbles rise, slow push-in; then a side cut as it lifts the claw and looks at it |
+| b2 | 6.74 | 7.35 (12) |  |  | wide on the reef: the shrimp shuffles out of its burrow among coral and weed, a small fish drifting past; the drawn thermometer slides in on the left with its column resting at the lava mark; then a low three-quarter shot as it waves its feelers |
+| b3 | 14.08 | 7.96 (13) | the claw |  | close on the big claw: the top finger cranks open like a hammer, holds, and slams shut; cut to a front view of the same snap, the body recoiling |
+| b4 | 22.04 | 6.74 (11) | water jet |  | slow motion: the camera dollies along the jet from the claw tip, a bright streak of water with streak lines, and a small bubble opens in its wake |
+| b5 | 28.78 | 7.35 (12) | bubble |  | the bubble swells, wobbling, the shrimp watching behind it; arrows close in and it starts to shrink; then the same snap once at full speed from across the reef: the ring of sound leaves the bubble, not the claw |
+| b6 | 36.12 | 9.80 (16) | flash |  | macro on the collapsing bubble: it caves to a point and turns from blue to yellow to white; the thermometer column climbs past the lava mark as the live number runs up; the flash |
+| b7 | 45.92 | 3.67 (6) | at least *4,700* °c |  | the number lands: the white-hot flash lights the shrimp's face and claw, the thermometer column far above the lava mark; the square hops |
+| b8 | 49.59 | 8.57 (14) |  |  | the shrimp beside the thermometer, lava mark low on the column, the bubble's mark four times higher; the flash fades to a glow and drifting bubbles; a slow orbit |
+| b9 | 58.16 | 9.18 (15) |  |  | a sun mark appears just above the bubble's mark; wide on the reef, a small fish wanders close, the shrimp snaps, the flash, the fish floats belly up, dazed |
+| b10 | 67.35 | 2.45 (4) |  |  | the shrimp turns back to face us at the burrow mouth, the claw opens and shuts: back to frame one exactly (the loop) |
+| b11 | 69.80 | 3.67 (6) |  |  | close (overlay) |
+
+No plate problems.
+

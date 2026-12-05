@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/full-H04-t1/output/film/short.js (skills/creativity): skeleton rrtrrrrrt-NrA; CHOICES 7/7; openings 4
+No template habits found. The scan is the floor: the fresh reviewer decides whether anything here is ours.

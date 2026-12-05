@@ -1,0 +1,22 @@
+# Beat sheet: why are cat pupils slits?
+
+13 beats · 74.38 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.38 (7) | why are cat pupils / *slits*? |  | frame one: a grey cat's face fills the frame at dusk, pupils two full moons; at 0.55 s the porch lamp clicks on and they snap to threads; cut wide: the cat on the porch step under the lamp, moths circling, the garden behind |
+| b2 | 4.38 | 6.88 (11) |  |  | the punch-in: one eye fills the frame; lamp off, the pupil swells to a disc; lamp on, it shuts to a thread; a side cut shows the lamp and the cat's profile |
+| b3 | 11.25 | 6.88 (11) |  |  | the eye in macro, the lamp fading, the pupil opening slowly while the meter counts up from 1; a punch-in half way |
+| b4 | 18.13 | 3.13 (5) | *135* times / the area |  | the number: the meter lands on 135 with the pupil a full moon; the square hops; cut back to the face, both eyes wide |
+| b5 | 21.25 | 6.88 (11) | you: about *15* |  | two eyes on one shelf of fur and skin: a human eye, round pupil, opening 1 to 15; beside it the cat's eye, 135; two bars grow against one scale |
+| b6 | 28.13 | 8.75 (14) |  |  | the human eye: a glowing ring tightens round the pupil; then the cat's eye: the ring, and two bands either side that draw together like curtains until only a thread is left |
+| b7 | 36.88 | 5.00 (8) |  |  | the garden in a time-lapse: the cat stalking under the moon, pupils wide; the sun swings up, the lawn turns bright, the pupils are threads |
+| b8 | 41.88 | 9.38 (15) |  |  | ground level at dusk: the cat crouched in the grass, a mouse ahead; the cat's view through the slit: grass stems and the mouse stay sharp, the ground in front and behind smears; back to the side: the wiggle and the pounce, the mouse slips into its hole |
+| b9 | 51.25 | 7.50 (12) |  |  | broad daylight: the cat low in the grass looks up; a tiger walks past, tall above it; then the tiger's eye over the cat's: a round dot over a slit |
+| b10 | 58.75 | 6.88 (11) |  |  | a meadow: a horse grazing, the cat watching from a fence post; then the horse's eye over the cat's: a level bar over an upright slit |
+| b11 | 65.63 | 3.75 (6) |  |  | the porch at dusk again, the lantern dark: the camera closes on the cat's face as its pupils swell |
+| b12 | 69.38 | 1.25 (2) |  |  | back to frame one exactly (the loop) |
+| b13 | 70.63 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,20 @@
+# Beat sheet: why does a boomerang come back?
+
+11 beats · 64.80 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.60 (11) | why does a / *boomerang* / come back? |  | frame one: low behind a thrower's shoulder on a wide mown competition field at golden hour, a spinning boomerang already small against the sky, far out over the grass, the live number at 238 m; it banks left and grows, whirring back down the field toward camera; cut low on the grass as it sweeps in over the thrower's head, no catch shown (the record sources say it returned, not that it was caught) (label: drawn · record distance) |
+| b2 | 6.60 | 4.20 (7) |  |  | side view of the thrower at release: the boomerang leaves the hand nearly vertical, tipped a little off upright, a ghost frisbee drawn flat beside it and crossed out; cut behind the throw as the boomerang spins away, arms a blur (label: almost upright) |
+| b3 | 10.80 | 6.00 (10) |  |  | freeze in mid air, the spin stopped: the camera slides along one arm and the arm is sliced open to show its cross-section, a wing section like the airplane wing drawn beside it (exact profile to match a reference photo of a real returning boomerang, ledger L3); cut to the whole boomerang upright in the air, one sideways arrow from its face pointing to the thrower's left (labels: wing shape, lift) |
+| b4 | 16.80 | 7.80 (13) |  |  | side-on, the boomerang flies left to right and spins: a long arrow on the top tip (labels: throw + spin), a short arrow on the bottom tip (throw - spin), the arrows redrawn every quarter turn so whichever arm is on top always carries the long one; wind streaks rush past the top, barely move past the bottom |
+| b5 | 24.60 | 4.80 (8) |  |  | edge-on view from in front, the boomerang a thin upright bar: a big lift arrow at the top, a small one at the bottom; a ghost copy of the boomerang begins to roll over to the left, the top falling first (label: should tip over) |
+| b6 | 29.40 | 6.00 (10) |  |  | the ghost vanishes; the spin axis is drawn as a rod through the hub, and instead of tipping, the rod swings round to the left, nose of the flight turning with it; cut from above, the path bending left as the rod swings (label: precession) |
+| b7 | 35.40 | 6.00 (10) |  |  | high above the field: the whole flight from overhead, the boomerang drawing a closed loop that starts and ends at the thrower, the flight clock running; it slowly lies flatter as it comes home; cut low as it floats into the thrower's clapping palms (label: about 8 s, typical) |
+| b8 | 41.40 | 6.00 (10) |  |  | overhead again: three throws side by side, a soft one, a medium one, a hard one, each trail a different colour and speed; the slow trail creeps, the fast trail whips, and all three close on the same-size circle, outlined together at the end (labels: soft, medium, hard, same circle) |
+| b9 | 47.40 | 5.40 (9) |  |  | two boomerangs of the same span and shape laid side by side on the grass, one plain wood, one with lead weights taped near its tips, then thrown: the light one flies a small circle, the weighted one a much larger circle (labels: light, heavy); cut to the long-distance boomerang leaving the hand, the meter starting to climb as it heads out over the far end of the field |
+| b10 | 52.80 | 8.40 (14) | *238* metres / out and back |  | the number lands and the voice rests: from high above, two football pitches drawn end to end on the grass and the boomerang's loop running past the far goal line before turning back; then low behind the thrower as it comes in over the grass, spinning, flatter now (labels: 238 m, 2 pitches) |
+| b11 | 61.20 | 3.60 (6) | why does a / *boomerang* / come back? |  | the opening shot again: the boomerang far out over the field, banking left, so the last frame is frame one |
+
+No plate problems.
+

@@ -1,0 +1,21 @@
+# Beat sheet: how long can a mole-rat go without air?
+
+12 beats · 73.75 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.25 (10) | how long can a mole-rat / go *without air?* |  | frame one: a pink naked mole-rat, buck teeth and bead eyes, in a sand-gold burrow under a shaft of daylight; a brass stopwatch stands stuck in the soil; it noses the crown and the hand twitches; question plate; meter ?:?? |
+| b2 | 6.25 | 6.25 (10) |  |  | the camera runs sideways down the tunnel with it, past side holes with faces in them, to the nest: a heap of sleeping mole-rats; the blue oxygen motes thin out the deeper it goes; label up to 280 in a colony |
+| b3 | 12.50 | 6.25 (10) |  |  | a lab bench in lamplight: the mole-rat in a clear box, the lid comes down, the gas bottle hisses and the blue motes stream out of the box until none are left; label 0% oxygen; the meter reads 0:00 |
+| b4 | 18.75 | 5.63 (9) |  |  | the same box, a grey mouse: the stopwatch runs to 0:45, the mouse sinks down and lies still; label a mouse: about 45 seconds; the meter runs to 0:45 |
+| b5 | 24.38 | 6.88 (11) |  |  | the mole-rat: at 0:30 it tips onto its side, eyes shut; close on its chest, the heart glowing through the skin, fast, then slow and steady; label heart: 200, then 50 a minute; the meter runs past 2:00 |
+| b6 | 31.25 | 3.75 (6) |  |  | the stopwatch dial fills the frame, the hand sweeping gold round toward the red mark, the mole-rat on its side in the box behind; the meter races |
+| b7 | 35.00 | 5.00 (8) | *18 minutes* / with no oxygen |  | the hand hits the red mark; the camera pulls back from the dial to the whole bench, the box, the still pink shape, the heart still ticking; the number lands; the square hops |
+| b8 | 40.00 | 6.88 (11) |  |  | the lid lifts, blue motes pour back in; a breath, an eye opens, it rolls up, shakes, sniffs; then the burrow: it trots back to the heap and the others sniff it; label back in air |
+| b9 | 46.88 | 11.88 (19) |  |  | inside: a little stove, no face (a brain cell's sugar-burning) fed by two chutes. Glucose cubes roll in while blue oxygen drifts by; the blue goes, a brake clamps the glucose chute; the furnace dims; then amber fructose drops rattle in from the other chute past the brake and it glows again, slow and steady; labels glucose slows, fructose |
+| b10 | 58.75 | 5.00 (8) |  |  | the stopwatch again: the hand goes on past the red mark to the top, 30; the dial turns grey; label 30 minutes: too long |
+| b11 | 63.75 | 6.25 (10) |  |  | the burrow, the mole-rat back by its stopwatch, chewing a root, pals behind; label 18 minutes, fuelled by fructose |
+| b12 | 70.00 | 3.75 (6) |  |  | close (overlay): it noses the stopwatch's crown again, frame one; the picture shrinks to the square window, collapses into the ? dot, loops |
+
+No plate problems.
+

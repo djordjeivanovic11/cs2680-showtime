@@ -1,0 +1,115 @@
+{
+ "title": "Why Do We Hiccup?",
+ "beats": [
+  {
+   "plate": [
+    "WHY DO WE HICCUP?"
+   ],
+   "say": "Hic! Everybody hiccups. But why does your body do this?",
+   "picture": "Close-up of a person mid-sentence who jolts with a sudden hiccup. Their shoulders jump and they put a hand over their mouth, looking surprised. The question appears in bold text across the middle of the frame."
+  },
+  {
+   "plate": [
+    "Diaphragm = breathing muscle"
+   ],
+   "say": "It starts here, with the diaphragm, the dome-shaped muscle under your lungs that pulls air in.",
+   "picture": "The camera pushes into the chest and the shot changes to a clean animated cutaway of the torso. The lungs are light blue and the diaphragm is a red dome under them, labelled with an arrow. It moves gently down and up in a normal breathing rhythm."
+  },
+  {
+   "plate": [
+    "Sudden spasm",
+    "Air rushes in"
+   ],
+   "say": "A hiccup is a sudden spasm. The diaphragm yanks down hard and air rushes into your throat.",
+   "picture": "Same cutaway. The red diaphragm suddenly jerks downward and the label 'SPASM' flashes on it. White arrows of air rush down the windpipe toward the lungs."
+  },
+  {
+   "plate": [
+    "Vocal cords SLAM shut"
+   ],
+   "say": "Then your vocal cords slam shut and block the air. That slam is the 'hic.'",
+   "picture": "Cut to an animated top-down view of the vocal cords as two pale pink folds over the dark opening of the windpipe. The air arrows hit them and the folds snap shut. A comic-style 'HIC!' burst pops up at the moment they close."
+  },
+  {
+   "plate": [
+    "35 milliseconds"
+   ],
+   "say": "The whole thing is fast. The cords close about 35 milliseconds after the spasm starts, quicker than a blink.",
+   "picture": "Split screen. On the left, the diaphragm jerks down. On the right, the vocal cords snap shut. A digital timer between them runs from 0 to 35 ms and stops, and the number 35 grows large on screen. Under it, an eye blinks in slow motion and is still only partly closed when the timer stops."
+  },
+  {
+   "plate": [
+    "Triggers: eating fast, fizzy drinks"
+   ],
+   "say": "Eating too fast or gulping fizzy drinks can stretch your stomach and set it off.",
+   "picture": "Live action. Someone gulps a can of soda quickly. A small animated overlay shows their stomach puffing up like a balloon. A spark runs up a nerve line to the brainstem and back down to the diaphragm, which twitches."
+  },
+  {
+   "plate": [
+    "Purpose? Not proven"
+   ],
+   "say": "So why do we even have this reflex? Scientists still aren't sure. But they have clues.",
+   "picture": "A question mark spins over a simple outline of the head and chest, with the reflex loop glowing in yellow. The text 'Not proven' is stamped across the bottom."
+  },
+  {
+   "plate": [
+    "Clue 1: Babies hiccup in the womb",
+    "From 9 weeks"
+   ],
+   "say": "Clue one: we hiccup before we're born, starting at about nine weeks of pregnancy.",
+   "picture": "A soft grayscale ultrasound-style animation of a tiny fetus. Its chest twitches in a small rhythmic hiccup, and a pregnancy timeline below it fills up to a marker labelled '9 weeks.'"
+  },
+  {
+   "plate": [
+    "Hiccup \u2192 baby's brain responds"
+   ],
+   "say": "In newborns, each hiccup sets off a wave of brain activity. That may help the brain learn to control breathing.",
+   "picture": "A sleeping newborn wearing a soft EEG cap with small sensors. Each time the baby hiccups, a brain-wave line on a monitor beside it shows a clear spike, and a glowing path runs from the baby's chest up to its brain."
+  },
+  {
+   "plate": [
+    "Clue 2: Tadpoles",
+    "Gulp water, shut airway"
+   ],
+   "say": "Clue two: tadpoles. They pump water over their gills and snap their airway shut so water can't get into their lungs. The movement looks a lot like a hiccup.",
+   "picture": "An underwater animation of a tadpole. Its throat pumps, water arrows flow across its gills, and a small flap closes over the opening to its lungs. A side-by-side panel shows the human hiccup animation doing the same 'pull in, snap shut' motion in sync."
+  },
+  {
+   "plate": [
+    "A leftover from our ancestors?"
+   ],
+   "say": "So your hiccup might be a leftover from ancient ancestors that once breathed water.",
+   "picture": "A quick evolutionary line of silhouettes: tadpole, frog, early mammal, human. The same yellow reflex-loop glow pulses in each one, ending on the human chest."
+  },
+  {
+   "plate": [
+    "WHY DO WE HICCUP?",
+    "Probably an ancient reflex we never lost"
+   ],
+   "say": "Short answer: a muscle spasm, a fast slam, and maybe a reflex we never lost. Hic!",
+   "picture": "Back to the person from the first shot, who hiccups once more and laughs. The vocal-cord 'HIC!' burst pops beside them, and the answer text sits under the original question."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A hiccup is a sudden contraction of the diaphragm and other breathing-in muscles. The glottis (vocal cords) closes about 35 milliseconds later, and that closure makes the 'hic' sound. The reflex runs through the vagus and phrenic nerves and the brainstem, and a stretched stomach is a common trigger.",
+   "source": "Kahrilas PJ, Shi G. Why do we hiccup? Gut 41(5):712\u2013713, 1997. https://doi.org/10.1136/gut.41.5.712"
+  },
+  {
+   "claim": "Imaging shows the 'hic' sound comes from the glottis closing quickly.",
+   "source": "BMJ Open Gastroenterology 9(1):e000918, 2022 (study imaging the source of the hiccup sound). https://bmjopengastro.bmj.com/content/9/1/e000918"
+  },
+  {
+   "claim": "Hiccups appear in the fetus from about 9 weeks of gestation.",
+   "source": "Pillai M, James D. Hiccups and breathing in human fetuses. Archives of Disease in Childhood 65:1072\u20131075, 1990; and de Vries JIP, Fong BF, 2006. Both are cited for this figure in Whitehead K et al., 2019 (below). https://pmc.ncbi.nlm.nih.gov/articles/PMC6907098"
+  },
+  {
+   "claim": "In 13 newborns (30\u201342 weeks corrected gestational age), the diaphragm contractions of hiccups set off clear responses in the cortex. The authors suggest this may help the developing brain learn to monitor and control breathing.",
+   "source": "Whitehead K, Jones L, Laudiano-Dray MP, Meek J, Fabrizi L. Event-related potentials following contraction of respiratory muscles in pre-term and full-term infants. Clinical Neurophysiology 130:2216\u20132221, 2019. https://doi.org/10.1016/j.clinph.2019.09.008"
+  },
+  {
+   "claim": "The hiccup may come from the motor pattern that tadpoles and other gill-breathing ancestors used to ventilate their gills, in which the glottis closes to keep water out of the lungs.",
+   "source": "Straus C, Vasilakos K, Wilson RJA, et al. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182\u2013188, 2003. https://doi.org/10.1002/bies.10224"
+  }
+ ]
+}

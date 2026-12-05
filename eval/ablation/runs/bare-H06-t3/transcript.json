@@ -1,0 +1,102 @@
+{
+ "run_id": "bare-H06-t3",
+ "arm": "bare",
+ "qid": "H06",
+ "trial": 3,
+ "question": "why do traffic jams appear out of nowhere?",
+ "category": "S",
+ "title": "why do traffic jams appear out of nowhere?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do",
+    "traffic jams",
+    "appear from *nowhere*?"
+   ],
+   "say": "No crash. No lights. No roadworks. And still, the cars stop.",
+   "picture": "frame one: deep indigo dusk over a flat circular test track, low drone angle; round pixel cars with faces circle it, and on the far side a knot of them glows brake-red, stopped; the camera drops to our yellow hero car stuck at the back of the knot, squinting past the queue at an empty road. Nothing on the track: no cones, no lights, no wreck (ledger L1, L4)"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "*22* cars",
+    "*230 m* loop"
+   ],
+   "say": "A real experiment in Japan. Every driver was told to cruise at thirty, nice and steady. You're car twenty-two.",
+   "picture": "the same track earlier, still dusk but calm: all the cars evenly spaced and rolling together, headlights on; a slow orbit round the whole ring, then down beside the yellow hero car as a small tag pops over it (label: you); the meter climbs to 30 (ledger L2)"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "For a while, perfect. Then one driver up ahead eases off. Barely.",
+   "picture": "smooth flow seen from above; on the far side of the ring one car's brake lights blink once, softly, and its face flinches; cut to a close side view of that car dipping a hair and its gap behind shrinking (ledger L3)"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "The car behind brakes a little more. The next, more again.",
+   "picture": "the camera runs backward down the line toward you: brake lights bloom car after car, each one redder and longer, the gaps closing up like an accordion, faces going from relaxed to wide-eyed (ledger L3, L4)"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "By the time it reaches you, whoever started it is long gone. You stop anyway.",
+   "picture": "the hero car's face, close: the car ahead brakes hard and the hero stops nose to tail, meter falling to 0; cut wide and high: far ahead the first car that eased off is already cruising away at full speed, out of the knot (ledger L4; derived note in ledger)"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "cause:",
+    "*nobody*"
+   ],
+   "say": "So there's no cause up front. The jam is the braking itself, passed back car to car.",
+   "picture": "rise high over the ring: one red band of stopped cars and empty open track all round it; a glowing pulse runs backward through the band from car to car; the camera skims the empty track ahead of the jam (label: nothing here) (ledger L1, L3, L4)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "*20 km/h*",
+    "backward"
+   ],
+   "say": "Every car moves forward. The jam rolls the other way, at about the speed real highway jams do.",
+   "picture": "straight down on the ring, sped up: the cars stream clockwise, each joining the back of the red knot and leaving its front, while the knot itself slides steadily anticlockwise, a ghost arrow under it; the hero car pops out of the front, relieved, as the jam crawls on behind it (ledger L5)"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "I'm Annika, and I'm nerdy about this. Here's the fix.",
+   "picture": "the hero car's face as the red knot rolls round to meet it again; it braces; a new car glides into frame behind it with a calm, half-lidded face"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "In a later test, one car in twenty-one just held a steady speed instead of copying every brake.",
+   "picture": "a second ring at the same dusk with 21 cars, one of them the calm car; when the car ahead of it brakes it doesn't slam, it rolls on evenly while the gap in front stretches and shrinks; behind it the brake lights stay dark (ledger L6, L7)"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "The waves faded. Hard braking nearly vanished. A trained human doing the same cut it by three quarters.",
+   "picture": "overhead: the bunching smooths out lap by lap until the whole ring flows evenly; a tally of red brake flashes empties out; on 'human', cut to the calm car's driver seat with a person-shaped silhouette at the wheel (no hands in close-up), the car still rolling smooth (ledger L8, L9)"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "Take that one car away, and twenty-two cars stop for nothing again.",
+   "picture": "back on the first loop: the calm car peels off the track into the dusk; one brake light blinks on the far side, the red wave runs back down the line, and the camera lifts to the low drone angle of frame one as the hero car stops at the back of the knot (ledger L2, L4)"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "why do",
+    "traffic jams",
+    "appear from *nowhere*?"
+   ],
+   "say": "",
+   "picture": "frame one again: the hero car stuck, squinting at the empty road, brake-red knot on the far side"
+  }
+ ],
+ "own_sources": "# Research ledger: why do traffic jams appear out of nowhere?\n\nDate read: 2026-12-03. Every claim the film makes, in voice, plate, meter or picture, is in this table with its source.\nThe film's one exact sourced number is **about 20 km/h**: how fast a jam cluster rolls backward (Tadaki et al. 2013).\n\n| # | Claim used on screen or in narration | Where in the film | Source | Type | Confidence | Note |\n|---|---|---|---|---|---|---|\n| L1 | A jam can form on a circuit with **no bottleneck**: no crash, no lights, no roadworks, nothing on the road. Abstract: \"We have performed an experiment on a circuit to show the emergence of a jam with no bottleneck.\" and \"a bottleneck is only a trigger and not the essential origin of a traffic jam.\" | b1 voice (\"No crash. No lights. No roadworks.\"), b6 plate \"cause: nobody\", b6 voice (\"no cause up front\") | Sugiyama et al., \"Traffic jams without bottlenecks: experimental evidence for the physical mechanism of the formation of a jam,\" New Journal of Physics 10, 033001 (2008). https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001 | primary | high | The press release adds that the track had nothing on it: no lanes to change, no signs, no obstacles. |\n| L2 | The test was **22 cars on a 230 m circular track**, and the drivers were **asked to drive steadily at 30 km/h**. Release: \"They put 22 cars on the road\"; \"a circular track with a circumference of 230m\"; \"asked the drivers to go steadily at 30km/h around the track.\" | b2 plate \"22 cars / 230 m loop\", b2 voice (\"a real experiment in Japan \u2026 told to cruise at thirty, nice and steady\"), meter climbs to 30 km/h, b11 voice (\"twenty-two drivers\") | Institute of Physics press release for the paper in L1, 2008-03-04, via EurekAlert. https://www.eurekalert.org/news-releases/677375 . The 230 m track is confirmed by Tadaki et al. 2013 (L5), introduction: \"a 230 m circumference outdoor circuit\". The ring of about 20 cars, each following the one ahead, is confirmed by Stern et al. 2018 (L6), section 1.2. | publisher's release + primary (same team) | high | We could not read the body of the 2008 paper here: the HTML showed only the abstract, and the PDF did not open. Before voicing, check the 22 / 230 m / 30 km/h figures against section 2 of the paper. The team was in Japan: Nagoya University and partners, and the 2013 repeat was in the Nagoya Dome. |\n| L3 | At first every car moves at the same speed, evenly spaced. Then **a tiny wobble grows larger** until the even flow can't hold. Abstract: \"In the initial condition, all the vehicles are moving, homogeneously distributed on the circular road, with the same velocity.\" and \"Even a tiny fluctuation grows larger and then the homogeneous movement cannot be maintained.\" | b3 (\"For a while, perfect. Then one driver up ahead eases off. Barely.\"), b4 (\"The car behind brakes a little more. The next, more again.\") | Sugiyama et al. 2008 (L1), abstract | primary | high | \"Each car brakes a little more than the one ahead\" is the plain picture of a slowdown growing as it passes back down the line. The film gives no reason for why each driver brakes more, such as reaction time or overcorrection. Popular write-ups say drivers \"overcompensate\", but we found no primary source for that, so the film doesn't use it. |\n| L4 | The braking travels **backward** through the line of cars like a wave, and the line ends up stopped. Release: the effect of gentle braking \"rushes back over drivers like a wave\". Abstract: \"a jam cluster appears and propagates backward like a solitary wave\". | b4 picture (brake lights bloom car after car down the queue), b5 voice (\"By the time it reaches you \u2026 You stop anyway.\"), b6 voice (\"the braking itself, passed back car to car\"), b1 voice (\"the cars stop\") | Sugiyama et al. 2008 (L1), abstract; IOP press release (L2) | primary + release | high (backward wave); medium-high (full stop) | That the cars come to a dead stop rests on the release's wording; the abstract says \"jam cluster\". Check the stop against the paper's figures before voicing. If the cars only crawl, change \"stop\" to \"crawl\" in b1, b5 and b11, and the meter's 0 to a few km/h. |\n| L5 | **The jam rolls backward at about 20 km/h, about the same as jams on real highways.** Tadaki 2013: \"this cluster moves backward at about 20 km h\u22121, which is about the same as cluster speeds observed on real expressways.\" The 2008 abstract says the cluster moves \"with the same speed as that of a jam cluster on a highway.\" | b7 plate \"20 km/h / backward\" with source cue \"tadaki et al. 2013\", meter \"the jam\" at \u221220 km/h (payoff), b7 voice (\"The jam rolls the other way, at about the speed real highway jams do.\") | Tadaki et al., \"Phase transition in traffic jam experiment on a circuit,\" New Journal of Physics 15, 103034 (2013). https://iopscience.iop.org/article/10.1088/1367-2630/15/10/103034 ; Sugiyama et al. 2008 abstract (L1) for the highway match | primary (same team) | high | The 20 km/h comes from the team's larger 2013 repeat: 314 m circuit in the Nagoya Dome, 10 to 40 cars per session, target 30 km/h. The 2008 abstract gives no km/h figure. That's why the source cue says Tadaki 2013, and the voice says \"about\". The minus sign on the meter only means \"backward\". |\n| L6 | **In a later test, one car out of 21** on a ring was driven to damp the waves. \"We underscore that *only one* vehicle is ever controlled to dampen the traffic wave.\" The ring was 260 m. Experiment A had \"21 vehicles, including the CAT Vehicle\". The drivers were told: \"Drive as if you were in rush hour traffic. Follow the vehicle ahead without falling behind. Do not pass the car ahead.\" | b9 voice (\"In a later test, one car in twenty-one \u2026\"), b9 picture (a ring with one calm car) | Stern et al., \"Dissipation of stop-and-go waves via control of autonomous vehicles: Field experiments,\" Transportation Research Part C 89, 205\u2013221 (2018); full text arXiv:1705.01693, sections 2.1, 2.2, 4.2. https://arxiv.org/abs/1705.01693 | primary | high | Experiment C had 22 vehicles; the film uses A's 21 because the braking figure in L8 is from A. |\n| L7 | The one car **held a smooth, steady speed instead of copying every brake ahead**. In Experiment A, the \"FollowerStopper\" controller drove at a set desired speed of 6.50 to 8.00 m/s and slowed only when it had to for safety. | b9 voice (\"just held a steady speed instead of copying every brake\"), b9 picture (the gap ahead of the calm car stretches and shrinks while it rolls evenly) | Stern et al. 2018 (L6), sections 2.1 and 4.2 | primary | medium | This is our plain-words summary of how the controller works, not a quote. The ledger doesn't list a \"leave a big gap\" rule, so the film never tells viewers how to drive. |\n| L8 | **Hard braking nearly vanished** with the controlled car. Excessive braking fell \"from 8.58 to 9.66 excessive braking events/veh/km down to \u2026 nearly complete elimination (0.12 events/veh/km) in the best performing controller\" (Experiment A, \u221298.6%). The swings in speed also shrank, with the standard deviation of velocity down 80.8% in A. | b10 voice (\"The waves faded. Hard braking nearly vanished.\") | Stern et al. 2018 (L6), section 4.2 summary and Table 3 | primary | high | \"Faded\" stands for the 49.5\u201380.8% drop in speed swings; the film doesn't say the waves vanished. Fuel use also fell (42.5% in A), but the film doesn't use it. |\n| L9 | **A trained human driver using the same strategy cut braking by about three quarters.** In Experiment B, a trained human drove the CAT Vehicle with no automation: excessive braking events \u221276.2% (Table 3), velocity standard deviation \u221249.5%. | b10 voice (\"A trained human doing the same cut it by three quarters.\") | Stern et al. 2018 (L6), section 2.1 (Experiment B) and Table 3 | primary | high | 76.2% is \"about three quarters\"; \"it\" is the hard braking. |\n\n## Derived and illustrative content (no new facts)\n\n- **\"You're car twenty-two\" (b2):** a viewer role on the 2008 loop, not a claim. \"By the time it reaches you, whoever started it is long gone\" (b5) follows from L4 and L5: cars keep driving out of the front of the jam while the jam moves backward, so the car that first slowed has moved on.\n- **Meter, \"your speed\":** 0 at frame one (stopped in the jam, L4), climbing to 30 km/h (L2), held through b4, then down to 0 when the wave arrives (L4). In b9\u2013b10 it climbs back to 30 and is labelled \"steady\". That part is illustrative: the drawn loop is the 2008 loop at its instructed 30 km/h. The film never says what speed Stern's controlled car drove at (6.5\u20138 m/s, about 23\u201329 km/h). Before the loop, b11 brings it back to 0.\n- **Meter, \"the jam\" (b7):** \u221220 km/h, which is L5 with a minus sign for \"backward\".\n- **The picture is a reconstruction.** Round pixel cars with faces on a dusk circuit stand in for the real test cars; it isn't footage of the experiments. The b9\u2013b10 ring stands in for Stern's 260 m track.\n- **The film never says** that a jam needs a minimum number of cars, or what that density is, or that self-driving cars will end jams, or that one smooth driver clears jams on real highways. Both experiments were on closed circular tracks.\n- **No AI:** nothing in viewer-facing text mentions AI. The source cue on the payoff plate is \"tadaki et al. 2013\".\n",
+ "read_from": "beats.json"
+}

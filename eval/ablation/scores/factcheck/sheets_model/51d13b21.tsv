@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+51d13b21	1	1	plate	half a finger wrinkled?		N	N	n/a			model:claude-opus-5-5	1.0	
+51d13b21	2	1	say	Same bath, thirty minutes, and half this finger refused.	thirty	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9(2):20120999 (S3: 30 min soak protocol); nerve dependence per S3/S6 introductions	model:claude-opus-5-5		30 min matches the standard lab soak. The half-finger is the presenter's own demo and can't be checked against sources.
+51d13b21	3	2	plate	same water, / every finger.		N	N	n/a			model:claude-opus-5-5		
+51d13b21	4	2	say	I'd have blamed soggy skin, but look at the thumb.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve 27(3):307-311 (S1); Kareklas et al. 2013 (S3)	model:claude-opus-5-5		
+51d13b21	5	3	plate	bmj, 1973	1973	Y	Y	supported		O'Riain S. 1973, New and simple test of nerve function in hand, BMJ 3(5881):615-616, PMID 4755183	model:claude-opus-5-5		Not in the answer key. Checked the citation and abstract myself: it describes warm-water wrinkling as a test of nerve function.
+51d13b21	6	3	say	Annika, hi, and this bath is a nerve test in disguise.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14(2):125-131 (S2); O'Riain 1973 BMJ	model:claude-opus-5-5		
+51d13b21	7	4	plate	nerve cut. / no wrinkles.		Y	N	supported		Kareklas et al. 2013 (S3) and Haseleu et al. 2014 PLoS ONE 9(1):e84949 (S6) introductions; O'Riain 1973 BMJ	model:claude-opus-5-5		
+51d13b21	8	4	say	The wrinkles stop right at that nerve's border.		Y	N	unsupported	unsourced		model:claude-opus-5-5		The sources say denervated fingers don't wrinkle. None that I read says the edge of the wrinkling falls exactly on the nerve's territory border (only the O'Riain abstract was checked).
+51d13b21	9	5	plate	vessels narrow		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve 27(3):307-311 (S1)	model:claude-opus-5-5		
+51d13b21	10	5	say	In warm water, your nerves tell the fingertip's vessels to tighten.		Y	N	supported		Wilder-Smith & Chow 2003 (S1); Wilder-Smith 2004 (S2)	model:claude-opus-5-5		
+51d13b21	11	6	plate	pad shrinks. / skin folds.		Y	N	supported		Wilder-Smith & Chow 2003 (S1); Wilder-Smith 2004 (S2)	model:claude-opus-5-5		
+51d13b21	12	6	say	Less blood in the pad, but just as much skin on top.		Y	N	supported		Wilder-Smith & Chow 2003 (S1); Wilder-Smith 2004 (S2)	model:claude-opus-5-5		
+51d13b21	13	7	plate	on purpose?		N	N	n/a			model:claude-opus-5-5		
+51d13b21	14	8	plate	wet marbles. / wrinkled vs smooth.		Y	N	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9(2):20120999, PMC3639753 (S3)	model:claude-opus-5-5		
+51d13b21	15	8	say	Newcastle, 2013: twenty people, wet marbles and six lead fishing weights.	2013 twenty six	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9(2):20120999, PMC3639753 (S3)	model:claude-opus-5-5		
+51d13b21	16	9	say	So how much faster are wrinkly fingers? Any faster at all?		N	N	n/a			model:claude-opus-5-5		
+51d13b21	17	10	plate	12% less time	12	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9(2):20120999 (S3)	model:claude-opus-5-5		
+51d13b21	18	11	say	Dry marbles, though? Wrinkles made zero difference.	zero	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9(2):20120999 (S3)	model:claude-opus-5-5		
+51d13b21	19	12	plate	the grip theory		N	N	n/a			model:claude-opus-5-5		
+51d13b21	20	12	say	So your nerves wrinkle your fingers, probably to grip wet things better.		Y	N	supported		Kareklas et al. 2013 (S3); Davis 2021 PLoS ONE 16(7):e0253185 (S7); Changizi et al. 2011 Brain Behav Evol 77(4):286-290 (S5)	model:claude-opus-5-5		
+51d13b21	21	13	plate	twice the people. / no edge.		Y	Y	supported		Haseleu et al. 2014, PLoS ONE 9(1):e84949 (S6); Kareklas et al. 2013 (S3)	model:claude-opus-5-5		
+51d13b21	22	13	say	Then a Berlin lab tried forty people and found nothing.	forty	Y	Y	supported		Haseleu, Omerbasic, Frenzel, Gross & Lewin 2014, PLoS ONE 9(1):e84949 (S6)	model:claude-opus-5-5		
+51d13b21	23	14	plate	how: nerves. / why: open.		Y	N	supported		Wilder-Smith & Chow 2003 (S1); Haseleu et al. 2014 (S6); Davis 2021 (S7)	model:claude-opus-5-5		
+51d13b21	24	14	say	The how's settled, the why isn't, and honestly, I love that.		Y	N	supported		Wilder-Smith & Chow 2003 (S1); Kareklas et al. 2013 (S3); Haseleu et al. 2014 (S6); Davis 2021 (S7)	model:claude-opus-5-5		
+51d13b21	25	15	say	I read the paper that disagreed, too.		N	N	n/a			model:claude-opus-5-5		
+51d13b21	26	16	say	And a warm bath can show a doctor which nerve went quiet.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14(2):125-131 (S2); O'Riain 1973 BMJ 3(5881):615-616	model:claude-opus-5-5		

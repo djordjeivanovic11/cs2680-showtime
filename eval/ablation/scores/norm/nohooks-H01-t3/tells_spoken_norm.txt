@@ -1,0 +1,109 @@
+{
+  "metrics": {
+    "words": 155,
+    "minutes (est.)": 1.0,
+    "sentences": 25,
+    "mean sentence length": 6.2,
+    "sd/mean": 0.71,
+    "sentences of 3 words or fewer": "36%",
+    "sentences of 16 words or more": "4%",
+    "sentences opening with So": "12%",
+    "questions per minute": 2.9,
+    "questions answered in the next sentence, no pause": "3 of 3",
+    "self-answered questions per minute": 2.9,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "\"It's not X, it's Y\" contrast",
+      "text": "it isn't soggy skin. it's",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "\"It's not X, it's Y\" contrast",
+      "text": "it isn't water getting in. it's",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "announcer phrase (\"here's the thing/catch/twist\", \"where it gets interesting\")",
+      "text": "Spoiler: it isn't soggy skin.",
+      "detail": "announcer"
+    },
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "6.2",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "9 of 25",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "1 of 25",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "3 of 25",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "run of 3 sentences of 5 words or fewer (staccato stack)",
+      "text": "Annika here. Spoiler: it isn't soggy skin. It's squeezed.",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "run of 6 sentences of 5 words or fewer (staccato stack)",
+      "text": "My bet? Twice as fast. Huh. Okay, not twice. And dry marbles? No difference at all.",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 1.5 spoken questions a minute",
+      "text": "3 in 1.0 min",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "For what? Twenty volunteers, thirty-nine marbles and, my favourite, six lead fishing weights, every one pinched through a little square hole. | My bet? Twice as",
+      "detail": "3 in 1.0 min"
+    },
+    {
+      "level": "WARN",
+      "rule": "question answered in 4 words or fewer (\"Will it fit? No.\")",
+      "text": "My bet? Twice as fast. | And dry marbles? No difference at all.",
+      "detail": "x2"
+    }
+  ]
+}

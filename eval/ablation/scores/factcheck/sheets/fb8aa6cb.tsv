@@ -1,0 +1,19 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+fb8aa6cb	1	1	plate	Why do we hiccup?									
+fb8aa6cb	2	1	say	Why do we hiccup? Let's slow one down.	one								
+fb8aa6cb	3	2	plate	Step 1: / diaphragm jerks down	1								
+fb8aa6cb	4	2	say	It starts with your diaphragm, the dome-shaped muscle under your lungs. Something irritates the nerves that control it, like a stuffed, stretched stomach, and it jerks down suddenly and hard.									
+fb8aa6cb	5	3	plate	Air rushes in									
+fb8aa6cb	6	3	say	That yanks a sudden gulp of air into your throat.									
+fb8aa6cb	7	4	plate	Step 2: / vocal cords slam shut / 35 ms later	2 35								
+fb8aa6cb	8	4	say	Then, about 35 milliseconds later, far too fast to notice, your vocal cords snap shut.	35								
+fb8aa6cb	9	5	plate	HIC! / air hits a shut door									
+fb8aa6cb	10	5	say	The rushing air smacks into that closed door. That's the 'hic.'									
+fb8aa6cb	11	6	plate	A reflex loop / nerve → brainstem → muscle									
+fb8aa6cb	12	6	say	It's a reflex loop. A nerve signal goes in, your brainstem fires, the muscles jerk, and it repeats until the loop calms down.									
+fb8aa6cb	13	7	plate	But why have it at all? / Idea 1: a leftover from tadpoles	1								
+fb8aa6cb	14	7	say	But why do we have this at all? Nobody knows for sure. One idea is that it's a leftover from our distant ancestors. Tadpoles push water over their gills by pulling in while shutting the airway, a lot like a hiccup.	one								
+fb8aa6cb	15	8	plate	Idea 2: training baby brains / 13 babies' brainwaves recorded	2 13								
+fb8aa6cb	16	8	say	Another clue: in a 2019 study of 13 babies, every hiccup set off big waves of activity in the brain. That might help babies learn to control their breathing.	2019 13								
+fb8aa6cb	17	9	plate	Hiccup = / diaphragm jerk / + vocal cords shut 35 ms later	35								
+fb8aa6cb	18	9	say	So a hiccup is a muscle jerk plus a door slamming shut 35 milliseconds later. It's a reflex that may be older than humans.	35								

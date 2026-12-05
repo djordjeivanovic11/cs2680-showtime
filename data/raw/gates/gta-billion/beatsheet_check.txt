@@ -1,0 +1,21 @@
+# Beat sheet: how fast did a game make a billion dollars?
+
+12 beats · 66.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.00 (14) | how fast did a game make / a *billion* dollars? |  | frame one: a hill of banknote bundles fills the frame under a mint morning sky, a gold sun-coin behind it, bills falling; on the summit, under a paper arch, a small green game disc with a face. The camera cranes in from the whole hill to the disc, which grins and taps a foot |
+| b2 | 7.00 | 7.50 (15) | midnight: / *8,300* stores open |  | night at the foot of the hill: a row of toy shops under a silver moon-coin, a crowd of round buyers waiting; the shutters roll up one after another and warm light spills out; the disc bolts out of the middle door onto the track |
+| b3 | 14.50 | 6.00 (12) | *11.21 million* / copies in 24 hours |  | side-on tracking run: the disc sprints the flat as the sun-coin comes up; buyers along the track hop and throw bills as it passes; boards go by |
+| b4 | 20.50 | 7.50 (15) | day one |  | low from the front: the disc tears past the $800M board at sunset and skids to the foot of the hill; it looks up at the climb, the sun-coin sets, the moon-coin rises |
+| b5 | 28.00 | 2.50 (5) |  |  | the climb: the disc bounds up the bundle steps as two suns cross the sky, day 2, day 3; bills kick out behind it |
+| b6 | 30.50 | 3.50 (7) | *$1 billion* / in *3 days* |  | the number lands: the disc bursts through the ribbon under the arch, bills explode, it throws its head back; the square hops |
+| b7 | 34.00 | 8.00 (16) |  |  | one lock-off from behind the arch looking down the track: the disc sits, yawns, dozes as the sky strobes through the days; on day 15 a grey disc staggers up the last steps; on day 19 a film reel rolls in, trailing film |
+| b8 | 42.00 | 6.00 (12) | every *second* |  | close on the summit: a bundle drops out of the sky and slams onto a pile beside the disc once a second, each with a +$3,900 tag; the disc bounces with every thud; a second hand ticks |
+| b9 | 48.00 | 5.50 (11) | one *minute* |  | the pile shoots up into a tower sixty bundles tall beside the arch, the camera tilting up with it; the disc cranes its neck |
+| b10 | 53.50 | 7.50 (15) | *13 years* / on top |  | wide on the hill at night: the years flip 2013 to 2026 as stars wheel; at the foot a shutter rolls up again and a second, shinier disc steps onto the start line and looks up; on the summit the hero gulps |
+| b11 | 61.00 | 1.50 (3) |  |  | sunrise sweeps the hill and the camera is back at frame one exactly (the loop) |
+| b12 | 62.50 | 4.00 (8) |  |  | close (overlay) |
+
+No plate problems.
+

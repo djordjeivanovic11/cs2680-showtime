@@ -1,0 +1,6 @@
+CHARACTER SCAN films/why-arcade/elephant-cancer/short.js (skills/character): 10 lines; first person 0, stance 0, reaction 0, plain statements 7/10, length CV 0.30
+- ERROR SAME-LINE: b7: "A new why every day." is also spoken in ai-cheat-test, ant-sized-you, autoresearch and 7 more; write it fresh from this film (or mark the beat `callback: true` if it is a deliberate callback)
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN NO-STANCE: no line holds an opinion or a feeling about the fact: what does she think of it?
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact

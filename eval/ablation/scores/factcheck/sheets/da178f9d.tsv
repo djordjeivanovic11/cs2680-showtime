@@ -1,0 +1,28 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+da178f9d	1	1	plate	this boomerang comes back. / who steers it?									
+da178f9d	2	1	say	Watch the ribbons. They disagree about the wind.									
+da178f9d	3	2	plate	thrown nearly upright.									
+da178f9d	4	2	say	I'd have thrown it flat, like a frisbee. Into a hedge.									
+da178f9d	5	3	plate	each arm is a wing.									
+da178f9d	6	4	plate	top: throw + spin / bottom: throw − spin									
+da178f9d	7	5	plate	top arm pushes harder.									
+da178f9d	8	5	say	So the top keeps trying to tip it over sideways.									
+da178f9d	9	6	plate	it steers instead.									
+da178f9d	10	6	say	But spinning things answer a push a quarter-turn late.									
+da178f9d	11	7	plate	gyroscopic precession									
+da178f9d	12	7	say	The shove goes in at the top and comes out as a turn.									
+da178f9d	13	8	plate	turning left for 8 s	8								
+da178f9d	14	8	say	Nudge after nudge, until it's facing you again.									
+da178f9d	15	9	plate	tips spin how fast?									
+da178f9d	16	9	say	My bet: exactly as fast as it flies. Very tidy.									
+da178f9d	17	11	plate	1.41× the throw	1.41								
+da178f9d	18	12	say	Root two. Deeply untidy. So the bottom tip flies backwards.	two								
+da178f9d	19	13	plate	fast top arm, / turned by the spin									
+da178f9d	20	13	say	Faster air up top pushes harder, and the spin bends that push into a circle home.									
+da178f9d	21	14	plate	throw it harder?									
+da178f9d	22	14	say	So throw it harder and it goes farther, right?									
+da178f9d	23	15	plate	same circle.									
+da178f9d	24	15	say	Nope. Same circle, quicker lap.									
+da178f9d	25	16	plate	the boomerang picks the size									
+da178f9d	26	16	say	Its own weight and wings set the circle. Your arm gets no vote.									
+da178f9d	27	17	say	That's Hugh Hunt's tidy model from Cambridge. The proof fits on one page.	one								

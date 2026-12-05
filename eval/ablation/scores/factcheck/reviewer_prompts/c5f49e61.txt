@@ -1,0 +1,34 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+c5f49e61	1	1	plate	why does a / boomerang / come back?									
+c5f49e61	2	1	say	Throw it almost upright with a hard spin, and it loops back to your hand.									
+c5f49e61	3	2	say	This one turns left the entire flight. Not once straight.	one								
+c5f49e61	4	3	say	Each arm is a little wing, curved on top, flat underneath.									
+c5f49e61	5	4	say	The top arm swings forward with the throw while the bottom swings back.									
+c5f49e61	6	5	say	So the top meets faster air, gets more lift, and pushes harder.									
+c5f49e61	7	6	plate	so why doesn't / it tip over?									
+c5f49e61	8	6	say	That should tip it over. It doesn't. Spinning things are stubborn.									
+c5f49e61	9	7	say	Push a spinning wheel and the push lands a quarter turn later. That's gyroscopic precession.									
+c5f49e61	10	8	plate	uneven lift / + spin = circle									
+c5f49e61	11	8	say	So every spin steers it a little further left, all the way round, and home.									
+c5f49e61	12	9	plate	8 seconds / in the air	8								
+c5f49e61	13	9	say	That's a typical flight. Long enough to wonder whether to duck.									
+c5f49e61	14	10	say	I'm Annika. One stubborn why, every day.	one								
+c5f49e61	15	11	plate	harder throw / same size									
+c5f49e61	16	11	say	Throw it with everything: the loop doesn't grow. Arms, weight and wings set its size.									
+c5f49e61	17	12	say	Big hunting boomerangs were built to hit. The returners are small and light.									
+c5f49e61	18	13	say	So if you want yours back, don't throw it flat.									
+

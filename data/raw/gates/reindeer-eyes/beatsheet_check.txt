@@ -1,0 +1,19 @@
+# Beat sheet: why do reindeer eyes turn blue?
+
+10 beats · 63.26 s · 92 BPM (0.652 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.87 (9) | why do reindeer eyes / turn *blue*? |  | frame one: head-on and low, a reindeer in warm midnight-sun light on the tundra, a white torch beam on its face, both eyes flashing gold; slow push-in, then a side cut as it turns |
+| b2 | 5.87 | 3.26 (5) |  |  | the time-lapse: same framing, the tundra turns to snow, the sun sinks, the aurora comes up, the coat pales, the eyes slide from gold to blue as the meter falls |
+| b3 | 9.13 | 2.61 (4) | gold *541* nm / blue *444* nm |  | the number lands: the face fills the frame, snow falling, two blue eyes; the square hops |
+| b4 | 11.74 | 9.13 (14) | tapetum |  | a cross-section of the eye turning in the dark: a ray comes in through the pupil, crosses the retina, hits the mirror layer and comes back out |
+| b5 | 20.87 | 10.43 (16) | pupil wide open |  | polar night wide shot (moon, aurora, snow), then the cross-section with a wide iris folding over the drain and a pressure gauge climbing |
+| b6 | 31.30 | 12.39 (19) | tapetum fibres |  | macro of the mirror's fibres as rods in a grid: the grid squeezes from 43 to 26, the colour of the reflected light slides from gold to blue |
+| b7 | 43.70 | 11.09 (17) |  |  | rays straight back (summer) vs scattered through the retina (winter), a light-caught bar rising; then the reindeer's view of a dim snowy forest, sharp and dark becoming bright and soft |
+| b8 | 54.78 | 3.26 (5) |  |  | the time-lapse back: snow melts away, warm light returns, the eyes slide from blue to gold, the meter climbs to 541 |
+| b9 | 58.04 | 1.30 (2) |  |  | back to frame one exactly (the loop) |
+| b10 | 59.35 | 3.91 (6) |  |  | close (overlay) |
+
+No plate problems.
+

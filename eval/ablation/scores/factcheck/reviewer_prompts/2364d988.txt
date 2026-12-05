@@ -1,0 +1,39 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+2364d988	1	1	plate	onion gets cut. / you cry?									
+2364d988	2	1	say	This one's whole, so it's harmless, but its twin got the knife.	one								
+2364d988	3	2	plate	no tear gas / until the cut									
+2364d988	4	2	say	Annika, hi: onion tears take two enzymes, and one hid until two thousand two.	two one two thousand two								
+2364d988	5	3	plate	one onion cell	one								
+2364d988	6	3	say	Each cell keeps sulfur molecules out here, and their snipping enzyme locked inside.									
+2364d988	7	4	say	The blade breaks every wall it touches, so the snipping starts.									
+2364d988	8	5	plate	unstable acid									
+2364d988	9	5	say	Chemists assumed that acid turned into tear gas all by itself.									
+2364d988	10	6	plate	enzyme no. 2	2								
+2364d988	11	6	say	Nope, because chemists at a Japanese food company caught the hidden one, and won an Ig Nobel.	one								
+2364d988	12	7	say	Its name means, roughly, tear-maker maker, and what it makes flies.									
+2364d988	13	8	plate	stung eye / → tears									
+2364d988	14	8	say	It reaches your eye, sets off the nerves on its surface, and the flood washes it off.									
+2364d988	15	9	plate	turned down. / how far?									
+2364d988	16	9	say	To prove it, a New Zealand team turned that enzyme down. I'd bet a hundred times.	hundred								
+2364d988	17	11	plate	1,544x less / tear enzyme	1544								
+2364d988	18	12	plate	sting test: / dry									
+2364d988	19	12	say	A hundred, I said, which was about fifteen times too timid.	hundred fifteen								
+2364d988	20	13	say	I read the methods, so you don't have to.									
+2364d988	21	14	plate	it pairs up									
+2364d988	22	14	say	The leftover acid just pairs up with itself instead, into something that doesn't sting.									
+2364d988	23	15	say	One slice: two enzymes, a gas, and a reflex. That's lovely, actually.	one two								
+

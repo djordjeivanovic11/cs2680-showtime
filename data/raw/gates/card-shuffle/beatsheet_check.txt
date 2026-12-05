@@ -1,0 +1,24 @@
+# Beat sheet: why is every card shuffle new?
+
+15 beats · 74.09 s · 132 BPM (0.455 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.18 (7) | why is every / card *shuffle* new? |  | frame one: a crimson-backed deck riffles itself under a warm lamp on a black-walnut table, the two halves lifted and the cards raining down between them past the lens; the deck bridges by itself |
+| b2 | 3.18 | 4.54 (10) |  |  | riffle two from above; the deck squares up and spreads in a ribbon; the jack, the queen and the king blink up at us |
+| b3 | 7.73 | 4.54 (10) |  |  | the camera lifts off our table: lamp-lit tables everywhere, a deck riffling itself at each |
+| b4 | 12.27 | 4.09 (9) |  |  | all 52 cards fan up into a wheel over the table; one drops into the first slot of an empty 4 x 13 grid |
+| b5 | 16.36 | 5.00 (11) |  |  | the wheel closes up with 51; the queen watches; one drops into slot two |
+| b6 | 21.36 | 4.54 (10) | 52 × 51 × 50 × … |  | slots fill faster and faster as the wheel shrinks; the camera pulls back; the last card drops in |
+| b7 | 25.91 | 4.54 (10) | *52* factorial |  | the full grid glows; the 68-digit number spills down the picture; the meter lands; the king's jaw drops |
+| b8 | 30.45 | 6.36 (14) | everyone, *every second* |  | decks pile into a column that rises; the camera rises with it through the lamp light, the ceiling, the roof, the clouds, to space |
+| b9 | 36.82 | 6.82 (15) |  |  | the column of every possible deck runs up past the Moon and the stars; at its foot by the Earth, all our shuffles are a sliver too thin to see |
+| b10 | 43.64 | 3.64 (8) |  |  | a dive back down to the table: a sorted deck spread face up, suit by suit |
+| b11 | 47.27 | 5.91 (13) |  |  | the deck cuts itself, the halves light gold and ivory and lift, one riffle, the spread: two runs, each still in order |
+| b12 | 53.18 | 7.73 (17) | well *mixed* |  | riffles two to seven, quick, from new angles; after each the spread shows the runs breaking into shorter pieces until no pattern is left |
+| b13 | 60.91 | 6.36 (14) |  |  | the bridge in slow motion, the deck squared, spread: a one-off order; the queen winks |
+| b14 | 67.27 | 3.18 (7) |  |  | the deck gathers itself, cuts and lifts its halves: frame one again |
+| b15 | 70.45 | 3.64 (8) |  |  | close (overlay) |
+
+No plate problems.
+

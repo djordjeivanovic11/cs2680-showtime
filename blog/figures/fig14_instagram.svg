@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="855.72pt" height="359.169pt" viewBox="0 0 855.72 359.169" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T16:20:54.648886</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 359.169 
+L 855.72 359.169 
+L 855.72 -0 
+L 0 -0 
+z
+" style="fill: #f3efe6"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 73.1425 243.973189 
+L 293.6175 243.973189 
+L 293.6175 65.854 
+L 73.1425 65.854 
+z
+" style="fill: #f3efe6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 83.164091 243.973189 
+L 113.015638 243.973189 
+L 113.015638 89.086938 
+L 83.164091 89.086938 
+z
+" clip-path="url(#pf392ccece9)" style="fill: url(#h28ecc9ee5a); stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 125.809159 243.973189 
+L 155.660706 243.973189 
+L 155.660706 108.878334 
+L 125.809159 108.878334 
+z
+" clip-path="url(#pf392ccece9)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 168.454226 243.973189 
+L 198.305774 243.973189 
+L 198.305774 109.216071 
+L 168.454226 109.216071 
+z
+" clip-path="url(#pf392ccece9)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 211.099294 243.973189 
+L 240.950841 243.973189 
+L 240.950841 110.29683 
+L 211.099294 110.29683 
+z
+" clip-path="url(#pf392ccece9)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 253.744362 243.973189 
+L 283.595909 243.973189 
+L 283.595909 116.376098 
+L 253.744362 116.376098 
+z
+" clip-path="url(#pf392ccece9)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m787281f51c" d="M 0 0 
+L 0 3.5 
+" style="stroke: #1f1a16; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m787281f51c" x="98.089865" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(74.08102 273.281336) rotate(-30)">Yugo</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m787281f51c" x="140.734932" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(69.072363 300.794227) rotate(-30)">GTA 6 hotel leak</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m787281f51c" x="183.38" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(140.510611 284.170477) rotate(-30)">GTA cops</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m787281f51c" x="226.025068" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(185.781359 282.65454) rotate(-30)">owl head</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m787281f51c" x="268.670135" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(211.667617 292.330243) rotate(-30)">"grand theft"</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_6">
+      <defs>
+       <path id="mb74e55d3da" d="M 0 0 
+L -3.5 0 
+" style="stroke: #1f1a16; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="250.278189" transform="rotate(-0 66.1425 250.278189)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="210.199475" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="216.504475" transform="rotate(-0 66.1425 216.504475)">500</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="176.425762" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="182.730762" transform="rotate(-0 66.1425 182.730762)">1000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="142.652048" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="148.957048" transform="rotate(-0 66.1425 148.957048)">1500</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="108.878334" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="115.183334" transform="rotate(-0 66.1425 115.183334)">2000</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="73.1425" y="75.10462" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="66.1425" y="81.40962" transform="rotate(-0 66.1425 81.40962)">2500</text>
+     </g>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="25.263125" y="154.913595" transform="rotate(-90 25.263125 154.913595)">views</text>
+    </g>
+   </g>
+   <g id="patch_8">
+    <path d="M 73.1425 243.973189 
+L 73.1425 65.854 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 73.1425 243.973189 
+L 293.6175 243.973189 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="98.089865" y="84.913075" transform="rotate(-0 98.089865 84.913075)">2,293</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="140.734932" y="104.902385" transform="rotate(-0 140.734932 104.902385)">2,000</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="183.38" y="105.2435" transform="rotate(-0 183.38 105.2435)">1,995</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="226.025068" y="106.335066" transform="rotate(-0 226.025068 106.335066)">1,979</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="268.670135" y="112.475128" transform="rotate(-0 268.670135 112.475128)">1,889</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="73.1425" y="59.854" transform="rotate(-0 73.1425 59.854)">views per Reel</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_10">
+    <path d="M 350.59375 243.973189 
+L 571.06875 243.973189 
+L 571.06875 65.854 
+L 350.59375 65.854 
+z
+" style="fill: #f3efe6"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 360.615341 243.973189 
+L 390.466888 243.973189 
+L 390.466888 116.500434 
+L 360.615341 116.500434 
+z
+" clip-path="url(#p55ffca94b3)" style="fill: url(#h28ecc9ee5a); stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 403.260409 243.973189 
+L 433.111956 243.973189 
+L 433.111956 102.793686 
+L 403.260409 102.793686 
+z
+" clip-path="url(#p55ffca94b3)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 445.905476 243.973189 
+L 475.757024 243.973189 
+L 475.757024 100.966119 
+L 445.905476 100.966119 
+z
+" clip-path="url(#p55ffca94b3)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 488.550544 243.973189 
+L 518.402091 243.973189 
+L 518.402091 127.465832 
+L 488.550544 127.465832 
+z
+" clip-path="url(#p55ffca94b3)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 531.195612 243.973189 
+L 561.047159 243.973189 
+L 561.047159 89.086938 
+L 531.195612 89.086938 
+z
+" clip-path="url(#p55ffca94b3)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m787281f51c" x="375.541115" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(351.53227 273.281336) rotate(-30)">Yugo</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m787281f51c" x="418.186182" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(346.523613 300.794227) rotate(-30)">GTA 6 hotel leak</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m787281f51c" x="460.83125" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(417.961861 284.170477) rotate(-30)">GTA cops</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m787281f51c" x="503.476318" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(463.232609 282.65454) rotate(-30)">owl head</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m787281f51c" x="546.121385" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(489.118867 292.330243) rotate(-30)">"grand theft"</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="350.59375" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="343.59375" y="250.278189" transform="rotate(-0 343.59375 250.278189)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="350.59375" y="198.284029" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="343.59375" y="204.589029" transform="rotate(-0 343.59375 204.589029)">10</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="350.59375" y="152.59487" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="343.59375" y="158.89987" transform="rotate(-0 343.59375 158.89987)">20</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="350.59375" y="106.90571" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="343.59375" y="113.21071" transform="rotate(-0 343.59375 113.21071)">30</text>
+     </g>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="319.990156" y="154.913595" transform="rotate(-90 319.990156 154.913595)">skip rate, % of viewers</text>
+    </g>
+   </g>
+   <g id="patch_16">
+    <path d="M 350.59375 243.973189 
+L 350.59375 65.854 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 350.59375 243.973189 
+L 571.06875 243.973189 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="375.541115" y="112.600706" transform="rotate(-0 375.541115 112.600706)">27.9%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="418.186182" y="98.756891" transform="rotate(-0 418.186182 98.756891)">30.9%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="460.83125" y="96.911049" transform="rotate(-0 460.83125 96.911049)">31.3%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="503.476318" y="123.675758" transform="rotate(-0 503.476318 123.675758)">25.5%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="546.121385" y="84.913075" transform="rotate(-0 546.121385 84.913075)">33.9%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="350.59375" y="59.854" transform="rotate(-0 350.59375 59.854)">left in the first 3 s</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_18">
+    <path d="M 628.045 243.973189 
+L 848.52 243.973189 
+L 848.52 65.854 
+L 628.045 65.854 
+z
+" style="fill: #f3efe6"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 638.066591 243.973189 
+L 667.918138 243.973189 
+L 667.918138 123.456509 
+L 638.066591 123.456509 
+z
+" clip-path="url(#pdc85a904a2)" style="fill: url(#h28ecc9ee5a); stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 680.711659 243.973189 
+L 710.563206 243.973189 
+L 710.563206 117.207496 
+L 680.711659 117.207496 
+z
+" clip-path="url(#pdc85a904a2)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 723.356726 243.973189 
+L 753.208274 243.973189 
+L 753.208274 149.345278 
+L 723.356726 149.345278 
+z
+" clip-path="url(#pdc85a904a2)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 766.001794 243.973189 
+L 795.853341 243.973189 
+L 795.853341 89.086938 
+L 766.001794 89.086938 
+z
+" clip-path="url(#pdc85a904a2)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 808.646862 243.973189 
+L 838.498409 243.973189 
+L 838.498409 139.5254 
+L 808.646862 139.5254 
+z
+" clip-path="url(#pdc85a904a2)" style="fill: #cfc7b8; stroke: #1f1a16; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_11">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m787281f51c" x="652.992365" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(628.98352 273.281336) rotate(-30)">Yugo</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m787281f51c" x="695.637432" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(623.974863 300.794227) rotate(-30)">GTA 6 hotel leak</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m787281f51c" x="738.2825" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(695.413111 284.170477) rotate(-30)">GTA cops</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m787281f51c" x="780.927568" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_38">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(740.683859 282.65454) rotate(-30)">owl head</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m787281f51c" x="823.572635" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 11px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(766.570117 292.330243) rotate(-30)">"grand theft"</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_11">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="628.045" y="243.973189" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="621.045" y="250.278189" transform="rotate(-0 621.045 250.278189)">0</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="628.045" y="199.337382" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="621.045" y="205.642382" transform="rotate(-0 621.045 205.642382)">10</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="628.045" y="154.701574" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="621.045" y="161.006574" transform="rotate(-0 621.045 161.006574)">20</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#mb74e55d3da" x="628.045" y="110.065767" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: end; fill: #1f1a16" x="621.045" y="116.370767" transform="rotate(-0 621.045 116.370767)">30</text>
+     </g>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="597.441406" y="154.913595" transform="rotate(-90 597.441406 154.913595)">average watch per view, s</text>
+    </g>
+   </g>
+   <g id="patch_24">
+    <path d="M 628.045 243.973189 
+L 628.045 65.854 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 628.045 243.973189 
+L 848.52 243.973189 
+" style="fill: none; stroke: #1f1a16; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="652.992365" y="119.626343" transform="rotate(-0 652.992365 119.626343)">27 s</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="695.637432" y="113.314839" transform="rotate(-0 695.637432 113.314839)">28 s</text>
+   </g>
+   <g id="text_47">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="738.2825" y="145.773998" transform="rotate(-0 738.2825 145.773998)">21 s</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="780.927568" y="84.913075" transform="rotate(-0 780.927568 84.913075)">35 s</text>
+   </g>
+   <g id="text_49">
+    <text style="font-size: 10.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="823.572635" y="135.855922" transform="rotate(-0 823.572635 135.855922)">23 s</text>
+   </g>
+   <g id="text_50">
+    <g id="patch_26">
+     <path d="M 639.254474 197.204849 
+L 666.730255 197.204849 
+Q 668.630255 197.204849 668.630255 195.304849 
+L 668.630255 172.124849 
+Q 668.630255 170.224849 666.730255 170.224849 
+L 639.254474 170.224849 
+Q 637.354474 170.224849 637.354474 172.124849 
+L 637.354474 195.304849 
+Q 637.354474 197.204849 639.254474 197.204849 
+z
+" style="fill: #f3efe6"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(639.254474 181.339849)">of 75 s</text>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(640.225255 192.929849)">(36%)</text>
+   </g>
+   <g id="text_51">
+    <g id="patch_27">
+     <path d="M 681.970792 194.080343 
+L 709.304073 194.080343 
+Q 711.204073 194.080343 711.204073 192.180343 
+L 711.204073 169.000343 
+Q 711.204073 167.100343 709.304073 167.100343 
+L 681.970792 167.100343 
+Q 680.070792 167.100343 680.070792 169.000343 
+L 680.070792 192.180343 
+Q 680.070792 194.080343 681.970792 194.080343 
+z
+" style="fill: #f3efe6"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(681.970792 178.215343)">of 72 s</text>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(682.822823 189.805343)">(39%)</text>
+   </g>
+   <g id="text_52">
+    <g id="patch_28">
+     <path d="M 723.917461 210.149233 
+L 752.647539 210.149233 
+Q 754.547539 210.149233 754.547539 208.249233 
+L 754.547539 185.069233 
+Q 754.547539 183.169233 752.647539 183.169233 
+L 723.917461 183.169233 
+Q 722.017461 183.169233 722.017461 185.069233 
+L 722.017461 208.249233 
+Q 722.017461 210.149233 723.917461 210.149233 
+z
+" style="fill: #f3efe6"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(723.917461 194.284233)">of 66 s</text>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(725.719492 205.874233)">(32%)</text>
+   </g>
+   <g id="text_53">
+    <g id="patch_29">
+     <path d="M 767.260927 180.020063 
+L 794.594208 180.020063 
+Q 796.494208 180.020063 796.494208 178.120063 
+L 796.494208 154.940063 
+Q 796.494208 153.040063 794.594208 153.040063 
+L 767.260927 153.040063 
+Q 765.360927 153.040063 765.360927 154.940063 
+L 765.360927 178.120063 
+Q 765.360927 180.020063 767.260927 180.020063 
+z
+" style="fill: #f3efe6"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(767.260927 164.155063)">of 72 s</text>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(768.31706 175.745063)">(48%)</text>
+   </g>
+   <g id="text_54">
+    <g id="patch_30">
+     <path d="M 809.905995 205.239295 
+L 837.239276 205.239295 
+Q 839.139276 205.239295 839.139276 203.339295 
+L 839.139276 180.159295 
+Q 839.139276 178.259295 837.239276 178.259295 
+L 809.905995 178.259295 
+Q 808.005995 178.259295 808.005995 180.159295 
+L 808.005995 203.339295 
+Q 808.005995 205.239295 809.905995 205.239295 
+z
+" style="fill: #f3efe6"/>
+    </g>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(809.905995 189.374295)">of 72 s</text>
+    <text style="font-size: 9.5px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(811.009628 200.964295)">(32%)</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 13px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="628.045" y="59.854" transform="rotate(-0 628.045 59.854)">average watch per view</text>
+   </g>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 15px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="7.2" y="21.75" transform="rotate(-0 7.2 21.75)">The 5 posted Reels on Instagram: 10,156 views</text>
+  </g>
+  <g id="text_57">
+   <text style="font-size: 10.5px; font-family: 'Instrument Sans'; fill: #8a8178" transform="translate(7.2 336.534)">Read via the Instagram Graph API on 17 Nov 2026, 6-29 hours after posting; on 3 Dec the account lost API access, so no later read exists.</text>
+   <text style="font-size: 10.5px; font-family: 'Instrument Sans'; fill: #8a8178" transform="translate(7.2 349.344)">Hatched = most viewed. Average watch is total watch time / views. Data: data/platform.csv.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf392ccece9">
+   <rect x="73.1425" y="65.854" width="220.475" height="178.119189"/>
+  </clipPath>
+  <clipPath id="p55ffca94b3">
+   <rect x="350.59375" y="65.854" width="220.475" height="178.119189"/>
+  </clipPath>
+  <clipPath id="pdc85a904a2">
+   <rect x="628.045" y="65.854" width="220.475" height="178.119189"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h28ecc9ee5a" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#e8421f"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 0.8; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

@@ -1,0 +1,21 @@
+# Beat sheet: why don't woodpeckers get headaches?
+
+12 beats · 73.93 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.36 (10) | why don't woodpeckers / get *headaches*? |  | frame one: a black woodpecker with a red crown and a pale eye, clinging to a beech trunk in an autumn forest, mid-swing, hammering; chips fly from a pale hole; his brow is set |
+| b2 | 5.36 | 6.43 (12) |  |  | the camera pulls back up the trunk: the forest, falling leaves; he stops, turns his head to the camera and blinks twice; then hammers again |
+| b3 | 11.79 | 7.50 (14) |  |  | close on the head from the side; the near half slides away like a cut model: the brain, the bone round it, and a zone of spongy bone between beak and brain that lights up at each slow knock |
+| b4 | 19.29 | 8.57 (16) |  |  | a high-speed camera on a pole points at him, its light blinking; cut to its view: his head in slow motion, a yellow marker on the beak, a blue one at the eye |
+| b5 | 27.86 | 8.57 (16) |  |  | slow motion, twice: first the head as the old story has it, squashing against the beak so the blue marker runs on after the yellow one stops; then what the videos show: both stop at the same instant |
+| b6 | 36.43 | 7.50 (14) |  |  | at the hole, close: a soft-headed knock barely marks the wood; a stiff one bites deep and throws chips |
+| b7 | 43.93 | 8.57 (16) |  |  | the cut head again, brain jolting at a knock; then a cut human skull slides in beside it, five times the size; both run into the same plank and stop; the big brain glows hot at the front, the small one barely |
+| b8 | 52.50 | 3.21 (6) | *60%* of what / concusses us |  | the number: the cut head hammers the trunk; a gauge beside it climbs to 60, under the line marked human concussion; the square hops |
+| b9 | 55.71 | 8.57 (16) |  |  | back on the trunk, whole again, a long fast volley; chips pour out; the hole deepens |
+| b10 | 64.29 | 5.36 (10) |  |  | wide: he pulls a fat grub from the hole, tips his head back and swallows it, then swings back for the next knock as the camera returns to frame one |
+| b11 | 69.64 | 1.07 (2) |  |  | back to frame one exactly (the loop) |
+| b12 | 70.71 | 3.21 (6) |  |  | close (overlay) |
+
+No plate problems.
+

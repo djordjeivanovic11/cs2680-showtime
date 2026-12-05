@@ -1,0 +1,32 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+b0aa63d3	1	1	plate	why do we hiccup?									
+b0aa63d3	2	1	say	That little hic is a door in your throat, slamming shut.									
+b0aa63d3	3	2	say	First the muscle under your lungs twitches, and it never asks.									
+b0aa63d3	4	3	say	Air gets yanked in, so the vocal cords bang shut to stop it.									
+b0aa63d3	5	4	plate	twitch to slam: / ? ms									
+b0aa63d3	6	4	say	I'd have guessed the door waits about a tenth of a second.									
+b0aa63d3	7	5	plate	35 ms	35								
+b0aa63d3	8	6	say	Wow, rude, my guess was nearly three times too slow.	three								
+b0aa63d3	9	7	plate	but why?									
+b0aa63d3	10	7	say	Here's the strange part: the same move is how a tadpole breathes.									
+b0aa63d3	11	8	say	It pumps water over its gills with that door shut, so its lungs stay dry.									
+b0aa63d3	12	9	say	A 2003 paper says you kept that wiring, and it still misfires.	2003								
+b0aa63d3	13	10	say	My favourite nerdy clue: breathe in extra carbon dioxide and hiccups calm down, and so does a tadpole's gill pumping.									
+b0aa63d3	14	11	say	Nobody's proven it, and a rival paper says hiccups burp milk-fed babies, but I'm betting on the tadpole.									
+b0aa63d3	15	12	say	A hiccup, then, may be a gill breath your ancestors never deleted.									
+b0aa63d3	16	13	say	Next hic, wave at your inner tadpole.									
+

@@ -1,0 +1,52 @@
+# Terminal output captured 2026-12-03 at git f236f5b5 on the demo laptop (Apple M2 Max).
+# $STAGE is the folder demo/prepare.sh builds. Use this file if the live terminal fails.
+
+$ diff <(python3 -m json.tool $STAGE/timing.before.json) <(python3 -m json.tool $STAGE/edit/eel-volts/audio/timing.json)
+66c66
+<             "w": "860",
+---
+>             "w": "680",
+(exit 1)
+
+$ grep -c 680 $STAGE/edit/eel-volts/research/ledger.md
+0
+
+$ python3 -I skills/human-voice/scripts/tells.py $STAGE/edit/eel-volts/short.js
+# Tell scan: $STAGE/edit/eel-volts/short.js
+
+- words: 18
+- plates: 3
+- words per plate: 6.0
+- longest plate: 7
+(exit 0)
+
+$ python3 -I skills/attention/scripts/hook_check.py $STAGE/edit/eel-volts/short.js
+# Hook check: eel-volts (a filter, not an oracle; PASS = not obviously weak)
+topic words: eel, 860, volts  (read via node)
+
+(no OPENINGS export: only the chosen opening is checked)
+
+PASS  b1 [chosen BEATS[0]]: how does / an eel make / *860* volts?
+(exit 0)
+
+$ python3 -I skills/character/scripts/character_check.py $STAGE/channel/eel-volts-planted/short.js
+CHARACTER SCAN $STAGE/channel/eel-volts-planted/short.js (skills/character): 11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.27
+- ERROR SAME-LINE: b9: "A new why every day." is also spoken in ai-cheat-test, ant-sized-you, autoresearch and 8 more; write it fresh from this film (or mark the beat `callback: true` if it is a deliberate callback)
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN NO-STANCE: no line holds an opinion or a feeling about the fact: what does she think of it?
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN ALL-DECLARATIVE: 100% of lines are third-person statements with no you, I, question or stance: a newsreader
+(exit 1)
+
+$ python3 -I skills/human-voice/scripts/tells.py $STAGE/plate/eel-volts/short.js
+# Tell scan: $STAGE/plate/eel-volts/short.js
+
+- words: 21
+- plates: 3
+- words per plate: 7.0
+- longest plate: 7
+
+## ERROR (1)
+- stock or promotional phrase ("serves as", "turning point", "pave the way") [stock-phrase]: unlock the shocking secret of the eel.
+(exit 1)

@@ -1,0 +1,491 @@
+{
+ "catalogue": {
+  "film_folders": 113,
+  "with_short_js": 112,
+  "with_ledger": 113,
+  "ledger_rows_total": 1162.0,
+  "ledger_rows": {
+   "n": 113,
+   "median": 11.0,
+   "min": 0.0,
+   "max": 58.0
+  },
+  "films_ledger_rows_zero_by_parser": 18,
+  "with_status_md": 109,
+  "with_mp4": 107,
+  "mp4_formats": {
+   "1080x1920@60.0": 107
+  },
+  "mp4_duration_s": {
+   "n": 107,
+   "median": 69.633,
+   "min": 46.533,
+   "max": 75.033
+  },
+  "mp4_total_gb": 48.7,
+  "planned_duration_s": {
+   "n": 110,
+   "median": 69.322,
+   "min": 44.516,
+   "max": 75.0
+  },
+  "beats": {
+   "n": 112,
+   "median": 12.0,
+   "min": 9.0,
+   "max": 20.0
+  },
+  "say_words": {
+   "n": 112,
+   "median": 147.0,
+   "min": 114.0,
+   "max": 183.0
+  },
+  "spoken_words_per_s": {
+   "n": 110,
+   "median": 2.14,
+   "min": 1.7,
+   "max": 3.12
+  },
+  "has_choices": 1,
+  "has_character": 1
+ },
+ "master_vs_plan": {
+  "n": 107,
+  "within_0.1s": 103,
+  "median_abs_diff_s": 0.033,
+  "over_1s": [
+   "cilantro-soap",
+   "coin-flip",
+   "elephant-cancer",
+   "frozen-frog"
+  ]
+ },
+ "credits": {
+  "voice_films_with_api_report": 107,
+  "voice_credits_reported_total": 50320.0,
+  "voice_credits_per_film": {
+   "n": 107,
+   "median": 379.0,
+   "min": 283.0,
+   "max": 2216.0
+  },
+  "voice_chars_generated_total": 114361.0,
+  "voice_credits_per_char": 0.44,
+  "music_eleven_takes": 60.0,
+  "music_films_with_eleven_take": 45,
+  "music_ceiling_estimate_total": 57240.0,
+  "music_credits_seen_total": 18140.0
+ },
+ "gates": {
+  "beatsheet_check": {
+   "films": 112,
+   "ran": 112,
+   "skipped": {},
+   "clean": 112,
+   "any_error": 0,
+   "any_warn": 0,
+   "any_block": 0,
+   "exit_nonzero": 0,
+   "top_rules": [],
+   "before_2026-11-19": {
+    "ran": 111,
+    "clean": 111
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 1
+   }
+  },
+  "character_check": {
+   "films": 112,
+   "ran": 102,
+   "skipped": {
+    "skipped-no-lines": 10
+   },
+   "clean": 1,
+   "any_error": 11,
+   "any_warn": 101,
+   "any_block": 0,
+   "exit_nonzero": 11,
+   "top_rules": [
+    [
+     "NO-TAKE",
+     101
+    ],
+    [
+     "NO-REACTION",
+     99
+    ],
+    [
+     "NO-I",
+     96
+    ],
+    [
+     "NO-STANCE",
+     65
+    ],
+    [
+     "ALL-DECLARATIVE",
+     49
+    ],
+    [
+     "EVEN-SHAPE",
+     44
+    ]
+   ],
+   "before_2026-11-19": {
+    "ran": 101,
+    "clean": 0
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 1
+   }
+  },
+  "creative_check": {
+   "films": 112,
+   "ran": 102,
+   "skipped": {
+    "skipped-no-beats": 10
+   },
+   "clean": 1,
+   "any_error": 0,
+   "any_warn": 101,
+   "any_block": 0,
+   "exit_nonzero": 0,
+   "top_rules": [
+    [
+     "NO-CHOICES",
+     101
+    ],
+    [
+     "STOCK-COMPARISON",
+     6
+    ],
+    [
+     "SAME-SKELETON",
+     4
+    ],
+    [
+     "NEAR-OPENINGS",
+     3
+    ]
+   ],
+   "before_2026-11-19": {
+    "ran": 101,
+    "clean": 0
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 1
+   }
+  },
+  "lint_static": {
+   "films": 112,
+   "ran": 112,
+   "skipped": {},
+   "clean": 108,
+   "any_error": 4,
+   "any_warn": 0,
+   "any_block": 0,
+   "exit_nonzero": 4,
+   "top_rules": [
+    [
+     "RAW-CUE",
+     3
+    ],
+    [
+     "DETERMINISM",
+     1
+    ]
+   ],
+   "before_2026-11-19": {
+    "ran": 111,
+    "clean": 107
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 1
+   }
+  },
+  "policy_check": {
+   "films": 112,
+   "ran": 112,
+   "skipped": {},
+   "clean": 12,
+   "any_error": 0,
+   "any_warn": 100,
+   "any_block": 0,
+   "exit_nonzero": 0,
+   "top_rules": [
+    [
+     "X-RIGHTS",
+     90
+    ],
+    [
+     "Y-MON-1",
+     49
+    ],
+    [
+     "Y-ADS-SENS, T-REM-3, I-REC-3",
+     2
+    ],
+    [
+     "Y-MON-3, T-REC-2, T-REC-4, I-REC-3",
+     1
+    ],
+    [
+     "Y-ADS-SENS, I-REC-3",
+     1
+    ]
+   ],
+   "before_2026-11-19": {
+    "ran": 111,
+    "clean": 12
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 0
+   }
+  },
+  "tells": {
+   "films": 112,
+   "ran": 112,
+   "skipped": {},
+   "clean": 112,
+   "any_error": 0,
+   "any_warn": 0,
+   "any_block": 0,
+   "exit_nonzero": 0,
+   "top_rules": [],
+   "before_2026-11-19": {
+    "ran": 111,
+    "clean": 111
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 1
+   }
+  },
+  "tells_spoken": {
+   "films": 112,
+   "ran": 112,
+   "skipped": {},
+   "clean": 58,
+   "any_error": 3,
+   "any_warn": 54,
+   "any_block": 0,
+   "exit_nonzero": 3,
+   "top_rules": [
+    [
+     "under-12-of-sentences-reach-16-words-spe",
+     24
+    ],
+    [
+     "mean-sentence-length-below-11-words",
+     22
+    ],
+    [
+     "more-than-5-of-sentences-open-with-So",
+     19
+    ],
+    [
+     "more-than-5-of-sentences-are-3-words-or",
+     11
+    ],
+    [
+     "self-answered-questions-over-0-6-a-minut",
+     4
+    ],
+    [
+     "more-than-1-spoken-question-a-minute",
+     3
+    ]
+   ],
+   "before_2026-11-19": {
+    "ran": 111,
+    "clean": 58
+   },
+   "from_2026-11-19": {
+    "ran": 1,
+    "clean": 0
+   }
+  }
+ },
+ "policy_verdicts": {
+  "verdict=REVIEW": 100,
+  "verdict=PASS": 12
+ },
+ "all_text_gates_clean": {
+  "n": 0,
+  "films": [],
+  "of": 112
+ },
+ "instagram": {
+  "posts": 5,
+  "source": "ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)",
+  "read": [
+   "2026-11-17T23:04:50+00:00"
+  ],
+  "reach": {
+   "n": 5,
+   "median": 1768.0,
+   "min": 1599.0,
+   "max": 1979.0
+  },
+  "reach_total": 8867.0,
+  "skip_rate_pct": {
+   "n": 5,
+   "median": 30.9,
+   "min": 25.5,
+   "max": 33.9
+  },
+  "avg_watch_s": {
+   "n": 5,
+   "median": 27.009,
+   "min": 21.199,
+   "max": 34.747
+  },
+  "shares_total": 7.0,
+  "saves_total": 25.0,
+  "share_rate_pct": {
+   "n": 5,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.303
+  },
+  "history_md_watch_pct_of_length": {
+   "n": 5,
+   "median": 36.0,
+   "min": 32.0,
+   "max": 48.0
+  }
+ },
+ "instagram_account_day": {
+  "accounts_engaged": "294.0",
+  "profile_links_taps": "0.0",
+  "reach": "8812.0",
+  "total_interactions": "315.0",
+  "views": "10690.0",
+  "followers_count": "8.0"
+ },
+ "render": {
+  "reports": 107,
+  "full_cold_renders": 3,
+  "per_frame_ms_per_worker_full": {
+   "n": 3,
+   "median": 2596.77,
+   "min": 2062.84,
+   "max": 6856.39
+  },
+  "render_wall_s_full": {
+   "n": 3,
+   "median": 3927.94,
+   "min": 3058.72,
+   "max": 10885.84
+  },
+  "encode_s_full": {
+   "n": 3,
+   "median": 119.08,
+   "min": 113.65,
+   "max": 166.31
+  },
+  "encode_share_of_total_full": {
+   "n": 3,
+   "median": 0.014,
+   "min": 0.01322948411414257,
+   "max": 0.029423610544860628
+  },
+  "cached_reports_encode_only": 101,
+  "encode_s_cached": {
+   "n": 101,
+   "median": 238.07,
+   "min": 59.24,
+   "max": 1986.89
+  },
+  "lufs": {
+   "n": 107,
+   "median": -13.9,
+   "min": -14.02,
+   "max": -13.8
+  },
+  "true_peak_dbtp": {
+   "n": 107,
+   "median": -2.0,
+   "min": -2.6,
+   "max": -1.5
+  },
+  "loudness_ok": 107
+ },
+ "frame_probe": [
+  {
+   "slug": "owl-head-270",
+   "frames_drawn": 60,
+   "warmup": 2,
+   "frame_count": 4320,
+   "fps": 60,
+   "canvas": "360x640",
+   "overlay": true,
+   "load_ms": 23.3,
+   "mean_ms": 8745.86,
+   "median_ms": 3561.07,
+   "p90_ms": 22685.08,
+   "max_ms": 74064.21,
+   "min_ms": 427.8,
+   "machine": "Apple M2 Max",
+   "cores": 12,
+   "node": "v20.19.4",
+   "time_line": "node course/cs2680-final/scripts/frame_probe.mjs films/why-arcade/owl-head-27  179.48s user 3.67s system 33% cpu 9:01.07 total"
+  },
+  {
+   "slug": "rain-smell",
+   "frames_drawn": 60,
+   "warmup": 2,
+   "frame_count": 4238,
+   "fps": 60,
+   "canvas": "360x640",
+   "overlay": true,
+   "load_ms": 31.5,
+   "mean_ms": 2114.97,
+   "median_ms": 1820.62,
+   "p90_ms": 4009.22,
+   "max_ms": 7830.88,
+   "min_ms": 250.85,
+   "machine": "Apple M2 Max",
+   "cores": 12,
+   "node": "v20.19.4",
+   "time_line": "node course/cs2680-final/scripts/frame_probe.mjs films/why-arcade/rain-smell   131.00s user 1.36s system 97% cpu 2:16.34 total"
+  }
+ ],
+ "reviews": {
+  "overnight_films": 85,
+  "overnight_verdicts": {
+   "ready on picture, no narrator": 26,
+   "fix first": 20,
+   "ready for the owner": 26,
+   "not reviewed": 12,
+   "no verdict": 1
+  },
+  "overnight_listened_by_person": 0,
+  "overnight_ready_for_owner_zero_open": 11,
+  "batch_audit_verdicts": {
+   "ship": 8,
+   "fix": 7,
+   "rework": 1
+  }
+ },
+ "review_faults": {
+  "items": 277,
+  "reports": 49,
+  "categories": {
+   "other": 174,
+   "meter_or_live_number": 46,
+   "plate_or_label": 38,
+   "empty_dark_or_unreadable_shot": 12,
+   "claim_vs_source": 8,
+   "voice_timing_overrun": 6,
+   "stale_master": 5
+  }
+ }
+}

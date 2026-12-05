@@ -1,0 +1,158 @@
+{
+ "run_id": "full-H03-t1",
+ "arm": "full",
+ "qid": "H03",
+ "trial": 1,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "this *boomerang* comes back.",
+    "who steers it?"
+   ],
+   "say": "Watch the ribbons. They disagree about the *wind*.",
+   "picture": "frame one (L8, L10, L15): the camera at the thrower's eye height on a frosted football pitch at dawn, the halfway line running away from us; a four-arm cross boomerang already 2 m out and leaving the lens, spinning (separate arms stepped at 12 fps, no blur disc), nearly upright, its frost-mint paint catching the low sun as a rim; a thin paper-white streamer on each tip: the one passing the TOP trails straight back toward us, the one passing the BOTTOM points forward, away from us (they visibly disagree on frame one, nothing says why); its long shadow sweeps the frost; the flight clock '0.0' big beside the square; small type 'slowed' from 0.25 s (reconstruction label, L8). At 0.5 s the boomerang crosses the halfway line and the frost glitters along it (the first change; a sparkle tick); at about 2 s the camera tilts up 5 degrees to keep it framed against the pale sky (the second change). No hand, no arm, no thrower's shadow"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "thrown nearly *upright*."
+   ],
+   "say": "I'd have thrown it flat, like a frisbee. Into a *hedge*.",
+   "picture": "L1: the camera holds at the thrower's spot; for 1 s a pencil-thin paper-white ghost of the same cross boomerang lies flat and skids away low to the left into the hedge at the pitch's edge (her bet, drawn; it vanishes in a puff of frost); the real one, upright, keeps climbing away to the right of the centre circle; a small angle tick draws itself against its tilt (no degrees written: the museum gives none, L1)"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "each arm is a *wing*."
+   ],
+   "say": "",
+   "picture": "L2: a snap push-in; one arm passes the top and a dithered x-ray slice cuts through it: a convex top, a flatter underside (S2 'convex surface'); the cut-away holds for one spin, then closes; no voice (the picture and plate carry it)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "top: throw *+* spin",
+    "bottom: throw *\u2212* spin"
+   ],
+   "say": "",
+   "picture": "L3, the literal velocities: at the moment one arm is straight up and its opposite straight down, two paper-white speed arrows draw from the tips: the top arrow long (forward speed plus spin), the bottom arrow short (forward speed minus spin), with a middle arrow at the hub for the throw alone; the streamers agree with the arrows (top trailing hard); line 2 arrives 0.4 s before the bottom arrow shrinks; no voice"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "top arm pushes *harder*."
+   ],
+   "say": "So the top keeps trying to tip it over *sideways*.",
+   "picture": "L4: the arrows fade into two push arrows sideways (perpendicular to the boomerang's face): a fat one at the top, a thin one at the bottom; a dotted ghost of the boomerang starts to roll over sideways, top-first (what an uneven push would do to a thing that isn't spinning), and is snapped back at 'sideways' with a frost puff; the real one never tips"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "it *steers* instead."
+   ],
+   "say": "But spinning things answer a push a quarter-turn *late*.",
+   "picture": "turn 1 (L5): the fat push arrow at the top rides round with the spin a quarter-turn (90 degrees, drawn as a short curved pencil arc from the top to the front), and where it lands the boomerang's nose swings left: its path bends; the camera pans left with it on the 'late' hit (the first camera move with a reason: follow); the white touchline swings through frame"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "gyroscopic *precession*"
+   ],
+   "say": "The shove goes in at the top and comes out as a *turn*.",
+   "picture": "L6, L7, the name after the thing has been seen working: the boomerang curving left in a slow arc against the sky, the 90-degree arc mark redrawn once per spin at the top tip (a quiet repeated tick); the line says the literal mechanism with none of the plate's words; the streamers keep disagreeing (planted, still unexplained)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "turning left for *8* s"
+   ],
+   "say": "Nudge after nudge, until it's facing you *again*.",
+   "picture": "L8: the camera rises straight up from the thrower's spot (the one crane, a reveal) until the pitch is a map below: the boomerang's shadow on the frost has traced most of a circle, left-handed, from our spot round past the centre circle and back toward it, a thin melt-line in the frost behind the shadow; the thrower's spot is just an X scuffed in the frost (no person); the flight clock passes 4 s"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "tips spin how *fast*?"
+   ],
+   "say": "My bet: exactly as fast as it flies. Very *tidy*.",
+   "picture": "the guess (basis: b4's arrows): overhead still; the hub arrow (the throw) and one tip's spin arrow draw side by side; three pencil tags hang off the spin arrow: 'slower?', 'the same?', 'faster?'; at 'tidy' the 'the same?' tag fills paper-white (her pick), the spin arrow snapping to exactly the hub arrow's length"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate, no voice; the camera drops back to the thrower's eye on one downbeat; the boomerang, now coming back toward us, grows; the music cuts out under it so the number lands in silence"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "*1.41*\u00d7 the throw"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L9): the spin arrow grows past the hub arrow to 1.41 times its length with a ruler-click; 'the same?' tag is struck through; the meter flips to 1.41 under the label '\u221a2: tip spin \u00f7 throw' and the square hops ('Whaaaat?'); the boomerang keeps coming, the voice rests; the arrows are drawn on the real boomerang (never on a blank card)"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Root two. Deeply untidy. So the bottom tip flies *backwards*.",
+   "picture": "her reaction and the payoff of frame one (L10, ours): at the bottom tip, its arrow (throw minus spin) shrinks through zero and flips to point BACKWARDS, short; the bottom streamer, pointing forward since frame one, is circled once in pencil; the meter rolls 1.41 to -0.41 under 'bottom tip \u00f7 throw (ours)' on 'backwards'; the top streamer still trails hard"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "fast top arm,",
+    "*turned* by the spin"
+   ],
+   "say": "Faster air up top pushes harder, and the spin bends that push into a circle *home*.",
+   "picture": "THE ANSWER (L11): the camera at the thrower's eye; the boomerang, half a lap from home, lies a little flatter as it nears; the fat push arrow at the top rides its 90-degree arc once more and the pale melt-line in the frost (seen from above in b8) is visible on the ground now from eye level, curving round to our feet; line 2 of the plate lands with the arc; the flight clock resumes at about 5 s"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "throw it *harder*?"
+   ],
+   "say": "So throw it harder and it goes *farther*, right?",
+   "picture": "turn 2 (L12): a second, pencil-white ghost boomerang launches from the lens beside the real one, visibly faster (twice the speed lines, a higher whistle); the camera rises again straight up over the X (the same crane, so the circles compare); the real boomerang keeps its course"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "same *circle*."
+   ],
+   "say": "Nope. Same circle, quicker *lap*.",
+   "picture": "L12: overhead, the fast ghost's shadow laps the frost on EXACTLY the melt-line circle, catching up with and passing the real boomerang's shadow (quicker lap: ours, eq. 3), then dissolves; the two traced circles lie one on the other, a single line"
+  },
+  {
+   "id": "b16",
+   "plate": [
+    "the *boomerang* picks the size"
+   ],
+   "say": "Its own weight and wings set the circle. Your arm gets no *vote*.",
+   "picture": "L13: overhead still; the boomerang's shadow passes over the centre circle; a small pencil tag hangs from the hub 'weight + wings' (eq. 7: J and CL); at 'vote' a pencil arrow from the X (the thrower's spot) to the circle is drawn and crossed out with one stroke (the sound gag: a tiny buzzer-less pencil scratch)"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "That's Hugh Hunt's tidy model from Cambridge. The proof fits on one *page*.",
+   "picture": "her nerd footnote and the concession (L14): the camera descends back to the thrower's eye; all the pencil (arrows, tags, the ghost, the struck-out vote) gathers into one sheet of paper with seven tiny equations on it that flutters down onto the frost at our feet and is frozen in, 'eq. 7' circled; the real boomerang is a few metres out, coming home, upright again"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "",
+   "picture": "the return (no voice, no plate): the boomerang flies straight at the lens, spinning, streamers flapping (top back, bottom forward, as on frame one), the low sun flaring through the arms; the frost sheet blows away; the flight clock reaches 8.0 (L8) and on the seam resets to 0.0; at the lens the arms fill the frame and the camera's frame one is restored by a match cut on the spin phase: the boomerang LEAVING the lens at 2 m (last frame = frame 0 within 6/255)"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly (the boomerang leaving at 2 m, streamers disagreeing, clock 0.0), collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why does a boomerang come back? (eval-h03)\n\nEvery claim the film makes, on screen or spoken, with its primary source. Grades: **A** = stated in the\nprimary source in so many words; **B** = stated by a named expert in a secondary report; **ours** = our\narithmetic or wording from an A/B claim (labelled as ours in the film). Read 2026-12-03.\n\n## Sources\n\n- **S1** Hugh Hunt, \"Boomerang Theory\", Department of Engineering, University of Cambridge, July 2001\n  (one page). https://www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf (read from the PDF; the equation\n  images were checked, eq. 8 reads a\u03c9 = \u221a2 V).\n- **S2** Stan Florek, \"The returning boomerang: how it flies\", Australian Museum, updated 13 June 2023.\n  https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-returning-boomerang-how-it-flies/\n- **S3** Stan Florek, \"Why a boomerang flies\", Australian Museum, updated 13 June 2023.\n  https://australian.museum/learn/cultures/first-nations-collections/boomerangs/why-a-boomerang-flies/\n- **S4** Solmaz Barazesh, \"Probing Question: Why do boomerangs return when you throw them?\", Penn State\n  News, 12 October 2008, quoting Mark D. Maughmer, professor of aerospace engineering, Penn State.\n  https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them\n- Support only (title read, paper not read): Gudem et al., \"Flight Dynamics of Boomerangs: Impact of\n  Reversal of Airflow, Reversal of Angle of Attack and Asymmetric Lift\" (2019, UCSD RFIC group). Its title\n  names the reversed airflow that L10 derives; nothing in the film cites it.\n\n## Claims\n\n| ID | Claim (film wording) | Where | Source and quote | Grade |\n|---|---|---|---|---|\n| L1 | A returning boomerang is thrown nearly upright, not flat. | b2 plate \"thrown nearly upright.\" | S2: \"the boomerang is thrown almost vertically with its arms pointing out forwards.\" S4 (Maughmer): \"Not flat, like a Frisbee\". | A |\n| L2 | Each arm is a wing (the drawn cross-section is convex on top). | b3 plate \"each arm is a wing.\" | S1: \"A wing generates more lift when it is moving faster so point A is generating more lift than point B\" (the arms treated as airfoils, eq. 4-6). S4: \"the forward-moving blade ... produce[s] more lift than the rearward-moving blade.\" S2 names the \"convex surface\". | A |\n| L3 | The top arm moves at throw speed plus spin; the bottom arm at throw speed minus spin. | b4 plates | S1: \"The 'top' end A is moving faster than V with speed V+a\u03c9 and the 'bottom' end B is moving slower with speed V\u2013a\u03c9.\" S2: \"The upper arm ... moves faster because its speed consists of forward motion plus the speed of rotation. The lower arm moves ... with the speed of forward motion less the speed of rotation.\" | A |\n| L4 | So the top arm pushes harder, and the uneven push tries to tip the boomerang over. | b5 plate \"top arm pushes harder.\" and line | S1: point A generates more lift than B; \"The two forces FA and FB can be represented by a single force F and a single couple C\" (the couple is the twisting moment). | A |\n| L5 | A spinning thing answers a push a quarter-turn late, so it steers instead of tipping. | b6 plate \"it steers instead.\" and line | S4 (Maughmer): \"a force applied to a rotating object will take effect 90 degrees around the direction of rotation\". S1: \"A boomerang does funny things because it is in fact a gyroscope. Aerodynamic forces generate a twisting moment which cause the 'gyroscope' to precess and to move on a circular path.\" | A/B |\n| L6 | The name of that effect is gyroscopic precession. | b7 plate | S4: \"This process is called 'gyroscopic precession,' says Maughmer.\" S1: \"precess\". | A |\n| L7 | The push goes in at the top and comes out as a turn (literal: the couple makes the spin axis precess, which turns the flight path). | b7 line | S1, eq. 2 and 3: \"A constant couple C acting on a gyroscope spinning at angular velocity \u03c9 causes steady precession at rate \u03a9\"; \"If the rate of precession \u03a9 exactly corresponds to the angular velocity of circular motion, then the boomerang stays tangential to the flight path\". | A |\n| L8 | It keeps turning left, for about 8 seconds, until it faces the thrower again. | b8 plate \"turning left for 8 s\", line; the meter's flight clock (0.0 to 8.0) | S2: \"continually turning left\"; \"a typical flight lasts only about eight seconds.\" (Left is for a right-handed throw; S2's own framing.) The clock is a reconstruction of a typical flight, slowed (labelled \"slowed\" on screen from b1). | A (reconstruction labelled) |\n| L9 | **THE NUMBER.** For the boomerang to fly properly, its tips spin at \u221a2 (1.41) times its forward speed. | b11 plate \"1.41\u00d7 the throw\", meter \"\u221a2\" | S1, eq. 8: \"For the case of a cross-shaped boomerang, J = \u2153ma\u00b2 and equations 1, 5 & 7 can be arranged to give a\u03c9 = \u221a2 V which defines the 'flick-of-the-wrist' needed to make the boomerang fly properly.\" **Scope:** this is Hunt's idealised model of a cross-shaped (four-arm) boomerang, so the film's hero is a cross-shaped boomerang and the source cue reads \"hugh hunt, cambridge, 2001\". | A |\n| L10 | So the bottom tip moves backwards through the air, at about 0.41 times the throw speed. | b12 line, meter \"-0.41\" labelled \"ours\"; the tip streamers from b1 | ours, from L3 and L9: V \u2212 a\u03c9 = V \u2212 1.414V = \u22120.414V. A negative speed is backwards relative to the air. The streamers are a drawn diagram of the air each tip meets (not real ribbons): the top tip's trails behind, the bottom tip's points forward. | ours |\n| L11 | Answer: faster air on the top arm pushes harder, and the spin turns that push into a circle back to the thrower. | b13 plate and line | L3, L4, L5, L7 (S1, S2, S4). | A |\n| L12 | Throw it harder and it flies the same circle, just a quicker lap. | b14-b15 plates and lines | S1, eq. 7: \"the radius R of the circular flight path is independent of spin speed \u03c9 and forward velocity V, and that it is a constant for a given boomerang: R = 4J / (\u03c1 CL \u03c0 a\u2074)\". \"Quicker lap\": ours from S1 eq. 3 (V = R\u03a9: with R fixed, a faster V means a faster \u03a9). | A + ours |\n| L13 | The boomerang's own weight and wings set the circle; the arm doesn't. | b16 plate \"the boomerang picks the size\", line | S1, eq. 7: R depends on J (mass and how it is spread, the moment of inertia), the lift coefficient CL of the wings, the radius a and air density \u03c1; not on V or \u03c9. \"Weight and wings\" is our plain wording for J and CL (and a). | A (wording ours) |\n| L14 | It's Hugh Hunt's tidy model, from Cambridge, and the whole proof fits on one page. | b17 line, source cue | S1 is one page, signed \"Dr Hugh Hunt, Cambridge, July 2001\"; it is a simplified model (constant forward speed, cross-shaped boomerang). The hedge \"tidy model\" is the concession: real flights also lie down and climb (S2: the forces \"begin lifting it upwards\"), which the film does not show or claim. | A |\n| L15 | The hero is a four-arm (cross-shaped) boomerang. | every frame | S1 eq. 8 is derived for a cross-shaped boomerang (see L9). Cross-shaped returning boomerangs exist as a form; the film makes no claim about their history or use. | A (scope) |\n\n## Not used (cut), with sources, for captions or later films\n\n- The first correct explanation was by an anonymous author in the *Dublin University Magazine*, 1838; Felix\n  Hess's 1975 book *Boomerang, Aerodynamics and Motion* gave the full account (S3).\n- Guinness World Records: David Schummy (Australia) threw a boomerang 427.2 m on 15 March 2005, Murrarie\n  Recreation Ground, Queensland (longest throw of an object without any velocity-aiding feature).\n  https://www.guinnessworldrecords.com/world-records/longest-throw-no-tail (search summary; page not opened;\n  the record page does not say whether it returned).\n- Boomerangs usually reach their highest point at up to 15 m (S2).\n- Many boomerang types cannot return, for example the Central Australian type, \"can be both hand-held and\n  thrown, but cannot return\" (Australian Museum, \"The search for the hunting boomerang\").\n- Maughmer's \"roughly a 15-degree angle\" (S4): ambiguous about which reference the angle is measured from, so\n  it is not used.\n- Vassberg (2012) found Hess's model over-predicts lift and rolling moment (search summary only; not used).\n\n## Rules held\n\n- One exact number: \u221a2 (1.41), Hunt eq. 8, with its scope (cross-shaped model).\n- Everything else derived from it is labelled \"ours\" on the meter.\n- The flight is a reconstruction of a typical ~8 s flight, slowed; the \"slowed\" label is on screen in b1.\n- No quotes from anyone on screen; Hunt is named only as the source of the model.\n",
+ "read_from": "beats.json"
+}

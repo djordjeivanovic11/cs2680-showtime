@@ -1,0 +1,6 @@
+{
+  "metrics": {
+    "words": 9
+  },
+  "issues": []
+}

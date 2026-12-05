@@ -1,0 +1,21 @@
+# Beat sheet: why don't spiders stick to their own webs?
+
+12 beats · 56.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.50 (9) | why don't spiders / stick to their / *own* webs? |  | frame one, dusk forest, deep green with warm gold backlight: a fly smacks into a glowing gold orb web and the glue droplets on the spiral wobble and hold it; low angle, the golden silk spider's face fills the left of frame, then she strides straight across the web toward the fly, stepping only on spokes; cut to her from below against the light |
+| b2 | 4.50 | 6.00 (12) |  |  | the web lights up thread by thread: frame and spokes go matte silver, the hub where she sits goes matte (label: dry), then the spiral blazes gold with beaded droplets (label: glue); cut close as she settles on the dry hub, smug, legs on spokes only |
+| b3 | 10.50 | 5.00 (10) |  |  | time runs back to the web half built, spokes only; she walks the outer lap laying new spiral, and a back leg taps each fresh glue line into place, every tap a small gold flash; cut low behind her so the back leg fills the frame at each touch (label: back leg) |
+| b4 | 15.50 | 4.50 (9) | so why / no *stick*? |  | spinning overhead shot as the spiral grows inward lap after lap, the touch flashes speeding up with the meter; snap close to her face, eyes on the glue, as the question lands |
+| b5 | 20.00 | 4.50 (9) | 1 / *barely* touching |  | slow motion at leg height: the leg tip comes down and only a sliver of it meets one droplet, then lifts; a ghost of a whole flat leg pressed into the glue flashes red beside it for comparison and vanishes |
+| b6 | 24.50 | 5.00 (10) | 2 / *branched* hairs |  | a dive into the leg: a forest of branched hairs with pointed tips; a gold droplet touches three tips, slides along one to its point and drops away; cut to a tropical leaf in the rain, a drop running off its pointed tip in the same motion (label: drip tip) |
+| b7 | 29.50 | 5.00 (10) | 3 / *non-stick* coating |  | her leg glints with a thin sheen as it lifts clean off a droplet; cut to a lab bench (label: lab test): a single leg dipped in a solvent dish, then touched to a sticky line, and the line clings and stretches; cut to her face, wincing |
+| b8 | 34.50 | 6.00 (12) | up to *1,000s* / of glue touches |  | the finished web from below, the biggest light of the film: every touch she made flashes back on at once, a storm of gold points across the spiral, the meter racing to 1,000; she stands on the hub untouched, legs clean, as the voice comes in |
+| b9 | 40.50 | 5.50 (11) | dry roads, / *non-stick* legs |  | the spokes light silver as roads under her feet as she walks out from the hub; at the spiral her leg tip touches, sheds the droplet, lifts clean; cut wide on the whole web, her path silver, the glue gold |
+| b10 | 46.00 | 2.50 (5) | *stick* around |  | she settles back on the hub and gives the camera a slow look; a droplet beside her catches the light |
+| b11 | 48.50 | 5.00 (10) | glue drop: / protein + *water* |  | one droplet blown up to fill the frame: a gold core inside a clear water shell, wisps of mist from the dusk air drawn into it so it swells and glistens (labels: protein, water); pull back through the droplet to the fly beyond it, still stuck |
+| b12 | 53.50 | 2.50 (5) | why don't spiders / stick to their / *own* webs? |  | the camera settles back to the opening low angle as the spider turns toward the fly and the plate returns, so the last frame is frame one |
+
+No plate problems.
+

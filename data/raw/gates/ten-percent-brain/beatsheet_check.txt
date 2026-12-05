@@ -1,0 +1,21 @@
+# Beat sheet: do you only use 10% of your brain?
+
+12 beats · 66.88 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.88 (11) | do you only use / *10%* of your brain? |  | frame one: a bearded man in profile, rocking in a chair at night; his skull is see-through and one patch of his brain glows gold, nine are dark; at 3.2 s a cut to his face from the front: he rolls his eyes up towards it |
+| b2 | 6.88 | 6.88 (11) |  |  | wide on the room: lamp, bookshelf, clock, the cat asleep on the rug; his body turns see-through too: five gold cells in his middle, lines out to arms and legs, beads running along them |
+| b3 | 13.75 | 4.38 (7) |  |  | the same wide profile: the body dims to an ink outline, the small brain alone stays marked; label '2% of you'; the number reads 2 |
+| b4 | 18.13 | 5.00 (8) |  |  | the five cells light one by one; the top one empties up the neck in a stream of beads towards his head; the number climbs from 0 |
+| b5 | 23.13 | 2.50 (4) | *20%* of your energy |  | the same shot: the count reaches 20 as the beads arrive, the whole brain flares and his eyebrows go up; the number holds |
+| b6 | 25.63 | 5.63 (9) |  |  | closer, from the front quarter: his chest rises five times, a bead for each breath; four go down into the body, the fifth turns up into his head; label '1 in 5' |
+| b7 | 31.25 | 5.00 (8) |  |  | close profile again: the nine dark patches switch on one after another until the whole brain is gold and the room is lit by it; his eyebrows go up; the cat lifts its head |
+| b8 | 36.25 | 8.75 (14) |  |  | three cuts, the five cells and the glow the same in each, each with its label and 'still 20%': he reads a book on his lap / he looks out of the window at the moon / he leans back with his eyes shut and the camera starts round his head while the patches flicker, none going dark |
+| b9 | 45.00 | 7.50 (12) |  |  | three-quarter view from behind: the big top part flares, then the small striped part at the back, then the stem; labels 'thinking', 'balance', 'breathing' |
+| b10 | 52.50 | 6.88 (11) |  |  | the wide profile: the five cells, one feeding the bright brain; he opens his eyes and smiles; the cat stretches |
+| b11 | 59.38 | 5.00 (8) |  |  | the camera eases back to frame one's close profile; the patches dim to the one lit tenth of the claim |
+| b12 | 64.38 | 2.50 (4) |  |  | close (overlay): the picture arrives in frame one's pose exactly, so the film loops into 'people say...' |
+
+No plate problems.
+

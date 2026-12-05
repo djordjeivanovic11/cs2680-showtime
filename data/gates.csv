@@ -1,0 +1,785 @@
+slug,gate,exit,status,n_error,n_warn,n_block,n_info,rules,detail,raw
+372-day-year,tells,0,ran,0,0,0,0,,words=25;plates=5,course/cs2680-final/data/raw/gates/372-day-year/tells.txt
+372-day-year,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/372-day-year/tells_spoken.txt
+372-day-year,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/372-day-year/creative_check.txt
+372-day-year,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 6/8, length CV 0.25",course/cs2680-final/data/raw/gates/372-day-year/character_check.txt
+372-day-year,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/372-day-year/policy_check.txt
+372-day-year,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=66.00,course/cs2680-final/data/raw/gates/372-day-year/beatsheet_check.txt
+372-day-year,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/372-day-year/lint_static.txt
+ai-answer-power,tells,0,ran,0,0,0,0,,words=30;plates=5,course/cs2680-final/data/raw/gates/ai-answer-power/tells.txt
+ai-answer-power,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/ai-answer-power/tells_spoken.txt
+ai-answer-power,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----NNN-N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/ai-answer-power/creative_check.txt
+ai-answer-power,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.34",course/cs2680-final/data/raw/gates/ai-answer-power/character_check.txt
+ai-answer-power,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/ai-answer-power/policy_check.txt
+ai-answer-power,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=74.50,course/cs2680-final/data/raw/gates/ai-answer-power/beatsheet_check.txt
+ai-answer-power,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ai-answer-power/lint_static.txt
+ai-cheat-test,tells,0,ran,0,0,0,0,,words=74;plates=13,course/cs2680-final/data/raw/gates/ai-cheat-test/tells.txt
+ai-cheat-test,tells_spoken,0,ran,0,4,0,0,mean-sentence-length-below-11-words;more-than-1-spoken-question-a-minute;more-than-5-of-sentences-open-with-So;parallel-two-beat-zinger-Room-decides-X,lines=11,course/cs2680-final/data/raw/gates/ai-cheat-test/tells_spoken.txt
+ai-cheat-test,creative_check,0,ran,0,2,0,0,NO-CHOICES;SAME-SKELETON,skeleton rtrtAtNFtrtt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/ai-cheat-test/creative_check.txt
+ai-cheat-test,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"11 lines; first person 0, stance 0, reaction 0, plain statements 10/11, length CV 0.30",course/cs2680-final/data/raw/gates/ai-cheat-test/character_check.txt
+ai-cheat-test,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/ai-cheat-test/policy_check.txt
+ai-cheat-test,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=50.89,course/cs2680-final/data/raw/gates/ai-cheat-test/beatsheet_check.txt
+ai-cheat-test,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ai-cheat-test/lint_static.txt
+ant-sized-you,tells,0,ran,0,0,0,0,,words=80;plates=14,course/cs2680-final/data/raw/gates/ant-sized-you/tells.txt
+ant-sized-you,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/ant-sized-you/tells_spoken.txt
+ant-sized-you,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -rrrNrtt-trr; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/ant-sized-you/creative_check.txt
+ant-sized-you,character_check,1,ran,1,5,0,1,EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"12 lines; first person 0, stance 0, reaction 0, plain statements 1/12, length CV 0.22",course/cs2680-final/data/raw/gates/ant-sized-you/character_check.txt
+ant-sized-you,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/ant-sized-you/policy_check.txt
+ant-sized-you,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=58.55,course/cs2680-final/data/raw/gates/ant-sized-you/beatsheet_check.txt
+ant-sized-you,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ant-sized-you/lint_static.txt
+ants-per-person,tells,0,ran,0,0,0,0,,words=8;plates=None,course/cs2680-final/data/raw/gates/ants-per-person/tells.txt
+ants-per-person,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=10,course/cs2680-final/data/raw/gates/ants-per-person/tells_spoken.txt
+ants-per-person,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/ants-per-person/creative_check.txt
+ants-per-person,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 6/10, length CV 0.28",course/cs2680-final/data/raw/gates/ants-per-person/character_check.txt
+ants-per-person,policy_check,0,ran,0,3,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/ants-per-person/policy_check.txt
+ants-per-person,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=74.40,course/cs2680-final/data/raw/gates/ants-per-person/beatsheet_check.txt
+ants-per-person,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ants-per-person/lint_static.txt
+autoresearch,tells,0,ran,0,0,0,0,,words=94;plates=20,course/cs2680-final/data/raw/gates/autoresearch/tells.txt
+autoresearch,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=12,course/cs2680-final/data/raw/gates/autoresearch/tells_spoken.txt
+autoresearch,creative_check,0,ran,0,2,0,0,NEAR-OPENINGS;NO-CHOICES,skeleton rtrrNtNAFNNt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/autoresearch/creative_check.txt
+autoresearch,character_check,1,ran,1,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"12 lines; first person 0, stance 0, reaction 0, plain statements 10/12, length CV 0.31",course/cs2680-final/data/raw/gates/autoresearch/character_check.txt
+autoresearch,policy_check,0,ran,0,0,0,6,,verdict=PASS,course/cs2680-final/data/raw/gates/autoresearch/policy_check.txt
+autoresearch,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=52.24,course/cs2680-final/data/raw/gates/autoresearch/beatsheet_check.txt
+autoresearch,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/autoresearch/lint_static.txt
+axolotl-leg,tells,0,ran,0,0,0,0,,words=13;plates=3,course/cs2680-final/data/raw/gates/axolotl-leg/tells.txt
+axolotl-leg,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/axolotl-leg/tells_spoken.txt
+axolotl-leg,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/axolotl-leg/creative_check.txt
+axolotl-leg,character_check,0,ran,0,4,0,1,NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.29",course/cs2680-final/data/raw/gates/axolotl-leg/character_check.txt
+axolotl-leg,policy_check,0,ran,0,5,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/axolotl-leg/policy_check.txt
+axolotl-leg,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=61.20,course/cs2680-final/data/raw/gates/axolotl-leg/beatsheet_check.txt
+axolotl-leg,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/axolotl-leg/lint_static.txt
+bacteria-vs-human,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/bacteria-vs-human/tells.txt
+bacteria-vs-human,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-open-with-So;self-answered-questions-over-0-6-a-minut,lines=11,course/cs2680-final/data/raw/gates/bacteria-vs-human/tells_spoken.txt
+bacteria-vs-human,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/bacteria-vs-human/creative_check.txt
+bacteria-vs-human,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 3/11, length CV 0.24",course/cs2680-final/data/raw/gates/bacteria-vs-human/character_check.txt
+bacteria-vs-human,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/bacteria-vs-human/policy_check.txt
+bacteria-vs-human,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=74.18,course/cs2680-final/data/raw/gates/bacteria-vs-human/beatsheet_check.txt
+bacteria-vs-human,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/bacteria-vs-human/lint_static.txt
+blue-eyes,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/blue-eyes/tells.txt
+blue-eyes,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=9,course/cs2680-final/data/raw/gates/blue-eyes/tells_spoken.txt
+blue-eyes,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/blue-eyes/creative_check.txt
+blue-eyes,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.22",course/cs2680-final/data/raw/gates/blue-eyes/character_check.txt
+blue-eyes,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/blue-eyes/policy_check.txt
+blue-eyes,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=59.35,course/cs2680-final/data/raw/gates/blue-eyes/beatsheet_check.txt
+blue-eyes,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/blue-eyes/lint_static.txt
+bombardier-beetle,tells,0,ran,0,0,0,0,,words=8;plates=None,course/cs2680-final/data/raw/gates/bombardier-beetle/tells.txt
+bombardier-beetle,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/bombardier-beetle/tells_spoken.txt
+bombardier-beetle,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/bombardier-beetle/creative_check.txt
+bombardier-beetle,character_check,0,ran,0,4,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-TAKE,"8 lines; first person 0, stance 1, reaction 0, plain statements 7/8, length CV 0.25",course/cs2680-final/data/raw/gates/bombardier-beetle/character_check.txt
+bombardier-beetle,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/bombardier-beetle/policy_check.txt
+bombardier-beetle,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=59.40,course/cs2680-final/data/raw/gates/bombardier-beetle/beatsheet_check.txt
+bombardier-beetle,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/bombardier-beetle/lint_static.txt
+card-shuffle,tells,0,ran,0,0,0,0,,words=16;plates=5,course/cs2680-final/data/raw/gates/card-shuffle/tells.txt
+card-shuffle,tells_spoken,0,ran,0,0,0,0,,lines=13,course/cs2680-final/data/raw/gates/card-shuffle/tells_spoken.txt
+card-shuffle,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------NN---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/card-shuffle/creative_check.txt
+card-shuffle,character_check,0,ran,0,2,0,0,NO-REACTION;NO-TAKE,"13 lines; first person 1, stance 1, reaction 0, plain statements 8/13, length CV 0.33",course/cs2680-final/data/raw/gates/card-shuffle/character_check.txt
+card-shuffle,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/card-shuffle/policy_check.txt
+card-shuffle,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=74.09,course/cs2680-final/data/raw/gates/card-shuffle/beatsheet_check.txt
+card-shuffle,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/card-shuffle/lint_static.txt
+cat-feet,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/cat-feet/tells.txt
+cat-feet,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;parallel-two-beat-zinger-Room-decides-X,lines=13,course/cs2680-final/data/raw/gates/cat-feet/tells_spoken.txt
+cat-feet,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/cat-feet/creative_check.txt
+cat-feet,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/cat-feet/character_check.txt
+cat-feet,policy_check,0,ran,0,4,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/cat-feet/policy_check.txt
+cat-feet,beatsheet_check,0,ran,0,0,0,0,,plan_beats=18;plan_duration_s=71.00,course/cs2680-final/data/raw/gates/cat-feet/beatsheet_check.txt
+cat-feet,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/cat-feet/lint_static.txt
+cat-pupils,tells,0,ran,0,0,0,0,,words=12;plates=3,course/cs2680-final/data/raw/gates/cat-pupils/tells.txt
+cat-pupils,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=10,course/cs2680-final/data/raw/gates/cat-pupils/tells_spoken.txt
+cat-pupils,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/cat-pupils/creative_check.txt
+cat-pupils,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 9/10, length CV 0.22",course/cs2680-final/data/raw/gates/cat-pupils/character_check.txt
+cat-pupils,policy_check,0,ran,0,1,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/cat-pupils/policy_check.txt
+cat-pupils,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=74.38,course/cs2680-final/data/raw/gates/cat-pupils/beatsheet_check.txt
+cat-pupils,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/cat-pupils/lint_static.txt
+chameleon-tongue,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/chameleon-tongue/tells.txt
+chameleon-tongue,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/chameleon-tongue/tells_spoken.txt
+chameleon-tongue,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/chameleon-tongue/creative_check.txt
+chameleon-tongue,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 1, reaction 0, plain statements 8/9, length CV 0.14",course/cs2680-final/data/raw/gates/chameleon-tongue/character_check.txt
+chameleon-tongue,policy_check,0,ran,0,5,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/chameleon-tongue/policy_check.txt
+chameleon-tongue,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=61.61,course/cs2680-final/data/raw/gates/chameleon-tongue/beatsheet_check.txt
+chameleon-tongue,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/chameleon-tongue/lint_static.txt
+chatbot-next-word,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/chatbot-next-word/tells.txt
+chatbot-next-word,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/chatbot-next-word/tells_spoken.txt
+chatbot-next-word,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/chatbot-next-word/creative_check.txt
+chatbot-next-word,character_check,0,ran,0,6,0,1,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 7/8, length CV 0.12",course/cs2680-final/data/raw/gates/chatbot-next-word/character_check.txt
+chatbot-next-word,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/chatbot-next-word/policy_check.txt
+chatbot-next-word,beatsheet_check,0,ran,0,0,0,0,,plan_beats=9;plan_duration_s=70.96,course/cs2680-final/data/raw/gates/chatbot-next-word/beatsheet_check.txt
+chatbot-next-word,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/chatbot-next-word/lint_static.txt
+chili-feels-hot,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/chili-feels-hot/tells.txt
+chili-feels-hot,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/chili-feels-hot/tells_spoken.txt
+chili-feels-hot,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/chili-feels-hot/creative_check.txt
+chili-feels-hot,character_check,0,ran,0,4,0,1,NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 7/11, length CV 0.30",course/cs2680-final/data/raw/gates/chili-feels-hot/character_check.txt
+chili-feels-hot,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/chili-feels-hot/policy_check.txt
+chili-feels-hot,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=72.86,course/cs2680-final/data/raw/gates/chili-feels-hot/beatsheet_check.txt
+chili-feels-hot,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/chili-feels-hot/lint_static.txt
+cilantro-soap,tells,0,ran,0,0,0,0,,words=19;plates=4,course/cs2680-final/data/raw/gates/cilantro-soap/tells.txt
+cilantro-soap,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/cilantro-soap/tells_spoken.txt
+cilantro-soap,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton rrtrtNrAFtrr; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/cilantro-soap/creative_check.txt
+cilantro-soap,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"11 lines; first person 0, stance 0, reaction 0, plain statements 10/11, length CV 0.36",course/cs2680-final/data/raw/gates/cilantro-soap/character_check.txt
+cilantro-soap,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/cilantro-soap/policy_check.txt
+cilantro-soap,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=49.00,course/cs2680-final/data/raw/gates/cilantro-soap/beatsheet_check.txt
+cilantro-soap,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/cilantro-soap/lint_static.txt
+cloud-weight,tells,0,ran,0,0,0,0,,words=30;plates=10,course/cs2680-final/data/raw/gates/cloud-weight/tells.txt
+cloud-weight,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/cloud-weight/tells_spoken.txt
+cloud-weight,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/cloud-weight/creative_check.txt
+cloud-weight,character_check,0,ran,0,3,0,1,NO-I;NO-PERSON;NO-REACTION;NO-TAKE,"11 lines; first person 0, stance 1, reaction 0, plain statements 8/11, length CV 0.28",course/cs2680-final/data/raw/gates/cloud-weight/character_check.txt
+cloud-weight,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/cloud-weight/policy_check.txt
+cloud-weight,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=71.33,course/cs2680-final/data/raw/gates/cloud-weight/beatsheet_check.txt
+cloud-weight,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/cloud-weight/lint_static.txt
+coin-flip,tells,0,ran,0,0,0,0,,words=34;plates=10,course/cs2680-final/data/raw/gates/coin-flip/tells.txt
+coin-flip,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=15,course/cs2680-final/data/raw/gates/coin-flip/tells_spoken.txt
+coin-flip,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/coin-flip/creative_check.txt
+coin-flip,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/coin-flip/character_check.txt
+coin-flip,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/coin-flip/policy_check.txt
+coin-flip,beatsheet_check,0,ran,0,0,0,0,,plan_beats=16;plan_duration_s=50.00,course/cs2680-final/data/raw/gates/coin-flip/beatsheet_check.txt
+coin-flip,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/coin-flip/lint_static.txt
+contagious-yawn,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/contagious-yawn/tells.txt
+contagious-yawn,tells_spoken,1,ran,1,1,0,0,mean-sentence-length-below-9-5-words-a-m;more-than-5-of-sentences-are-3-words-or,lines=8,course/cs2680-final/data/raw/gates/contagious-yawn/tells_spoken.txt
+contagious-yawn,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/contagious-yawn/creative_check.txt
+contagious-yawn,character_check,0,ran,0,3,0,0,NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 1, stance 0, reaction 0, plain statements 5/8, length CV 0.34",course/cs2680-final/data/raw/gates/contagious-yawn/character_check.txt
+contagious-yawn,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/contagious-yawn/policy_check.txt
+contagious-yawn,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=59.33,course/cs2680-final/data/raw/gates/contagious-yawn/beatsheet_check.txt
+contagious-yawn,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/contagious-yawn/lint_static.txt
+diamonds-neptune,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/diamonds-neptune/tells.txt
+diamonds-neptune,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=11,course/cs2680-final/data/raw/gates/diamonds-neptune/tells_spoken.txt
+diamonds-neptune,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/diamonds-neptune/creative_check.txt
+diamonds-neptune,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 9/11, length CV 0.26",course/cs2680-final/data/raw/gates/diamonds-neptune/character_check.txt
+diamonds-neptune,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/diamonds-neptune/policy_check.txt
+diamonds-neptune,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=72.60,course/cs2680-final/data/raw/gates/diamonds-neptune/beatsheet_check.txt
+diamonds-neptune,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/diamonds-neptune/lint_static.txt
+dog-head-tilt,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/dog-head-tilt/tells.txt
+dog-head-tilt,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-are-3-words-or,lines=11,course/cs2680-final/data/raw/gates/dog-head-tilt/tells_spoken.txt
+dog-head-tilt,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/dog-head-tilt/creative_check.txt
+dog-head-tilt,character_check,0,ran,0,1,0,0,NO-TAKE,"11 lines; first person 1, stance 1, reaction 1, plain statements 7/11, length CV 0.31",course/cs2680-final/data/raw/gates/dog-head-tilt/character_check.txt
+dog-head-tilt,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/dog-head-tilt/policy_check.txt
+dog-head-tilt,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=69.31,course/cs2680-final/data/raw/gates/dog-head-tilt/beatsheet_check.txt
+dog-head-tilt,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/dog-head-tilt/lint_static.txt
+dragonfly-catch,tells,0,ran,0,0,0,0,,words=16;plates=2,course/cs2680-final/data/raw/gates/dragonfly-catch/tells.txt
+dragonfly-catch,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/dragonfly-catch/tells_spoken.txt
+dragonfly-catch,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/dragonfly-catch/creative_check.txt
+dragonfly-catch,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"11 lines; first person 0, stance 3, reaction 0, plain statements 8/11, length CV 0.28",course/cs2680-final/data/raw/gates/dragonfly-catch/character_check.txt
+dragonfly-catch,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/dragonfly-catch/policy_check.txt
+dragonfly-catch,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=70.50,course/cs2680-final/data/raw/gates/dragonfly-catch/beatsheet_check.txt
+dragonfly-catch,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/dragonfly-catch/lint_static.txt
+drive-to-space,tells,0,ran,0,0,0,0,,words=15;plates=3,course/cs2680-final/data/raw/gates/drive-to-space/tells.txt
+drive-to-space,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=14,course/cs2680-final/data/raw/gates/drive-to-space/tells_spoken.txt
+drive-to-space,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -rrrrrrrtrrNtr; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/drive-to-space/creative_check.txt
+drive-to-space,character_check,1,ran,1,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"14 lines; first person 0, stance 0, reaction 0, plain statements 7/14, length CV 0.28",course/cs2680-final/data/raw/gates/drive-to-space/character_check.txt
+drive-to-space,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/drive-to-space/policy_check.txt
+drive-to-space,beatsheet_check,0,ran,0,0,0,0,,plan_beats=16;plan_duration_s=59.03,course/cs2680-final/data/raw/gates/drive-to-space/beatsheet_check.txt
+drive-to-space,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/drive-to-space/lint_static.txt
+earth-speed,tells,0,ran,0,0,0,0,,words=49;plates=10,course/cs2680-final/data/raw/gates/earth-speed/tells.txt
+earth-speed,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/earth-speed/tells_spoken.txt
+earth-speed,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N-N---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/earth-speed/creative_check.txt
+earth-speed,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.30",course/cs2680-final/data/raw/gates/earth-speed/character_check.txt
+earth-speed,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/earth-speed/policy_check.txt
+earth-speed,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=72.32,course/cs2680-final/data/raw/gates/earth-speed/beatsheet_check.txt
+earth-speed,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/earth-speed/lint_static.txt
+eel-volts,tells,0,ran,0,0,0,0,,words=18;plates=3,course/cs2680-final/data/raw/gates/eel-volts/tells.txt
+eel-volts,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/eel-volts/tells_spoken.txt
+eel-volts,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/eel-volts/creative_check.txt
+eel-volts,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.20",course/cs2680-final/data/raw/gates/eel-volts/character_check.txt
+eel-volts,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/eel-volts/policy_check.txt
+eel-volts,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=70.80,course/cs2680-final/data/raw/gates/eel-volts/beatsheet_check.txt
+eel-volts,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/eel-volts/lint_static.txt
+elephant-cancer,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/elephant-cancer/tells.txt
+elephant-cancer,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=10,course/cs2680-final/data/raw/gates/elephant-cancer/tells_spoken.txt
+elephant-cancer,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton rttrANFtr-t; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/elephant-cancer/creative_check.txt
+elephant-cancer,character_check,1,ran,1,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"10 lines; first person 0, stance 0, reaction 0, plain statements 7/10, length CV 0.30",course/cs2680-final/data/raw/gates/elephant-cancer/character_check.txt
+elephant-cancer,policy_check,0,ran,0,4,0,7,"X-RIGHTS;Y-MON-3, T-REC-2, T-REC-4, I-REC-3",verdict=REVIEW,course/cs2680-final/data/raw/gates/elephant-cancer/policy_check.txt
+elephant-cancer,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=44.52,course/cs2680-final/data/raw/gates/elephant-cancer/beatsheet_check.txt
+elephant-cancer,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/elephant-cancer/lint_static.txt
+emu-war,tells,0,ran,0,0,0,0,,words=34;plates=6,course/cs2680-final/data/raw/gates/emu-war/tells.txt
+emu-war,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/emu-war/tells_spoken.txt
+emu-war,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N-N--N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/emu-war/creative_check.txt
+emu-war,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 10/10, length CV 0.12",course/cs2680-final/data/raw/gates/emu-war/character_check.txt
+emu-war,policy_check,0,ran,0,4,0,7,"X-RIGHTS;Y-ADS-SENS, I-REC-3;Y-ADS-SENS, T-REM-3, I-REC-3;Y-MON-1",verdict=REVIEW,course/cs2680-final/data/raw/gates/emu-war/policy_check.txt
+emu-war,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=73.80,course/cs2680-final/data/raw/gates/emu-war/beatsheet_check.txt
+emu-war,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/emu-war/lint_static.txt
+erdos-puzzle,tells,0,ran,0,0,0,0,,words=46;plates=11,course/cs2680-final/data/raw/gates/erdos-puzzle/tells.txt
+erdos-puzzle,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/erdos-puzzle/tells_spoken.txt
+erdos-puzzle,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --N--NN--N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/erdos-puzzle/creative_check.txt
+erdos-puzzle,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"11 lines; first person 0, stance 4, reaction 0, plain statements 6/11, length CV 0.18",course/cs2680-final/data/raw/gates/erdos-puzzle/character_check.txt
+erdos-puzzle,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/erdos-puzzle/policy_check.txt
+erdos-puzzle,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=73.33,course/cs2680-final/data/raw/gates/erdos-puzzle/beatsheet_check.txt
+erdos-puzzle,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/erdos-puzzle/lint_static.txt
+face-mites,tells,0,ran,0,0,0,0,,words=11;plates=3,course/cs2680-final/data/raw/gates/face-mites/tells.txt
+face-mites,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-are-3-words-or,lines=10,course/cs2680-final/data/raw/gates/face-mites/tells_spoken.txt
+face-mites,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/face-mites/creative_check.txt
+face-mites,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 5/10, length CV 0.38",course/cs2680-final/data/raw/gates/face-mites/character_check.txt
+face-mites,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/face-mites/policy_check.txt
+face-mites,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=64.20,course/cs2680-final/data/raw/gates/face-mites/beatsheet_check.txt
+face-mites,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/face-mites/lint_static.txt
+fall-into-jupiter,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/fall-into-jupiter/tells.txt
+fall-into-jupiter,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=15,course/cs2680-final/data/raw/gates/fall-into-jupiter/tells_spoken.txt
+fall-into-jupiter,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/fall-into-jupiter/creative_check.txt
+fall-into-jupiter,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"15 lines; first person 0, stance 1, reaction 0, plain statements 7/15, length CV 0.22",course/cs2680-final/data/raw/gates/fall-into-jupiter/character_check.txt
+fall-into-jupiter,policy_check,0,ran,0,0,0,6,,verdict=PASS,course/cs2680-final/data/raw/gates/fall-into-jupiter/policy_check.txt
+fall-into-jupiter,beatsheet_check,0,ran,0,0,0,0,,plan_beats=18;plan_duration_s=64.00,course/cs2680-final/data/raw/gates/fall-into-jupiter/beatsheet_check.txt
+fall-into-jupiter,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/fall-into-jupiter/lint_static.txt
+fall-through-earth,tells,0,ran,0,0,0,0,,words=15;plates=5,course/cs2680-final/data/raw/gates/fall-through-earth/tells.txt
+fall-through-earth,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/fall-through-earth/tells_spoken.txt
+fall-through-earth,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/fall-through-earth/creative_check.txt
+fall-through-earth,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 4/10, length CV 0.26",course/cs2680-final/data/raw/gates/fall-through-earth/character_check.txt
+fall-through-earth,policy_check,0,ran,0,3,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/fall-through-earth/policy_check.txt
+fall-through-earth,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=67.50,course/cs2680-final/data/raw/gates/fall-through-earth/beatsheet_check.txt
+fall-through-earth,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/fall-through-earth/lint_static.txt
+falling-dollar,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/falling-dollar/tells.txt
+falling-dollar,tells_spoken,0,ran,0,1,0,0,possible-false-range-from-X-to-Y,lines=12,course/cs2680-final/data/raw/gates/falling-dollar/tells_spoken.txt
+falling-dollar,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/falling-dollar/creative_check.txt
+falling-dollar,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"12 lines; first person 0, stance 1, reaction 0, plain statements 2/12, length CV 0.23",course/cs2680-final/data/raw/gates/falling-dollar/character_check.txt
+falling-dollar,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/falling-dollar/policy_check.txt
+falling-dollar,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=65.63,course/cs2680-final/data/raw/gates/falling-dollar/beatsheet_check.txt
+falling-dollar,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/falling-dollar/lint_static.txt
+flea-jump,tells,0,ran,0,0,0,0,,words=18;plates=4,course/cs2680-final/data/raw/gates/flea-jump/tells.txt
+flea-jump,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/flea-jump/tells_spoken.txt
+flea-jump,creative_check,0,ran,0,2,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/flea-jump/creative_check.txt
+flea-jump,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"12 lines; first person 0, stance 2, reaction 0, plain statements 3/12, length CV 0.15",course/cs2680-final/data/raw/gates/flea-jump/character_check.txt
+flea-jump,policy_check,0,ran,0,0,0,6,,verdict=PASS,course/cs2680-final/data/raw/gates/flea-jump/policy_check.txt
+flea-jump,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=62.90,course/cs2680-final/data/raw/gates/flea-jump/beatsheet_check.txt
+flea-jump,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/flea-jump/lint_static.txt
+four-colours,tells,0,ran,0,0,0,0,,words=27;plates=7,course/cs2680-final/data/raw/gates/four-colours/tells.txt
+four-colours,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/four-colours/tells_spoken.txt
+four-colours,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/four-colours/creative_check.txt
+four-colours,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 9/10, length CV 0.41",course/cs2680-final/data/raw/gates/four-colours/character_check.txt
+four-colours,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/four-colours/policy_check.txt
+four-colours,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=74.40,course/cs2680-final/data/raw/gates/four-colours/beatsheet_check.txt
+four-colours,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/four-colours/lint_static.txt
+frozen-frog,tells,0,ran,0,0,0,0,,words=17;plates=3,course/cs2680-final/data/raw/gates/frozen-frog/tells.txt
+frozen-frog,tells_spoken,0,ran,0,1,0,0,mean-sentence-length-below-11-words,lines=11,course/cs2680-final/data/raw/gates/frozen-frog/tells_spoken.txt
+frozen-frog,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton rtrtrANFtrt; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/frozen-frog/creative_check.txt
+frozen-frog,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.40",course/cs2680-final/data/raw/gates/frozen-frog/character_check.txt
+frozen-frog,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/frozen-frog/policy_check.txt
+frozen-frog,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=47.68,course/cs2680-final/data/raw/gates/frozen-frog/beatsheet_check.txt
+frozen-frog,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/frozen-frog/lint_static.txt
+gecko-ceiling,tells,0,ran,0,0,0,0,,words=15;plates=2,course/cs2680-final/data/raw/gates/gecko-ceiling/tells.txt
+gecko-ceiling,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/gecko-ceiling/tells_spoken.txt
+gecko-ceiling,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/gecko-ceiling/creative_check.txt
+gecko-ceiling,character_check,0,ran,0,5,0,1,ALL-DECLARATIVE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 7/8, length CV 0.31",course/cs2680-final/data/raw/gates/gecko-ceiling/character_check.txt
+gecko-ceiling,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/gecko-ceiling/policy_check.txt
+gecko-ceiling,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=71.11,course/cs2680-final/data/raw/gates/gecko-ceiling/beatsheet_check.txt
+gecko-ceiling,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gecko-ceiling/lint_static.txt
+gills,tells,0,ran,0,0,0,0,,words=13;plates=3,course/cs2680-final/data/raw/gates/gills/tells.txt
+gills,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-open-with-So,lines=12,course/cs2680-final/data/raw/gates/gills/tells_spoken.txt
+gills,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/gills/creative_check.txt
+gills,character_check,0,ran,0,4,0,1,EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-TAKE,"12 lines; first person 0, stance 1, reaction 0, plain statements 4/12, length CV 0.19",course/cs2680-final/data/raw/gates/gills/character_check.txt
+gills,policy_check,0,ran,0,1,0,6,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/gills/policy_check.txt
+gills,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=61.45,course/cs2680-final/data/raw/gates/gills/beatsheet_check.txt
+gills,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gills/lint_static.txt
+gimli-glider,tells,0,ran,0,0,0,0,,words=133;plates=25,course/cs2680-final/data/raw/gates/gimli-glider/tells.txt
+gimli-glider,tells_spoken,1,ran,2,2,0,0,mean-sentence-length-below-9-5-words-a-m;more-than-1-spoken-question-a-minute;self-answered-questions-over-0-6-a-minut;under-12-of-sentences-reach-16-words-spe,lines=15,course/cs2680-final/data/raw/gates/gimli-glider/tells_spoken.txt
+gimli-glider,creative_check,0,ran,0,0,0,0,,skeleton r-trrrtrr-NrANtrt-r; CHOICES 7/7; openings 10,course/cs2680-final/data/raw/gates/gimli-glider/creative_check.txt
+gimli-glider,character_check,0,ran,0,0,0,0,,"15 lines; first person 3, stance 1, reaction 1, plain statements 11/15, length CV 0.26",course/cs2680-final/data/raw/gates/gimli-glider/character_check.txt
+gimli-glider,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/gimli-glider/policy_check.txt
+gimli-glider,beatsheet_check,0,ran,0,0,0,0,,plan_beats=20;plan_duration_s=50.69,course/cs2680-final/data/raw/gates/gimli-glider/beatsheet_check.txt
+gimli-glider,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gimli-glider/lint_static.txt
+giraffe-blood,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/giraffe-blood/tells.txt
+giraffe-blood,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/giraffe-blood/tells_spoken.txt
+giraffe-blood,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/giraffe-blood/creative_check.txt
+giraffe-blood,character_check,0,ran,0,5,0,1,ALL-DECLARATIVE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 8/8, length CV 0.29",course/cs2680-final/data/raw/gates/giraffe-blood/character_check.txt
+giraffe-blood,policy_check,0,ran,0,5,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/giraffe-blood/policy_check.txt
+giraffe-blood,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=60.00,course/cs2680-final/data/raw/gates/giraffe-blood/beatsheet_check.txt
+giraffe-blood,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/giraffe-blood/lint_static.txt
+grand-theft-auto,tells,0,ran,0,0,0,0,,words=43;plates=8,course/cs2680-final/data/raw/gates/grand-theft-auto/tells.txt
+grand-theft-auto,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/grand-theft-auto/tells_spoken.txt
+grand-theft-auto,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/grand-theft-auto/creative_check.txt
+grand-theft-auto,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 6/10, length CV 0.26",course/cs2680-final/data/raw/gates/grand-theft-auto/character_check.txt
+grand-theft-auto,policy_check,0,ran,0,1,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/grand-theft-auto/policy_check.txt
+grand-theft-auto,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=72.50,course/cs2680-final/data/raw/gates/grand-theft-auto/beatsheet_check.txt
+grand-theft-auto,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/grand-theft-auto/lint_static.txt
+greenland-shark,tells,0,ran,0,0,0,0,,words=25;plates=6,course/cs2680-final/data/raw/gates/greenland-shark/tells.txt
+greenland-shark,tells_spoken,0,ran,0,0,0,0,,lines=7,course/cs2680-final/data/raw/gates/greenland-shark/tells_spoken.txt
+greenland-shark,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/greenland-shark/creative_check.txt
+greenland-shark,character_check,0,ran,0,7,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-OPENER,"7 lines; first person 0, stance 0, reaction 0, plain statements 7/7, length CV 0.24",course/cs2680-final/data/raw/gates/greenland-shark/character_check.txt
+greenland-shark,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/greenland-shark/policy_check.txt
+greenland-shark,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=67.50,course/cs2680-final/data/raw/gates/greenland-shark/beatsheet_check.txt
+greenland-shark,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/greenland-shark/lint_static.txt
+gta-billion,tells,0,ran,0,0,0,0,,words=36;plates=8,course/cs2680-final/data/raw/gates/gta-billion/tells.txt
+gta-billion,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=9,course/cs2680-final/data/raw/gates/gta-billion/tells_spoken.txt
+gta-billion,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -NNN-N-N-N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/gta-billion/creative_check.txt
+gta-billion,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.27",course/cs2680-final/data/raw/gates/gta-billion/character_check.txt
+gta-billion,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/gta-billion/policy_check.txt
+gta-billion,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=66.50,course/cs2680-final/data/raw/gates/gta-billion/beatsheet_check.txt
+gta-billion,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gta-billion/lint_static.txt
+gta-cop-bug,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/gta-cop-bug/tells.txt
+gta-cop-bug,tells_spoken,1,ran,1,2,0,0,mean-sentence-length-below-9-5-words-a-m;more-than-5-of-sentences-open-with-So;under-12-of-sentences-reach-16-words-spe,lines=9,course/cs2680-final/data/raw/gates/gta-cop-bug/tells_spoken.txt
+gta-cop-bug,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/gta-cop-bug/creative_check.txt
+gta-cop-bug,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 1, reaction 0, plain statements 5/9, length CV 0.33",course/cs2680-final/data/raw/gates/gta-cop-bug/character_check.txt
+gta-cop-bug,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/gta-cop-bug/policy_check.txt
+gta-cop-bug,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=66.00,course/cs2680-final/data/raw/gates/gta-cop-bug/beatsheet_check.txt
+gta-cop-bug,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gta-cop-bug/lint_static.txt
+gta-hotel-leak,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/gta-hotel-leak/tells.txt
+gta-hotel-leak,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/gta-hotel-leak/tells_spoken.txt
+gta-hotel-leak,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/gta-hotel-leak/creative_check.txt
+gta-hotel-leak,character_check,0,ran,0,4,0,0,ALL-DECLARATIVE;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 1, stance 0, reaction 0, plain statements 10/11, length CV 0.26",course/cs2680-final/data/raw/gates/gta-hotel-leak/character_check.txt
+gta-hotel-leak,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/gta-hotel-leak/policy_check.txt
+gta-hotel-leak,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=72.11,course/cs2680-final/data/raw/gates/gta-hotel-leak/beatsheet_check.txt
+gta-hotel-leak,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/gta-hotel-leak/lint_static.txt
+horizon-distance,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/horizon-distance/tells.txt
+horizon-distance,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/horizon-distance/tells_spoken.txt
+horizon-distance,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/horizon-distance/creative_check.txt
+horizon-distance,character_check,0,ran,0,3,0,1,NO-I;NO-PERSON;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 1, reaction 0, plain statements 5/9, length CV 0.27",course/cs2680-final/data/raw/gates/horizon-distance/character_check.txt
+horizon-distance,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/horizon-distance/policy_check.txt
+horizon-distance,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=72.86,course/cs2680-final/data/raw/gates/horizon-distance/beatsheet_check.txt
+horizon-distance,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/horizon-distance/lint_static.txt
+human-glow,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/human-glow/tells.txt
+human-glow,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/human-glow/tells_spoken.txt
+human-glow,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/human-glow/creative_check.txt
+human-glow,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 6/10, length CV 0.23",course/cs2680-final/data/raw/gates/human-glow/character_check.txt
+human-glow,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/human-glow/policy_check.txt
+human-glow,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=70.00,course/cs2680-final/data/raw/gates/human-glow/beatsheet_check.txt
+human-glow,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/human-glow/lint_static.txt
+hummingbird-pee,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/hummingbird-pee/tells.txt
+hummingbird-pee,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=10,course/cs2680-final/data/raw/gates/hummingbird-pee/tells_spoken.txt
+hummingbird-pee,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/hummingbird-pee/creative_check.txt
+hummingbird-pee,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-TAKE;SAME-OPENER,"10 lines; first person 0, stance 1, reaction 0, plain statements 8/10, length CV 0.28",course/cs2680-final/data/raw/gates/hummingbird-pee/character_check.txt
+hummingbird-pee,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/hummingbird-pee/policy_check.txt
+hummingbird-pee,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=68.85,course/cs2680-final/data/raw/gates/hummingbird-pee/beatsheet_check.txt
+hummingbird-pee,lint_static,1,ran,3,0,0,0,RAW-CUE,determinism=0;raw_cue=3,course/cs2680-final/data/raw/gates/hummingbird-pee/lint_static.txt
+jellyfish-forever,tells,0,ran,0,0,0,0,,words=16;plates=3,course/cs2680-final/data/raw/gates/jellyfish-forever/tells.txt
+jellyfish-forever,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/jellyfish-forever/tells_spoken.txt
+jellyfish-forever,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/jellyfish-forever/creative_check.txt
+jellyfish-forever,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.15",course/cs2680-final/data/raw/gates/jellyfish-forever/character_check.txt
+jellyfish-forever,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/jellyfish-forever/policy_check.txt
+jellyfish-forever,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=70.56,course/cs2680-final/data/raw/gates/jellyfish-forever/beatsheet_check.txt
+jellyfish-forever,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/jellyfish-forever/lint_static.txt
+krakatoa-sound,tells,0,ran,0,0,0,0,,words=19;plates=3,course/cs2680-final/data/raw/gates/krakatoa-sound/tells.txt
+krakatoa-sound,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/krakatoa-sound/tells_spoken.txt
+krakatoa-sound,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton N-----N----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/krakatoa-sound/creative_check.txt
+krakatoa-sound,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 10/11, length CV 0.29",course/cs2680-final/data/raw/gates/krakatoa-sound/character_check.txt
+krakatoa-sound,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/krakatoa-sound/policy_check.txt
+krakatoa-sound,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=67.50,course/cs2680-final/data/raw/gates/krakatoa-sound/beatsheet_check.txt
+krakatoa-sound,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/krakatoa-sound/lint_static.txt
+lake-ice-fire,tells,0,ran,0,0,0,0,,words=15;plates=2,course/cs2680-final/data/raw/gates/lake-ice-fire/tells.txt
+lake-ice-fire,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/lake-ice-fire/tells_spoken.txt
+lake-ice-fire,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/lake-ice-fire/creative_check.txt
+lake-ice-fire,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"12 lines; first person 0, stance 0, reaction 0, plain statements 11/12, length CV 0.29",course/cs2680-final/data/raw/gates/lake-ice-fire/character_check.txt
+lake-ice-fire,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/lake-ice-fire/policy_check.txt
+lake-ice-fire,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=69.64,course/cs2680-final/data/raw/gates/lake-ice-fire/beatsheet_check.txt
+lake-ice-fire,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/lake-ice-fire/lint_static.txt
+lego-tower,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/lego-tower/tells.txt
+lego-tower,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/lego-tower/tells_spoken.txt
+lego-tower,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N-N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/lego-tower/creative_check.txt
+lego-tower,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.22",course/cs2680-final/data/raw/gates/lego-tower/character_check.txt
+lego-tower,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/lego-tower/policy_check.txt
+lego-tower,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=68.89,course/cs2680-final/data/raw/gates/lego-tower/beatsheet_check.txt
+lego-tower,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/lego-tower/lint_static.txt
+liberty-green,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/liberty-green/tells.txt
+liberty-green,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-are-3-words-or;possible-false-range-from-X-to-Y,lines=8,course/cs2680-final/data/raw/gates/liberty-green/tells_spoken.txt
+liberty-green,creative_check,0,ran,0,3,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton N------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/liberty-green/creative_check.txt
+liberty-green,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 7/8, length CV 0.15",course/cs2680-final/data/raw/gates/liberty-green/character_check.txt
+liberty-green,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/liberty-green/policy_check.txt
+liberty-green,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=65.26,course/cs2680-final/data/raw/gates/liberty-green/beatsheet_check.txt
+liberty-green,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/liberty-green/lint_static.txt
+lightning-vs-sun,tells,0,ran,0,0,0,0,,words=19;plates=3,course/cs2680-final/data/raw/gates/lightning-vs-sun/tells.txt
+lightning-vs-sun,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/lightning-vs-sun/tells_spoken.txt
+lightning-vs-sun,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N--N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/lightning-vs-sun/creative_check.txt
+lightning-vs-sun,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 7/8, length CV 0.22",course/cs2680-final/data/raw/gates/lightning-vs-sun/character_check.txt
+lightning-vs-sun,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/lightning-vs-sun/policy_check.txt
+lightning-vs-sun,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=71.54,course/cs2680-final/data/raw/gates/lightning-vs-sun/beatsheet_check.txt
+lightning-vs-sun,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/lightning-vs-sun/lint_static.txt
+low-moon,tells,0,ran,0,0,0,0,,words=28;plates=7,course/cs2680-final/data/raw/gates/low-moon/tells.txt
+low-moon,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=14,course/cs2680-final/data/raw/gates/low-moon/tells_spoken.txt
+low-moon,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/low-moon/creative_check.txt
+low-moon,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/low-moon/character_check.txt
+low-moon,policy_check,0,ran,0,3,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/low-moon/policy_check.txt
+low-moon,beatsheet_check,0,ran,0,0,0,0,,plan_beats=16;plan_duration_s=70.91,course/cs2680-final/data/raw/gates/low-moon/beatsheet_check.txt
+low-moon,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/low-moon/lint_static.txt
+mammoth-pyramids,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/mammoth-pyramids/tells.txt
+mammoth-pyramids,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=10,course/cs2680-final/data/raw/gates/mammoth-pyramids/tells_spoken.txt
+mammoth-pyramids,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/mammoth-pyramids/creative_check.txt
+mammoth-pyramids,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 2, reaction 0, plain statements 7/10, length CV 0.20",course/cs2680-final/data/raw/gates/mammoth-pyramids/character_check.txt
+mammoth-pyramids,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/mammoth-pyramids/policy_check.txt
+mammoth-pyramids,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=70.20,course/cs2680-final/data/raw/gates/mammoth-pyramids/beatsheet_check.txt
+mammoth-pyramids,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/mammoth-pyramids/lint_static.txt
+mirror-eyes,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/mirror-eyes/tells.txt
+mirror-eyes,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/mirror-eyes/tells_spoken.txt
+mirror-eyes,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/mirror-eyes/creative_check.txt
+mirror-eyes,character_check,0,ran,0,5,0,1,EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"8 lines; first person 0, stance 0, reaction 0, plain statements 1/8, length CV 0.11",course/cs2680-final/data/raw/gates/mirror-eyes/character_check.txt
+mirror-eyes,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/mirror-eyes/policy_check.txt
+mirror-eyes,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=57.95,course/cs2680-final/data/raw/gates/mirror-eyes/beatsheet_check.txt
+mirror-eyes,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/mirror-eyes/lint_static.txt
+mole-rat-air,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/mole-rat-air/tells.txt
+mole-rat-air,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-are-3-words-or,lines=11,course/cs2680-final/data/raw/gates/mole-rat-air/tells_spoken.txt
+mole-rat-air,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/mole-rat-air/creative_check.txt
+mole-rat-air,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-TAKE;SAME-OPENER,"11 lines; first person 0, stance 1, reaction 0, plain statements 10/11, length CV 0.50",course/cs2680-final/data/raw/gates/mole-rat-air/character_check.txt
+mole-rat-air,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/mole-rat-air/policy_check.txt
+mole-rat-air,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=73.75,course/cs2680-final/data/raw/gates/mole-rat-air/beatsheet_check.txt
+mole-rat-air,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/mole-rat-air/lint_static.txt
+moth-memory,tells,0,ran,0,0,0,0,,words=13;plates=3,course/cs2680-final/data/raw/gates/moth-memory/tells.txt
+moth-memory,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/moth-memory/tells_spoken.txt
+moth-memory,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/moth-memory/creative_check.txt
+moth-memory,character_check,0,ran,0,4,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-TAKE,"11 lines; first person 0, stance 1, reaction 0, plain statements 10/11, length CV 0.39",course/cs2680-final/data/raw/gates/moth-memory/character_check.txt
+moth-memory,policy_check,0,ran,0,1,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/moth-memory/policy_check.txt
+moth-memory,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=74.38,course/cs2680-final/data/raw/gates/moth-memory/beatsheet_check.txt
+moth-memory,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/moth-memory/lint_static.txt
+move-37,tells,0,ran,0,0,0,0,,words=16;plates=2,course/cs2680-final/data/raw/gates/move-37/tells.txt
+move-37,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/move-37/tells_spoken.txt
+move-37,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/move-37/creative_check.txt
+move-37,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"8 lines; first person 0, stance 1, reaction 0, plain statements 7/8, length CV 0.16",course/cs2680-final/data/raw/gates/move-37/character_check.txt
+move-37,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/move-37/policy_check.txt
+move-37,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=72.00,course/cs2680-final/data/raw/gates/move-37/beatsheet_check.txt
+move-37,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/move-37/lint_static.txt
+napoleon-height,tells,0,ran,0,0,0,0,,words=22;plates=8,course/cs2680-final/data/raw/gates/napoleon-height/tells.txt
+napoleon-height,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/napoleon-height/tells_spoken.txt
+napoleon-height,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/napoleon-height/creative_check.txt
+napoleon-height,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.22",course/cs2680-final/data/raw/gates/napoleon-height/character_check.txt
+napoleon-height,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/napoleon-height/policy_check.txt
+napoleon-height,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=66.92,course/cs2680-final/data/raw/gates/napoleon-height/beatsheet_check.txt
+napoleon-height,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/napoleon-height/lint_static.txt
+neutron-star-sugar,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/neutron-star-sugar/tells.txt
+neutron-star-sugar,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/neutron-star-sugar/tells_spoken.txt
+neutron-star-sugar,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/neutron-star-sugar/creative_check.txt
+neutron-star-sugar,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 9/10, length CV 0.37",course/cs2680-final/data/raw/gates/neutron-star-sugar/character_check.txt
+neutron-star-sugar,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/neutron-star-sugar/policy_check.txt
+neutron-star-sugar,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=71.54,course/cs2680-final/data/raw/gates/neutron-star-sugar/beatsheet_check.txt
+neutron-star-sugar,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/neutron-star-sugar/lint_static.txt
+nostril-cycle,tells,0,ran,0,0,0,0,,words=14;plates=3,course/cs2680-final/data/raw/gates/nostril-cycle/tells.txt
+nostril-cycle,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-are-3-words-or;more-than-5-of-sentences-open-with-So,lines=10,course/cs2680-final/data/raw/gates/nostril-cycle/tells_spoken.txt
+nostril-cycle,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/nostril-cycle/creative_check.txt
+nostril-cycle,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 3/10, length CV 0.24",course/cs2680-final/data/raw/gates/nostril-cycle/character_check.txt
+nostril-cycle,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/nostril-cycle/policy_check.txt
+nostril-cycle,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=71.25,course/cs2680-final/data/raw/gates/nostril-cycle/beatsheet_check.txt
+nostril-cycle,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/nostril-cycle/lint_static.txt
+ocean-depth,tells,0,ran,0,0,0,0,,words=8;plates=None,course/cs2680-final/data/raw/gates/ocean-depth/tells.txt
+ocean-depth,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/ocean-depth/tells_spoken.txt
+ocean-depth,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/ocean-depth/creative_check.txt
+ocean-depth,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 8/9, length CV 0.20",course/cs2680-final/data/raw/gates/ocean-depth/character_check.txt
+ocean-depth,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/ocean-depth/policy_check.txt
+ocean-depth,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=69.33,course/cs2680-final/data/raw/gates/ocean-depth/beatsheet_check.txt
+ocean-depth,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ocean-depth/lint_static.txt
+october-ten-days,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/october-ten-days/tells.txt
+october-ten-days,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-are-3-words-or,lines=9,course/cs2680-final/data/raw/gates/october-ten-days/tells_spoken.txt
+october-ten-days,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/october-ten-days/creative_check.txt
+october-ten-days,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 8/9, length CV 0.32",course/cs2680-final/data/raw/gates/october-ten-days/character_check.txt
+october-ten-days,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/october-ten-days/policy_check.txt
+october-ten-days,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=65.00,course/cs2680-final/data/raw/gates/october-ten-days/beatsheet_check.txt
+october-ten-days,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/october-ten-days/lint_static.txt
+octopus-hearts,tells,0,ran,0,0,0,0,,words=13;plates=3,course/cs2680-final/data/raw/gates/octopus-hearts/tells.txt
+octopus-hearts,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/octopus-hearts/tells_spoken.txt
+octopus-hearts,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/octopus-hearts/creative_check.txt
+octopus-hearts,character_check,0,ran,0,5,0,1,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 9/10, length CV 0.22",course/cs2680-final/data/raw/gates/octopus-hearts/character_check.txt
+octopus-hearts,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/octopus-hearts/policy_check.txt
+octopus-hearts,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=66.00,course/cs2680-final/data/raw/gates/octopus-hearts/beatsheet_check.txt
+octopus-hearts,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/octopus-hearts/lint_static.txt
+owl-head-270,tells,0,ran,0,0,0,0,,words=17;plates=5,course/cs2680-final/data/raw/gates/owl-head-270/tells.txt
+owl-head-270,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=14,course/cs2680-final/data/raw/gates/owl-head-270/tells_spoken.txt
+owl-head-270,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/owl-head-270/creative_check.txt
+owl-head-270,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/owl-head-270/character_check.txt
+owl-head-270,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/owl-head-270/policy_check.txt
+owl-head-270,beatsheet_check,0,ran,0,0,0,0,,plan_beats=19;plan_duration_s=72.00,course/cs2680-final/data/raw/gates/owl-head-270/beatsheet_check.txt
+owl-head-270,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/owl-head-270/lint_static.txt
+panda-energy,tells,0,ran,0,0,0,0,,words=17;plates=3,course/cs2680-final/data/raw/gates/panda-energy/tells.txt
+panda-energy,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/panda-energy/tells_spoken.txt
+panda-energy,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/panda-energy/creative_check.txt
+panda-energy,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.29",course/cs2680-final/data/raw/gates/panda-energy/character_check.txt
+panda-energy,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/panda-energy/policy_check.txt
+panda-energy,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=68.94,course/cs2680-final/data/raw/gates/panda-energy/beatsheet_check.txt
+panda-energy,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/panda-energy/lint_static.txt
+panda-gibbon,tells,0,ran,0,0,0,0,,words=77;plates=13,course/cs2680-final/data/raw/gates/panda-gibbon/tells.txt
+panda-gibbon,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-are-3-words-or,lines=10,course/cs2680-final/data/raw/gates/panda-gibbon/tells_spoken.txt
+panda-gibbon,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/panda-gibbon/creative_check.txt
+panda-gibbon,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/panda-gibbon/character_check.txt
+panda-gibbon,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/panda-gibbon/policy_check.txt
+panda-gibbon,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=50.36,course/cs2680-final/data/raw/gates/panda-gibbon/beatsheet_check.txt
+panda-gibbon,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/panda-gibbon/lint_static.txt
+paper-folds,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/paper-folds/tells.txt
+paper-folds,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=12,course/cs2680-final/data/raw/gates/paper-folds/tells_spoken.txt
+paper-folds,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/paper-folds/creative_check.txt
+paper-folds,character_check,0,ran,0,3,0,0,NO-REACTION;NO-STANCE;NO-TAKE,"12 lines; first person 1, stance 0, reaction 0, plain statements 9/12, length CV 0.36",course/cs2680-final/data/raw/gates/paper-folds/character_check.txt
+paper-folds,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/paper-folds/policy_check.txt
+paper-folds,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=73.73,course/cs2680-final/data/raw/gates/paper-folds/beatsheet_check.txt
+paper-folds,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/paper-folds/lint_static.txt
+penny-cost,tells,0,ran,0,0,0,0,,words=89;plates=15,course/cs2680-final/data/raw/gates/penny-cost/tells.txt
+penny-cost,tells_spoken,0,ran,0,3,0,0,mean-sentence-length-below-11-words;more-than-1-spoken-question-a-minute;more-than-5-of-sentences-open-with-So,lines=12,course/cs2680-final/data/raw/gates/penny-cost/tells_spoken.txt
+penny-cost,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton rttrrtANFtrt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/penny-cost/creative_check.txt
+penny-cost,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"12 lines; first person 0, stance 0, reaction 0, plain statements 11/12, length CV 0.39",course/cs2680-final/data/raw/gates/penny-cost/character_check.txt
+penny-cost,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/penny-cost/policy_check.txt
+penny-cost,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=49.82,course/cs2680-final/data/raw/gates/penny-cost/beatsheet_check.txt
+penny-cost,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/penny-cost/lint_static.txt
+pisa-tower,tells,0,ran,0,0,0,0,,words=18;plates=4,course/cs2680-final/data/raw/gates/pisa-tower/tells.txt
+pisa-tower,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/pisa-tower/tells_spoken.txt
+pisa-tower,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/pisa-tower/creative_check.txt
+pisa-tower,character_check,0,ran,0,4,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 1, reaction 0, plain statements 8/9, length CV 0.30",course/cs2680-final/data/raw/gates/pisa-tower/character_check.txt
+pisa-tower,policy_check,0,ran,0,1,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/pisa-tower/policy_check.txt
+pisa-tower,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=64.20,course/cs2680-final/data/raw/gates/pisa-tower/beatsheet_check.txt
+pisa-tower,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/pisa-tower/lint_static.txt
+pistol-shrimp,tells,0,ran,0,0,0,0,,words=18;plates=6,course/cs2680-final/data/raw/gates/pistol-shrimp/tells.txt
+pistol-shrimp,tells_spoken,0,ran,0,1,0,0,mean-sentence-length-below-11-words,lines=8,course/cs2680-final/data/raw/gates/pistol-shrimp/tells_spoken.txt
+pistol-shrimp,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/pistol-shrimp/creative_check.txt
+pistol-shrimp,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"8 lines; first person 0, stance 1, reaction 0, plain statements 6/8, length CV 0.20",course/cs2680-final/data/raw/gates/pistol-shrimp/character_check.txt
+pistol-shrimp,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/pistol-shrimp/policy_check.txt
+pistol-shrimp,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=73.47,course/cs2680-final/data/raw/gates/pistol-shrimp/beatsheet_check.txt
+pistol-shrimp,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/pistol-shrimp/lint_static.txt
+plane-wings,tells,0,ran,0,0,0,0,,words=16;plates=5,course/cs2680-final/data/raw/gates/plane-wings/tells.txt
+plane-wings,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/plane-wings/tells_spoken.txt
+plane-wings,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton N--N--N-N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/plane-wings/creative_check.txt
+plane-wings,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 2, reaction 0, plain statements 7/10, length CV 0.22",course/cs2680-final/data/raw/gates/plane-wings/character_check.txt
+plane-wings,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/plane-wings/policy_check.txt
+plane-wings,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=68.33,course/cs2680-final/data/raw/gates/plane-wings/beatsheet_check.txt
+plane-wings,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/plane-wings/lint_static.txt
+planets-before-moon,tells,0,ran,0,0,0,0,,words=41;plates=7,course/cs2680-final/data/raw/gates/planets-before-moon/tells.txt
+planets-before-moon,tells_spoken,0,ran,0,3,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-open-with-So;under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/planets-before-moon/tells_spoken.txt
+planets-before-moon,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----NNN; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/planets-before-moon/creative_check.txt
+planets-before-moon,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 8/11, length CV 0.22",course/cs2680-final/data/raw/gates/planets-before-moon/character_check.txt
+planets-before-moon,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/planets-before-moon/policy_check.txt
+planets-before-moon,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=69.60,course/cs2680-final/data/raw/gates/planets-before-moon/beatsheet_check.txt
+planets-before-moon,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/planets-before-moon/lint_static.txt
+platypus-eyes-shut,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/platypus-eyes-shut/tells.txt
+platypus-eyes-shut,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=10,course/cs2680-final/data/raw/gates/platypus-eyes-shut/tells_spoken.txt
+platypus-eyes-shut,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/platypus-eyes-shut/creative_check.txt
+platypus-eyes-shut,character_check,0,ran,0,6,0,1,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 10/10, length CV 0.22",course/cs2680-final/data/raw/gates/platypus-eyes-shut/character_check.txt
+platypus-eyes-shut,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/platypus-eyes-shut/policy_check.txt
+platypus-eyes-shut,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=68.89,course/cs2680-final/data/raw/gates/platypus-eyes-shut/beatsheet_check.txt
+platypus-eyes-shut,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/platypus-eyes-shut/lint_static.txt
+pluto-planet,tells,0,ran,0,0,0,0,,words=26;plates=7,course/cs2680-final/data/raw/gates/pluto-planet/tells.txt
+pluto-planet,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=12,course/cs2680-final/data/raw/gates/pluto-planet/tells_spoken.txt
+pluto-planet,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/pluto-planet/creative_check.txt
+pluto-planet,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"12 lines; first person 0, stance 2, reaction 0, plain statements 10/12, length CV 0.23",course/cs2680-final/data/raw/gates/pluto-planet/character_check.txt
+pluto-planet,policy_check,0,ran,0,3,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/pluto-planet/policy_check.txt
+pluto-planet,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=71.40,course/cs2680-final/data/raw/gates/pluto-planet/beatsheet_check.txt
+pluto-planet,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/pluto-planet/lint_static.txt
+popcorn-pop,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/popcorn-pop/tells.txt
+popcorn-pop,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/popcorn-pop/tells_spoken.txt
+popcorn-pop,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/popcorn-pop/creative_check.txt
+popcorn-pop,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.19",course/cs2680-final/data/raw/gates/popcorn-pop/character_check.txt
+popcorn-pop,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/popcorn-pop/policy_check.txt
+popcorn-pop,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=68.79,course/cs2680-final/data/raw/gates/popcorn-pop/beatsheet_check.txt
+popcorn-pop,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/popcorn-pop/lint_static.txt
+print-money,tells,0,ran,0,0,0,0,,words=15;plates=3,course/cs2680-final/data/raw/gates/print-money/tells.txt
+print-money,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/print-money/tells_spoken.txt
+print-money,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/print-money/creative_check.txt
+print-money,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/print-money/character_check.txt
+print-money,policy_check,0,ran,0,6,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/print-money/policy_check.txt
+print-money,beatsheet_check,0,ran,0,0,0,0,,plan_beats=17;plan_duration_s=74.00,course/cs2680-final/data/raw/gates/print-money/beatsheet_check.txt
+print-money,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/print-money/lint_static.txt
+protein-fold,tells,0,ran,0,0,0,0,,words=13;plates=4,course/cs2680-final/data/raw/gates/protein-fold/tells.txt
+protein-fold,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/protein-fold/tells_spoken.txt
+protein-fold,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/protein-fold/creative_check.txt
+protein-fold,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.20",course/cs2680-final/data/raw/gates/protein-fold/character_check.txt
+protein-fold,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/protein-fold/policy_check.txt
+protein-fold,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=69.60,course/cs2680-final/data/raw/gates/protein-fold/beatsheet_check.txt
+protein-fold,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/protein-fold/lint_static.txt
+rain-smell,tells,0,ran,0,0,0,0,,words=31;plates=11,course/cs2680-final/data/raw/gates/rain-smell/tells.txt
+rain-smell,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/rain-smell/tells_spoken.txt
+rain-smell,creative_check,0,ran,0,2,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/rain-smell/creative_check.txt
+rain-smell,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 10/11, length CV 0.34",course/cs2680-final/data/raw/gates/rain-smell/character_check.txt
+rain-smell,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/rain-smell/policy_check.txt
+rain-smell,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=70.63,course/cs2680-final/data/raw/gates/rain-smell/beatsheet_check.txt
+rain-smell,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/rain-smell/lint_static.txt
+reindeer-eyes,tells,0,ran,0,0,0,0,,words=18;plates=5,course/cs2680-final/data/raw/gates/reindeer-eyes/tells.txt
+reindeer-eyes,tells_spoken,0,ran,0,0,0,0,,lines=7,course/cs2680-final/data/raw/gates/reindeer-eyes/tells_spoken.txt
+reindeer-eyes,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/reindeer-eyes/creative_check.txt
+reindeer-eyes,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"7 lines; first person 0, stance 0, reaction 0, plain statements 6/7, length CV 0.48",course/cs2680-final/data/raw/gates/reindeer-eyes/character_check.txt
+reindeer-eyes,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/reindeer-eyes/policy_check.txt
+reindeer-eyes,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=63.26,course/cs2680-final/data/raw/gates/reindeer-eyes/beatsheet_check.txt
+reindeer-eyes,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/reindeer-eyes/lint_static.txt
+roller-coaster-loops,tells,0,ran,0,0,0,0,,words=20;plates=7,course/cs2680-final/data/raw/gates/roller-coaster-loops/tells.txt
+roller-coaster-loops,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/roller-coaster-loops/tells_spoken.txt
+roller-coaster-loops,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/roller-coaster-loops/creative_check.txt
+roller-coaster-loops,character_check,0,ran,0,3,0,1,NO-I;NO-PERSON;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 4/10, length CV 0.25",course/cs2680-final/data/raw/gates/roller-coaster-loops/character_check.txt
+roller-coaster-loops,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/roller-coaster-loops/policy_check.txt
+roller-coaster-loops,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=68.89,course/cs2680-final/data/raw/gates/roller-coaster-loops/beatsheet_check.txt
+roller-coaster-loops,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/roller-coaster-loops/lint_static.txt
+rubber-ducks,tells,0,ran,0,0,0,0,,words=83;plates=17,course/cs2680-final/data/raw/gates/rubber-ducks/tells.txt
+rubber-ducks,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-are-3-words-or,lines=11,course/cs2680-final/data/raw/gates/rubber-ducks/tells_spoken.txt
+rubber-ducks,creative_check,0,ran,0,2,0,0,NO-CHOICES;SAME-SKELETON,skeleton rtrtrtrrAFtt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/rubber-ducks/creative_check.txt
+rubber-ducks,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.32",course/cs2680-final/data/raw/gates/rubber-ducks/character_check.txt
+rubber-ducks,policy_check,0,ran,0,3,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/rubber-ducks/policy_check.txt
+rubber-ducks,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=46.50,course/cs2680-final/data/raw/gates/rubber-ducks/beatsheet_check.txt
+rubber-ducks,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/rubber-ducks/lint_static.txt
+saturn-float,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/saturn-float/tells.txt
+saturn-float,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=13,course/cs2680-final/data/raw/gates/saturn-float/tells_spoken.txt
+saturn-float,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/saturn-float/creative_check.txt
+saturn-float,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"13 lines; first person 0, stance 1, reaction 0, plain statements 10/13, length CV 0.22",course/cs2680-final/data/raw/gates/saturn-float/character_check.txt
+saturn-float,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/saturn-float/policy_check.txt
+saturn-float,beatsheet_check,0,ran,0,0,0,0,,plan_beats=16;plan_duration_s=73.53,course/cs2680-final/data/raw/gates/saturn-float/beatsheet_check.txt
+saturn-float,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/saturn-float/lint_static.txt
+say-the-color,tells,0,ran,0,0,0,0,,words=17;plates=5,course/cs2680-final/data/raw/gates/say-the-color/tells.txt
+say-the-color,tells_spoken,0,ran,0,3,0,0,mean-sentence-length-below-11-words;more-than-5-of-sentences-open-with-So;under-12-of-sentences-reach-16-words-spe,lines=15,course/cs2680-final/data/raw/gates/say-the-color/tells_spoken.txt
+say-the-color,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/say-the-color/creative_check.txt
+say-the-color,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/say-the-color/character_check.txt
+say-the-color,policy_check,0,ran,0,3,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/say-the-color/policy_check.txt
+say-the-color,beatsheet_check,0,ran,0,0,0,0,,plan_beats=18;plan_duration_s=75.00,course/cs2680-final/data/raw/gates/say-the-color/beatsheet_check.txt
+say-the-color,lint_static,1,ran,1,0,0,0,RAW-CUE,determinism=0;raw_cue=1,course/cs2680-final/data/raw/gates/say-the-color/lint_static.txt
+scared-time,tells,0,ran,0,0,0,0,,words=7;plates=None,course/cs2680-final/data/raw/gates/scared-time/tells.txt
+scared-time,tells_spoken,0,ran,0,0,0,0,,lines=8,course/cs2680-final/data/raw/gates/scared-time/tells_spoken.txt
+scared-time,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/scared-time/creative_check.txt
+scared-time,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"8 lines; first person 0, stance 1, reaction 0, plain statements 6/8, length CV 0.35",course/cs2680-final/data/raw/gates/scared-time/character_check.txt
+scared-time,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/scared-time/policy_check.txt
+scared-time,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=60.51,course/cs2680-final/data/raw/gates/scared-time/beatsheet_check.txt
+scared-time,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/scared-time/lint_static.txt
+seatbelt-lock,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/seatbelt-lock/tells.txt
+seatbelt-lock,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/seatbelt-lock/tells_spoken.txt
+seatbelt-lock,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/seatbelt-lock/creative_check.txt
+seatbelt-lock,character_check,0,ran,0,6,0,1,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-PERSON;NO-REACTION;NO-STANCE;NO-TAKE,"12 lines; first person 0, stance 0, reaction 0, plain statements 12/12, length CV 0.18",course/cs2680-final/data/raw/gates/seatbelt-lock/character_check.txt
+seatbelt-lock,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/seatbelt-lock/policy_check.txt
+seatbelt-lock,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=67.74,course/cs2680-final/data/raw/gates/seatbelt-lock/beatsheet_check.txt
+seatbelt-lock,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/seatbelt-lock/lint_static.txt
+sharks-older-than-trees,tells,0,ran,0,0,0,0,,words=20;plates=6,course/cs2680-final/data/raw/gates/sharks-older-than-trees/tells.txt
+sharks-older-than-trees,tells_spoken,0,ran,0,2,0,0,mean-sentence-length-below-11-words;under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/sharks-older-than-trees/tells_spoken.txt
+sharks-older-than-trees,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/sharks-older-than-trees/creative_check.txt
+sharks-older-than-trees,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.41",course/cs2680-final/data/raw/gates/sharks-older-than-trees/character_check.txt
+sharks-older-than-trees,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/sharks-older-than-trees/policy_check.txt
+sharks-older-than-trees,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=67.20,course/cs2680-final/data/raw/gates/sharks-older-than-trees/beatsheet_check.txt
+sharks-older-than-trees,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/sharks-older-than-trees/lint_static.txt
+ship-catch,tells,0,ran,0,0,0,0,,words=71;plates=16,course/cs2680-final/data/raw/gates/ship-catch/tells.txt
+ship-catch,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/ship-catch/tells_spoken.txt
+ship-catch,creative_check,0,ran,0,3,0,0,NEAR-OPENINGS;NO-CHOICES;SAME-SKELETON,skeleton rtrtrtrNAFtrt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/ship-catch/creative_check.txt
+ship-catch,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"12 lines; first person 0, stance 0, reaction 0, plain statements 12/12, length CV 0.41",course/cs2680-final/data/raw/gates/ship-catch/character_check.txt
+ship-catch,policy_check,0,ran,0,3,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/ship-catch/policy_check.txt
+ship-catch,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=50.81,course/cs2680-final/data/raw/gates/ship-catch/beatsheet_check.txt
+ship-catch,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ship-catch/lint_static.txt
+shooting-star,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/shooting-star/tells.txt
+shooting-star,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-are-3-words-or;self-answered-questions-over-0-6-a-minut,lines=10,course/cs2680-final/data/raw/gates/shooting-star/tells_spoken.txt
+shooting-star,creative_check,0,ran,0,2,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/shooting-star/creative_check.txt
+shooting-star,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 7/10, length CV 0.12",course/cs2680-final/data/raw/gates/shooting-star/character_check.txt
+shooting-star,policy_check,0,ran,0,6,0,7,"X-RIGHTS;Y-ADS-SENS, T-REM-3, I-REC-3;Y-MON-1",verdict=REVIEW,course/cs2680-final/data/raw/gates/shooting-star/policy_check.txt
+shooting-star,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=70.75,course/cs2680-final/data/raw/gates/shooting-star/beatsheet_check.txt
+shooting-star,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/shooting-star/lint_static.txt
+sixteen-sunrises,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/sixteen-sunrises/tells.txt
+sixteen-sunrises,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/sixteen-sunrises/tells_spoken.txt
+sixteen-sunrises,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/sixteen-sunrises/creative_check.txt
+sixteen-sunrises,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 9/11, length CV 0.27",course/cs2680-final/data/raw/gates/sixteen-sunrises/character_check.txt
+sixteen-sunrises,policy_check,0,ran,0,3,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/sixteen-sunrises/policy_check.txt
+sixteen-sunrises,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=71.79,course/cs2680-final/data/raw/gates/sixteen-sunrises/beatsheet_check.txt
+sixteen-sunrises,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/sixteen-sunrises/lint_static.txt
+sneeze-speed,tells,0,ran,0,0,0,0,,words=11;plates=2,course/cs2680-final/data/raw/gates/sneeze-speed/tells.txt
+sneeze-speed,tells_spoken,0,ran,0,1,0,0,self-answered-questions-over-0-6-a-minut,lines=11,course/cs2680-final/data/raw/gates/sneeze-speed/tells_spoken.txt
+sneeze-speed,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/sneeze-speed/creative_check.txt
+sneeze-speed,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 9/11, length CV 0.22",course/cs2680-final/data/raw/gates/sneeze-speed/character_check.txt
+sneeze-speed,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/sneeze-speed/policy_check.txt
+sneeze-speed,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=74.42,course/cs2680-final/data/raw/gates/sneeze-speed/beatsheet_check.txt
+sneeze-speed,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/sneeze-speed/lint_static.txt
+starlings,tells,0,ran,0,0,0,0,,words=9;plates=None,course/cs2680-final/data/raw/gates/starlings/tells.txt
+starlings,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=10,course/cs2680-final/data/raw/gates/starlings/tells_spoken.txt
+starlings,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/starlings/creative_check.txt
+starlings,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.27",course/cs2680-final/data/raw/gates/starlings/character_check.txt
+starlings,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/starlings/policy_check.txt
+starlings,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=59.06,course/cs2680-final/data/raw/gates/starlings/beatsheet_check.txt
+starlings,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/starlings/lint_static.txt
+stick-earth,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/stick-earth/tells.txt
+stick-earth,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/stick-earth/tells_spoken.txt
+stick-earth,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/stick-earth/creative_check.txt
+stick-earth,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.33",course/cs2680-final/data/raw/gates/stick-earth/character_check.txt
+stick-earth,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/stick-earth/policy_check.txt
+stick-earth,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=73.27,course/cs2680-final/data/raw/gates/stick-earth/beatsheet_check.txt
+stick-earth,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/stick-earth/lint_static.txt
+strongest-animal,tells,0,ran,0,0,0,0,,words=18;plates=3,course/cs2680-final/data/raw/gates/strongest-animal/tells.txt
+strongest-animal,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/strongest-animal/tells_spoken.txt
+strongest-animal,creative_check,0,ran,0,2,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton N----N-----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/strongest-animal/creative_check.txt
+strongest-animal,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.33",course/cs2680-final/data/raw/gates/strongest-animal/character_check.txt
+strongest-animal,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/strongest-animal/policy_check.txt
+strongest-animal,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=71.25,course/cs2680-final/data/raw/gates/strongest-animal/beatsheet_check.txt
+strongest-animal,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/strongest-animal/lint_static.txt
+sun-winter,tells,0,ran,0,0,0,0,,words=16;plates=3,course/cs2680-final/data/raw/gates/sun-winter/tells.txt
+sun-winter,tells_spoken,0,ran,0,0,0,0,,lines=11,course/cs2680-final/data/raw/gates/sun-winter/tells_spoken.txt
+sun-winter,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton --N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/sun-winter/creative_check.txt
+sun-winter,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"11 lines; first person 0, stance 0, reaction 0, plain statements 10/11, length CV 0.26",course/cs2680-final/data/raw/gates/sun-winter/character_check.txt
+sun-winter,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/sun-winter/policy_check.txt
+sun-winter,beatsheet_check,0,ran,0,0,0,0,,plan_beats=14;plan_duration_s=64.21,course/cs2680-final/data/raw/gates/sun-winter/beatsheet_check.txt
+sun-winter,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/sun-winter/lint_static.txt
+taller-morning,tells,0,ran,0,0,0,0,,words=13;plates=3,course/cs2680-final/data/raw/gates/taller-morning/tells.txt
+taller-morning,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/taller-morning/tells_spoken.txt
+taller-morning,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/taller-morning/creative_check.txt
+taller-morning,character_check,0,ran,0,3,0,0,EVEN-SHAPE;NO-I;NO-TAKE,"9 lines; first person 0, stance 1, reaction 1, plain statements 2/9, length CV 0.22",course/cs2680-final/data/raw/gates/taller-morning/character_check.txt
+taller-morning,policy_check,0,ran,0,3,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/taller-morning/policy_check.txt
+taller-morning,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=62.73,course/cs2680-final/data/raw/gates/taller-morning/beatsheet_check.txt
+taller-morning,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/taller-morning/lint_static.txt
+ten-percent-brain,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/ten-percent-brain/tells.txt
+ten-percent-brain,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/ten-percent-brain/tells_spoken.txt
+ten-percent-brain,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/ten-percent-brain/creative_check.txt
+ten-percent-brain,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/ten-percent-brain/character_check.txt
+ten-percent-brain,policy_check,0,ran,0,3,0,7,Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/ten-percent-brain/policy_check.txt
+ten-percent-brain,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=66.88,course/cs2680-final/data/raw/gates/ten-percent-brain/beatsheet_check.txt
+ten-percent-brain,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/ten-percent-brain/lint_static.txt
+tongue-map,tells,0,ran,0,0,0,0,,words=13;plates=2,course/cs2680-final/data/raw/gates/tongue-map/tells.txt
+tongue-map,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/tongue-map/tells_spoken.txt
+tongue-map,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ---------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/tongue-map/creative_check.txt
+tongue-map,character_check,0,ran,0,4,0,0,NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.28",course/cs2680-final/data/raw/gates/tongue-map/character_check.txt
+tongue-map,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/tongue-map/policy_check.txt
+tongue-map,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=66.92,course/cs2680-final/data/raw/gates/tongue-map/beatsheet_check.txt
+tongue-map,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/tongue-map/lint_static.txt
+trees-vs-stars,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/trees-vs-stars/tells.txt
+trees-vs-stars,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-are-3-words-or;more-than-5-of-sentences-open-with-So,lines=8,course/cs2680-final/data/raw/gates/trees-vs-stars/tells_spoken.txt
+trees-vs-stars,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -N---N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/trees-vs-stars/creative_check.txt
+trees-vs-stars,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"8 lines; first person 0, stance 2, reaction 0, plain statements 6/8, length CV 0.05",course/cs2680-final/data/raw/gates/trees-vs-stars/character_check.txt
+trees-vs-stars,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/trees-vs-stars/policy_check.txt
+trees-vs-stars,beatsheet_check,0,ran,0,0,0,0,,plan_beats=10;plan_duration_s=70.63,course/cs2680-final/data/raw/gates/trees-vs-stars/beatsheet_check.txt
+trees-vs-stars,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/trees-vs-stars/lint_static.txt
+tunguska-1908,tells,0,ran,0,0,0,0,,words=73;plates=13,course/cs2680-final/data/raw/gates/tunguska-1908/tells.txt
+tunguska-1908,tells_spoken,0,ran,0,1,0,0,under-12-of-sentences-reach-16-words-spe,lines=11,course/cs2680-final/data/raw/gates/tunguska-1908/tells_spoken.txt
+tunguska-1908,creative_check,0,ran,0,3,0,0,NEAR-OPENINGS;NO-CHOICES;SAME-SKELETON,skeleton rtrtrrNFArtt; CHOICES 0/7; openings 10,course/cs2680-final/data/raw/gates/tunguska-1908/creative_check.txt
+tunguska-1908,character_check,1,ran,1,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-LINE,"11 lines; first person 0, stance 0, reaction 0, plain statements 11/11, length CV 0.33",course/cs2680-final/data/raw/gates/tunguska-1908/character_check.txt
+tunguska-1908,policy_check,0,ran,0,4,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/tunguska-1908/policy_check.txt
+tunguska-1908,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=47.68,course/cs2680-final/data/raw/gates/tunguska-1908/beatsheet_check.txt
+tunguska-1908,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/tunguska-1908/lint_static.txt
+turkey-sleepy,tells,0,ran,0,0,0,0,,words=28;plates=8,course/cs2680-final/data/raw/gates/turkey-sleepy/tells.txt
+turkey-sleepy,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/turkey-sleepy/tells_spoken.txt
+turkey-sleepy,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/turkey-sleepy/creative_check.txt
+turkey-sleepy,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/turkey-sleepy/character_check.txt
+turkey-sleepy,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/turkey-sleepy/policy_check.txt
+turkey-sleepy,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=64.76,course/cs2680-final/data/raw/gates/turkey-sleepy/beatsheet_check.txt
+turkey-sleepy,lint_static,1,ran,3,0,0,0,DETERMINISM,determinism=3;raw_cue=0,course/cs2680-final/data/raw/gates/turkey-sleepy/lint_static.txt
+venus-hotter,tells,0,ran,0,0,0,0,,words=28;plates=9,course/cs2680-final/data/raw/gates/venus-hotter/tells.txt
+venus-hotter,tells_spoken,0,ran,0,0,0,0,,lines=12,course/cs2680-final/data/raw/gates/venus-hotter/tells_spoken.txt
+venus-hotter,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----NN----NN; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/venus-hotter/creative_check.txt
+venus-hotter,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"12 lines; first person 0, stance 3, reaction 0, plain statements 8/12, length CV 0.18",course/cs2680-final/data/raw/gates/venus-hotter/character_check.txt
+venus-hotter,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/venus-hotter/policy_check.txt
+venus-hotter,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=71.88,course/cs2680-final/data/raw/gates/venus-hotter/beatsheet_check.txt
+venus-hotter,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/venus-hotter/lint_static.txt
+voyager-distance,tells,0,ran,0,0,0,0,,words=43;plates=10,course/cs2680-final/data/raw/gates/voyager-distance/tells.txt
+voyager-distance,tells_spoken,0,ran,0,2,0,0,more-than-5-of-sentences-open-with-So;under-12-of-sentences-reach-16-words-spe,lines=9,course/cs2680-final/data/raw/gates/voyager-distance/tells_spoken.txt
+voyager-distance,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/voyager-distance/creative_check.txt
+voyager-distance,character_check,0,ran,0,6,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"9 lines; first person 0, stance 0, reaction 0, plain statements 8/9, length CV 0.16",course/cs2680-final/data/raw/gates/voyager-distance/character_check.txt
+voyager-distance,policy_check,0,ran,0,1,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/voyager-distance/policy_check.txt
+voyager-distance,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=62.50,course/cs2680-final/data/raw/gates/voyager-distance/beatsheet_check.txt
+voyager-distance,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/voyager-distance/lint_static.txt
+water-bear-space,tells,0,ran,0,0,0,0,,words=20;plates=4,course/cs2680-final/data/raw/gates/water-bear-space/tells.txt
+water-bear-space,tells_spoken,0,ran,0,0,0,0,,lines=9,course/cs2680-final/data/raw/gates/water-bear-space/tells_spoken.txt
+water-bear-space,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/water-bear-space/creative_check.txt
+water-bear-space,character_check,0,ran,0,7,0,0,ALL-DECLARATIVE;EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE;SAME-OPENER,"9 lines; first person 0, stance 0, reaction 0, plain statements 9/9, length CV 0.23",course/cs2680-final/data/raw/gates/water-bear-space/character_check.txt
+water-bear-space,policy_check,0,ran,0,2,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/water-bear-space/policy_check.txt
+water-bear-space,beatsheet_check,0,ran,0,0,0,0,,plan_beats=11;plan_duration_s=70.50,course/cs2680-final/data/raw/gates/water-bear-space/beatsheet_check.txt
+water-bear-space,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/water-bear-space/lint_static.txt
+whale-heart,tells,0,ran,0,0,0,0,,words=14;plates=2,course/cs2680-final/data/raw/gates/whale-heart/tells.txt
+whale-heart,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/whale-heart/tells_spoken.txt
+whale-heart,creative_check,0,ran,0,4,0,0,NO-CHOICES;STOCK-COMPARISON,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/whale-heart/creative_check.txt
+whale-heart,character_check,0,ran,0,5,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 8/10, length CV 0.15",course/cs2680-final/data/raw/gates/whale-heart/character_check.txt
+whale-heart,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/whale-heart/policy_check.txt
+whale-heart,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=71.63,course/cs2680-final/data/raw/gates/whale-heart/beatsheet_check.txt
+whale-heart,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/whale-heart/lint_static.txt
+whale-sleep,tells,0,ran,0,0,0,0,,words=31;plates=7,course/cs2680-final/data/raw/gates/whale-sleep/tells.txt
+whale-sleep,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/whale-sleep/tells_spoken.txt
+whale-sleep,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/whale-sleep/creative_check.txt
+whale-sleep,character_check,0,ran,0,5,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-STANCE;NO-TAKE,"10 lines; first person 0, stance 0, reaction 0, plain statements 10/10, length CV 0.32",course/cs2680-final/data/raw/gates/whale-sleep/character_check.txt
+whale-sleep,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/whale-sleep/policy_check.txt
+whale-sleep,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=72.00,course/cs2680-final/data/raw/gates/whale-sleep/beatsheet_check.txt
+whale-sleep,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/whale-sleep/lint_static.txt
+wombat-cubes,tells,0,ran,0,0,0,0,,words=27;plates=8,course/cs2680-final/data/raw/gates/wombat-cubes/tells.txt
+wombat-cubes,tells_spoken,0,ran,0,0,0,0,,lines=13,course/cs2680-final/data/raw/gates/wombat-cubes/tells_spoken.txt
+wombat-cubes,creative_check,0,skipped-no-beats,0,0,0,0,,,course/cs2680-final/data/raw/gates/wombat-cubes/creative_check.txt
+wombat-cubes,character_check,0,skipped-no-lines,0,0,0,0,,,course/cs2680-final/data/raw/gates/wombat-cubes/character_check.txt
+wombat-cubes,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/wombat-cubes/policy_check.txt
+wombat-cubes,beatsheet_check,0,ran,0,0,0,0,,plan_beats=15;plan_duration_s=74.42,course/cs2680-final/data/raw/gates/wombat-cubes/beatsheet_check.txt
+wombat-cubes,lint_static,1,ran,1,0,0,0,RAW-CUE,determinism=0;raw_cue=1,course/cs2680-final/data/raw/gates/wombat-cubes/lint_static.txt
+woodpecker-headache,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/woodpecker-headache/tells.txt
+woodpecker-headache,tells_spoken,0,ran,0,1,0,0,more-than-5-of-sentences-open-with-So,lines=9,course/cs2680-final/data/raw/gates/woodpecker-headache/tells_spoken.txt
+woodpecker-headache,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/woodpecker-headache/creative_check.txt
+woodpecker-headache,character_check,0,ran,0,4,0,0,EVEN-SHAPE;NO-I;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 1, reaction 0, plain statements 7/9, length CV 0.21",course/cs2680-final/data/raw/gates/woodpecker-headache/character_check.txt
+woodpecker-headache,policy_check,0,ran,0,4,0,7,X-RIGHTS;Y-MON-1,verdict=REVIEW,course/cs2680-final/data/raw/gates/woodpecker-headache/policy_check.txt
+woodpecker-headache,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=73.93,course/cs2680-final/data/raw/gates/woodpecker-headache/beatsheet_check.txt
+woodpecker-headache,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/woodpecker-headache/lint_static.txt
+yugo-cheapest-car,tells,0,ran,0,0,0,0,,words=12;plates=2,course/cs2680-final/data/raw/gates/yugo-cheapest-car/tells.txt
+yugo-cheapest-car,tells_spoken,0,ran,0,1,0,0,mean-sentence-length-below-11-words,lines=9,course/cs2680-final/data/raw/gates/yugo-cheapest-car/tells_spoken.txt
+yugo-cheapest-car,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton ----N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/yugo-cheapest-car/creative_check.txt
+yugo-cheapest-car,character_check,0,ran,0,3,0,0,NO-I;NO-REACTION;NO-TAKE,"9 lines; first person 0, stance 2, reaction 0, plain statements 5/9, length CV 0.38",course/cs2680-final/data/raw/gates/yugo-cheapest-car/character_check.txt
+yugo-cheapest-car,policy_check,0,ran,0,0,0,7,,verdict=PASS,course/cs2680-final/data/raw/gates/yugo-cheapest-car/policy_check.txt
+yugo-cheapest-car,beatsheet_check,0,ran,0,0,0,0,,plan_beats=12;plan_duration_s=75.00,course/cs2680-final/data/raw/gates/yugo-cheapest-car/beatsheet_check.txt
+yugo-cheapest-car,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/yugo-cheapest-car/lint_static.txt
+zebra-stripes,tells,0,ran,0,0,0,0,,words=10;plates=2,course/cs2680-final/data/raw/gates/zebra-stripes/tells.txt
+zebra-stripes,tells_spoken,0,ran,0,0,0,0,,lines=10,course/cs2680-final/data/raw/gates/zebra-stripes/tells_spoken.txt
+zebra-stripes,creative_check,0,ran,0,1,0,0,NO-CHOICES,skeleton -------N; CHOICES 0/7; openings 0,course/cs2680-final/data/raw/gates/zebra-stripes/creative_check.txt
+zebra-stripes,character_check,0,ran,0,4,0,0,ALL-DECLARATIVE;NO-I;NO-REACTION;NO-TAKE,"10 lines; first person 0, stance 1, reaction 0, plain statements 9/10, length CV 0.30",course/cs2680-final/data/raw/gates/zebra-stripes/character_check.txt
+zebra-stripes,policy_check,0,ran,0,2,0,7,X-RIGHTS,verdict=REVIEW,course/cs2680-final/data/raw/gates/zebra-stripes/policy_check.txt
+zebra-stripes,beatsheet_check,0,ran,0,0,0,0,,plan_beats=13;plan_duration_s=61.45,course/cs2680-final/data/raw/gates/zebra-stripes/beatsheet_check.txt
+zebra-stripes,lint_static,0,ran,0,0,0,0,,determinism=0;raw_cue=0,course/cs2680-final/data/raw/gates/zebra-stripes/lint_static.txt

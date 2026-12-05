@@ -1,0 +1,168 @@
+{
+ "run_id": "full-H02-t1",
+ "arm": "full",
+ "qid": "H02",
+ "trial": 1,
+ "question": "why do we hiccup?",
+ "category": "S",
+ "title": "why do we hiccup?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "you and this tadpole:",
+    "same *hic*"
+   ],
+   "say": "Hic. And the tadpole in the jar did it too.",
+   "picture": "frame one (L1, L2): a lit pond-water jar on a morning windowsill fills the frame, one tadpole hanging mid-water, gold-flecked; behind the curved glass, magnified and bent by the water, a person's throat in profile against the window (no face, no hands); the live clock '0 ms' beside the square. At 0.4 s both jolt on the same frame: the person's throat jumps and the tadpole's throat floor pumps; rings spread across the water's surface and the tadpole bobs. The camera creeps in toward the glass. 'Hic' in the line is the second jolt (about 1.6 s), the tadpole's blink after it the first sign of character"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "diaphragm",
+    "*yanks* down"
+   ],
+   "say": "Slow it down.",
+   "picture": "slow motion (the clock starts at 1/200 speed): the jar's glass acts as a lens and the view pushes through the water into a lit SDF cutaway of the chest behind it, still refracted at the edges; the diaphragm, a warm dome under the lungs, yanks down; a stream of air particles rushes down the windpipe (L1); clock '0' to '18 ms', running slowly"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "vocal cords",
+    "*slam* shut"
+   ],
+   "say": "Then your vocal cords slam shut. That slam is the *hic*.",
+   "picture": "up the windpipe to the larynx: two pale vocal folds swing together and close; the air particles pile into them and bounce (L2, L3); at the instant of closing the clock's digits shake in a ripple of the jar's water and blur, unreadable (the number is held back for the guess); the slam is the transient"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "how long",
+    "*between*?"
+   ],
+   "say": "Guess the gap. I'd have said a blink.",
+   "picture": "the guess (her bet she'll lose): the cutaway freezes, the dome down, the folds shut; two lit tags float up through the water on either side: the gulp and the slam, a thin thread between them; the clock reads '-- ms'"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no voice; three bubble-tags rise in the jar as options, '0.3 s?', '0.1 s?', '0.03 s?' (drawn); slow push-in on the thread; the music drops out under it so the number lands in silence"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "*35* milliseconds"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L4): the thread snaps taut and the clock rolls '18' to '35 ms, gulp to slam'; the '0.03 s?' bubble swells and pops (closest, said nowhere); the square hops; the voice rests; the frozen cutaway holds, dome down, folds shut"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "= *2* frames",
+    "of this video"
+   ],
+   "say": "So much for my blink. Real speed:",
+   "picture": "the felt ratio (L5, ours): the cutaway pulls back out through the glass to the windowsill; the meter flips to '2.1 frames at 60 fps'; then the whole hiccup replays at real speed: on '*speed*' the throat jumps and the tadpole pumps across exactly two frames, gone; a small frame counter in the corner ticks 1, 2 (the risk: the payoff is almost too fast to see)"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "John Newsom Davis timed that in 1970. My hero.",
+   "picture": "the nerd footnote (L6): reflected faintly in the jar's glass, an oscilloscope trace from a 1970 lab draws itself: two spikes, 35 ms apart, labelled 'diaphragm' and 'vocal cords'; the tadpole swims across the reflection and looks at it"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "why block",
+    "your *own* breath?"
+   ],
+   "say": "Gulp, then block it. Looks like a *glitch*.",
+   "picture": "the wrong idea named: the person hiccups again behind the glass; a jagged error-glitch (a few pixels of tear) flickers across the bent throat; the tadpole hiccups too, unbothered; the question is open again"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "a tadpole does it",
+    "*on purpose*"
+   ],
+   "say": "Tadpoles do the same two moves, and for them it's *breathing*.",
+   "picture": "TURN 1 (L7): a hard snap-focus from the person to the tadpole; the camera swings into the water beside it, close and lit: its throat floor pumps down (water in through the mouth), then a tiny door at the top of its windpipe shuts; the same two moves, the same rhythm as b2-b3 (match the cut to the cutaway's pose)"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "water to *gills*",
+    "lungs shut"
+   ],
+   "say": "Gills and lungs at once, so that door keeps the pond out.",
+   "picture": "the literal mechanism, no metaphor nouns (L7): a lit SDF section through the tadpole: water streams over the feathery gills and out; the shut glottis holds two tiny air-filled lungs dry; one stray water particle bumps the shut door and turns away"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "a leftover",
+    "*gill* breath"
+   ],
+   "say": "In 2003, physiologists proposed you kept that move. My money's on *them*.",
+   "picture": "the hypothesis (L8, L13): the camera pulls back through the glass so the tadpole's section and the person's cutaway line up, one in front of the other, the two lit doors side by side; they close on the same frame"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "more CO2,",
+    "*fewer* hics"
+   ],
+   "say": "Raise the carbon dioxide in the air, and both of them calm down together, the tadpole's pumping and your hiccups.",
+   "picture": "the evidence (L9, L10: if S3's text does not confirm the tadpole half, the line becomes 'and the hiccups calm down' and the tadpole only watches): fine CO2 bubbles fizz up through the jar; the tadpole's pumping slows; behind the glass the hiccups space out; a hic counter beside the clock ticks slower"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "hiccuping",
+    "*before* breathing"
+   ],
+   "say": "You did it in the womb, before your first breath of *air*.",
+   "picture": "TURN 2 (L11, no week number): the jar's water warms to dim amber and a lit SDF fetus, curled, floats where the person's throat was, seen through the same glass; it jolts with a hic, small rings in the fluid; the tadpole turns to look at it, side by side through the glass"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "or a *burp*",
+    "for babies?"
+   ],
+   "say": "Not settled, though. Rival idea: it helps nursing babies *burp*.",
+   "picture": "the honest hedge (L12): the amber cools back to teal; a single bubble of swallowed air rises from a baby's stomach drawn simply in the glass's reflection (no face) and pops at the surface; the tadpole bats at the bubble"
+  },
+  {
+   "id": "b16",
+   "plate": [
+    "a gill move",
+    "you *kept*"
+   ],
+   "say": "Best bet: a hiccup is a tadpole's breathing move you never threw out.",
+   "picture": "THE ANSWER (L8, L13): the tadpole and the person's throat hiccup together through the glass, both doors shutting on the same frame; the clock rolls 0 to 35 once more in slow motion; the sendable line"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "So every hic, you're a tadpole, for two *frames*.",
+   "picture": "her line (the signature, L5): real speed again; the person hiccups, and for exactly two frames the bent throat behind the glass and the tadpole are the same lit shape; then back; the tadpole blinks"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "",
+   "picture": "the seam, no voice: the camera eases back out to the windowsill, glass, water still; the morning light returns to frame one's angle; the tadpole drifts back to mid-water, its pose and the water's rings phase-matched to frame 0; last frame = frame 0 within 6/255 (the next hic, at 0.4 s, plays as new)"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why do we hiccup? (eval-h02)\n\nEvery claim the film makes on screen or in Annika's lines, with its primary source. Grades: **A** primary\nread or abstract read; **B** primary cited, confirmed only through a review that cites it (read the primary\nbefore lock); **ours** our arithmetic on a ledger number. A video is never a source.\n\n## Sources\n\n- **S1** Newsom Davis J. \"An experimental study of hiccup.\" *Brain* 1970; 93(4): 851-872. The original\n  measurement of the hiccup's timing (diaphragm and intercostal EMG against glottic closure).\n- **S2** Chang F-Y, Lu C-L. \"Hiccup: mystery, nature and treatment.\" *J Neurogastroenterol Motil* 2012;\n  18(2): 123-130. https://pmc.ncbi.nlm.nih.gov/articles/PMC3504071 (review; carries S1's 35 ms figure).\n- **S3** Straus C, Vasilakos K, Wilson RJA, Oshima T, Zelter M, Derenne J-Ph, Similowski T, Whitelaw WA.\n  \"A phylogenetic hypothesis for the origin of hiccough.\" *BioEssays* 2003; 25(2): 182-188.\n  doi:10.1002/bies.10224 (abstract read).\n- **S4** de Vries JIP, Visser GHA, Prechtl HFR. \"The emergence of fetal behaviour. I. Qualitative aspects.\"\n  *Early Hum Dev* 1982; 7: 301-322; and part II (quantitative), *Early Hum Dev* 1985; 12: 99-120.\n  Onset ranges as summarised by Lancaster University's fetal-behaviour glossary\n  (https://www.lancaster.ac.uk/fas/psych/glossary/hiccups/).\n- **S5** Howes D. \"Hiccups: a new explanation for the mysterious reflex.\" *BioEssays* 2012; 34(6): 451-453.\n  doi:10.1002/bies.201100194.\n- **S6** Kahrilas PJ, Shi G. \"Why do we hiccup?\" *Gut* 1997; 41(5): 712-713 (background only; no claim\n  in the film rests on it alone).\n\n## Claims\n\n| ID | Claim as the film makes it | Where | Source | Grade |\n|---|---|---|---|---|\n| L1 | A hiccup starts with a sudden, hard contraction of the diaphragm (with the inspiratory muscles of the chest wall) that pulls air in | b2 plate \"diaphragm yanks down\", say \"a hard gulp of air\" | S1; S2 (\"forceful contraction of the respiratory muscles\") | B |\n| L2 | The vocal cords (the glottis) then snap shut, stopping the inflow | b3 plate \"vocal cords slam shut\" | S1; S2; S3 abstract (\"glottal closure during inspiration\") | A (S3) |\n| L3 | The closing of the vocal cords is what makes the \"hic\" sound | b3 say \"That slam is the hic.\" | S2 (\"onomatopoeic name that comes from the sound made by the abrupt closure of the vocal cords\") | B |\n| L4 | **THE NUMBER: the vocal cords close about 35 milliseconds after the inspiratory muscles fire** | b6 plate \"35 milliseconds\", meter | S1 (measurement), quoted in S2: \"approximately 35 milliseconds after the forceful contraction of the respiratory muscles\" | B: read S1 pp. 851-872 before lock; if S1 gives a range, the plate keeps \"35\" only if S1 states it |\n| L5 | 35 ms is about two frames of this video (60 fps: one frame = 16.7 ms; 35 / 16.7 = 2.1) | b7 plate \"= 2 frames of this video\", meter 2.1 | ours, on L4 | ours |\n| L6 | John Newsom Davis, a neurologist, measured this; published 1970 | b8 say | S1 (author, year); Newsom Davis was a British neurologist (later Professor of Clinical Neurology, Oxford) | A for authorship and year; B for \"neurologist\" (confirm in S1's affiliation line) |\n| L7 | Tadpoles (bimodal breathers, gills and lungs at once) ventilate their gills with the same pattern: a pump of the throat floor with the glottis shut | b10, b11 | S3 abstract (\"the motor pattern of gill ventilation in bimodal breathers such as most frogs\"; \"glottal closure during inspiration\") | A for the match; B for the \"keeps water out of the lungs\" reading (S3 full text) |\n| L8 | The proposal (2003): the hiccup is a leftover of that gill-ventilation pattern | b12 plate \"a leftover gill breath\", say | S3 abstract (\"hiccough is the expression of archaic motor patterns and particularly the motor pattern of gill ventilation\") | A |\n| L9 | Raising inhaled carbon dioxide inhibits hiccups | b13 | S3 abstract (\"inhibited when the concentration of inhaled CO2 is increased\") | A |\n| L10 | Raised carbon dioxide also suppresses gill ventilation in tadpoles (the parallel S3 draws) | b13 \"both calm down\" | S3 (full text; the abstract says hiccup's features \"match\" the gill pattern) | B: confirm in S3's text before lock, else b13's line becomes \"and hiccups calm down\", tadpole picture only |\n| L11 | Hiccups appear in the womb, before breathing movements; there is no air in the womb | b14 | S3 abstract (\"early development in relation to lung ventilation\"); S4: fetal hiccups from 9-11 weeks, fetal breathing movements from 10-16.5 weeks | A (S3), B (S4 via glossary). The film says no week number: the ranges overlap |\n| L12 | The question is not settled: a rival idea says hiccups help nursing mammals bring up swallowed air (a burp) | b15 | S5 | A (title and abstract) |\n| L13 | \"Best bet: a tadpole's breathing move\" is Annika's opinion, framed as a bet, not a finding | b12 \"My money's on them\", b16 \"Best bet\" | opinion, resting on S3 against S5 | n/a |\n\n## Kept out (and why)\n\n- Baclofen stops hiccups (S3 abstract): true, but a drug name on a health topic reads as advice and the\n  tadpole half of the parallel needs S3's full text. Cut.\n- Newsom Davis's tracheostomy patient over-breathing from hiccups (S1 via review): a great footnote, second\n  number, too much for 60 s. Caption candidate.\n- \"Hold your breath to cure them\": never advice (platform-policy, health). The film states only L9.\n- Guinness longest bout (68 years): not a primary source, and it is the field's default fact.\n- Any blink duration: Annika's \"I'd have said a blink\" is her wrong guess, not a figure.\n",
+ "read_from": "beats.json"
+}

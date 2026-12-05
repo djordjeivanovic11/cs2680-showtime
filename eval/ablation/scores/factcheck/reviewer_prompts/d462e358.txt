@@ -1,0 +1,32 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do traffic jams appear out of nowhere?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d462e358	1	1	plate	why do / traffic jams / appear from nowhere?									
+d462e358	2	1	say	No crash. No lights. No roadworks. And still, the cars stop.									
+d462e358	3	2	plate	22 cars / 230 m loop	22 230								
+d462e358	4	2	say	A real experiment in Japan. Every driver was told to cruise at thirty, nice and steady. You're car twenty-two.	thirty twenty two								
+d462e358	5	3	say	For a while, perfect. Then one driver up ahead eases off. Barely.	one								
+d462e358	6	4	say	The car behind brakes a little more. The next, more again.									
+d462e358	7	5	say	By the time it reaches you, whoever started it is long gone. You stop anyway.									
+d462e358	8	6	plate	cause: / nobody									
+d462e358	9	6	say	So there's no cause up front. The jam is the braking itself, passed back car to car.									
+d462e358	10	7	plate	20 km/h / backward	20								
+d462e358	11	7	say	Every car moves forward. The jam rolls the other way, at about the speed real highway jams do.									
+d462e358	12	8	say	I'm Annika, and I'm nerdy about this. Here's the fix.									
+d462e358	13	9	say	In a later test, one car in twenty-one just held a steady speed instead of copying every brake.	one twenty one								
+d462e358	14	10	say	The waves faded. Hard braking nearly vanished. A trained human doing the same cut it by three quarters.	three								
+d462e358	15	11	say	Take that one car away, and twenty-two cars stop for nothing again.	one twenty two								
+d462e358	16	12	plate	why do / traffic jams / appear from nowhere?									
+

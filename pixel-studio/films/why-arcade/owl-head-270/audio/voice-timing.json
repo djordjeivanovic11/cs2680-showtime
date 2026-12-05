@@ -1,0 +1,117 @@
+{
+ "lines": [
+  {
+   "id": "b1",
+   "text": "Turn your head as far as it goes. That's about eighty degrees.",
+   "start": 0.1,
+   "end": 4.262,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b3",
+   "text": "An owl keeps going, round to its own tail.",
+   "start": 5,
+   "end": 8.412,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b4",
+   "text": "Your eyes are round, so you can roll them to look sideways.",
+   "start": 9.2,
+   "end": 12.992,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b5",
+   "text": "An owl's eyes are long tubes, held in place by rings of bone.",
+   "start": 13.4,
+   "end": 18.16,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b6",
+   "text": "They barely move, so the owl turns its whole head instead.",
+   "start": 18.8,
+   "end": 23.189,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b8",
+   "text": "Your neck has seven bones, and it stops about here.",
+   "start": 24.2,
+   "end": 27.987,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b9",
+   "text": "An owl has fourteen, twice as many, so it keeps twisting.",
+   "start": 28.4,
+   "end": 32.931,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b11",
+   "text": "It can't spin a full circle, though.",
+   "start": 35.7,
+   "end": 37.862,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b12",
+   "text": "But a twist that big could pinch the blood going to its brain.",
+   "start": 38.7,
+   "end": 42.566,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b13",
+   "text": "An artery to its brain runs through holes in these bones.",
+   "start": 43.4,
+   "end": 47.041,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b14",
+   "text": "Each hole is about ten times wider than the artery.",
+   "start": 47.7,
+   "end": 51.052,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b15",
+   "text": "The artery just slides when the neck twists, instead of getting squeezed.",
+   "start": 51.8,
+   "end": 56.18,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b16",
+   "text": "And near its head, pools of spare blood keep the brain and eyes fed while the owl turns.",
+   "start": 56.6,
+   "end": 62.616,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b18",
+   "text": "Now turn your head again and see how far you get.",
+   "start": 64.5,
+   "end": 67.48,
+   "estimated": false,
+   "kind": "narrator"
+  }
+ ],
+ "note": "the narrator's lines on the film's clock (from the beat plan and the measured line lengths)"
+}

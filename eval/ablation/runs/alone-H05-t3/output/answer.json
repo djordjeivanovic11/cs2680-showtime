@@ -1,0 +1,103 @@
+{
+ "title": "Why Do Onions Make You Cry? It Takes 2 Enzymes",
+ "beats": [
+  {
+   "plate": [
+    "Why do onions make you cry?"
+   ],
+   "say": "Why does chopping an onion make you cry?",
+   "picture": "Extreme close-up, side light: a knife comes down on a whole yellow onion. A tear rolls down the cook's cheek in slow motion."
+  },
+  {
+   "plate": [
+    "A whole onion = no tears"
+   ],
+   "say": "A whole onion won't do it. You can hold one up to your eye and nothing happens.",
+   "picture": "A person holds an uncut onion right next to their open eye, calm, and shrugs. No tears."
+  },
+  {
+   "plate": [
+    "Cutting breaks open cells"
+   ],
+   "say": "The trouble starts when the knife breaks open the onion's cells.",
+   "picture": "Macro shot of the blade slicing through onion layers. A cutaway animation zooms in to show tiny cells bursting open and their contents spilling out."
+  },
+  {
+   "plate": [
+    "Inside: sulfur fuel + enzymes",
+    "Kept apart until you cut"
+   ],
+   "say": "Inside, sulfur compounds and enzymes are normally kept apart. Cutting mixes them together.",
+   "picture": "Animation: yellow 'sulfur' dots sit in one compartment and blue 'enzyme' scissors in another. A crack appears and the two flood together."
+  },
+  {
+   "plate": [
+    "Enzyme #1: alliinase"
+   ],
+   "say": "The first enzyme, alliinase, breaks the sulfur compounds into reactive pieces.",
+   "picture": "Animation: blue scissors labeled 'alliinase' snip the yellow dots into smaller orange fragments."
+  },
+  {
+   "plate": [
+    "Enzyme #2: tear-factor synthase"
+   ],
+   "say": "Then a second enzyme, discovered in 2002, turns those pieces into the tear-making gas.",
+   "picture": "Animation: a green enzyme labeled 'LFS' grabs the orange fragments and turns them into wispy purple gas molecules that float upward."
+  },
+  {
+   "plate": [
+    "It takes",
+    "2 enzymes"
+   ],
+   "say": "That's the answer: it takes two enzymes working one after the other.",
+   "picture": "Bold full-screen graphic: a big '2' with the two enzyme icons side by side and an arrow from enzyme 1 to enzyme 2 to the purple gas."
+  },
+  {
+   "plate": [
+    "Gas: syn-propanethial-S-oxide"
+   ],
+   "say": "The gas is called syn-propanethial-S-oxide. It drifts up from the cutting board toward your face.",
+   "picture": "Real footage with a light purple overlay: a faint haze rises from freshly chopped onion toward the cook's eyes."
+  },
+  {
+   "plate": [
+    "Eyes sense it \u2192 tears wash it away"
+   ],
+   "say": "Nerves in your eyes sense the irritant, and your tear glands flush it out.",
+   "picture": "Animated cross-section of an eye: purple molecules land on the surface, a nerve lights up, and tears well up and wash the molecules away. Cut to the cook blinking and wiping their eyes."
+  },
+  {
+   "plate": [
+    "Block enzyme #2 \u2192 fewer tears?"
+   ],
+   "say": "The researchers suggested that switching off that second enzyme could give us an onion that doesn't make you cry.",
+   "picture": "Animation: a red 'X' stamps over the green LFS enzyme. The purple gas disappears, and a cartoon onion sits next to dry, smiling eyes."
+  },
+  {
+   "plate": [
+    "Onion tears = 2 enzymes",
+    "Source: Imai et al., Nature 2002"
+   ],
+   "say": "So onion tears come from two enzymes and one gas. Follow for more everyday science.",
+   "picture": "Final shot: a neatly chopped onion on the board. The cook, eyes dry, looks into the camera with the '2 enzymes' graphic and the source on screen."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Onion tears need 2 enzymes. Alliinase acts on the sulfur compounds, and a second enzyme that had not been found before, lachrymatory-factor synthase (LFS), makes the tear-causing compound. The tear factor does not form on its own as a by-product of alliinase.",
+   "source": "Imai S., Tsuge N., Tomotake M., Nagatome Y., Sawada H., Nagata T., Kumagai H., 'Plant biochemistry: An onion enzyme that makes the eyes water', Nature 419:685, 2002, https://www.nature.com/articles/419685a (PubMed: https://pubmed.ncbi.nlm.nih.gov/12384686/)"
+  },
+  {
+   "claim": "The LFS enzyme was discovered and reported in 2002.",
+   "source": "Imai S. et al., 'Plant biochemistry: An onion enzyme that makes the eyes water', Nature 419:685, 2002, https://www.nature.com/articles/419685a"
+  },
+  {
+   "claim": "The authors suggested that suppressing the LFS gene could produce an onion that causes fewer tears.",
+   "source": "Imai S. et al., 'Plant biochemistry: An onion enzyme that makes the eyes water', Nature 419:685, 2002, https://www.nature.com/articles/419685a"
+  },
+  {
+   "claim": "Cutting breaks open the onion's cells and releases enzymes and sulfur compounds. This produces syn-propanethial-S-oxide, a gas that irritates the eye, and tear glands release tears to flush it away.",
+   "source": "Library of Congress, Science Reference Section, 'Why does chopping an onion make you cry?', Everyday Mysteries, https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/"
+  }
+ ]
+}

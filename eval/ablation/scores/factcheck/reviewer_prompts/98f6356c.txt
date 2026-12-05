@@ -1,0 +1,45 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+98f6356c	1	1	plate	why doesn't / she stick?									
+98f6356c	2	1	say	She's laying glue and patting it with her foot.									
+98f6356c	3	2	plate	dry spokes / sticky spiral									
+98f6356c	4	2	say	The usual answer: she only steps where it's dry.									
+98f6356c	5	3	plate	she touches it. / on purpose.									
+98f6356c	6	3	say	Watch her build: that back leg taps the glue again and again.									
+98f6356c	7	4	plate	hundreds of taps / per web									
+98f6356c	8	4	say	Arachnologists call it leg four. It never gets a day off.	four								
+98f6356c	9	5	plate	1 m? 5 m? / 20 m?	1 5 20								
+98f6356c	10	5	say	Quick guess: how much glue line goes into one web?	one								
+98f6356c	11	7	plate	one web, on average: / 23.2 m of glue line	23.2 one								
+98f6356c	12	8	plate	nearly a tennis court									
+98f6356c	13	8	say	Flypaper you could serve an ace down, and she lives on it.									
+98f6356c	14	9	plate	oil? hair? / tiptoes?									
+98f6356c	15	9	say	I bet oily feet. Turns out it's all three, which feels like cheating.	three								
+98f6356c	16	10	plate	branched hairs									
+98f6356c	17	10	say	Her legs are a thicket, so the glue only gets the tips.									
+98f6356c	18	11	plate	drip-tip hairs									
+98f6356c	19	11	say	Each one ends in a point, and the drop slides down and falls.	one								
+98f6356c	20	12	plate	dab. lift. / never drag.									
+98f6356c	21	12	say	Watch that leg: in, out, like the line's hot.									
+98f6356c	22	13	plate	+ a non-stick coat									
+98f6356c	23	13	say	So there is something on her legs. Partial credit to me.									
+98f6356c	24	14	plate	no coat?									
+98f6356c	25	14	say	They washed legs in hexane, a solvent, and pressed them to the glue.									
+98f6356c	26	15	plate	it sticks.									
+98f6356c	27	16	plate	less contact. / less grip.									
+98f6356c	28	16	say	Tip-only hairs, dabs not drags, and the coat does the rest.									
+98f6356c	29	17	say	She builds the one thing that should catch her, and strolls across.	one								
+

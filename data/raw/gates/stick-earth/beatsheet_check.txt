@@ -1,0 +1,21 @@
+# Beat sheet: how did a stick measure the earth?
+
+12 beats · 73.27 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.65 (15) | how did a / stick measure / *the earth*? |  | frame one: bright noon on a white stone terrace above a blue sea; close on a stone bowl sundial, its upright pointer throwing a short shadow inside the bowl; a bearded man in a pale tunic leans over it, squinting, then looks up at the sun and blinks |
+| b2 | 8.65 | 2.88 (5) |  |  | pull back and up: the man beside his bowl on the terrace, columns, a palm, sails on the sea to the horizon; he shades his eyes and looks south; labels 'eratosthenes', 'alexandria' |
+| b3 | 11.54 | 9.81 (17) |  |  | the camera climbs over the terrace and flies south up the Nile: the green delta, the river through sand; it comes down in Syene on another stone bowl among red rocks and palms, the sun straight overhead; its pointer has no shadow at all; a girl peers in; labels 'syene', 'no shadow' |
+| b4 | 21.35 | 6.35 (11) |  |  | cut back to the Alexandria bowl from above at the same moment: the pointer's shadow lies across the bowl's floor; the man points at it |
+| b5 | 27.69 | 7.50 (13) |  |  | the near half of the bowl slides away so the bowl is seen in section: the pointer, the sun's ray past its tip, the shadow's arc on the bowl; a lit wedge opens from the pointer's tip over the shadow; the wedge steps round the bowl's circle, fifty to the turn; label 'reconstruction' |
+| b6 | 35.19 | 3.46 (6) | *1/50* / of a circle |  | the number holds: the lit wedge on the pointer and its shadow, the man's face beside the bowl looking from it to us; small label '7.2° today (360 ÷ 50)' |
+| b7 | 38.65 | 8.65 (15) |  |  | pull out from the bowl, up through the sky to the whole globe, Egypt on its edge; sunlight comes in as parallel lines; one runs straight down Syene's pointer to the earth's centre, Alexandria's pointer leans away from its ray by the lit wedge; the same wedge opens at the centre between the two towns; label 'not to scale' |
+| b8 | 47.31 | 5.19 (9) |  |  | close on the edge of the globe: the road from Syene to Alexandria lights up as a short arc on the ground; labels 'syene', 'alexandria' |
+| b9 | 52.50 | 6.35 (11) |  |  | pull back to the whole globe; the arc repeats round the globe's edge, one after another, as the meter counts to fifty; the ring closes |
+| b10 | 58.85 | 8.08 (14) |  |  | the ring holds round the globe as the globe turns Egypt toward us; the meter reads 250,000 stades; then the camera falls back toward Alexandria |
+| b11 | 66.92 | 4.04 (7) |  |  | the terrace again: the man at his bowl, the short shadow; frame one's view and pose |
+| b12 | 70.96 | 2.31 (4) |  |  | close (overlay) |
+
+No plate problems.
+

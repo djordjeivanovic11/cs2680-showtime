@@ -1,0 +1,19 @@
+# Beat sheet: why is the statue of liberty green?
+
+10 beats · 65.26 s · 114 BPM (0.526 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.37 (14) | why is the statue / of liberty *green*? |  | frame one: New York harbour on a bright 1886 morning; the statue in penny-brown copper, low angle, the sun glinting across her robe; gulls; the meter years outside 0; a ferry of waving people crosses below; a big penny flips up beside her face on 'like a penny' |
+| b2 | 7.37 | 4.74 (9) |  |  | push in on her shoulder: the skin's riveted copper sheets, a glint sweeps across them; a sheet's edge shows how thin it is (label copper) |
+| b3 | 12.11 | 6.84 (13) |  |  | rain clouds roll over the harbour, rain on her face; the ferry passengers put up umbrellas; the copper loses its shine and darkens; the meter years outside starts to tick |
+| b4 | 18.95 | 6.84 (13) |  |  | turn 1: the time-lapse orbit round her: suns and rains flicker past, green streaks run down from the folds, the green spreads until she is green all over; the meter climbs to 30 |
+| b5 | 25.79 | 7.89 (15) |  |  | a painter on the ferry holds up a brush, a passenger shakes her head; cut to a close of the skin: a cross-section of a copper sheet, the green crust growing on its outside as raindrops land (labels copper, green crust) |
+| b6 | 33.68 | 6.32 (12) |  |  | turn 2: a scrubbing brush rubs a patch of the cross-section back to brown; rain hits the bare patch and wears it thinner, while beside it the green crust shrugs the rain off |
+| b7 | 40.00 | 8.42 (16) |  |  | pull back to the whole green statue on her pedestal from the ferry, tilt up from her toes to the torch (the meter climbs to 151 ft), then dive into the skin at her torch arm |
+| b8 | 48.42 | 4.74 (9) | about *two pennies* / thick |  | the number: the cross-section of her skin, the copper sheet with its green crust; two pennies stack beside it, the same thickness; the meter copper skin 2.4 mm; the square hops |
+| b9 | 53.16 | 8.42 (16) |  |  | the cross-section holds: the green crust a thin skin on top of the thick copper (labels green crust, copper); pull out of the skin to the green statue at golden evening with the ferry crowd waving |
+| b10 | 61.58 | 3.68 (7) |  |  | close (overlay): frame one again (the brown statue of 1886), collapsed into the square |
+
+No plate problems.
+

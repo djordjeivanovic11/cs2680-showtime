@@ -1,0 +1,20 @@
+# Beat sheet: how far away is the horizon?
+
+11 beats · 72.86 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.50 (14) | how far away is / the *horizon?* |  | frame one: a watcher on bright sand at the water's edge, a small steam boat with a face bobbing beside them, a parasol, a lifeguard's chair, a cliff with a lighthouse; the camera rises from the sand to the watcher's eye line and the sea's edge; a dotted line runs out to it with '? km'; cut to the boat's face, eager |
+| b2 | 7.50 | 4.29 (8) |  |  | the boat toots and sets off past the first buoy of the ruler (a buoy every kilometre); behind the boat, low on the water: the beach shrinking, the watcher waving; the live number counts km out |
+| b3 | 11.79 | 6.96 (13) |  |  | the side view, labelled 'not to scale': the beach on top of a round sea, the watcher small on it, the boat sailing down the curve past the buoys; the camera swings from over the watcher's shoulder out to the side |
+| b4 | 18.75 | 8.04 (15) |  |  | the side view, closer: a straight dashed line from the watcher's eyes skims the water and touches it at one point, marked; beyond it the sea falls under the line; the boat nears the mark; cut to the boat's face looking at the mark ahead |
+| b5 | 26.79 | 6.96 (13) |  |  | from the watcher's eye line: the boat small on the water, riding up to the sea's edge; 'eyes 1.7 m up' beside the watcher; the last buoys tick past; the boat reaches the edge |
+| b6 | 33.75 | 3.75 (7) | about *4.7 km* / to the horizon |  | the number: the boat sits exactly on the sea's edge, whole, tiny, its smoke a dot; held; the square hops |
+| b7 | 37.50 | 6.96 (13) |  |  | turn one: a long lens on the edge: the boat keeps going and goes under from the bottom up, the hull, the cabin, the funnel, the smoke last; cut to the side view: the boat below the dashed line, behind the bulge of the sea, looking back, worried |
+| b8 | 44.46 | 10.71 (20) |  |  | turn two: the watcher climbs the lifeguard's chair, the camera rising with them: the sea's edge slides out and the funnel pops back up, 'eyes 4 m: 7 km'; then the cliff top by the lighthouse: the whole boat sits on the water again with sea behind it, '30 m: 20 km'; the boat cheers |
+| b9 | 55.18 | 6.43 (12) |  |  | an airliner over the sea, the Earth's edge a soft curve far below and ahead; through a cabin window the sea, clouds and coast down to the edge; '10 km up: 360 km' |
+| b10 | 61.61 | 8.04 (15) |  |  | the beach again from the side view: the dashed line lifts a hair and bends over the curve, the touch point slides a little further, 'air bends light: a little further'; the boat steams home along the buoys, the number runs back to zero; the opening shot, running up to frame one |
+| b11 | 69.64 | 3.21 (6) |  |  | close (overlay) over frame one |
+
+No plate problems.
+

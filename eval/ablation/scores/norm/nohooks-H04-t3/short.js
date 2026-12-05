@@ -1,0 +1,20 @@
+export const BEATS = [
+  { id: "b1", plate: ["spiders don't stick", "to their *webs*?"] },
+  { id: "b2", plate: ["dry spokes.", "sticky *spiral*."] },
+  { id: "b3", plate: [] },
+  { id: "b4", plate: [] },
+  { id: "b5", plate: [] },
+  { id: "b6", plate: [] },
+  { id: "b7", plate: ["hairs + *coating*"] },
+  { id: "b8", plate: ["how many *shoves*", "per web?"] },
+  { id: "b9", plate: [] },
+  { id: "b10", plate: ["about *1,500*", "per leg, per web"] },
+  { id: "b11", plate: [] },
+  { id: "b12", plate: ["washed feet", "*stick*"] },
+  { id: "b13", plate: [] },
+  { id: "b14", plate: [] },
+  { id: "b15", plate: [] },
+  { id: "b16", plate: [] },
+  { id: "b17", plate: [] },
+];
+export default { beats: BEATS };

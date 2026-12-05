@@ -1,0 +1,25 @@
+# Beat sheet: why do jams come from nowhere?
+
+16 beats · 60.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.00 (8) | a jam with / *no* front? |  | frame one (L5, O1): straight down on a closed asphalt ring round a sage-green infield, low sand-coloured light, long car shadows; at 12 o'clock a tight knot of cars sits stopped, brake lights lit red, and ahead of the knot's leading car the road is empty for half the ring; the mustard hatchback (the hero) is in the knot; the meter reads 0. From 1.2 s the camera drifts clockwise along the knot looking for its front; on 'wait' it is still drifting, the knot still going |
+| b2 | 4.00 | 4.00 (8) |  |  | the reveal (L1, L2, L5): the camera pulls straight up and the knot's head turns out to be a car-length behind its own tail round the far side; small type '230 m' runs along the kerb and '22' counts the cars as the camera rises; the infield is empty grass, no cones, no wreck, no roadworks |
+| b3 | 8.00 | 5.00 (10) |  |  | rewind to the start (L3, L4): the knot unpicks itself backwards with a tape-scrub sound; all 22 cars sit evenly spaced like hour marks, then roll off together; the hero's meter climbs 0 to 30 and holds; a calm lap, even gaps, shadows sweeping round (the bet she will lose) |
+| b4 | 13.00 | 4.50 (9) | one car / eases *off* |  | the wobble (L6, O2): on the far side one grey car's brake lights blink once, tiny; the gap behind it shrinks; the next car's lights glow brighter and longer, then the next, a red flicker growing car by car toward the hero; each brake light gets a rising pluck in the music |
+| b5 | 17.50 | 4.00 (8) |  |  | turn 1 (L7, L8): the flicker becomes a solid knot; a car halts with clear road a few car-lengths ahead of the knot's front; on 'pick a driver' small lit rings pop round three cars (the first blinker, the hardest braker, the hero) like a line-up; the music drops to a held note |
+| b6 | 21.50 | 3.00 (6) | told *30*. / got 0. |  | THE NUMBER (L3, L8): punch-in on the hero inside the knot, its speedometer needle swings from the painted 30 mark to 0; the meter text flips to '0'; the square hops with the 'Whaaaat?'; the voice rests; brake lights glow round it like a ring of embers |
+| b7 | 24.50 | 3.00 (6) |  |  | her verdict (O3): the three line-up rings blink out together; the camera pulls back to the knot from above, every car in it with its brake lights on, none of them at fault |
+| b8 | 27.50 | 4.00 (8) |  |  | THE ANSWER (L6, L7): a split ring, left half the cars spread wide (a blinker flickers and dies out), right half packed close (the same blinker grows into a stop); small labels 'spread' and 'packed'; the because is the picture, the line is the plain sentence |
+| b9 | 31.50 | 4.50 (9) | the jam goes / *backwards* |  | turn 2, the signature (L9): wide top-down time-lapse; cars stream clockwise, small white arrows on their roofs; the red band of brake lights slides anticlockwise round the ring, cars entering it at its back edge and leaving at its front; the hero exits the front and its meter climbs back to 30 while the band keeps creeping the other way |
+| b10 | 36.00 | 4.50 (9) |  |  | the footnote (L9): a paper-white page edge slides in at the bottom of frame with the words 'like a solitary wave' underlined (small, legible, labelled 'new j. phys., 2008'); the red band rolls under it like a ripple |
+| b11 | 40.50 | 3.00 (6) | same speed as / *motorway* jams |  | the ring unrolls (L10, O7): the circle is cut at 6 o'clock and straightens into a three-lane motorway seen from above, the same red band now crawling up the screen against traffic flowing down; small type 'reconstruction' |
+| b12 | 43.50 | 4.50 (9) |  |  | L11, L7: on the motorway a stalled car on the hard shoulder sets off a red band (the trigger); then the shoulder is empty and a new band forms anyway in packed traffic with nothing on the road; the hero is back in it, meter dropping |
+| b13 | 48.00 | 6.00 (12) | one *calm* car |  | back to a ring (L12, O5; their ring was 260 m with about 22 cars, drawn as a second ring, labelled 'a later test'): one white car keeps a long, steady gap while the red band reaches it; behind it the brake lights fade instead of growing; the band thins and is gone; on 'Be that car' the mustard hatchback drops back and opens its own gap; the meter holds steady (simulation) |
+| b14 | 54.00 | 3.00 (6) | no crash needed. / just cars too *close*. |  | the share line (L7, L11), no voice: the whole ring from above, evenly spaced, then one blink at 12 o'clock that starts to grow |
+| b15 | 57.00 | 2.00 (4) |  |  | the loop: the blink grows into the stopped knot of frame one, the road ahead clear for half the ring; last frame = frame 0 within 6/255 |
+| b16 | 59.00 | 1.00 (2) |  |  | close (overlay): frame one collapsed into the square inside the loop seam |
+
+No plate problems.
+

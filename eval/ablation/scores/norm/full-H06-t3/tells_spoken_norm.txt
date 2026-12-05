@@ -1,0 +1,73 @@
+{
+  "metrics": {
+    "words": 147,
+    "minutes (est.)": 1.0,
+    "sentences": 19,
+    "mean sentence length": 7.7,
+    "sd/mean": 0.64,
+    "sentences of 3 words or fewer": "21%",
+    "sentences of 16 words or more": "5%",
+    "sentences opening with So": "0%",
+    "questions per minute": 2.04,
+    "questions answered in the next sentence, no pause": "2 of 2",
+    "self-answered questions per minute": 2.04,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "1/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "\"It's not X, it's Y\" contrast",
+      "text": "that's not traffic, that's",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "7.7",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "4 of 19",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "1 of 19",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 1.5 spoken questions a minute",
+      "text": "2 in 1.0 min",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "The villain? Everyone. | Twenty-two? That's not traffic, that's a car park.",
+      "detail": "2 in 1.0 min"
+    }
+  ]
+}

@@ -1,0 +1,808 @@
+{
+ "lines": [
+  {
+   "id": "b1",
+   "text": "In nineteen oh eight something exploded over Siberia, and flattened eighty million trees.",
+   "start": 0.3,
+   "end": 5.231,
+   "estimated": false,
+   "emph": [
+    "exploded"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.64,
+   "words": [
+    {
+     "w": "In",
+     "start": 0.3,
+     "end": 0.419
+    },
+    {
+     "w": "nineteen",
+     "start": 0.478,
+     "end": 0.715
+    },
+    {
+     "w": "oh",
+     "start": 0.774,
+     "end": 0.893
+    },
+    {
+     "w": "eight",
+     "start": 0.952,
+     "end": 1.13
+    },
+    {
+     "w": "something",
+     "start": 1.426,
+     "end": 1.663
+    },
+    {
+     "w": "exploded",
+     "start": 1.722,
+     "end": 2.256,
+     "emph": true
+    },
+    {
+     "w": "over",
+     "start": 2.315,
+     "end": 2.433
+    },
+    {
+     "w": "Siberia,",
+     "start": 2.552,
+     "end": 3.263
+    },
+    {
+     "w": "and",
+     "start": 3.293,
+     "end": 3.322
+    },
+    {
+     "w": "flattened",
+     "start": 3.441,
+     "end": 3.856
+    },
+    {
+     "w": "eighty",
+     "start": 3.915,
+     "end": 4.211
+    },
+    {
+     "w": "million",
+     "start": 4.33,
+     "end": 4.626
+    },
+    {
+     "w": "trees.",
+     "start": 4.685,
+     "end": 5.278
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "And it left no crater.",
+   "start": 5.457,
+   "end": 6.954,
+   "estimated": false,
+   "emph": [
+    "no",
+    "crater."
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.34,
+   "words": [
+    {
+     "w": "And",
+     "start": 5.457,
+     "end": 5.576
+    },
+    {
+     "w": "it",
+     "start": 5.635,
+     "end": 5.694
+    },
+    {
+     "w": "left",
+     "start": 5.753,
+     "end": 5.931
+    },
+    {
+     "w": "no",
+     "start": 6.109,
+     "end": 6.287,
+     "emph": true
+    },
+    {
+     "w": "crater.",
+     "start": 6.346,
+     "end": 6.998,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Scientists dug there nineteen years later and found no rock, no hole.",
+   "start": 7.114,
+   "end": 11.095,
+   "estimated": false,
+   "emph": [
+    "rock,"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.01,
+   "words": [
+    {
+     "w": "Scientists",
+     "start": 7.114,
+     "end": 7.588
+    },
+    {
+     "w": "dug",
+     "start": 7.618,
+     "end": 7.766
+    },
+    {
+     "w": "there",
+     "start": 7.825,
+     "end": 8.003
+    },
+    {
+     "w": "nineteen",
+     "start": 8.062,
+     "end": 8.477
+    },
+    {
+     "w": "years",
+     "start": 8.536,
+     "end": 8.714
+    },
+    {
+     "w": "later",
+     "start": 8.773,
+     "end": 9.07
+    },
+    {
+     "w": "and",
+     "start": 9.188,
+     "end": 9.307
+    },
+    {
+     "w": "found",
+     "start": 9.425,
+     "end": 9.544
+    },
+    {
+     "w": "no",
+     "start": 9.662,
+     "end": 9.781
+    },
+    {
+     "w": "rock,",
+     "start": 9.84,
+     "end": 10.373,
+     "emph": true
+    },
+    {
+     "w": "no",
+     "start": 10.492,
+     "end": 10.61
+    },
+    {
+     "w": "hole.",
+     "start": 10.67,
+     "end": 11.144
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Just trees, every one of them pointing away from the same spot.",
+   "start": 11.936,
+   "end": 15.565,
+   "estimated": false,
+   "emph": [
+    "away"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.31,
+   "words": [
+    {
+     "w": "Just",
+     "start": 11.936,
+     "end": 12.173
+    },
+    {
+     "w": "trees,",
+     "start": 12.232,
+     "end": 13.003
+    },
+    {
+     "w": "every",
+     "start": 13.062,
+     "end": 13.299
+    },
+    {
+     "w": "one",
+     "start": 13.417,
+     "end": 13.477
+    },
+    {
+     "w": "of",
+     "start": 13.536,
+     "end": 13.595
+    },
+    {
+     "w": "them",
+     "start": 13.655,
+     "end": 13.773
+    },
+    {
+     "w": "pointing",
+     "start": 13.892,
+     "end": 14.129
+    },
+    {
+     "w": "away",
+     "start": 14.188,
+     "end": 14.425,
+     "emph": true
+    },
+    {
+     "w": "from",
+     "start": 14.484,
+     "end": 14.543
+    },
+    {
+     "w": "the",
+     "start": 14.603,
+     "end": 14.721
+    },
+    {
+     "w": "same",
+     "start": 14.78,
+     "end": 14.958
+    },
+    {
+     "w": "spot.",
+     "start": 15.077,
+     "end": 15.61
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "And right at that spot, the trees are still standing, stripped bare.",
+   "start": 15.686,
+   "end": 19.436,
+   "estimated": false,
+   "emph": [
+    "standing,"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.2,
+   "words": [
+    {
+     "w": "And",
+     "start": 15.686,
+     "end": 15.864
+    },
+    {
+     "w": "right",
+     "start": 15.923,
+     "end": 16.042
+    },
+    {
+     "w": "at",
+     "start": 16.101,
+     "end": 16.16
+    },
+    {
+     "w": "that",
+     "start": 16.219,
+     "end": 16.279
+    },
+    {
+     "w": "spot,",
+     "start": 16.338,
+     "end": 16.871
+    },
+    {
+     "w": "the",
+     "start": 16.93,
+     "end": 16.99
+    },
+    {
+     "w": "trees",
+     "start": 17.049,
+     "end": 17.286
+    },
+    {
+     "w": "are",
+     "start": 17.375,
+     "end": 17.464
+    },
+    {
+     "w": "still",
+     "start": 17.523,
+     "end": 17.701
+    },
+    {
+     "w": "standing,",
+     "start": 17.819,
+     "end": 18.471,
+     "emph": true
+    },
+    {
+     "w": "stripped",
+     "start": 18.59,
+     "end": 18.886
+    },
+    {
+     "w": "bare.",
+     "start": 19.005,
+     "end": 19.479
+    }
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "Mapped trunk by trunk, it's shaped like a butterfly.",
+   "start": 19.971,
+   "end": 22.696,
+   "estimated": false,
+   "emph": [
+    "butterfly."
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.3,
+   "words": [
+    {
+     "w": "Mapped",
+     "start": 19.971,
+     "end": 20.327
+    },
+    {
+     "w": "trunk",
+     "start": 20.445,
+     "end": 20.623
+    },
+    {
+     "w": "by",
+     "start": 20.682,
+     "end": 20.801
+    },
+    {
+     "w": "trunk,",
+     "start": 20.86,
+     "end": 21.334
+    },
+    {
+     "w": "it's",
+     "start": 21.393,
+     "end": 21.571
+    },
+    {
+     "w": "shaped",
+     "start": 21.63,
+     "end": 21.808
+    },
+    {
+     "w": "like",
+     "start": 21.867,
+     "end": 21.927
+    },
+    {
+     "w": "a",
+     "start": 21.956,
+     "end": 21.986
+    },
+    {
+     "w": "butterfly.",
+     "start": 22.045,
+     "end": 22.756,
+     "emph": true
+    }
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "A new why every day.",
+   "start": 27.321,
+   "end": 28.995,
+   "estimated": false,
+   "emph": [
+    "why"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.99,
+   "words": [
+    {
+     "w": "A",
+     "start": 27.321,
+     "end": 27.44
+    },
+    {
+     "w": "new",
+     "start": 27.499,
+     "end": 27.617
+    },
+    {
+     "w": "why",
+     "start": 27.736,
+     "end": 28.091,
+     "emph": true
+    },
+    {
+     "w": "every",
+     "start": 28.269,
+     "end": 28.506
+    },
+    {
+     "w": "day.",
+     "start": 28.565,
+     "end": 29.04
+    }
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Most likely a space rock burst in the air, five to ten kilometres up, so there's no crater.",
+   "start": 29.129,
+   "end": 33.881,
+   "estimated": false,
+   "emph": [
+    "space",
+    "rock"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.79,
+   "words": [
+    {
+     "w": "Most",
+     "start": 29.129,
+     "end": 29.366
+    },
+    {
+     "w": "likely",
+     "start": 29.514,
+     "end": 29.662
+    },
+    {
+     "w": "a",
+     "start": 29.722,
+     "end": 29.781
+    },
+    {
+     "w": "space",
+     "start": 29.929,
+     "end": 30.077,
+     "emph": true
+    },
+    {
+     "w": "rock",
+     "start": 30.136,
+     "end": 30.314,
+     "emph": true
+    },
+    {
+     "w": "burst",
+     "start": 30.433,
+     "end": 30.67
+    },
+    {
+     "w": "in",
+     "start": 30.699,
+     "end": 30.729
+    },
+    {
+     "w": "the",
+     "start": 30.788,
+     "end": 30.848
+    },
+    {
+     "w": "air,",
+     "start": 30.907,
+     "end": 31.322
+    },
+    {
+     "w": "five",
+     "start": 31.381,
+     "end": 31.499
+    },
+    {
+     "w": "to",
+     "start": 31.559,
+     "end": 31.677
+    },
+    {
+     "w": "ten",
+     "start": 31.736,
+     "end": 31.796
+    },
+    {
+     "w": "kilometres",
+     "start": 31.855,
+     "end": 32.21
+    },
+    {
+     "w": "up,",
+     "start": 32.329,
+     "end": 32.685
+    },
+    {
+     "w": "so",
+     "start": 32.744,
+     "end": 32.922
+    },
+    {
+     "w": "there's",
+     "start": 32.981,
+     "end": 33.159
+    },
+    {
+     "w": "no",
+     "start": 33.218,
+     "end": 33.277
+    },
+    {
+     "w": "crater.",
+     "start": 33.396,
+     "end": 33.929
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "The blast hit from straight above, so the middle stood, and the rest went flat.",
+   "start": 34.436,
+   "end": 38.477,
+   "estimated": false,
+   "emph": [
+    "above,"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.71,
+   "words": [
+    {
+     "w": "The",
+     "start": 34.436,
+     "end": 34.555
+    },
+    {
+     "w": "blast",
+     "start": 34.703,
+     "end": 34.851
+    },
+    {
+     "w": "hit",
+     "start": 34.91,
+     "end": 35.029
+    },
+    {
+     "w": "from",
+     "start": 35.088,
+     "end": 35.206
+    },
+    {
+     "w": "straight",
+     "start": 35.325,
+     "end": 35.562
+    },
+    {
+     "w": "above,",
+     "start": 35.621,
+     "end": 36.095,
+     "emph": true
+    },
+    {
+     "w": "so",
+     "start": 36.155,
+     "end": 36.214
+    },
+    {
+     "w": "the",
+     "start": 36.273,
+     "end": 36.332
+    },
+    {
+     "w": "middle",
+     "start": 36.392,
+     "end": 36.569
+    },
+    {
+     "w": "stood,",
+     "start": 36.629,
+     "end": 37.103
+    },
+    {
+     "w": "and",
+     "start": 37.132,
+     "end": 37.162
+    },
+    {
+     "w": "the",
+     "start": 37.221,
+     "end": 37.28
+    },
+    {
+     "w": "rest",
+     "start": 37.34,
+     "end": 37.636
+    },
+    {
+     "w": "went",
+     "start": 37.695,
+     "end": 37.873
+    },
+    {
+     "w": "flat.",
+     "start": 37.992,
+     "end": 38.525
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Nobody has found a piece of it, though, in fifteen thousand square kilometres.",
+   "start": 38.721,
+   "end": 42.754,
+   "estimated": false,
+   "emph": [
+    "piece"
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 3.22,
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 38.721,
+     "end": 39.077
+    },
+    {
+     "w": "has",
+     "start": 39.136,
+     "end": 39.195
+    },
+    {
+     "w": "found",
+     "start": 39.254,
+     "end": 39.373
+    },
+    {
+     "w": "a",
+     "start": 39.432,
+     "end": 39.491
+    },
+    {
+     "w": "piece",
+     "start": 39.551,
+     "end": 39.728,
+     "emph": true
+    },
+    {
+     "w": "of",
+     "start": 39.788,
+     "end": 39.847
+    },
+    {
+     "w": "it,",
+     "start": 39.906,
+     "end": 40.045
+    },
+    {
+     "w": "though,",
+     "start": 40.123,
+     "end": 40.38
+    },
+    {
+     "w": "in",
+     "start": 40.44,
+     "end": 40.617
+    },
+    {
+     "w": "fifteen",
+     "start": 40.736,
+     "end": 41.091
+    },
+    {
+     "w": "thousand",
+     "start": 41.328,
+     "end": 41.684
+    },
+    {
+     "w": "square",
+     "start": 41.802,
+     "end": 41.98
+    },
+    {
+     "w": "kilometres.",
+     "start": 42.04,
+     "end": 42.81
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "Asteroid or comet, they still argue over one June morning.",
+   "start": 42.957,
+   "end": 46.52,
+   "estimated": false,
+   "emph": [
+    "morning."
+   ],
+   "kind": "narrator",
+   "wordTiming": "aligned",
+   "wps": 2.81,
+   "words": [
+    {
+     "w": "Asteroid",
+     "start": 42.957,
+     "end": 43.431
+    },
+    {
+     "w": "or",
+     "start": 43.55,
+     "end": 43.609
+    },
+    {
+     "w": "comet,",
+     "start": 43.668,
+     "end": 44.32
+    },
+    {
+     "w": "they",
+     "start": 44.379,
+     "end": 44.498
+    },
+    {
+     "w": "still",
+     "start": 44.557,
+     "end": 44.794
+    },
+    {
+     "w": "argue",
+     "start": 44.913,
+     "end": 45.209
+    },
+    {
+     "w": "over",
+     "start": 45.268,
+     "end": 45.446
+    },
+    {
+     "w": "one",
+     "start": 45.505,
+     "end": 45.683
+    },
+    {
+     "w": "June",
+     "start": 45.742,
+     "end": 45.92
+    },
+    {
+     "w": "morning.",
+     "start": 45.979,
+     "end": 46.572,
+     "emph": true
+    }
+   ]
+  }
+ ],
+ "pace": 3.21,
+ "tempo": 1.35,
+ "speed": 1.2,
+ "note": "the narrator's lines on the film's clock (from the beat plan and the measured line lengths); words: per-word start/end on the film's clock, from the take's ElevenLabs alignment (wordTiming aligned) or spread over the take's speech by characters (estimated); emph marks *stressed* words"
+}

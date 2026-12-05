@@ -1,0 +1,2 @@
+CHARACTER SCAN films/why-arcade/dog-head-tilt/short.js (skills/character): 11 lines; first person 1, stance 1, reaction 1, plain statements 7/11, length CV 0.31
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines

@@ -1,0 +1,35 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+1490f03d	1	1	plate	why do we / hiccup?									
+1490f03d	2	1	say	Hic! Your body just tried to take a breath, then slammed the door on it.									
+1490f03d	3	2	say	First the diaphragm, the big muscle under your lungs, jerks down and air rushes in.									
+1490f03d	4	3	say	Then your vocal cords snap shut on that air. The snap is the hic.									
+1490f03d	5	4	plate	try it: / sniff + clamp									
+1490f03d	6	4	say	Try it: sniff in fast and clamp your throat shut. You just faked a hiccup.									
+1490f03d	7	5	say	What sets off a real one? A stomach stretched fast: big meals, fizzy drinks, gulped air.	one								
+1490f03d	8	6	plate	stomach → brain / → hic									
+1490f03d	9	6	say	Nerves report it to your brain, and your brain fires the jerk and the snap by itself.									
+1490f03d	10	7	say	Most fits stop on their own. Charles Osborne's started in nineteen twenty-two, weighing a hog.	nineteen twenty two								
+1490f03d	11	8	plate	68 years / of hiccups	68								
+1490f03d	12	8	say	He hiccupped through two marriages and eight kids.	two eight								
+1490f03d	13	9	plate	but why / have it?									
+1490f03d	14	9	say	I'm Annika, and here's what nobody's settled: why have this reflex at all?									
+1490f03d	15	10	say	You were hiccupping before you were born, and newborns do it more than anyone.									
+1490f03d	16	11	say	One idea: it's a baby's burp, pulling swallowed air up out of a stomach full of milk.	one								
+1490f03d	17	12	say	Another: it's an old breathing move from animals with gills, like tadpoles.									
+1490f03d	18	13	plate	why do we / hiccup?									
+1490f03d	19	13	say	So next time it gets you, blame a tadpole.									
+

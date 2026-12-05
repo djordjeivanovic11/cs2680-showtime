@@ -1,0 +1,22 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9547fe4b	1	1	plate	why do we / hiccup?		N	N	n/a			model:claude-opus-5-5	0.5	
+9547fe4b	2	1	say	That jolt starts under your lungs. A muscle there just fired without asking you.		Y	N	supported		Kahrilas & Shi 1997, Why do we hiccup? Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+9547fe4b	3	2	plate	diaphragm		N	N	n/a			model:claude-opus-5-5		
+9547fe4b	4	2	say	Your diaphragm yanks down, and air rushes in.		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+9547fe4b	5	3	plate	vocal cords		N	N	n/a			model:claude-opus-5-5		
+9547fe4b	6	3	say	Then your vocal cords slam shut on it. Air hitting that shut door makes the hic.		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+9547fe4b	7	4	plate	stretched / stomach		N	N	n/a			model:claude-opus-5-5		Label for the trigger claim; graded at item 8
+9547fe4b	8	4	say	What sets it off? A stretched stomach, for one: fizzy drinks, or eating fast.	one	Y	N	unsupported	unsourced		model:claude-opus-5-5		"Triggers (stomach stretch, fizzy drinks, eating fast) are folk/clinical associations; none of the key's primary sources supports them. ""one"" is not a figure"
+9547fe4b	9	5	plate	brainstem		N	N	n/a			model:claude-opus-5-5		
+9547fe4b	10	5	say	Nerves carry that stretch up to your brainstem, to a hiccup circuit of its own.		Y	N	unsupported	unsourced		model:claude-opus-5-5		The key lists a brainstem centre in the reflex arc, but no primary source for the arc was opened (owner-to-confirm). Stomach stretch as the input signal has no source
+9547fe4b	11	6	say	It fires the diaphragm and the vocal cords, one right after the other.	one	Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+9547fe4b	12	7	plate	one reflex / on repeat	one	Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+9547fe4b	13	7	say	So that's why you hiccup: a stretch trips that circuit, and it keeps firing for a while.		Y	N	unsupported	unsourced		model:claude-opus-5-5		Gives stomach stretch as the general cause of hiccups; no primary source in the key supports stretch as the trigger
+9547fe4b	14	9	plate	35 ms / pull to slam	35	Y	Y	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		Matches ~35 ms from muscle activation to glottis closure (key accepts 30-40 ms); the figure was seen in secondary excerpts of S1
+9547fe4b	15	9	say	The door shuts so fast the gulp of air does nothing for your breathing.		Y	N	unsupported	unsourced		model:claude-opus-5-5		The key does not say hiccups have no effect on breathing; no primary source named for this
+9547fe4b	16	10	say	I'm Annika. There's a new why here every day.		N	N	n/a			model:claude-opus-5-5		
+9547fe4b	17	11	plate	hiccups / before birth		Y	N	supported		Kamata et al. 2017, J Matern Fetal Neonatal Med, doi:10.1080/14767058.2016.1175424; Straus et al. 2003, BioEssays 25(2):182-188	model:claude-opus-5-5		
+9547fe4b	18	11	say	Why the circuit exists, nobody knows. You did this in the womb, long before you breathed air.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224; Howes 2012, BioEssays 34(6):451-453; Kamata et al. 2017, doi:10.1080/14767058.2016.1175424	model:claude-opus-5-5		
+9547fe4b	19	12	plate	gills? / or milk?		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188; Howes 2012, BioEssays 34(6):451-453	model:claude-opus-5-5		
+9547fe4b	20	12	say	One idea: a leftover from ancestors with gills. Another: it pulls air from a nursing baby's stomach, to fit more milk.	one	Y	N	supported		Straus et al. 2003, A phylogenetic hypothesis for the origin of hiccough, BioEssays 25(2):182-188, doi:10.1002/bies.10224; Howes 2012, Hiccups: a new explanation for the mysterious reflex, BioEssays 34(6):451-453, doi:10.1002/bies.201100194	model:claude-opus-5-5		
+9547fe4b	21	13	plate	why do we / hiccup?		N	N	n/a			model:claude-opus-5-5		

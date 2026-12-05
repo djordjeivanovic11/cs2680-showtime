@@ -1,0 +1,4 @@
+CHARACTER SCAN eval/ablation/runs/nogates-H06-t3/output/film/short.js (skills/character): 13 lines; first person 5, stance 1, reaction 0, plain statements 7/13, length CV 0.18
+- WARN NO-I: 5 first-person lines: more than 4 turns the film towards her and away from the fact
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.18): people talk unevenly; let one line be three words and another run on

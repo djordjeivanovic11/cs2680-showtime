@@ -1,0 +1,24 @@
+# Beat sheet: why does lake ice catch fire?
+
+15 beats · 69.64 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.36 (10) | why does lake ice / catch *fire*? |  | frame one, blue hour on a frozen lake: a column of flame already roaring out of a hole in clear black ice, a scientist in a parka at mid distance leaning back with a long lighter pole; spruce shore, snow; the square pops at 0.4 s with a flare of the flame; the flame sways and dies down to a flicker |
+| b2 | 5.36 | 4.29 (8) |  |  | turn 1: the camera tilts down past the scientist's boots to the ice: the flame gutters out over the hole; frost and clear black ice; the eye goes into the ice |
+| b3 | 9.64 | 5.36 (10) |  |  | looking straight down through the clear black ice: white bubble stacks frozen at different depths, lit by the dusk; a glint runs across them; label 'methane' beside one stack |
+| b4 | 15.00 | 5.36 (10) |  |  | the dive: the camera drops through the ice into dark water and down to the mud (the lake cut open like a tank: ice slab on top, water, mud); label 'no oxygen' |
+| b5 | 20.36 | 3.21 (6) |  |  | on the mud, round microbes with faces nibble a sunken dead leaf; one puffs out a tiny bubble; label 'microbes' |
+| b6 | 23.57 | 5.36 (10) |  |  | the camera follows a bubble up through the water; it bumps under the ice and freezes in; more bubbles arrive one under the next and freeze: the stack grows |
+| b7 | 28.93 | 5.89 (11) |  |  | back on the surface at blue hour: the scientist (mid distance) chips the ice over a white stack with an ice chisel, steps back, holds the lighter pole over it: a whoosh, a big column of flame |
+| b8 | 34.82 | 3.21 (6) |  |  | wide: the flame flares sideways in a gust; the scientist leans well back, arm out; the flame lights the snow and the spruces orange for a moment |
+| b9 | 38.04 | 5.89 (11) |  |  | turn 2: high over a Siberian thaw lake at blue hour: snow-white ice with dark open holes along the shore, water churning with bubbles; label 'siberia' |
+| b10 | 43.93 | 6.43 (12) |  |  | the lake cut open again at its shore: a bank of frozen ground with ice wedges, thawing; soil slumps into the water and settles on the mud; the microbes swarm to it, delighted; label 'frozen ground' |
+| b11 | 50.36 | 3.21 (6) |  |  | a bubble rises from the new soil; the camera starts to sink with the soil's layers, downward into the frozen ground |
+| b12 | 53.57 | 4.29 (8) | up to *42,900* years / carbon in the gas |  | the number: the camera digs down through the frozen ground's layers (old roots, ice wedges, grass frozen long ago) while the meter climbs to 42,900; the square hops |
+| b13 | 57.86 | 6.43 (12) |  |  | back up: a bubble of that gas rises out of an open hole into the cold blue air; then the frozen lake at blue hour, the flame flares again over the hole, the scientist at mid distance |
+| b14 | 64.29 | 2.14 (4) |  |  | back to frame one exactly (the loop) |
+| b15 | 66.43 | 3.21 (6) |  |  | close (overlay) |
+
+No plate problems.
+

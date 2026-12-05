@@ -1,0 +1,40 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9a2c0639	1	1	plate	a spider's foot / in her own glue?									
+9a2c0639	2	1	say	Yes, she meant to. Every web, over and over.									
+9a2c0639	3	2	plate	spokes: dry									
+9a2c0639	4	2	say	Tidy answer: she only steps on the dry spokes. It doesn't hold up.									
+9a2c0639	5	3	plate	the spiral: glue									
+9a2c0639	6	3	say	I'm Annika. Watch the back leg: it pulls out the glue line itself. By foot.									
+9a2c0639	7	4	plate	hundreds of touches / every web									
+9a2c0639	8	4	say	Daniel Briceño and William Eberhard filmed it up close in Costa Rica. She never gets stuck.									
+9a2c0639	9	5	plate	drip-tip hairs									
+9a2c0639	10	5	say	Her feet are hairy, and the hairs branch into points, so the glue only gets the tips.									
+9a2c0639	11	6	plate	lets go one / hair at a time	one								
+9a2c0639	12	6	say	And she lifts like peeling tape. Never a yank.									
+9a2c0639	13	7	plate	leg + plain water									
+9a2c0639	14	7	say	Now my favourite experiment: take a leg, give it a bath, and press it back on the glue.									
+9a2c0639	15	8	plate	how much stickier?									
+9a2c0639	16	8	say	My bet? Barely. It's only water.									
+9a2c0639	17	10	plate	rinsed: 2.5x / the grip	2.5								
+9a2c0639	18	11	say	Okay, I lose. Scrub that foot and her web starts to want it.									
+9a2c0639	19	12	plate	non-stick coat									
+9a2c0639	20	12	say	She doesn't stick because her legs are coated, and her hairs only let the glue reach their tips.									
+9a2c0639	21	13	say	Here you get the experiment, not the rumour.									
+9a2c0639	22	14	plate	the coat comes / from?									
+9a2c0639	23	14	say	Where it comes from, they didn't test. After a wash, she pulled every leg through her mouth.									
+9a2c0639	24	15	say	A whole trap, and she lives right in the middle of it.									
+

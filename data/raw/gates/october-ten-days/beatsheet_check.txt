@@ -1,0 +1,20 @@
+# Beat sheet: why is october missing ten days?
+
+11 beats · 65.00 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.89 (16) | why is *october* / missing ten days? |  | frame one: a bedroom at night, a sleeper in a red nightcap, a candle, an arched window with the moon over blue hills and a dome; on the wall a board of 31 day tiles with a vermilion ring on the 4; the window sweeps from night to dawn, the ring jumps ten tiles to the 15, the sleeper sits up, looks at the board and double-takes; labels 'thursday 4 october 1582', then 'friday 15 october 1582' |
+| b2 | 8.89 | 3.33 (6) |  |  | the board close: the ten tiles from 5 to 14 shiver, turn pale and drop a little in their slots, counted one by one; the sleeper leans into frame, staring; label '5 to 14 october' |
+| b3 | 12.22 | 6.67 (12) |  |  | the camera swings to the table by the window: a brass model, the Earth on an arm going round a glowing sun, a brass ring with a notch marked 'spring'; a red calendar pointer rides the ring just behind the Earth; label 'calendar year: 11 minutes too long' |
+| b4 | 18.89 | 5.56 (10) |  |  | the model spins faster and faster, the year counter runs from 325 towards 1582, and the red pointer slips further from the Earth each lap; the counter 'days out of step' climbs; the sleeper watches, head going round; label '1 day every 128 years' |
+| b5 | 24.44 | 6.11 (11) |  |  | the model stops, close on the spring notch: the Earth sits on the notch, labelled '11 march'; the red pointer is ten ticks further round, labelled '21 march'; ten tick marks between them |
+| b6 | 30.56 | 5.56 (10) |  |  | back on the board: the ten tiles from 5 to 14 pop out of their slots one after another and tumble out of the window; the tiles from 15 on slide up to close the gap; the sleeper ducks as they fly past |
+| b7 | 36.11 | 2.78 (5) | *10* days / cut from october 1582 |  | the number: the board with 4 next to 15, held; the square hops |
+| b8 | 38.89 | 8.89 (16) |  |  | a map of western Europe painted on the table top, candle beside it, the sea shimmering: Spain, Portugal and Italy light warm, labelled 'october 1582'; then France, 'december 1582'; Britain stays dark blue while a year label runs from 1582 to 1752, then lights; label 'britain: 1752, 11 days'; the sleeper's head leans in over the map, following |
+| b9 | 47.78 | 8.33 (15) |  |  | the sea: a small boat with a red sail crosses from a white cliff with a date board '1 march' to a harbour wall with a date board '11 march'; the sleeper is aboard, looking from one board to the other; gulls, waves; label 'same day, two dates' |
+| b10 | 56.11 | 5.56 (10) |  |  | the bedroom again at dusk going to night: the sleeper lies back down, the ring is back on the 4, the moon rises; it ends exactly on frame one (the loop) |
+| b11 | 61.67 | 3.33 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,8 @@
+gate,label,films,clean,warnings_only,error_or_block,skipped
+beatsheet_check,beat-sheet plan,112,112,0,0,0
+tells,plate words (tells),112,112,0,0,0
+lint_static,determinism lint,112,108,0,4,0
+tells_spoken,spoken lines (tells),112,58,51,3,0
+policy_check,platform policy,112,12,100,0,0
+creative_check,creativity,112,1,101,0,10
+character_check,character,112,1,90,11,10

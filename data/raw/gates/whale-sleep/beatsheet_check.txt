@@ -1,0 +1,21 @@
+# Beat sheet: why do sperm whales sleep standing up?
+
+12 beats · 72.00 s · 80 BPM (0.750 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (8) | why do sperm / whales sleep / *standing up*? |  | frame one: six sperm whales hang upright in dark green water under a moonlit surface, like standing stones, eyes shut; the camera drifts in among them (0) / low between two of them looking up: blunt heads against the moon's window (3.2) |
+| b2 | 6.00 | 3.75 (5) | *asleep*, probably |  | close on one head: the shut eye, the long thin jaw, the wrinkled skin; one bubble slips from the blowhole and climbs to the surface (0) |
+| b3 | 9.75 | 6.75 (9) | a boat, / *2 metres* away |  | from below: a sailing boat's hull and keel slide across the moon's window over the six heads (0) / level with the heads, the hull passing an arm's length from a shut eye (3.8) |
+| b4 | 16.50 | 5.25 (7) | one *touch* |  | the keel nudges a head: the eye snaps open, bubbles burst (0) / wide: all six tip over and swim off into the dark, flukes pumping (1.7) |
+| b5 | 21.75 | 4.50 (6) |  |  | one whale lying level at the surface stops; its flukes go slack, the tail end sinks and the whole body swings down like a clock hand until it hangs head-up (0) |
+| b6 | 26.25 | 9.00 (12) |  |  | the upright whale, side on: the head lights up from inside, pale gold oil and a pocket of air, the rest of the body dark and heavy; small arrows of light rise from the head, the tail tugs down (0) / close on the glowing head (4.2) |
+| b7 | 35.25 | 5.25 (7) | *59* whales, tagged |  | a whale swims past close, an orange tag on its back blinking (0) / behind it more whales, each with its own blinking tag, heading down into the dark to hunt (2.6) |
+| b8 | 40.50 | 6.75 (9) | *7.1%* of their time, / hanging upright |  | one sleeping whale upright in the middle; a ring of a hundred small lights closes around it, all dark; seven of them light one by one as the meter runs to 7.1 and the square hops (0) / close on the lit slice beside the shut eye (5.0) |
+| b9 | 47.25 | 6.75 (9) | *12 minutes* / at a time |  | the whale rises the last metres, its head breaks the surface and it blows: a burst of bubbles and spray seen from below (0) / it sinks back tail first and hangs upright again; the lit lights of the ring blink in turn (3.6) |
+| b10 | 54.00 | 7.50 (10) |  |  | a small dolphin swims a slow circle past the sleeping whale, half of its head glowing (0) / front on to the whale's blunt head: both sides dark, both eyes shut, the boat's hull sliding by overhead again (4.0) |
+| b11 | 61.50 | 6.00 (8) |  |  | wide and from above the group, looking down the length of six upright bodies into the dark, moonlight on their heads (0) / pull back and down to the level of the opening (3.2) |
+| b12 | 67.50 | 4.50 (6) |  |  | back to frame one exactly (the opening's own shot: the same six standing whales), then the close (overlay) |
+
+No plate problems.
+

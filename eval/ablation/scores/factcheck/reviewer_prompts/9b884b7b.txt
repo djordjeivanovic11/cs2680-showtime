@@ -1,0 +1,40 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do traffic jams appear out of nowhere?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9b884b7b	1	1	plate	traffic jams / from nowhere?									
+9b884b7b	2	1	say	No lights, no crash, and still a jam.									
+9b884b7b	3	2	plate	spot who / started it									
+9b884b7b	4	2	say	I'm Annika, and my money's on the yellow one.	one								
+9b884b7b	5	3	plate	no lights. / no merges.									
+9b884b7b	6	3	say	The drivers were told: drive like it's rush hour, and always catch up.									
+9b884b7b	7	4	plate	each brakes / a bit more									
+9b884b7b	8	4	say	Someone eases off a hair, the car behind brakes harder, and the next one stops.	one								
+9b884b7b	9	5	plate	the jam drives / backwards									
+9b884b7b	10	5	say	Every car goes one way round. The jam goes the other.	one								
+9b884b7b	11	6	say	Yellow? Innocent.									
+9b884b7b	12	7	plate	one car / won't chase	one								
+9b884b7b	13	7	say	So one car got a computer at the wheel, holding one steady speed.	one one								
+9b884b7b	14	8	plate	the ring's / fuel?									
+9b884b7b	15	8	say	I'd say the ring saves a tenth of its fuel. You?									
+9b884b7b	16	10	plate	42.5% / less fuel	42.5								
+9b884b7b	17	11	say	I said a tenth. It's forty-two and a half.	forty two								
+9b884b7b	18	12	plate	a jam is / a wave									
+9b884b7b	19	12	say	That's the why: a jam isn't a place. It's braking, passed backwards car to car.									
+9b884b7b	20	13	say	Stick around. Nobody here chases.									
+9b884b7b	21	14	plate	a human / did it too									
+9b884b7b	22	14	say	In another run, a trained human did the computer's job. Still worked.									
+9b884b7b	23	15	say	So next time you're stuck for no reason, the reason drove off a while ago.									
+9b884b7b	24	16	say	Nobody did anything wrong. I love that, actually.									
+

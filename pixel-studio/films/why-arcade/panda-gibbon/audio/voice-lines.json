@@ -1,0 +1,62 @@
+{
+ "b1": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-8caa72cf7a10e8f3.wav",
+  "tempo": 1.36,
+  "dur": 5.312
+ },
+ "b2": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-bf834daf7af6bad6.wav",
+  "tempo": 1.36,
+  "dur": 4.883
+ },
+ "b3": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-d017972862066b66.wav",
+  "tempo": 1.36,
+  "dur": 4.008
+ },
+ "b4": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-1ab658d345406f69.wav",
+  "tempo": 1.36,
+  "dur": 4.772
+ },
+ "b5": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-c43e84ae54c94c71.wav",
+  "tempo": 1.36,
+  "dur": 5.073
+ },
+ "b7": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-69b3b2655c516dfb.wav",
+  "tempo": 1.36,
+  "dur": 1.647
+ },
+ "b8": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-6c290a69104caa15.wav",
+  "tempo": 1.36,
+  "dur": 4.539
+ },
+ "b9": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-3b10c7b1232c6f71.wav",
+  "tempo": 1.36,
+  "dur": 4.775
+ },
+ "b10": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-165ca1bf1bc6c368.wav",
+  "tempo": 1.36,
+  "dur": 5.001
+ },
+ "b11": {
+  "kind": "narrator",
+  "file": "films/why-arcade/panda-gibbon/audio/tempo/tempo-6952ea00740ad73b.wav",
+  "tempo": 1.36,
+  "dur": 2.837
+ }
+}

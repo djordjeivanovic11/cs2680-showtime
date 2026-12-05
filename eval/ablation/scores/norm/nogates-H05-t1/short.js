@@ -1,0 +1,20 @@
+export const BEATS = [
+  { id: "b1", plate: ["why do onions", "make you *cry*?"] },
+  { id: "b2", plate: ["whole onion:", "*harmless*"] },
+  { id: "b3", plate: [] },
+  { id: "b4", plate: ["cut =", "*mix*"] },
+  { id: "b5", plate: [] },
+  { id: "b6", plate: [] },
+  { id: "b7", plate: ["how *fast*?"] },
+  { id: "b8", plate: ["up to *40 m/s*"] },
+  { id: "b9", plate: [] },
+  { id: "b10", plate: [] },
+  { id: "b11", plate: [] },
+  { id: "b12", plate: ["sharp vs *dull*"] },
+  { id: "b13", plate: ["no cut,", "*no tears*"] },
+  { id: "b14", plate: [] },
+  { id: "b15", plate: [] },
+  { id: "b16", plate: [] },
+  { id: "b17", plate: [] },
+];
+export default { beats: BEATS };

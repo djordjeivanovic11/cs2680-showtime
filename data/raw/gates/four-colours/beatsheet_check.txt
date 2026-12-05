@@ -1,0 +1,22 @@
+# Beat sheet: can you colour any map with 4 colours?
+
+13 beats · 74.40 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.40 (9) | can you colour / any map with / *4 colours?* |  | frame one: an atlas page on a desk, a relief map of made-up countries painted rose, sage and butter, every country with a small face; the one in the middle is unpainted and worried; four paint pots stand behind, the fourth still full; the lens tilts down from the pots onto the map |
+| b2 | 5.40 | 6.00 (10) | neighbours / can't *match* |  | the rule: a blob of rose leaps from its pot into the blank country and floods it; its rose neighbours flinch, a cross marks the shared border and the paint drains out again; sage and butter fail the same way |
+| b3 | 11.40 | 4.80 (8) | four is *always* / enough? |  | the fourth pot: a blob of sky blue leaps in and floods the blank country; it hops, pleased; the meter goes from 3 to 4 colours |
+| b4 | 16.20 | 4.80 (8) |  |  | the lens pulls back and new land rises out of the paper sea all round, each new country flooding with one of the four colours; a fifth pot at the edge keeps its lid on; label 'try it on any map' |
+| b5 | 21.00 | 9.60 (16) |  |  | a sheet of paper stands on the desk beside the map like a signboard, '1879' on it; the countries look up at it; at '1890' it tips over and falls flat |
+| b6 | 30.60 | 9.00 (15) | *1976* |  | turn 1: small pieces of map, each a ring of countries round a middle, lift out of the big map one after another and drift off the page in a line |
+| b7 | 39.60 | 4.20 (7) | *1,834* cases |  | the number: a 1976 machine room, a wall of cabinets with lamps and tape reels; the pieces ride a belt toward a lit arch; the counter runs to 1,834; the voice rests |
+| b8 | 43.80 | 7.80 (13) |  |  | close on the belt: blank pieces go under the arch, lamps ripple, each comes out in four colours with a tick; label 'reconstruction' |
+| b9 | 51.60 | 3.60 (6) |  |  | one big piece with a ring of fourteen stops under the arch; the reels spin, a clock hand on the cabinet sweeps; label 'one hard case: about 25 minutes' |
+| b10 | 55.20 | 4.20 (7) | every case / *passed* |  | turn 2: the last piece through is our country, riding the belt; it comes out sky blue and ticked; every lamp on the wall goes green |
+| b11 | 59.40 | 9.00 (15) | one piece each: / *4 colours* |  | the send line: the big map again, every country painted in four colours and pleased, the fifth pot still shut |
+| b12 | 68.40 | 2.40 (4) |  |  | the new land sinks back and the middle country's paint drains: the map of frame one (the loop) |
+| b13 | 70.80 | 3.60 (6) |  |  | close (overlay) on frame one |
+
+No plate problems.
+

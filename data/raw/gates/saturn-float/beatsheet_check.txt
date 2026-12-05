@@ -1,0 +1,25 @@
+# Beat sheet: would saturn really float?
+
+16 beats · 73.53 s · 102 BPM (0.588 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.71 (8) | would saturn / really *float*? |  | frame one: a sunny bathroom, mint tiles; Saturn (face, butterscotch and cream bands, rings) teeters on the rim of a giant cream clawfoot tub full of aqua water, peering down at its reflection, rings tipping; the meter 'a litre of saturn ??? g' |
+| b2 | 4.71 | 4.71 (8) |  |  | whip to a brass balance on the bath mat: Saturn on one pan; little Earths pour onto the other pan until it balances at 95 (label '95 earths'); Earth (face) on top of the pile |
+| b3 | 9.41 | 3.53 (6) |  |  | Earth hops off the tub rim into the water: plunk, it drops through the aqua, bubbles, lands on the tub floor with a wince |
+| b4 | 12.94 | 5.88 (10) |  |  | turn 1: Saturn cannonballs in: a big splash, it goes under, then bobs up and floats, grinning, rings resting on the water, ripples |
+| b5 | 18.82 | 5.29 (9) |  |  | push into Saturn's bands: the cloud deck opens onto a few hydrogen pairs and helium atoms drifting far apart (labels 'hydrogen', 'helium') |
+| b6 | 24.12 | 5.29 (9) |  |  | down to Earth on the tub floor: it opens like a cutaway, rock around a glowing metal core (labels 'rock', 'metal'); Earth shrugs |
+| b7 | 29.41 | 4.12 (7) |  |  | the weigh-in on the tub's edge: a kitchen scale; a litre jug of water lands on it: the meter reads 1,000 g |
+| b8 | 33.53 | 4.71 (8) |  |  | the jug swaps for a litre jar of swirled butterscotch 'average Saturn': the needle swings back down |
+| b9 | 38.23 | 3.53 (6) | *687 g* per litre / water: 1,000 g |  | the number: the needle stops at 687; the square hops; the jar is dropped in a glass of water and floats |
+| b10 | 41.77 | 5.88 (10) |  |  | turn 2: dive into the floating Saturn: through the cloud tops (label 'no surface'), the gas thickening into a glowing liquid sea as the camera sinks |
+| b11 | 47.65 | 5.29 (9) |  |  | the cutaway: a heavy rock-and-metal core in the middle (label 'rock and metal') |
+| b12 | 52.94 | 5.88 (10) |  |  | pull back out through the layers: the thin outer gas is most of the ball; the meter label 'on average' |
+| b13 | 58.82 | 4.71 (8) |  |  | wide: the tub, the bathroom, Saturn floating; a stamp 'thought experiment'; Saturn shrugs, splashes |
+| b14 | 63.53 | 4.12 (7) |  |  | Saturn floats proudly; Earth glum at the bottom; Saturn climbs back onto the rim, back toward frame one |
+| b15 | 67.65 | 2.35 (4) |  |  | back to frame one exactly (the loop) |
+| b16 | 70.00 | 3.53 (6) |  |  | close (overlay) |
+
+No plate problems.
+

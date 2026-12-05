@@ -1,0 +1,25 @@
+# Beat sheet: what if you drove your car to space?
+
+16 beats · 59.03 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.36 (9) | what if you drove / to *space*? |  | frame one: a sunny four-lane highway through flat green fields, your small lemon-yellow hatchback (no badge) seen low from behind and to the side, already at speed; ahead the road curls up into a smooth ramp that turns vertical and climbs into a cyan sky; at 0.4 s the car's nose tips onto the curve (the square's pop); at 2.2 s a cut to the side: the car rolls through the curve and points straight up, the fields falling away below |
+| b2 | 4.36 | 3.39 (7) |  |  | a rising follow beside the car on its vertical road: a snowy summit ridge with a pale plume of blown snow drops past the car's side window and away below; label 'everest' with a leader to the summit |
+| b3 | 7.74 | 4.36 (9) |  |  | the camera swings round to look past the car's roof at the sky: the cyan fades through deep blue to ink in a few seconds while the road's dashed line keeps sliding past; the first stars come out; below, the curve of the land shows a thin blue edge |
+| b4 | 12.10 | 3.39 (7) |  |  | the car crosses a thin glowing line drawn across the black (label 'space · 100 km'); the camera pulls back to show the whole Earth's curve below, the road a fine yellow-white ribbon rising from it; the trip clock reads 1 h |
+| b5 | 15.48 | 3.87 (8) |  |  | the station (white trusses, gold panels) streaks across the frame left to right in under a second, a blur with a sonic-free hush, right past the car's bonnet; the car rocks in its wake; label 'space station · 400 km'; cut to the car's back window: the station already small |
+| b6 | 19.36 | 3.39 (7) |  |  | inside the car over your shoulder (no hands shown): a dashboard with the trip clock jumping in days, crisp packets and empty bottles floating up off the passenger seat; through the windscreen the grey Moon grows from a coin to a wall; label 'the moon · 160 days' |
+| b7 | 22.74 | 3.87 (8) |  |  | the car small and black against the huge white-gold Sun's face, its sun visor flipped down, the windscreen glowing; three generations of drivers' heads (seen from behind) swap at the wheel in quick jumps; label 'the sun · 171 years' |
+| b8 | 26.61 | 3.39 (7) |  |  | the camera falls far behind: the car is one yellow pixel on a road thinning into the dark, the stars barely moving, one small red star ahead; the trip clock spins up through millions of years; label 'nearest star' |
+| b9 | 30.00 | 3.39 (7) | back at *1 hour* |  | the drop: the music cuts out for two beats on the black; the clock rewinds to 1 h; the car at the space line, the road ends in front of its bumper; it stops, hangs, its tail drops and it begins to fall, the Earth's curve huge below; the music slams back on 'stop' |
+| b10 | 33.39 | 4.84 (10) |  |  | beside the falling car: arrows of pull drawn as a few soft lines toward the Earth, the same length up here as on the highway below (a small inset car on the ground with the same arrow); label 'gravity: 97%' |
+| b11 | 38.23 | 4.84 (10) |  |  | wide over the Earth's limb: the station drawn with its path; a dotted line shows it falling, and the curve of the Earth dropping away just as fast, so the dot circles; a second dotted path, slower, curves down into the ground. The meter switches to speed and climbs from 100 |
+| b12 | 43.06 | 3.39 (7) | *28,000* km/h / sideways |  | the number lands: the station flashes past the camera at full speed, a long streak across the limb; the meter stops at 28,000; the square hops; the voice rests |
+| b13 | 46.45 | 5.32 (11) |  |  | your yellow car tiny beside the streaking station: a little speed line behind the car, a long one behind the station; the car falling away below |
+| b14 | 51.77 | 4.84 (10) |  |  | inside the car over your shoulder: a crisp packet and a coin float in the cabin, the black sky and the blue curve through the windscreen; then the nose tips down and the blue fills the glass |
+| b15 | 56.61 | 1.45 (3) |  |  | the fall ends on the highway: the car drops back onto the ramp and rolls into frame one's pose exactly (the loop) |
+| b16 | 58.06 | 0.97 (2) |  |  | close (overlay) |
+
+No plate problems.
+

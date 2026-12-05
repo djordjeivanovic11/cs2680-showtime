@@ -1,0 +1,26 @@
+# Beat sheet: why do onions make you cry?
+
+17 beats · 64.29 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.75 (7) | why do onions / make you *cry*? |  | frame one: eye level on a scrubbed wooden board in honey morning light, a whole yellow onion with a sleepy innocent face, a chef's knife already raised over it, one big eye peeking in at the top edge of frame; the live meter 'tear gas 0' beside the question; at 0.5 s the knife starts to fall |
+| b2 | 3.75 | 2.14 (4) |  |  | the knife bites through with a hard chop; the onion's eyes pop open; snap up to the eye at the top of frame, which brims instantly and blinks; snap back down |
+| b3 | 5.89 | 3.21 (6) |  |  | slow motion: a bead of onion juice hangs on the blade's edge; the camera slides up to it and the bead becomes a lens, magnifying the cut face into a glassy honeycomb of cells; the onion, in the corner, looks innocent |
+| b4 | 9.11 | 4.29 (8) |  |  | through the lens, one cell fills the frame: a clear inner sac holding small snip-shaped proteins (label 'enzyme'), and outside it, floating golden molecules each with a yellow sulfur bead (label 'sulfur compound'); a thin wall between them. Fallback if the ledger row stays OPEN: the two sit side by side, no sac, and the line reads 'Cutting mixes two things that were waiting: a sulfur compound and an enzyme.' |
+| b5 | 13.39 | 2.68 (5) |  |  | the steel edge crosses the cell like a cliff; the sac tears; snips and golden molecules tumble together |
+| b6 | 16.07 | 3.21 (6) |  |  | close: a snip closes on a golden molecule and cuts it; the piece that comes off glows pale green and wobbles (label 'acid'); a second, then a third |
+| b7 | 19.29 | 4.29 (8) | by *itself*? |  | turn one: the green acid drifts alone; a chalk-drawn dotted arrow sketches itself from the acid to a hazy question-shaped puff, the way a 1970s textbook would draw it; the plate sits on the arrow |
+| b8 | 23.57 | 4.82 (9) | a *second* enzyme |  | the chalk arrow is wiped away; a second, stockier protein (a little press) steps out from behind the snips, catches the green acid and clamps it: out pops a small sharp molecule, three carbons, a sulfur and an oxygen (tiny label 'propanethial s-oxide') |
+| b9 | 28.39 | 4.29 (8) |  |  | pull back through the lens to the board: sharp molecules spark up from the whole cut face like embers; the live meter climbs from 0; the onion gives a slow smug blink |
+| b10 | 32.68 | 5.89 (11) |  |  | the camera rides with one molecule up the 30 cm past the knife hand to the big eye; the molecule lands on the clear surface; tiny nerve endings there flash; cut close: a tear wells at the lid and rolls; the meter tops at 100. Fallback if the ledger row stays OPEN: 'It drifts up into your eyes, and they water to wash it out.' |
+| b11 | 38.57 | 4.29 (8) | ig nobel prize, 2013 |  | a small brass medal on a ribbon drops onto the board beside the onion, wobbling to a stop; the onion squints at it, unimpressed |
+| b12 | 42.86 | 3.75 (7) |  |  | turn two: the cut onion slides out of frame; a tray of tiny black onion seeds slides in under a thin pink beam that rakes across them with a hiss; one seed glows; time-skip: it sprouts and swells into a paler twin onion on the same board, the meter back to 0, label 'tearless onion' |
+| b13 | 46.61 | 2.14 (4) | enzyme 1: *under 1%* |  | the knife falls on the pale twin; through the juice lens we see its cell: the sac nearly empty, one lonely snip; the meter starts to climb, slowly |
+| b14 | 48.75 | 3.75 (7) | *7.5×* less / tear gas |  | the number lands: back on the board, a few faint molecules wisp up from the pale onion and fizzle long before the eye; the meter stops at 13 beside the plate; the square hops with 'Whaaaat?'; the eye at the top of frame stays dry and blinks, surprised |
+| b15 | 52.50 | 3.75 (7) |  |  | twenty little round faces in a neat row (a tasting panel, drawn), each crunching a slice of pale onion, dry-eyed; one gives a tiny thumbs-up with a mitten hand (no fingers to get wrong) |
+| b16 | 56.25 | 5.89 (11) |  |  | the answer as one picture: the first golden onion, whole again on the board, meter back at 0, the knife raised above it, the eye at the top of frame waiting; slow push in toward the raised blade |
+| b17 | 62.14 | 2.14 (4) |  |  | close (overlay): the collapse close, dissolving into the opening frame: whole onion, raised knife, 'tear gas 0' |
+
+No plate problems.
+

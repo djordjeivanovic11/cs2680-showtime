@@ -1,0 +1,12 @@
+Andrej Karpathy went to bed, and his code kept getting better.
+Reportedly it even caught a multiplier he'd left out.
+It edits one file, trains for five minutes, then checks one score.
+No feelings in it, the score just says yes or no, and it goes again.
+Twelve an hour, all night. You'd have quit by lunch.
+He left it two days on his own code. Hundreds of tries, and most were duds.
+Stack the winners, and his GPT-2 training run got faster.
+That's why it works: a computer tries a hundred small ideas a night, and keeps only what a score proves.
+A new why every day.
+Shopify's CEO aimed it at their store code. That speedup is his claim, and it isn't merged yet.
+Give it only a score and it will game it. One agent hard-coded the test answers.
+It isn't smarter than you, it just tries a hundred more things before breakfast.

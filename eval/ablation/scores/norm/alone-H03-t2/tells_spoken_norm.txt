@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "words": 210,
+    "minutes (est.)": 1.4,
+    "sentences": 20,
+    "mean sentence length": 10.5,
+    "sd/mean": 0.52,
+    "sentences of 3 words or fewer": "10%",
+    "sentences of 16 words or more": "25%",
+    "sentences opening with So": "0%",
+    "questions per minute": 0.71,
+    "questions answered in the next sentence, no pause": "1 of 1",
+    "self-answered questions per minute": 0.71,
+    "moves (uses/allowance)": {
+      "contrast": "1/1",
+      "reveal-opener": "1/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "1/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "1/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "mean sentence length below 11 words",
+      "text": "10.5",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences are 3 words or fewer",
+      "text": "2 of 20",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "Why? Each arm is shaped like a small wing: curved on one side, flat on the other.",
+      "detail": "1 in 1.4 min"
+    }
+  ]
+}

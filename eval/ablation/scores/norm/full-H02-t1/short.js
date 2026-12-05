@@ -1,0 +1,22 @@
+export const BEATS = [
+  { id: "b1", plate: ["you and this tadpole:", "same *hic*"] },
+  { id: "b2", plate: ["diaphragm", "*yanks* down"] },
+  { id: "b3", plate: ["vocal cords", "*slam* shut"] },
+  { id: "b4", plate: ["how long", "*between*?"] },
+  { id: "b5", plate: [] },
+  { id: "b6", plate: ["*35* milliseconds"] },
+  { id: "b7", plate: ["= *2* frames", "of this video"] },
+  { id: "b8", plate: [] },
+  { id: "b9", plate: ["why block", "your *own* breath?"] },
+  { id: "b10", plate: ["a tadpole does it", "*on purpose*"] },
+  { id: "b11", plate: ["water to *gills*", "lungs shut"] },
+  { id: "b12", plate: ["a leftover", "*gill* breath"] },
+  { id: "b13", plate: ["more CO2,", "*fewer* hics"] },
+  { id: "b14", plate: ["hiccuping", "*before* breathing"] },
+  { id: "b15", plate: ["or a *burp*", "for babies?"] },
+  { id: "b16", plate: ["a gill move", "you *kept*"] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+  { id: "b19", plate: [] },
+];
+export default { beats: BEATS };

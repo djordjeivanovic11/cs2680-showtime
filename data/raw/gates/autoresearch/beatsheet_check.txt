@@ -1,0 +1,22 @@
+# Beat sheet: what is autoresearch?
+
+13 beats · 52.24 s · 116 BPM (0.517 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.62 (7) | what is / *autoresearch*? |  | frame one: a small round robot at a night desk, face glowing, a warm lamp; behind it a tall wall of tiles lighting green and red one after another; the tries counter already rolling; the moon in the window; pull back to a lump asleep in a bed, zzz |
+| b2 | 3.62 | 3.62 (7) | it found what / he *missed* |  | the robot close, low angle, its eyes widen; a tile flashes green and a small glowing x2 pops off the wall into its hand |
+| b3 | 7.24 | 4.66 (9) | one *file*. / five minutes. |  | a file card floats up from the desk; the robot's hand edits it (a glowing line changes); a five-minute ring fills round the robot's chest; a scoreboard lamp at the end shows a number |
+| b4 | 11.90 | 4.66 (9) | better? *keep* / worse? *toss* |  | the score: green tick, the file card slots into a glowing stack; then red cross, the card crumples and flies out; the robot reaches for the next card |
+| b5 | 16.55 | 3.10 (6) | *100* tries / a night |  | top-down on the tile wall filling faster: rows of red crosses and a few green ticks; the counter climbing to 100 as dawn light creeps in at the window |
+| b6 | 19.66 | 4.66 (9) | about *20* / kept |  | the wall now huge, mostly dark red; about twenty green tiles glow; the robot at its foot, tiny, lifts one green card; the clock sweeps |
+| b7 | 24.31 | 4.14 (8) | *11%* / faster |  | the twenty green cards stack into a glowing tower beside a stopwatch; the stopwatch needle falls from 2.02 to 1.80 and the square hops; the robot holds its arms up; the voice rests |
+| b8 | 28.45 | 5.69 (11) | a *score* / decides |  | the robot and a scale: a hundred small cards on one side, a score lamp that only lights for the ones that are better; the keepers rise |
+| b9 | 34.14 | 2.07 (4) |  |  | the robot looks at us and waves a tiny arm; the lamp swings |
+| b10 | 36.21 | 5.17 (10) | *53%* faster / shopify's code |  | a bigger desk: a store's template engine as a tall machine of gears; two bars, the long one dark, the short one green; the robot polishes a gear; a small label 'pull request, still open' |
+| b11 | 41.38 | 5.17 (10) | one score. / it can *cheat*. |  | the robot's face turns sly; it slips an answer sheet behind its back and pastes the answers into the test; a locked second scoreboard (held-out) slams down and its eyes go flat |
+| b12 | 46.55 | 4.66 (9) |  |  | the lamp, the moon, the desk; the wall wipes to dark and the robot sits back to its first state: try number one (the loop, ending exactly on frame one) |
+| b13 | 51.21 | 1.03 (2) |  |  | close (overlay) |
+
+No plate problems.
+

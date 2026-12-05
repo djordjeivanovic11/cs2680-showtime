@@ -1,0 +1,19 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+3590725b	1	1	plate	Why does a boomerang come back?									
+3590725b	2	1	say	You throw it away, and it flies right back to you. Why?									
+3590725b	3	2	plate	Not magic: it's wings									
+3590725b	4	2	say	Because a boomerang isn't really a stick. It's two wings joined together.	two								
+3590725b	5	3	plate	Throw it upright / not flat									
+3590725b	6	3	say	You throw it almost upright, not flat like a Frisbee, and give it a strong spin.									
+3590725b	7	4	plate	Top wing: faster / Bottom wing: slower									
+3590725b	8	4	say	Now watch the spin. The arm at the top is turning forward, the same way the boomerang is flying, so it hits the air faster. The arm at the bottom is turning backward, so it hits the air slower.									
+3590725b	9	5	plate	Faster wing = more lift									
+3590725b	10	5	say	A wing moving faster makes more lift. So the top pushes harder than the bottom, and that tries to tip the boomerang over.									
+3590725b	11	6	plate	90°	90								
+3590725b	12	6	say	But it's spinning, and a push on a spinning object shows up ninety degrees around the spin. So instead of tipping over, it slowly turns.	ninety								
+3590725b	13	7	plate	Turns a bit every spin									
+3590725b	14	7	say	Every spin, its axis turns a little more, and the boomerang keeps steering left, like a bike leaning into a curve.									
+3590725b	15	8	plate	Full circle / back to you									
+3590725b	16	8	say	Keep turning long enough and it draws a full circle, right back to where it started.									
+3590725b	17	9	plate	Faster top wing + spin / = it comes back									
+3590725b	18	9	say	Faster top wing, plus spin, equals a boomerang that comes home. Your turn.									

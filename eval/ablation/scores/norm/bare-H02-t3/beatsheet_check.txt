@@ -1,0 +1,22 @@
+# Beat sheet: why do we hiccup?
+
+13 beats · 60.00 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | why do we / *hiccup*? |  | frame one: a kid at a kitchen table at night, fridge light warm on one cheek, a glass of fizzy drink with a straw in front; HIC: the shoulders jump, the eyes go wide, a dome of light flashes under the ribs through the shirt; second hic at the end of the line, the kid's look straight down at their own chest (no hands in shot) |
+| b2 | 4.80 | 3.00 (5) | *diaphragm* |  | dive through the shirt into the chest: the lungs glow above a muscle dome; the dome snaps flat and down, the lungs swell, a stream of bright air pours down the windpipe (label: diaphragm) |
+| b3 | 7.80 | 4.80 (8) | *vocal cords* |  | ride the air up the windpipe to the throat: the two vocal cords from above, open like a V; they snap shut, the rushing air piles into them and a ring of sound bursts out of the kid's mouth; cut back to the kid's face jolting on the hic (label: vocal cords) |
+| b4 | 12.60 | 4.20 (7) | *stretched* / stomach |  | x-ray side view: the fizzy drink goes down, the stomach balloons with bubbles right up under the diaphragm dome and presses on it; cut to the bulging stomach wall from inside, bubbles crowding (label: stomach) |
+| b5 | 16.80 | 4.80 (8) | *brainstem* |  | a spark leaves the stomach wall and races up a glowing nerve past the heart and lungs into the neck; the camera follows it up into the base of the brain, where a small cluster lights up apart from the steady breathing rhythm pulsing beside it (labels: nerve, brainstem) |
+| b6 | 21.60 | 4.20 (7) |  |  | from the cluster two sparks shoot back down two nerves: the long one to the diaphragm, the short one to the throat; wide x-ray of the whole kid as both light, diaphragm first, cords a blink later, HIC |
+| b7 | 25.80 | 5.40 (9) | one *reflex* / on repeat |  | the whole loop drawn as one lit path through the x-ray kid, stomach to brainstem to diaphragm and cords; it runs again and again, each lap a hic; cut to the kid's face, annoyed, cheeks puffed, bracing for the next one |
+| b8 | 31.20 | 3.60 (6) |  |  | slow motion, the music drops away: one hic, inside, close; the diaphragm starts down, the air creeps up the windpipe, the cords slide toward each other while the meter counts the milliseconds |
+| b9 | 34.80 | 6.60 (11) | *35* ms / pull to slam |  | the cords meet on the number: a flash, the trapped air bounces off them and the sound ring bursts out; the voice rests through the hop; then the closed cords from above with only a thin wisp of air below them, as the line says it does nothing for breathing |
+| b10 | 41.40 | 3.00 (5) |  |  | back out in the kitchen: the kid mid-hic sloshes the drink, the straw bobbing, the fridge hum; the kid glances at camera between hics |
+| b11 | 44.40 | 5.40 (9) | hiccups / *before birth* |  | push into the warm amber-red glow of a womb: an unborn baby curled in fluid, eyes closed, gives one tiny hiccup jolt; cut closer to the face, calm, then another jolt (label: drawn) |
+| b12 | 49.80 | 6.60 (11) | *gills*? / or *milk*? |  | a tadpole in green pond light pumps water over its gills, its airway clamped shut (label: idea 1); hard cut to a baby with a bottle, a hic, and a bubble of air pulled up out of its full stomach (label: idea 2); the bubble rises toward the top of frame |
+| b13 | 56.40 | 3.60 (6) | why do we / *hiccup*? |  | the bubble pops and the picture is back in the night kitchen: the kid settles to their mark over the fizzy drink, so the last frame is frame one |
+
+No plate problems.
+

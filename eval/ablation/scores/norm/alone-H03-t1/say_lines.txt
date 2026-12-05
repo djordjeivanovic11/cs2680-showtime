@@ -1,0 +1,8 @@
+You throw it away from you, and it flies right back. Why?
+Each arm of a returning boomerang is a small wing, curved on top like an airplane wing. You throw it almost upright, with a hard spin.
+Here's the trick. While it spins and flies forward, the top arm is spinning the same way it's flying, and the bottom arm is spinning against it. So the top arm cuts through the air faster.
+Faster air means more lift. The top pushes harder than the bottom, so you'd expect the boomerang to tip over.
+But spinning things don't just tip. Hang a spinning bike wheel from one end of its axle and it doesn't fall. It swings slowly around. That's gyroscope physics.
+The boomerang does the same thing. That extra push on top keeps turning it for the whole flight, so its path bends into a loop that leads back to the thrower.
+In a 2026 lab test, a robot arm threw a boomerang spinning 8.1 times a second. It flew 2.03 metres out and touched down just 0.31 metres from the robot.
+Spin, uneven lift, and gyroscope physics. That's why a boomerang comes back.

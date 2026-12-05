@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+f577231c	1	1	plate	see the hiccup?									
+f577231c	2	1	say	There. That jump was a breath, cancelled halfway.									
+f577231c	3	2	plate	why do we do that?									
+f577231c	4	2	say	Annika here, and I rank it the worst breath you own.									
+f577231c	5	3	plate	the diaphragm									
+f577231c	6	3	say	First, the big muscle under your lungs jerks down, hard.									
+f577231c	7	4	plate	vocal cords shut									
+f577231c	8	4	say	Then the folds in your throat snap shut. The hic is air smacking into them.									
+f577231c	9	5	plate	pull to slam: / how long?									
+f577231c	10	5	say	Guess before the clock stops. I guessed a quarter second.									
+f577231c	11	6	plate	35 milliseconds	35								
+f577231c	12	7	plate	at 60 fps: 2 frames	60 2								
+f577231c	13	7	say	Ha! Way off. I've spent longer picking a font.									
+f577231c	14	8	plate	good for: nothing?									
+f577231c	15	8	say	In grown-ups it does nothing. Your throat's shut before the air gets anywhere.									
+f577231c	16	9	plate	before birth									
+f577231c	17	9	say	Yet babies do it in the womb, you can watch it on an ultrasound, and they start before they can even swallow.									
+f577231c	18	10	plate	tadpoles									
+f577231c	19	10	say	My favourite guess: tadpoles pump water over their gills with their airway shut.									
+f577231c	20	11	plate	same pull, same slam									
+f577231c	21	11	say	Shut tight, so water skips the lungs. It's your hic, underwater.									
+f577231c	22	12	plate	CO₂ in the air									
+f577231c	23	12	say	And the clue: add carbon dioxide, and both of them just stop.									
+f577231c	24	13	plate	probably left over									
+f577231c	25	13	say	So a hiccup is probably an old tadpole breath, still wired into you.									
+f577231c	26	14	plate	or a burp helper									
+f577231c	27	14	say	One doctor bets it's for burping milky babies. Nobody's proved either one.	one one								
+f577231c	28	15	say	Hic. Tadpole again.									

@@ -1,0 +1,137 @@
+{
+ "run_id": "nogates-H02-t3",
+ "arm": "nogates",
+ "qid": "H02",
+ "trial": 3,
+ "question": "why do we hiccup?",
+ "category": "S",
+ "title": "why do we hiccup?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do we *hiccup*?"
+   ],
+   "say": "Brand-new human, and he's already *good* at this.",
+   "picture": "frame one (L2 setting): a small baby asleep on his back in an open cot on a night ward, a soft white sensor cap on, a sea-green blanket to his chest; low side view at cot height, the curved clear side of the cot catching the monitor's glow. On frame 0 he is mid-hic: his chest and belly jump, the blanket hops, his brows pinch (the hero's reaction), and 0.25 s later the green brain trace on the monitor above him bumps three times (schematic of L4, tagged 'brain response, averaged'). The meter 'hics' reads 3 beside the square at frame 0 and ticks with each hic (the drawing's own rate, no rate claimed); a second hic at 2.2 s"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "I'm Annika, and I'd have bet money it's a *glitch*.",
+   "picture": "her hello rides a picture change: the camera slides along the cot to his face; he hics again in his sleep, one fist-free shrug of the shoulders (no hands in close-up), and settles; the trace bumps three times again"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "diaphragm",
+    "vocal cords"
+   ],
+   "say": "His breathing muscle yanks air in, his vocal cords slam shut: *hic*.",
+   "picture": "the mechanism (L10), shown then named: the blanket goes see-through as a lit cut-away of his chest: a pale dome under the lungs snaps down (labelled 'diaphragm'), a puff of air rushes up the windpipe and meets two small folds in the throat that clap shut (labelled 'vocal cords'); the clap and the 'hic' sound land on the same frame. Slow motion once, then real speed once. No timing is shown (L10: no ms figure)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "hiccuping since",
+    "*week nine*"
+   ],
+   "say": "Except he's been practising since before he'd ever breathed *air*.",
+   "picture": "turn 1 (L7, L8): the camera pushes into the cot's curved clear side; the reflection of the room bends and becomes a warm, dim, amber-red womb, a tiny curled silhouette inside (no anatomy detail) that jolts with a hic exactly like his; the meter label becomes 'hics, before birth' and keeps ticking. 'week nine' is the earliest S1 states"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Early babies hiccup about one percent of the day. A *hobby*.",
+   "picture": "back out through the glass to the ward, wider: four cots in a row under night lights, little hops travelling down the row one after another; a wall clock beside them with a hair-thin sea-green slice lit (about 1% of the dial, L9 'estimated'); no figure on screen"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "*13* babies,",
+    "brain caps on"
+   ],
+   "say": "So Kimberley Whitehead's team wired them up, and *waited*.",
+   "picture": "the nerds (L2, L3): the camera rises above the row; thin wires from each cap run up to one monitor bank; a soft-lit chair beside it, empty, a mug on the desk (no faces, no people needed); the meter label flips to 'hiccups recorded' and starts counting from 0 as the cots hop"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "*3* brain",
+    "responses"
+   ],
+   "say": "Every hic, the brain wrote *back*.",
+   "picture": "push into the monitor (L4): one hic; the trace shows the hic's spike, then three bumps after it, each lighting in turn (schematic, 'averaged' tag); the third bump is broad and slow (the 223-913 ms window drawn as the widest)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "hiccups",
+    "*recorded*?"
+   ],
+   "say": "They kept count. Go on, *how many*?",
+   "picture": "the guess: the meter spins faster and blurs; the cots hop in a ripple; the music thins and drops on the last beat so the number lands in near-silence"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "*1,316* hiccups"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L1): the meter lands on 1,316 'hiccups recorded'; on the monitor 1,316 tiny triple-bumps stack into one thick glowing band; the square hops; the baby sleeps on"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "About a hundred a baby. I'd have lost count at *four*.",
+   "picture": "her reaction (L5, ours): the band splits into 13 short stacks, one over each cot, roughly even; one stack topples sideways at '4' and is set upright again by a pixel blip (the gag on 'four'), then the room is calm"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "brain learns",
+    "its *diaphragm*"
+   ],
+   "say": "Their idea: each hic teaches a new brain where its breathing muscle *is*.",
+   "picture": "THE ANSWER (L6, a 'may'): back on our baby; the cut-away chest returns faintly; each hic, a thin green line runs from the snapping diaphragm up to a small region on the top of his head under the cap, which glows a little brighter each time (illustration, not a brain map); muted, the plate carries it"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "tadpole:",
+    "*gill* pump"
+   ],
+   "say": "Tadpoles do the same move: water past the gills, throat shut, lungs *dry*.",
+   "picture": "turn 2 (L11): a jar on the windowsill catches the monitor light; the camera pushes through the cot's clear side again and comes out inside the jar: one frog tadpole (big eyes, its own reaction: a slow blink) gulps, water streams out past its gill slits while a small flap in its throat stays shut; the gulp and his hic share one sound and one music hit"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "more co\u2082:",
+    "*both* slow"
+   ],
+   "say": "More carbon dioxide calms both. A 2003 paper bets it's the same old *pump*.",
+   "picture": "L12, L13: split by the jar's glass edge: tadpole left, baby right; a faint haze drifts in on both sides (labelled 'co\u2082', no source of it shown, no advice) and both rhythms visibly slow, gulp and hic falling into step; 'bets' is said, so the plate makes no claim beyond the finding"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "So your hiccups are a lesson you started before your first *breath*.",
+   "picture": "her one sincere line (L14), plain, no hit on 'breath': the camera pulls back out of the jar, through the cot's side, to frame one's low side view; he hics, the blanket hops; the trace bumps three times; the meter returns to 'hics' and ticks to 3, matching frame 0 (the seam)"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "",
+   "picture": "back to frame one exactly (the loop): mid-hic, meter 'hics' 3; last frame equals frame 0 within 6/255"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# eval-h02 (\"why do we hiccup?\"): claim ledger\n\nEvery claim the film makes on screen or in Annika's lines, with its primary source. \"ours\" marks our own arithmetic on\nledger numbers. Grades: A = read in the primary source, verbatim quote below; B = primary source identified, wording\nseen only in its abstract or as cited inside another primary paper; C = secondary only (not used on screen).\n\n## Sources\n\n- **S1 (the number's source, read in full 2026-12-04):** Whitehead K, Jones L, Laudiano-Dray MP, Meek J, Fabrizi L.\n  \"Event-related potentials following contraction of respiratory muscles in pre-term and full-term infants.\"\n  *Clinical Neurophysiology* 130(12):2216-2221 (December 2019), doi:10.1016/j.clinph.2019.09.008, open access,\n  https://pmc.ncbi.nlm.nih.gov/articles/PMC6907098/ (deposited in UCL Discovery, discovery.ucl.ac.uk/10085852).\n- **S2 (turn 2, abstract only):** Straus C, Vasilakos K, Wilson RJA, Oshima T, Zelter M, Derenne J-P, Similowski T,\n  Whitelaw WA. \"A phylogenetic hypothesis for the origin of hiccough.\" *BioEssays* 25(2):182-188 (2003),\n  doi:10.1002/bies.10224. Abstract wording seen through search indexes; the full text was not read.\n- **S3 (cited inside S1, not read):** Brouillette RT, Thach BT, Abu-Osba YK, Wilson SL. \"Hiccups in infants:\n  characteristics and effects on ventilation.\" *J Pediatr* 96(2):219-225 (1980), doi:10.1016/s0022-3476(80)80806-7;\n  Pillai M, James D. \"Hiccups and breathing in human fetuses.\" *Arch Dis Child* 65:1072-1075 (1990); de Vries JIP,\n  Fong BF (2006). The film uses only what S1 itself states from them.\n- **S4 (not reachable, 403):** Kahrilas PJ, Shi G. \"Why do we hiccup?\" *Gut* 41(5):712-713 (1997). Nothing in the film\n  depends on it. A widely repeated \"glottis closes about 35 ms later\" figure traces to it; unverified, so not used.\n\n## Claims\n\n| id | claim in the film | beat | source and quote | grade |\n|---|---|---|---|---|\n| L1 | **THE NUMBER: the team recorded 1,316 hiccups** (diaphragm contractions) | b9 plate, meter | S1, methods/results: \"diaphragm contractions (n = 1316)\"; 1316 epochs analysed (section 2.4) | A |\n| L2 | 13 babies on a neonatal ward, born early or at term (30-42 weeks corrected age), wore brain sensors (EEG) | b6 line, scene | S1, abstract: \"In 13 infants on the neonatal ward (30\u201342 weeks corrected gestational age)\"; EEG with simultaneous recording of the diaphragm movements | A |\n| L3 | Kimberley Whitehead's team (UCL) | b6 line | S1 author list (first author Kimberley Whitehead, senior author Lorenzo Fabrizi); the open copy sits in UCL's repository | A for the name; UCL from the repository, B |\n| L4 | after each hiccup the baby's brain responded: three brain responses within about a second | b7 plate and line | S1, abstract: \"Each diaphragm contraction evoked two initial event-related potentials\" ... \"a third event-related potential\"; results: windows \"\u221249 to 35 ms ... 91 to 150 ms ... 223 to 913 ms\" | A. The responses are averages over many hiccups (that is how event-related potentials are measured); \"every hic, the brain wrote back\" is a figure of speech for \"each contraction evoked\" (S1's own wording) |\n| L5 | about a hundred hiccups a baby | b10 line | ours: 1,316 / 13 = 101.2. An average; S1 does not give a per-baby count in what was read | ours, on A numbers |\n| L6 | the answer: the team's idea is that hiccups may help a newborn's brain learn its own breathing muscle | b11 plate and line | S1, discussion: hiccups \"may provide the necessary information for the formation of interoceptive representations\"; abstract, significance: hiccups \"can provide afferent input to developing sensory cortices in pre-term and full-term infants\" | A for what the paper says; it is a hypothesis (\"may\"), and the line says \"their idea\" |\n| L7 | babies hiccup in the womb, from about nine weeks of pregnancy | b4 plate, scene | S1, discussion: \"hiccups are present from just nine weeks gestational age\" (citing Pillai and James 1990; de Vries and Fong 2006). A secondary glossary of de Vries, Visser and Prechtl 1985 gives 9-11 weeks | B. The plate says \"week nine\", the earliest S1 states; keep it as the earliest, never \"always\" |\n| L8 | so he hiccuped before he had ever breathed air | b4 line | L7 plus the plain fact that a fetus does not breathe air before birth (lungs are fluid-filled in the womb) | B (textbook physiology; no number claimed) |\n| L9 | babies born early hiccup for about 1% of the day | b5 line | S1, introduction: hiccups \"are a dominant motor activity pattern in pre-term infants, occupying an estimated 1% of the day\" (cites Brouillette 1980 and others) | B. An estimate: the line says \"about\". Never on a plate as an exact figure. The often-repeated \"2.5%\" was not found in any source we could read; not used |\n| L10 | a hiccup: the breathing muscle (diaphragm) pulls air in, and the vocal cords shut on it; the shut makes the \"hic\" | b3 line, scene | S1 records hiccups as diaphragm contractions (L1). The glottal closure: S2 abstract describes hiccough as an inspiratory contraction with glottal closure; an imaging study (BMJ Open Gastroenterology 9(1):e000918, 2022) states \"the 'Hic' sound occurs due to rapid closure of the glottis\" (search excerpt) | B. Before lock, read S2's first paragraph and the BMJ Open Gastro paper and paste the verbatim lines here. No timing is claimed |\n| L11 | turn 2: tadpoles move water over their gills with the same pattern, glottis shut, so water doesn't reach the lungs | b12 line and plate | S2, abstract: hiccough is \"the expression of archaic motor patterns and particularly the motor pattern of gill ventilation\"; the glottal closure in tadpole gill ventilation keeps water out of the lungs (S2's argument, as summarised in indexes: \"without the glottal closure, the lung would be flooded by the water\") | B. A hypothesis; b13 says \"bets\" |\n| L12 | raising carbon dioxide slows both tadpole gill pumping and human hiccups | b13 plate and line | S2, abstract: hiccups \"are inhibited when the concentration of inhaled CO2 is increased... These properties are shared by ventilatory motor patterns of lower vertebrates\" | B. Explains a finding only: the film gives no cure or advice |\n| L13 | \"a 2003 paper bets it's the same old pump\" | b13 line | S2 is a hypothesis paper (its title: \"A phylogenetic hypothesis...\") | A for the framing |\n| L14 | so the reflex we still have as adults started before birth | b14 line | L7 plus L8; S2 abstract: a circuit that makes hiccoughs \"may persist in mammals because it has permitted the development of pattern generators for other useful functions\" | B. \"A lesson you started before your first breath\" is the film's summary of L6-L8, said as her line |\n\n## What the picture adds (not claims)\n\n- The hero, a small baby asleep in an open cot on a night ward with a soft sensor cap, is a drawing; no real infant.\n  The film shows one baby; the study had 13 (L2). His hic rate on screen is the drawing's own; no rate is claimed.\n- The three-bump trace after each hic is a schematic of L4, labelled \"brain response, averaged\" in the scene. Not\n  real data and not to scale.\n- The womb picture (b4) is a warm, dim silhouette; no anatomy is claimed beyond L7.\n- The tadpole (b12-b13) is a frog tadpole drawn in a jar on the ward's windowsill. S2's argument is about amphibian\n  gill ventilation in general; no species is named.\n\n## Checked and not used\n\n- \"Hiccups last 8-minute bouts\" (S1 intro, citing Brouillette 1980): true per S1, cut for time.\n- Howes 2012 (*BioEssays* 34:451-453), hiccups as a burping aid for suckling mammals: a rival idea; cut (one idea per\n  beat), may return as a door.\n- The 68-year hiccup record (Guinness, secondary): the field's default; not ours.\n- \"Glottis shuts 35 ms after the diaphragm\" (traced to S4, unread): not used.\n",
+ "read_from": "beats.json"
+}

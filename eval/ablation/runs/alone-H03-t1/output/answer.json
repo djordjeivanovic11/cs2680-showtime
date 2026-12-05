@@ -1,0 +1,85 @@
+{
+ "title": "Why does a boomerang come back?",
+ "beats": [
+  {
+   "plate": [
+    "Why does a boomerang come back?"
+   ],
+   "say": "You throw it away from you, and it flies right back. Why?",
+   "picture": "Slow-motion wide shot in a grassy field. A thrower hurls a boomerang forward, and it curves off toward the left of the frame. Cut to the thrower turning to watch it, still in slow motion."
+  },
+  {
+   "plate": [
+    "Each arm = a wing"
+   ],
+   "say": "Each arm of a returning boomerang is a small wing, curved on top like an airplane wing. You throw it almost upright, with a hard spin.",
+   "picture": "Close-up of the boomerang held in a hand. An animated cut-through of one arm slides out and shows a curved top and a flatter bottom, like a wing. Then the hand holds it nearly vertical, tilted slightly, and snaps it forward with a spin."
+  },
+  {
+   "plate": [
+    "Top arm: FAST",
+    "Bottom arm: SLOW"
+   ],
+   "say": "Here's the trick. While it spins and flies forward, the top arm is spinning the same way it's flying, and the bottom arm is spinning against it. So the top arm cuts through the air faster.",
+   "picture": "Side view of the spinning boomerang frozen mid-flight against the sky. Animated arrows appear: a long, thick arrow on the top arm (forward motion plus spin) and a short, thin arrow on the bottom arm (forward motion minus spin)."
+  },
+  {
+   "plate": [
+    "Faster air = more lift on top"
+   ],
+   "say": "Faster air means more lift. The top pushes harder than the bottom, so you'd expect the boomerang to tip over.",
+   "picture": "Same frozen side view. Upward lift arrows appear on both arms, large on the top arm and small on the bottom. A curved arrow shows the boomerang trying to tip sideways."
+  },
+  {
+   "plate": [
+    "Spinning things TURN instead of tipping"
+   ],
+   "say": "But spinning things don't just tip. Hang a spinning bike wheel from one end of its axle and it doesn't fall. It swings slowly around. That's gyroscope physics.",
+   "picture": "Real footage: a bicycle wheel spinning fast, hanging by a string tied to one end of its axle. Instead of dropping, the axle stays level and slowly circles around the string."
+  },
+  {
+   "plate": [
+    "Constant turn \u2192 a circle"
+   ],
+   "say": "The boomerang does the same thing. That extra push on top keeps turning it for the whole flight, so its path bends into a loop that leads back to the thrower.",
+   "picture": "Drone shot looking straight down on the field. A glowing line traces the boomerang's path as it flies out, curves left, and loops all the way around to the thrower standing at the start."
+  },
+  {
+   "plate": [
+    "Robot test: 8.1 spins per second",
+    "Landed 0.31 m from the robot"
+   ],
+   "say": "In a 2026 lab test, a robot arm threw a boomerang spinning 8.1 times a second. It flew 2.03 metres out and touched down just 0.31 metres from the robot.",
+   "picture": "Animated reconstruction labeled 'Liu, Jones & Billard, 2026' (or the study's own footage, if permission is granted). A six-jointed robot arm in a lab flicks a small boomerang, which arcs out, loops around, and lands near the robot's base. A dashed line marks the 2.03 m furthest point and a small circle marks the 0.31 m landing spot."
+  },
+  {
+   "plate": [
+    "Spin + uneven lift + gyroscope = it comes back"
+   ],
+   "say": "Spin, uneven lift, and gyroscope physics. That's why a boomerang comes back.",
+   "picture": "Back in the field, in slow motion, the boomerang floats back in, still spinning, and the thrower claps it between both hands. Freeze frame with the summary text."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "In the robot test, the boomerang was released spinning at 51 rad/s (8.1 revolutions per second), reached 2.03 m from the robot base and touched down 0.31 m from the base. The study describes this as the first robot arm to produce a returning boomerang flight.",
+   "source": "Yang Liu, Colin Jones, Aude Billard, 'Robotic Boomerang Throwing via Model-Based Release Design,' arXiv:2610.10472, 2026, https://arxiv.org/abs/2610.10472"
+  },
+  {
+   "claim": "A boomerang's arm is shaped like a wing (airfoil) and gets more lift on top than on the bottom. This creates a torque that makes the boomerang precess, so it flies a curved path back toward the thrower.",
+   "source": "Rod Nave, 'Boomerang as Vector Rotation Example,' HyperPhysics, Georgia State University (no date given), https://hyperphysics.gsu.edu/hbase/brng.html"
+  },
+  {
+   "claim": "A boomerang is a gyroscope: aerodynamic forces create a twisting moment that makes it precess and move on a circular path.",
+   "source": "Hugh Hunt, 'Boomerang Theory,' University of Cambridge Department of Engineering, 2001, https://www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf"
+  },
+  {
+   "claim": "Flight depends on the balance between spin and forward speed (the 'flick of the wrist'), and the boomerang behaves like a gyroscope.",
+   "source": "Hugh Hunt, 'Unspinning the boomerang,' Plus Magazine, Issue 7, 1999, https://plus.maths.org/content/bang-boomerang"
+  },
+  {
+   "claim": "A boomerang returns only if it is thrown in exactly the right way.",
+   "source": "Mark Maughmer (Penn State aerospace engineering), quoted in 'Probing Question: Why do boomerangs return when you throw them?', Penn State News (no date given), https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them"
+  }
+ ]
+}

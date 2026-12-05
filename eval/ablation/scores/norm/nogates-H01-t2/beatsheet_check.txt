@@ -1,0 +1,26 @@
+# Beat sheet: why do fingers wrinkle in water?
+
+17 beats · 63.89 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.89 (7) | why do fingers *wrinkle*? |  | frame one (L1, L2): from UNDER the water in a sea-glass enamel bowl, looking up: two fingertips dipped in side by side from above, cut off by the bright wobbling surface (no hand above it ever drawn); the left pad deeply folded, the right pad perfectly smooth, both lit by a soft key from above, caustics crawling over them; a few bubbles rise past the camera; the meter 'minutes in the water' already running beside the square; at 0.5 s a bubble pops off the folded tip (the first change) |
+| b2 | 3.89 | 3.89 (7) | why do fingers *wrinkle*? / this one *won't*. |  | line 2 of the hook lands with a small drawn arrow onto the smooth fingertip; the camera drifts toward it; the smooth tip gives a tiny wiggle in the water (the underdog hero); the plate's line 1 holds still across the cut |
+| b3 | 7.78 | 3.89 (7) |  |  | the wrong idea (L4): macro onto the folded pad until its whorl fills the frame as a pale landscape of ridges; a dithered tint of water seeps into the top layer like a sponge filling, and a label 'soaks up water?' floats over it; the sponge tint stays shallow (only the top layer) |
+| b4 | 11.67 | 4.44 (8) | no nerve, / no *wrinkles* |  | turn 1 (L2): a whip under the water to the smooth fingertip; inside it, an x-ray line of the nerve glows from the top of frame down into the pad, and is broken (a dark gap) above the tip; the same sponge tint seeps into its top layer (it soaks too) and the skin stays smooth; label on the gap 'nerve: cut' |
+| b5 | 16.11 | 4.44 (8) |  |  | the nerd footnote (L3): the camera swings back to the folded tip; its nerve line glows whole and a pulse runs down it like a sent message (the 'order'); a small label 'lewis, 1936' sits beside the pulse, no portrait |
+| b6 | 20.56 | 3.89 (7) |  |  | the mechanism, part 1 (L5): an SDF cut-away through the pad, lit from the side: warm red vessels under the skin, the nerve pulse arrives and the vessels narrow visibly, the red flow thinning; label 'vessels tighten' |
+| b7 | 24.44 | 3.89 (7) |  |  | the mechanism, part 2 (L6): the pad's soft core sinks a little; the skin above, held down at points to the layers below, buckles into the ridges we saw in frame one; labels 'pad shrinks' then 'skin folds'; the camera pulls out to the folded tip in the bowl |
+| b8 | 28.33 | 3.89 (7) |  |  | the bath test (L7): the bowl from below again, now a row of five fingertips dipping in one after another (fingertips only); four fold, one stays smooth and a small label 'check this nerve' marks it; label '1973: nerve test'; the meter's minutes keep climbing |
+| b9 | 32.22 | 3.89 (7) | wet marbles: / *wrinkled* or smooth? |  | what for (L8): the camera sinks to the bowl's floor: glass marbles in four colours lying under the water; a folded (soaked) fingertip and a smooth (unsoaked, healthy) fingertip each reach down for one; the meter's minutes reach 30 and stop (the soak in L8) |
+| b10 | 36.11 | 2.22 (4) |  |  | the race, the held guess: both tips pinch marbles and lift them toward a small hole in a submerged lid; the meter flips its label to '% faster, wet marbles' at 0 and starts to count; the music thins for the number |
+| b11 | 38.33 | 3.33 (6) | *12%* faster |  | THE NUMBER (L9): the folded tip drops its marble through the hole first; the meter lands on 12 and the square hops with the 'Whaaaat?'; the voice rests; a slow push-in on the folded pad, a thin film of water sliding out of its grooves |
+| b12 | 41.67 | 2.22 (4) |  |  | her reaction (after the number): the smooth tip fumbles its marble, which rolls away along the bowl floor; the folded tip gives a small proud wiggle |
+| b13 | 43.89 | 5.00 (9) |  |  | the hypothesis, literal (L10, L11): macro under the folded pad pressing a marble: water runs out along the grooves and the ridges touch the glass; label 'channels'; then the camera tilts up to a dry marble resting on the bowl's rim, seen from below through the surface, labelled 'dry marbles: no difference' (the camera stays under the water) |
+| b14 | 48.89 | 3.89 (7) | tried again: / *no* difference |  | turn 2 (L12): the race replays fast in a cooler light: forty small fingertip pairs in a grid of tiny bowls seen from below, marbles dropping through holes at the same moments, no winner; the meter's label flips to '% faster, newcastle 2013 only' and holds 12 |
+| b15 | 52.78 | 4.44 (8) |  |  | her bet, the sound gag: back in the one bowl; a bar of pale soap slides past the camera and sinks, slipping between the two fingertips; the folded tip almost catches it |
+| b16 | 57.22 | 5.00 (9) | pruny means *wired*. |  | the share line and the seam (L13, L14): the camera drifts back up and settles on frame one's framing: two fingertips under the bright surface, the left folded, the right smooth, the nerve lines glowing faintly then fading out so the loop frame is clean; the meter dithers back to 'minutes in the water' at 0; last frame = frame 0 |
+| b17 | 62.22 | 1.67 (3) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+No plate problems.
+

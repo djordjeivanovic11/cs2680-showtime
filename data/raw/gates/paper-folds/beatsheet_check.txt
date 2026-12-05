@@ -1,0 +1,24 @@
+# Beat sheet: why can't you fold paper 8 times?
+
+15 beats · 73.73 s · 118 BPM (0.508 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.07 (8) | why can't you fold / paper *8 times*? |  | frame one: two hands on a paper-white desk lift the edge of a hot-pink sheet with a sleepy face and fold it in half; crease swipe; the meter layers goes 1 to 2 |
+| b2 | 4.07 | 3.05 (6) |  |  | folds 2, 3, 4, faster: the camera pushes in a step each fold so the sheet stays the same size and the hands grow; layers 4, 8, 16; the face goes from sleepy to annoyed |
+| b3 | 7.12 | 4.07 (8) |  |  | folds 5, 6, 7 (32, 64, 128): huge thumbs press a tiny thick block; fold 8: the thumbs push, the block won't bend, it springs back; the sheet's face scrunched and grumpy; a low angle on the block |
+| b4 | 11.19 | 6.61 (13) |  |  | turn 1: a side view of the block: its edge is a stack of pink and white stripes; the stripes fan apart to show 1, 2, 4 ... 128 layers; meter holds 128 |
+| b5 | 17.80 | 4.07 (8) |  |  | the block on the desk beside a postage stamp and a ruler: the same footprint, half an inch tall (labels stamp, ½ inch) |
+| b6 | 21.86 | 6.61 (13) |  |  | push in at the crease, cut to a cutaway: nested half circles of paper, the outer ones long, the inner ones tight; the outermost layer lights up and its curved part glows (label simplified drawing) |
+| b7 | 28.48 | 6.10 (12) |  |  | the cutaway folds again: the stack doubles, the curves double in number and in size |
+| b8 | 34.58 | 8.14 (16) |  |  | pull back: the strips of paper each fold needs laid side by side on the desk, each four times longer than the last (×4 labels), the camera pulling back to fit them |
+| b9 | 42.71 | 5.59 (11) |  |  | turn 2: a notebook page with her formula written in (vector, sourced): L = πt/6 (2ⁿ+4)(2ⁿ−1); the pencil taps |
+| b10 | 48.30 | 8.64 (17) |  |  | a long corridor with hot-pink lockers; a small figure kneels at one end of a white tissue strip that runs to the vanishing point; the camera pulls back; time-lapse: the strip folds back on itself again and again, the layers meter doubling; label reconstruction |
+| b11 | 56.95 | 3.56 (7) | *12 folds* / 4,000 ft of tissue |  | the number: the fat folded bundle on the corridor floor, the figure beside it; the meter lands 4,096 layers; the square hops |
+| b12 | 60.51 | 3.56 (7) |  |  | the bundle with a small rosette; pull back down the corridor |
+| b13 | 64.07 | 4.07 (8) |  |  | back to the desk: the hands unfold the little block, fold by fold, back to a flat sheet |
+| b14 | 68.14 | 2.03 (4) |  |  | back to frame one exactly (the loop) |
+| b15 | 70.17 | 3.56 (7) |  |  | close (overlay) |
+
+No plate problems.
+

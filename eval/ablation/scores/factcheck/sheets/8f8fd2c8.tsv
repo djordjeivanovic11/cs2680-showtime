@@ -1,0 +1,19 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8f8fd2c8	1	1	plate	Why do your fingers / wrinkle in water?									
+8f8fd2c8	2	1	say	You've been in the bath a while, and your fingertips look like raisins. Why does that happen?									
+8f8fd2c8	3	2	plate	Just soaking up water? / Not quite									
+8f8fd2c8	4	2	say	The obvious guess is that skin soaks up water and puckers. But that's not the whole story.									
+8f8fd2c8	5	3	plate	Damaged nerve / = no wrinkles									
+8f8fd2c8	6	3	say	Doctors noticed that fingers with a damaged nerve don't wrinkle at all. So the wrinkling is something your body does on purpose.									
+8f8fd2c8	7	4	plate	Nerves squeeze / blood vessels									
+8f8fd2c8	8	4	say	Your nerves tighten the blood vessels under your fingertips. The pad loses a little volume, and the skin on top folds into ridges.									
+8f8fd2c8	9	5	plate	Like tyre treads?									
+8f8fd2c8	10	5	say	One idea is that these ridges work like the treads on a tyre, channelling water away so you can grip better.	one								
+8f8fd2c8	11	6	plate	The test: / 30-minute soak / move wet marbles	30								
+8f8fd2c8	12	6	say	Researchers at Newcastle University tested this. Volunteers soaked their hands in warm water for 30 minutes, then moved wet marbles from one box to another.	30 one								
+8f8fd2c8	13	7	plate	Wet marbles: / 12% faster / Dry marbles: no difference	12								
+8f8fd2c8	14	7	say	With wrinkled fingers, they were 12 percent faster. With dry marbles, the wrinkles made no difference.	12								
+8f8fd2c8	15	8	plate	Later study of 40 people: / no boost found	40								
+8f8fd2c8	16	8	say	But a later study of 40 people didn't find that boost, so scientists are still debating the grip idea.	40								
+8f8fd2c8	17	9	plate	Pruney fingers = / your nerves at work									
+8f8fd2c8	18	9	say	One thing is clear, though. Pruney fingers aren't damage. They're your nervous system at work.	one								

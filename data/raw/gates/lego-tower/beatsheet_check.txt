@@ -1,0 +1,20 @@
+# Beat sheet: how tall can a lego tower get?
+
+11 beats · 68.89 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.11 (11) | how tall can a / *lego* tower get? |  | frame one: one red brick with a face on a garden table in front of a red-brick house, a force gauge beside it; a second brick drops out of the pale sky and clicks on; the bottom brick blinks; bricks 1 to 2, altimeter 2 cm; cut to its face looking up |
+| b2 | 6.11 | 5.56 (10) |  |  | bricks rain on by themselves, click click click; low angle from the table up the growing tower as it passes the upstairs window and the roof ridge; the gauge needle twitches; the altimeter passes the rung 'roof' |
+| b3 | 11.67 | 7.78 (14) |  |  | the broken-axis view: the bottom brick and its gauge below a zigzag break, the tower's top above it beside a skyscraper's crown, a red lamp blinking, birds passing; the brick whistles, unbothered; rung 'skyscraper' |
+| b4 | 19.44 | 5.56 (10) |  |  | inside a lab: a steel press closes on a yellow test brick, its dial climbing; through the lab window the garden table and the red tower, still growing; cut back to the bottom brick, which has seen it and gulps |
+| b5 | 25.00 | 6.67 (12) |  |  | the broken-axis view again: the tower's top climbs through a deck of cloud; below, the gauge sweeps toward its red mark at 4,240 N; the bottom brick sweats, drops flying, cheeks red, shaking; rung 'clouds' |
+| b6 | 31.67 | 3.33 (6) | *375,000* / bricks |  | the number: the last brick clicks on high above the clouds in clear sun; the gauge needle hits the mark; the bottom brick holds its breath; held; the square hops |
+| b7 | 35.00 | 7.78 (14) |  |  | the top of the tower above a snowy peak poking out of the cloud, the altimeter at 3.5 km with the rung 'mount olympus' below it; cut down to the bottom brick, bulging |
+| b8 | 42.78 | 7.22 (13) |  |  | turn two: in the press the yellow test brick slumps and spreads, no bang; then the bottom brick does the same on the table: it sags, its face droops sideways, the tower sinks a finger's width |
+| b9 | 50.00 | 8.89 (16) |  |  | low angle up the tower: it leans a hair, a kink runs down it, and it folds; bricks rain onto the lawn around the table; the bottom brick ducks, then peeks; label '2 mm off' |
+| b10 | 58.89 | 6.67 (12) |  |  | the garden again, bricks scattered on the lawn; the bottom brick pops back into shape, alone on the table, shakes itself and looks up as one brick drops out of the sky: frame one |
+| b11 | 65.56 | 3.33 (6) |  |  | close (overlay) over frame one |
+
+No plate problems.
+

@@ -1,0 +1,31 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+85ef0c56	1	1	plate	why do we hiccup?									
+85ef0c56	2	1	say	That hic is your throat slamming a door on your own breath.									
+85ef0c56	3	2	say	First your diaphragm yanks down, hard, like the start of a gasp.									
+85ef0c56	4	3	say	Then the gap between your vocal cords, the glottis, lovely word, snaps shut.									
+85ef0c56	5	4	say	How long before the slam? I'd have guessed half a second.									
+85ef0c56	6	5	plate	35 milliseconds	35								
+85ef0c56	7	5	say	In this video, that's two frames. Two point one, actually.	two two one								
+85ef0c56	8	6	say	But a tadpole does the same move on purpose.									
+85ef0c56	9	7	say	It pumps water past its gills and shuts its glottis to keep its lungs dry.									
+85ef0c56	10	8	plate	a leftover gill pump									
+85ef0c56	11	8	say	So a hiccup is probably that old gill pump, firing with no gills.									
+85ef0c56	12	9	say	Hiccups hate carbon dioxide; so does that gill pump. Breath-holding is tadpole first aid.									
+85ef0c56	13	10	say	Christian Straus's team called it a hypothesis in two thousand three. I'd bet on the tadpole.	two thousand three								
+85ef0c56	14	11	say	And the kicker: you hiccupped in the womb, underwater, before your first breath of air.									
+85ef0c56	15	12	say	Every hic, you're a tadpole for two frames.	two								
+

@@ -1,0 +1,20 @@
+# Beat sheet: why does time slow when you're scared?
+
+11 beats · 60.51 s · 118 BPM (0.508 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.64 (17) | why does time slow / when you're *scared?* |  | frame one: a sunny green park, a tall white tower's top platform seen from the side at mid distance; a faller in a hot pink jumpsuit stands at the very edge with her back to the drop, eyes wide, rocking; at 0.5 s she tips backwards off the edge and drops, the camera falls with her past the lattice, the net rushes up, she lands in it with a bounce |
+| b2 | 8.64 | 3.05 (6) |  |  | the same fall again from far away, side on at real speed, the whole tower and the net in one frame, the live meter counting the seconds of falling up to 2.49; the net catches her |
+| b3 | 11.70 | 7.12 (14) |  |  | two big round stopwatches on a sunny board: the left, 'others', sweeps to 2.17 and stops; the right, 'own fall', sweeps past it to 2.96; the right dial is visibly longer |
+| b4 | 18.81 | 2.54 (5) |  |  | the number: the two stopwatch arcs side by side, the extra length of the right arc lit pink with '+36%'; the square hops |
+| b5 | 21.36 | 7.63 (15) |  |  | mid shot of the faller standing on the grass, one forearm held out sideways with a big LED digit screen strapped on, the digits flicker in a blur; labelled 'too fast' |
+| b6 | 28.98 | 4.07 (8) |  |  | she is falling back through the air again, arm out, the same blur of digits on the forearm screen; the digits stay a smear; a small label 'same blur' |
+| b7 | 33.05 | 10.17 (20) |  |  | memory strip: a calm everyday moment is stored as a few snapshots on a film strip, the fall as many snapshots, so its strip stretches long; labels 'calm' and 'scared' |
+| b8 | 43.22 | 5.08 (10) |  |  | seven small people in a row, each holding a stopwatch, the row of seven stays the same size while the label says 'seven people' |
+| b9 | 48.30 | 7.12 (14) |  |  | a dollar bill drops past the faller standing on the platform edge again; the camera eases back to frame one |
+| b10 | 55.42 | 2.03 (4) |  |  | back to frame one exactly: the faller at the edge of the platform, rocking (the loop) |
+| b11 | 57.46 | 3.05 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,23 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+b64322da	1	1	plate	what's the onion / doing to you?		N	N	n/a			model:claude-opus-5-5	1.0	
+b64322da	2	1	say	Nobody's sad here. This eye's been gassed.		Y	N	supported		"[S2] RSC Magnificent Molecules, ""Propanethial S-oxide"" (edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article); [S1] Imai et al. 2002 Nature 419:685"	model:claude-opus-5-5		
+b64322da	3	2	say	I'm Annika, and I'm on the onion's side.		N	N	n/a			model:claude-opus-5-5		
+b64322da	4	3	say	Each cell keeps an enzyme and its fuel apart. The knife pops the wall.		Y	N	supported		"[S1] Imai et al. 2002 Nature 419:685; [S2] RSC ""Propanethial S-oxide"""	model:claude-opus-5-5		
+b64322da	5	4	say	Out comes sulfenic acid, which can't sit still.		Y	N	supported		"[S2] RSC ""Propanethial S-oxide""; [S3] LFS crystal structure, ACS Chem Biol 2017;12(9):2296-2304"	model:claude-opus-5-5		
+b64322da	6	5	say	Left alone, it pairs up into onion flavour.		Y	N	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106, doi:10.1104/pp.108.123273	model:claude-opus-5-5		
+b64322da	7	6	plate	a second enzyme		Y	N	supported		[S1] Imai et al. 2002 Nature 419:685, doi:10.1038/419685a	model:claude-opus-5-5		
+b64322da	8	6	say	But the onion keeps a second enzyme to grab it first.		Y	N	supported		[S1] Imai et al. 2002 Nature 419:685; [S4] Eady et al. 2008 Plant Physiol	model:claude-opus-5-5		
+b64322da	9	7	say	Shinsuke Imai's team found it in two thousand two: lachrymatory factor synthase.	two thousand two	Y	Y	supported		[S1] Imai et al. 2002 Nature 419(6908):685, doi:10.1038/419685a	model:claude-opus-5-5		
+b64322da	10	8	say	It makes a vapour that drifts straight into your eye.		Y	N	supported		"[S2] RSC ""Propanethial S-oxide"""	model:claude-opus-5-5		
+b64322da	11	9	say	Nerves there call it burning, so your tear glands flush it out.		Y	N	supported		"[S2] RSC ""Propanethial S-oxide"""	model:claude-opus-5-5		
+b64322da	12	10	plate	tear enzyme, / turned down		Y	N	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106	model:claude-opus-5-5		
+b64322da	13	10	say	Colin Eady's team turned the tear-maker down. I'd have settled for ten times.	ten	Y	N	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106 (Colin C. Eady first author)	model:claude-opus-5-5		
+b64322da	14	11	plate	up to 1,544× / less tear enzyme	1544	Y	Y	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106	model:claude-opus-5-5		
+b64322da	15	12	say	Fifteen hundred and forty-four. Not a tweak. A grudge.	fifteen hundred forty four	Y	Y	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106	model:claude-opus-5-5		
+b64322da	16	13	plate	one enzyme / makes the gas	one	Y	Y	supported		[S1] Imai et al. 2002 Nature 419:685	model:claude-opus-5-5		
+b64322da	17	13	say	Onions make you cry because one enzyme turns a cut into a gas that stings your eyes.	one	Y	Y	wrong	overstated	"[S1] Imai et al. 2002 Nature 419:685; [S2] RSC ""Propanethial S-oxide"""	model:claude-opus-5-5		"Getting from a cut to the gas takes two enzymes: alliinase makes the sulfenic acid, then LFS turns it into the LF. ""One enzyme turns a cut into a gas"" leaves out alliinase. It also clashes with the script's own ""second enzyme"" line."
+b64322da	18	14	say	Turned down, the cut onions smelled sweeter and milder.		Y	N	unsupported	unsourced	[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106 (abstract checked via Europe PMC)	model:claude-opus-5-5		The S4 abstract reports less LF, more di-1-propenyl thiosulfinate and other volatile sulfur compounds. It only says these changes might affect flavour. It never says the onions smelled sweeter or milder, and no sensory result is in the answer key.
+b64322da	19	15	plate	tears or flavour		Y	N	supported		[S4] Eady et al. 2008 Plant Physiol 147(4):2096-2106	model:claude-opus-5-5		
+b64322da	20	15	say	Tears and flavour, from one molecule. That's lovely, actually.	one	Y	Y	supported		[S4] Eady et al. 2008 Plant Physiol; [S3] ACS Chem Biol 2017;12(9):2296-2304	model:claude-opus-5-5		
+b64322da	21	16	say	I'm here for enzymes with one job.	one	N	N	n/a			model:claude-opus-5-5		
+b64322da	22	17	say	So don't blame the knife. The onion meant it.		N	N	n/a			model:claude-opus-5-5		

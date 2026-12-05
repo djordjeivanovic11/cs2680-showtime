@@ -1,0 +1,21 @@
+export const BEATS = [
+  { id: "b1", plate: ["spiders walk on", "their own *glue*"] },
+  { id: "b2", plate: ["so why don't", "they *stick*?"] },
+  { id: "b3", plate: ["dry spokes,", "sticky *spiral*"] },
+  { id: "b4", plate: ["legs *in*", "the glue"] },
+  { id: "b5", plate: ["hundreds to *thousands*", "of touches a web"] },
+  { id: "b6", plate: ["oily *feet*?"] },
+  { id: "b7", plate: ["briceño", "& *eberhard*"] },
+  { id: "b8", plate: ["so there's", "a *coating*"] },
+  { id: "b9", plate: ["now the *hairs*", "come off"] },
+  { id: "b10", plate: ["about *7x*", "stickier"] },
+  { id: "b11", plate: [] },
+  { id: "b12", plate: ["not *non*-stick"] },
+  { id: "b13", plate: ["three tricks,", "all at *once*"] },
+  { id: "b14", plate: ["*setae*", "(leg hairs)"] },
+  { id: "b15", plate: ["a *careful*", "let-go"] },
+  { id: "b16", plate: [] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+];
+export default { beats: BEATS };

@@ -1,0 +1,1 @@
+character_check: films/why-arcade/turkey-sleepy/short.js: no spoken lines yet

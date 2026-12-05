@@ -1,0 +1,25 @@
+# Beat sheet: why do we hiccup?
+
+16 beats · 61.73 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.04 (7) | see the *hiccup*? |  | frame one: a tall glass of water big in front on a kitchen table in chartreuse morning light; behind it, refracted and huge, a woman's face and shoulders; at 0.5 s HIC: her shoulders jump, the water surface leaps into rings, one drop hops over the rim; the square pops with it |
+| b2 | 4.04 | 3.46 (6) | why do we *do* that? |  | slow-motion replay through the glass: her shoulders rise again in half speed, the rings spread outward and slosh back; the camera begins its push toward the glass |
+| b3 | 7.50 | 3.46 (6) | the *diaphragm* |  | the push meets the glass: the water lenses her chest into a lit x-ray; the dome-shaped muscle under the lungs yanks down in one jolt and air rushes in toward the throat (L1) |
+| b4 | 10.96 | 4.62 (8) | vocal cords *shut* |  | tilt up the x-ray to the throat: two pale folds slam together; the rising air column hits them and bounces (a ring jumps in the water at the same instant, the sound of the hic) (L2) |
+| b5 | 15.58 | 3.46 (6) | pull to slam: / how *long*? |  | the same hic in extreme slow motion: the diaphragm starts to pull (meter starts), the folds swing toward each other; the meter crawls; a riser |
+| b6 | 19.04 | 3.46 (6) | *35* milliseconds |  | THE NUMBER: the folds meet; the meter stops on 35 ms; the water freezes mid-ring; the square hops with the thunk and the 'Whaaaat?'; the voice rests (L3) |
+| b7 | 22.50 | 2.88 (5) | at 60 fps: *2 frames* |  | the frozen moment splits into a strip of two film frames floating in the water, pull in the first, slam in the second; the woman, still mid-hic behind the glass, blinks (L4, ours) |
+| b8 | 25.39 | 4.04 (7) | good for: *nothing*? |  | TURN 1: back in the x-ray, the air column stops dead at the shut folds; the lungs barely stir; the rings in the water die out (L5) |
+| b9 | 29.42 | 6.92 (12) | before *birth* |  | the water darkens to an ultrasound's warm grey grain: a curled fetus jolts in a steady hic rhythm, each jolt sending a ring across the glass (L7) |
+| b10 | 36.35 | 4.04 (7) | *tadpoles* |  | TURN 2: the camera dives through the surface; the glass is now a duckweed pond in chartreuse light; a tadpole with a face gulps water through its mouth and out past its gills, a tiny flap in its throat shut tight (L8, S2's hypothesis) |
+| b11 | 40.38 | 3.46 (6) | same pull, same *slam* |  | split by the glass wall: inside, the tadpole's pump; outside, refracted, the woman hics; the two jolts land on the same music hit, beat for beat (L8) |
+| b12 | 43.85 | 4.04 (7) | *CO₂* in the air |  | fizzy bubbles drift up through the pond (CO2); the tadpole's gill pump slows and stops; through the glass the woman's next hic never comes; the music drops to one held note (L9) |
+| b13 | 47.88 | 4.04 (7) | probably *left over* |  | pull back out of the pond through the surface: the glass on the kitchen table again, the tadpole a faint shape inside the water, the woman behind it (L10) |
+| b14 | 51.92 | 4.04 (7) | or a *burp* helper |  | a small bubble rises from the bottom of the glass and pops at the surface with a tiny burp sound; the woman's eyebrows lift (L11) |
+| b15 | 55.96 | 2.31 (4) |  |  | she hics: shoulders jump, the water leaps into rings, the drop hops over the rim; the camera settles exactly on the frame-one view |
+| b16 | 58.27 | 3.46 (6) |  |  | close (overlay) |
+
+No plate problems.
+

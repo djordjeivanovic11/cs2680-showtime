@@ -1,0 +1,22 @@
+# Beat sheet: why don't starlings crash?
+
+13 beats · 59.06 s · 128 BPM (0.469 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.22 (9) | why don't / starlings *crash*? |  | frame one: a winter dusk over a sea pier; a huge black cloud of starlings folds across a heather-and-gold sky; one bird wears a pale-gold ring of light; the camera tracks it |
+| b2 | 4.22 | 5.63 (12) |  |  | pull back wide: the murmuration swings round the pier, the shape folds and ripples; the ringed bird is lost and found |
+| b3 | 9.84 | 3.75 (8) |  |  | a turn ripples through the cloud with no bird ahead; the camera sweeps along it and drops into the flock towards the ringed bird |
+| b4 | 13.59 | 6.56 (14) |  |  | two stereo photo frames of the flock, matched birds boxed; then the points lift off into a turning 3D plot (labelled reconstruction) |
+| b5 | 20.16 | 4.69 (10) |  |  | close: the ringed starling with a face flies among its neighbours; links light one by one; the meter counts 1 to 7 |
+| b6 | 24.84 | 3.75 (8) | each bird follows / *6-7* neighbours |  | the number: the ringed bird, seven links shining, the thousands dim behind; the square hops |
+| b7 | 28.59 | 3.28 (7) |  |  | a fixed one-metre ring around the bird catches a different number of birds as the flock changes; the seven-ring always catches seven |
+| b8 | 31.88 | 6.09 (13) |  |  | the flock squeezes and spreads: the seven-ring shrinks and grows in metres, the count stays seven |
+| b9 | 37.97 | 2.81 (6) |  |  | turn 2: a peregrine falcon drops in from above, the flock scatters |
+| b10 | 40.78 | 7.97 (17) |  |  | wide: the flock splits in two, stretches and joins again over the pier as the falcon passes |
+| b11 | 48.75 | 4.69 (10) |  |  | back to the ringed bird, its seven links lit, the rest of the cloud dim |
+| b12 | 53.44 | 1.88 (4) |  |  | back to frame one exactly (the loop) |
+| b13 | 55.31 | 3.75 (8) |  |  | close (overlay) |
+
+No plate problems.
+

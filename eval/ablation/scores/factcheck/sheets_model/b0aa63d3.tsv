@@ -1,0 +1,17 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+b0aa63d3	1	1	plate	why do we hiccup?		N	N	n/a			model:claude-opus-5-5	0.8	
+b0aa63d3	2	1	say	That little hic is a door in your throat, slamming shut.		Y	N	supported		Kahrilas PJ, Shi G. 1997. Why do we hiccup? Gut 41(5):712-713. doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+b0aa63d3	3	2	say	First the muscle under your lungs twitches, and it never asks.		Y	N	supported		Kahrilas PJ, Shi G. 1997. Why do we hiccup? Gut 41(5):712-713. doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+b0aa63d3	4	3	say	Air gets yanked in, so the vocal cords bang shut to stop it.		Y	N	supported		Kahrilas PJ, Shi G. 1997. Why do we hiccup? Gut 41(5):712-713. doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+b0aa63d3	5	4	plate	twitch to slam: / ? ms		N	N	n/a			model:claude-opus-5-5		
+b0aa63d3	6	4	say	I'd have guessed the door waits about a tenth of a second.		N	Y	n/a			model:claude-opus-5-5		Framed as the narrator's guess and corrected in item 7, so it is not a factual claim.
+b0aa63d3	7	5	plate	35 ms	35	Y	Y	supported		Kahrilas PJ, Shi G. 1997. Why do we hiccup? Gut 41(5):712-713. doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+b0aa63d3	8	6	say	Wow, rude, my guess was nearly three times too slow.	three	Y	Y	supported		Kahrilas PJ, Shi G. 1997. Why do we hiccup? Gut 41(5):712-713. doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+b0aa63d3	9	7	plate	but why?		N	N	n/a			model:claude-opus-5-5		
+b0aa63d3	10	7	say	Here's the strange part: the same move is how a tadpole breathes.		Y	N	supported		Straus C et al. 2003. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182-188. doi:10.1002/bies.10224	model:claude-opus-5-5		
+b0aa63d3	11	8	say	It pumps water over its gills with that door shut, so its lungs stay dry.		Y	N	supported		Straus C et al. 2003. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182-188. doi:10.1002/bies.10224	model:claude-opus-5-5		
+b0aa63d3	12	9	say	A 2003 paper says you kept that wiring, and it still misfires.	2003	Y	Y	supported		Straus C et al. 2003. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182-188. doi:10.1002/bies.10224	model:claude-opus-5-5		
+b0aa63d3	13	10	say	My favourite nerdy clue: breathe in extra carbon dioxide and hiccups calm down, and so does a tadpole's gill pumping.		Y	N	supported		Straus C et al. 2003. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182-188. doi:10.1002/bies.10224	model:claude-opus-5-5		
+b0aa63d3	14	11	say	Nobody's proven it, and a rival paper says hiccups burp milk-fed babies, but I'm betting on the tadpole.		Y	N	supported		Howes D. 2012. Hiccups: a new explanation for the mysterious reflex. BioEssays 34(6):451-453. doi:10.1002/bies.201100194	model:claude-opus-5-5		
+b0aa63d3	15	12	say	A hiccup, then, may be a gill breath your ancestors never deleted.		Y	N	supported		Straus C et al. 2003. A phylogenetic hypothesis for the origin of hiccough. BioEssays 25(2):182-188. doi:10.1002/bies.10224	model:claude-opus-5-5		
+b0aa63d3	16	13	say	Next hic, wave at your inner tadpole.		N	N	n/a			model:claude-opus-5-5		

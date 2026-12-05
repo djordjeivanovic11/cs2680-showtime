@@ -1,0 +1,38 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+6328d2e7	1	1	plate	why do fingers wrinkle?									
+6328d2e7	2	1	say	Same water, same wait. Only one of these went pruny.	one								
+6328d2e7	3	2	plate	why do fingers wrinkle? / this one won't.	one								
+6328d2e7	4	2	say	I'm Annika. I'd have bet the smooth one was healthy.	one								
+6328d2e7	5	3	say	Everyone blames the skin soaking up water. It does, a little.									
+6328d2e7	6	4	plate	no nerve, / no wrinkles									
+6328d2e7	7	4	say	Same water, same skin. The only thing missing here is the wiring.									
+6328d2e7	8	5	say	Thomas Lewis spotted that in 1936. So a wrinkle's an order.	1936								
+6328d2e7	9	6	say	Your nerves tell the fingertip's blood vessels to clamp down.									
+6328d2e7	10	7	say	Less blood, a smaller pad, and the skin on top folds.									
+6328d2e7	11	8	say	A surgeon turned it into a test: no wrinkles, broken nerve.									
+6328d2e7	12	9	plate	wet marbles: / wrinkled or smooth?									
+6328d2e7	13	9	say	So what are they for? Newcastle made people race wet marbles.									
+6328d2e7	14	10	say	My money's on the prunes.									
+6328d2e7	15	11	plate	12% faster	12								
+6328d2e7	16	12	say	Ha. The prunes win.									
+6328d2e7	17	13	say	The guess is tread: the grooves let the water out, so skin meets marble.									
+6328d2e7	18	14	plate	tried again: / no difference									
+6328d2e7	19	14	say	Then a Berlin team ran it with forty people. Nothing.	forty								
+6328d2e7	20	15	say	I'm sticking with the treads. I've lost too much soap to give up.									
+6328d2e7	21	16	plate	pruny means wired.									
+6328d2e7	22	16	say	Either way, the folds only come if the nerve works. Weirdly lovely.									
+

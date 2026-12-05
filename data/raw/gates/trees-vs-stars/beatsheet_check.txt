@@ -1,0 +1,19 @@
+# Beat sheet: are there more trees than stars?
+
+10 beats · 70.63 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.88 (11) | are there more / *trees* than *stars*? |  | frame one: one oak with a face on a hilltop at night, looking up at the Milky Way, fireflies and a falling leaf; the tree counter reads 1; the camera drifts in low, then cuts to its face as a shooting star crosses its eyes |
+| b2 | 6.88 | 8.75 (14) |  |  | the camera tilts up past the oak's crown into the band of the galaxy; a star counter (vector) races up and stops; label '100-400 billion'; cut to the oak from behind, small against the whole sky |
+| b3 | 15.63 | 8.13 (13) |  |  | out to orbit: the oak stands huge on top of a small Earth, a satellite sweeps a scan beam across the continents; the tree counter races to 400 billion under the label 'old guess': level with the stars; the oak shrugs |
+| b4 | 23.75 | 8.75 (14) |  |  | down into a forest plot at night: stakes, string and a lantern around the oak, tally ticks popping over each trunk as a lantern beam passes; then a crane up through the canopy to a hillside of lit square plots; label '429,775 plots' |
+| b5 | 32.50 | 7.50 (12) |  |  | back on the small Earth: forest lights spread over every continent as the globe turns, the tree counter climbs from 400 billion through 1 and 2 trillion; the star counter stays where it stopped; the oak's eyes widen |
+| b6 | 40.00 | 3.75 (6) | *3.04 trillion* / trees |  | the number: the globe covered in forest light, the oak on top with both boughs up, the galaxy behind; held; the square hops |
+| b7 | 43.75 | 7.50 (12) |  |  | one star hangs in space and seven small trees on clods of turf pop in around it one by one, the oak the nearest; label '7 per star'; the ring turns |
+| b8 | 51.25 | 8.13 (13) |  |  | the oak's valley from over its crown: a wave crosses the forest and 46 in 100 trees drop to pale stumps; the oak's boughs sink; label '46% fewer' |
+| b9 | 59.38 | 7.50 (12) |  |  | night on the hill again: the oak looks up, lifts a bough at the sky, then at itself, and smiles; the camera settles back into frame one |
+| b10 | 66.88 | 3.75 (6) |  |  | close (overlay) over frame one |
+
+No plate problems.
+

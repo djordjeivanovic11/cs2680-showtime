@@ -1,0 +1,33 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+91173fd7	1	1	plate	why don't / spiders stick / to webs?									
+91173fd7	2	1	say	This fly is stuck for good. The spider just strolls across.									
+91173fd7	3	2	say	First surprise: only the spiral has glue. The spokes and the middle are dry, and that's where it walks.									
+91173fd7	4	3	say	But it can't skip the glue. Laying the spiral, its legs keep pushing on sticky lines.									
+91173fd7	5	4	say	Trick one: footwork. Only its leg tips touch, with its body held clear.	one								
+91173fd7	6	5	say	Trick two: branched hairs. Glue slides out to each hair's tip, and they pull free one by one.	two one one								
+91173fd7	7	6	plate	washed leg									
+91173fd7	8	6	say	Trick three: washed legs stick harder. So the legs wear a non-stick coat of some kind.	three								
+91173fd7	9	7	plate	100s to 1,000s / glue touches / per web	100 1000								
+91173fd7	10	7	say	Hundreds to thousands of glue touches for one web. And it doesn't get trapped.	one								
+91173fd7	11	8	plate	tips · hairs · coat									
+91173fd7	12	8	say	So yes, it touches its glue. Just barely, and its legs are built to let go.									
+91173fd7	13	9	plate	a new why / every day									
+91173fd7	14	9	say	I'm Annika. Stick around. Unlike the fly, you can leave.									
+91173fd7	15	10	say	Even charging straight across the sticky spiral to grab dinner, it doesn't get caught.									
+91173fd7	16	11	plate	why don't / spiders stick / to webs?									
+91173fd7	17	11	say	The fly, on the other hand...									
+

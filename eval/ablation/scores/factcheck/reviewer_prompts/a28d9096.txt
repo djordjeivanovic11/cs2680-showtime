@@ -1,0 +1,34 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+a28d9096	1	1	plate	same web. / she doesn't stick?									
+a28d9096	2	1	say	Same web. The fly's stuck for good, and she's out for a stroll.									
+a28d9096	3	2	say	Everyone's answer: she only walks on the dry spokes. I'd have bet my lunch on it.									
+a28d9096	4	3	plate	building it?									
+a28d9096	5	3	say	Then Briceño and Eberhard filmed her building. Her back leg holds the glue line, every loop.									
+a28d9096	6	4	plate	how many touches?									
+a28d9096	7	4	say	Guess how many times. Per web. Per leg.									
+a28d9096	8	5	plate	about 1,500 / per back leg, per web	1500								
+a28d9096	9	6	say	Oh, fifteen hundred. There goes my lunch.	fifteen hundred								
+a28d9096	10	7	say	Look at her leg: branched hairs, so a glue drop only meets a few tips.									
+a28d9096	11	8	say	Each hair ends in a point, and the glue slides off the end.									
+a28d9096	12	9	say	And she steps carefully, so the glue barely gets a grip.									
+a28d9096	13	10	plate	coat washed off: / sticks harder									
+a28d9096	14	10	say	Now the sneaky part: wash her leg in solvent and it sticks harder. She wears a non-stick coat.									
+a28d9096	15	11	say	Does she put it on herself? Nobody's tested that. I love an honest gap.									
+a28d9096	16	12	plate	hairs, footwork, / non-stick coat									
+a28d9096	17	12	say	Fuzzy legs, careful steps, a non-stick coat, every web.									
+a28d9096	18	13	say	The fly came with none of these.									
+

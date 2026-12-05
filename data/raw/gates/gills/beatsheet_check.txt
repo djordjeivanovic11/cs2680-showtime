@@ -1,0 +1,24 @@
+# Beat sheet: what if you could breathe underwater?
+
+15 beats · 61.45 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.36 (9) | what if you could / breathe *underwater*? |  | frame one: you (deep brown skin, black hair in a bun, white rash guard) hover mid-water in a sunlit kelp forest, three-quarter view from the side and a little below, the gold-olive kelp swaying round you, light shafts from the surface; your neck's crimson gill slits flare open and shut, a shimmer of water leaving them, no bubbles; at 0.4 s the slits flare wide (the square's pop); at CUT a close on your neck: three gill slits open, red filaments inside, water streaming out |
+| b2 | 4.36 | 4.36 (9) |  |  | you lie on your back on pale sand between kelp holdfasts, eyes shut, hands folded on your stomach, gills slowly pulsing; the light dims from gold day to blue-green night (the meter's clock jumps to 8 h); a small orange fish noses past your face |
+| b3 | 8.71 | 4.36 (9) |  |  | two glass litre cubes stand on the sand: the left one holds air (a silvery bubble filling it) packed with 210 bright oxygen dots; the right one holds seawater with five dots drifting in it; the meter falls 210 -> 5 mL as the camera slides from the left cube to the right; labels 'a litre of air' / 'a litre of seawater' |
+| b4 | 13.06 | 4.36 (9) |  |  | you sit cross-legged on a rock, breathing fast; with every breath a glass litre cube of water pops out behind your neck and stacks into a growing wall beside you; the meter counts 'seawater a minute' up toward 47 litres |
+| b5 | 17.42 | 2.90 (6) | *47 litres* / every minute |  | the number lands: the wall of 47 litre cubes complete beside you, the camera low; the meter stops at 47; the square hops; the voice rests |
+| b6 | 20.32 | 4.84 (10) |  |  | a big balance beam on the seabed: you sit on one pan, the 47 cubes pile onto the other; the beam tips nearly level; labels 'you: 70 kg' / 'the water: 48 kg' |
+| b7 | 25.16 | 5.32 (11) |  |  | side view of you swimming slowly through the kelp beside a striped kelp bass doing the same: a thin stream of bright particles flows into your open mouth and out of the gill slits on your neck, one way; labels 'in' at the mouth and 'out' at the gills |
+| b8 | 30.48 | 3.87 (8) |  |  | a cut to a bright turquoise coral reef (28 °C): you hang over branching corals panting, your gill slits flaring faster; the oxygen dots in the water thin out; the meter: 'oxygen in a litre' 5.2 -> 4.5 mL, then 'seawater a minute' 54 litres |
+| b9 | 34.35 | 2.90 (6) | it's the *cold* |  | the drop: the music cuts out for two beats before this beat; back in the kelp, the light goes cold blue-green; you hug yourself and shiver, your lips pale; the meter switches to 'your blood 37 °C'; the plate lands under the line |
+| b10 | 37.26 | 5.32 (11) |  |  | a see-through view of your neck and chest: warm red blood runs up from your heart into the gill slits, past the cold water streaming through them, and comes back out cooled toward blue; labels '37 °C in' / 'about 22 °C out'; the meter: 'blood out of your gills' 37 -> 22 °C |
+| b11 | 42.58 | 4.36 (9) |  |  | the kelp bass hangs calmly beside you, its body the same colour-temperature as the water; you shiver beside it; label 'fish: 20 °C, like the sea' |
+| b12 | 46.94 | 4.84 (10) |  |  | out of the green dark, an opah glides in: a tall silver-rose oval body with white spots, crimson fins and a big gold-ringed eye, its pectoral fins flapping like wings; a warm glow round its gills; label 'opah' |
+| b13 | 51.77 | 4.84 (10) |  |  | back to you in the sunlit kelp in frame one's place, wrapping your arms round yourself, looking straight at us, the opah passing behind you |
+| b14 | 56.61 | 1.45 (3) |  |  | the camera settles into frame one's pose exactly; the meter returns to 0 s (the loop) |
+| b15 | 58.06 | 3.39 (7) |  |  | close (overlay) |
+
+No plate problems.
+

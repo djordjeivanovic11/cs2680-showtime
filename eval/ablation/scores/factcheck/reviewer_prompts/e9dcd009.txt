@@ -1,0 +1,32 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e9dcd009	1	1	plate	why don't spiders / stick to their webs?									
+e9dcd009	2	1	say	That fly can't pull free. The spider sprints across the very same web.									
+e9dcd009	3	2	say	Here's the first surprise: most of these threads aren't sticky at all.									
+e9dcd009	4	3	say	Spokes and frame are dry silk. The glue sits only on the spiral, in tiny beads.									
+e9dcd009	5	4	say	So it tiptoes on the dry spokes? It can't. Laying that spiral means touching it.									
+e9dcd009	6	5	plate	hundreds to thousands / of glue touches									
+e9dcd009	7	5	say	As it builds, its legs press the sticky line again and again, and never get caught.									
+e9dcd009	8	6	say	Trick one: footwork. Each leg goes down and lifts off so carefully, the glue barely grips.	one								
+e9dcd009	9	7	say	Trick two: branching hairs on the legs, so very little leg ever meets the glue.	two								
+e9dcd009	10	8	plate	23.2 metres / of glue line	23.2								
+e9dcd009	11	8	say	That's one banded garden spider's web, on average. Nearly the length of a tennis court.	one								
+e9dcd009	12	9	plate	light steps, / hairy legs, / non-stick coat									
+e9dcd009	13	9	say	Trick three: a chemical coat. Scientists washed it off spiders' legs, and the legs stuck harder.	three								
+e9dcd009	14	10	say	I'm Annika. A new why every day.									
+e9dcd009	15	11	say	Old web? She eats it, then spins a new one for the next fly.	one								
+e9dcd009	16	12	plate	why don't spiders / stick to their webs?									
+

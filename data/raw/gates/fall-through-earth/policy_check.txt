@@ -1,0 +1,66 @@
+{
+ "film": "films/why-arcade/fall-through-earth",
+ "verdict": "REVIEW",
+ "items": [
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "short-form mode: on-screen words, covers and the new-account ramp are checked"
+  },
+  {
+   "level": "INFO",
+   "area": "audio",
+   "rule": "X-RIGHTS",
+   "msg": "1 music cue(s), 0 library sound(s) checked"
+  },
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "no publish manifests yet: packaging checks skipped (run again before release)"
+  },
+  {
+   "level": "WARN",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "on-screen words close to films/why-arcade/ocean-depth: 33% shared 3-word phrases; vary the hook, plates and number"
+  },
+  {
+   "level": "WARN",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "on-screen words close to films/why-arcade/dog-head-tilt: 33% shared 3-word phrases; vary the hook, plates and number"
+  },
+  {
+   "level": "WARN",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "on-screen words close to films/why-arcade/zebra-stripes: 31% shared 3-word phrases; vary the hook, plates and number"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "compared with 111 short(s); closest films/why-arcade/ocean-depth at 33%"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "-",
+   "msg": "cover sameness skipped (no out/cover.png or out/thumbnail.png, or Pillow not installed)"
+  },
+  {
+   "level": "INFO",
+   "area": "cadence",
+   "rule": "H-CAD",
+   "msg": "why-arcade: nothing scheduled (ramp: 1-2 a day week one, 3-6 to day 28, ceiling 12)"
+  },
+  {
+   "level": "INFO",
+   "area": "register",
+   "rule": "-",
+   "msg": "42 rules, all verified within 30 days (oldest 2026-11-10)"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# Beat sheet: was napoleon actually short?
+
+12 beats · 66.92 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.19 (9) | was napoleon / actually *short*? |  | frame one: a blue-panelled palace room in window light, Napoleon in his hat and blue coat standing against a tall brass measuring post, one hand in his waistcoat, scowling up as the brass marker slides down the post and clicks to a stop at the top of his head, under the hat; the camera cranes up from his boots to the marker |
+| b2 | 5.19 | 5.19 (9) | antommarchi, 1821 |  | the doctor's desk by the window: a page under a candle, a quill writing two lines in brown ink, "cinq pieds deux pouces" and "et quatre lignes." |
+| b3 | 10.38 | 6.92 (12) | french inches |  | close on two rulers lying side by side on the desk, a cream French one and a gold English one, their zero ends level: twelve French inches run past twelve English ones; the camera slides along them as the gap opens |
+| b4 | 17.31 | 6.35 (11) |  |  | back at the post: the gold English ruler rises from the floor beside the cream French one, the camera climbing with it past his coat to the marker; the French side reads 5 and 2, the English side passes 5 ft 3, 4, 5; the live number climbs with it |
+| b5 | 23.65 | 3.46 (6) | *5 ft 6* |  | the number lands: the marker gleams across both rulers, 5.2 on the French, 5 ft 6 on the English; Napoleon looks up at it, then at us, eyebrows up; the square hops |
+| b6 | 27.11 | 5.77 (10) | 169 cm |  | front on, close: he straightens, chin up, a small smug smile; the two rulers either side of his face |
+| b7 | 32.88 | 6.92 (12) | recruits: 164 cm |  | the same post: recruits in grey coats step under the marker one by one, and it stops lower for each of them than Napoleon's own mark, which stays on the rulers as a gold line; he watches from beside the post; small, "weir, 1997" |
+| b8 | 39.81 | 7.50 (13) | "little boney" |  | a print in a gilt frame on the blue wall: a big hand in a red sleeve holds a doll-sized Napoleon in his hat, stamping on the palm; the real one stands beside the frame, glaring at it; small, "after a british print, 1803" |
+| b9 | 47.31 | 6.92 (12) |  |  | a warship's deck at sea, 1815: an English captain in a navy coat beside Napoleon at the rail, the two of them eye to eye; small, "capt. maitland, 1815" |
+| b10 | 54.23 | 6.35 (11) | the inches were french |  | back in the blue room, wide: Napoleon between the two rulers, the marker across both; he tucks his hand back into his waistcoat and nods |
+| b11 | 60.58 | 2.31 (4) |  |  | the marker runs up the post and comes down again as the camera drops to his boots: frame one's place exactly (the loop) |
+| b12 | 62.88 | 4.04 (7) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/full-H04-t3/output/film/short.js (skills/creativity): skeleton rrtNrNrrrNrAFt; CHOICES 7/7; openings 10
+- WARN NEAR-OPENINGS: the 10 alternative OPENINGS all share "leg": one picture reworded, not 10 ideas; generate past the first five, each from a different lens and a different first picture

@@ -1,0 +1,19 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+76620b6a	1	1	plate	Why do onions make you cry?									
+76620b6a	2	1	say	Why do onions make you cry?									
+76620b6a	3	2	plate	A whole onion = no tears									
+76620b6a	4	2	say	A whole onion doesn't do it. You can hold one up to your face all day.	one								
+76620b6a	5	3	plate	Cut = cells burst									
+76620b6a	6	3	say	The trouble starts when the knife breaks the onion's cells.									
+76620b6a	7	4	plate	Enzyme 1 → sulfur compound	1								
+76620b6a	8	4	say	Inside, one enzyme breaks down a sulfur compound the onion has been storing.	one								
+76620b6a	9	5	plate	Enzyme 2 → tear gas	2								
+76620b6a	10	5	say	Then a second enzyme, discovered in 2002, turns that into a gas called the lachrymatory factor. Lachrymatory means tear-making.	2002								
+76620b6a	11	6	plate	Gas → eye nerves → tears									
+76620b6a	12	6	say	The gas floats up, reaches your eyes and irritates the nerves there. Your eyes flood with tears to wash it away.									
+76620b6a	13	7	plate	Proof: switch off enzyme 2 / 1,544× less	2 1544								
+76620b6a	14	7	say	The proof: scientists switched off that second enzyme in onions. Its activity dropped by up to 1,544 times.	1544								
+76620b6a	15	8	plate	Fewer tears: chill it, sharp knife, fan									
+76620b6a	16	8	say	To cry less, chill the onion first, use a sharp knife that crushes fewer cells, and let a fan blow the gas away.									
+76620b6a	17	9	plate	Onions make you cry because cutting them releases a tear gas									
+76620b6a	18	9	say	So onions make you cry because cutting them releases a tear gas.									

@@ -1,0 +1,24 @@
+# Beat sheet: why does your seatbelt lock?
+
+15 beats · 67.74 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.84 (10) | why does your / seatbelt *lock*? |  | frame one: warm afternoon inside a parked car; a hand draws the belt slowly out of the pillar across an ultramarine seat; the gear lever's P glows amber on the dash; the meter counts belt out |
+| b2 | 4.84 | 4.35 (9) |  |  | the hand lets the belt slide back, then yanks: the belt snaps taut with a clack, the hand jolts; the meter freezes at 14 mm (yank); a cut to the pillar slot, the belt stopped; the driver's face, puzzled |
+| b3 | 9.19 | 4.84 (10) |  |  | push in at the pillar's plastic: the plastic turns see-through and the camera goes inside: the reel, the belt wound on a spool, a coiled spring on one side winding it back (labels spool, spring; simplified) |
+| b4 | 14.03 | 5.32 (11) |  |  | orbit round the spool's end: a ring of teeth pointing inward; on the spool's face a small amber weight with a face rides round, waving; its catch tucked in (labels teeth, weight) |
+| b5 | 19.36 | 4.84 (10) |  |  | the belt pays out slowly: the spool turns gently, the weight rides round relaxed, humming, its catch tucked; the meter slow pull climbs |
+| b6 | 24.19 | 5.32 (11) |  |  | turn 1: the yank: the spool whips round, the weight's face goes wide as it is left behind (motion smear), it swings back on its pivot |
+| b7 | 29.52 | 4.35 (9) |  |  | the catch tips out and bites the teeth with a clack: the spool stops dead, sparks of dust; the meter yank freezes at 14 mm (label catch) |
+| b8 | 33.87 | 4.84 (10) |  |  | pull back out of the reel along the belt: a ruler beside the belt from the slot; a mark at 25 mm; the meter label must lock by |
+| b9 | 38.71 | 3.39 (7) | *25 mm* / about an inch |  | the number: the ruler with the belt stopped short of the 25 mm mark; the square hops; the weight and catch in an inset? no: the belt and ruler, a close |
+| b10 | 42.10 | 3.87 (8) |  |  | turn 2: back inside the reel, down below the spool: a chrome ball with a face sitting in a little cup under a cap and a second catch (label ball) |
+| b11 | 45.97 | 5.81 (12) |  |  | a cut outside: the car brakes, nose dips; inside: the ball rolls up the cup's side, lifts the cap, the catch pops into the teeth: clack, the spool stops; the meter brake |
+| b12 | 51.77 | 6.29 (13) |  |  | the car parked nose-up on a steep street; inside, the ball has rolled to the cup's side, catch up; the hand tugs, the meter belt out stays at 0 |
+| b13 | 58.06 | 4.36 (9) |  |  | back on the level: the hand draws the belt out slowly again across the seat, the weight and ball at rest; drift back toward frame one |
+| b14 | 62.42 | 1.94 (4) |  |  | back to frame one exactly (the loop) |
+| b15 | 64.36 | 3.39 (7) |  |  | close (overlay) |
+
+No plate problems.
+

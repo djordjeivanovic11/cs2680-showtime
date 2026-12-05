@@ -1,0 +1,8 @@
+In Seoul in 2016, a program called AlphaGo was playing Lee Sedol at Go, and it played this.
+A stone on the fifth line. One commentator called it very strange, and the other thought it was a mistake.
+Lee Sedol, who had won eighteen world titles, got up and left the room. His reply took nearly fifteen minutes.
+AlphaGo had learned from thirty million moves by expert players, so it could estimate where a person would play.
+For this point, its estimate that a person would play there was close to nothing.
+It played the move because, after millions of games against itself, it had learned which moves win, not only which moves people choose.
+That move turned the game. A hundred and seventy-four moves later, Lee Sedol resigned.
+Three days later, in game four, he played a move with that same one in ten thousand chance, and it helped him win.

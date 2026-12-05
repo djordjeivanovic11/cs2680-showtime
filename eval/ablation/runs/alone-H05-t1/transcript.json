@@ -1,0 +1,93 @@
+{
+ "run_id": "alone-H05-t1",
+ "arm": "alone",
+ "qid": "H05",
+ "trial": 1,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "Why Do Onions Make You Cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why do onions make you cry?"
+   ],
+   "say": "Why do onions make you cry? It's not sadness. It's a chemical trap.",
+   "picture": "Extreme close-up of a cook's face over a cutting board. Their eyes are wet and blinking hard, and one tear runs down a cheek. A half-cut onion sits in the foreground."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Whole onion = no tears"
+   ],
+   "say": "A whole onion is harmless. You can hold it right under your nose and nothing happens.",
+   "picture": "A hand holds an uncut onion right under someone's nose. They sniff it with dry eyes and shrug."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "Cut = cells burst"
+   ],
+   "say": "But the knife breaks open its cells, and two ingredients that were kept apart suddenly mix.",
+   "picture": "Slow-motion macro of a knife going into the onion. An animated overlay zooms in to show cells splitting open, with green dots (sulfur compounds) and orange dots (enzymes) spilling out and meeting."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Enzyme \u2192 tear gas"
+   ],
+   "say": "In 2002, scientists in Japan found a special enzyme that turns them into a sulfur gas. That gas is what makes you cry.",
+   "picture": "Simple animation: green and orange dots collide, then pass through a glowing 'enzyme' scissor shape that turns them into a yellow cloud labeled 'irritant gas'. Small text in a corner: 'Imai et al., Nature, 2002'."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "Spray from every cut"
+   ],
+   "say": "And it doesn't just drift up slowly. High-speed cameras show every cut spraying out a fine mist.",
+   "picture": "Real high-speed footage style: a blade presses into an onion and a burst of tiny glistening droplets shoots up from the cut, lit from behind against a black background."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "Up to 40 m/s"
+   ],
+   "say": "Cornell researchers measured those droplets flying out at up to 40 meters per second, much faster than the knife itself moves.",
+   "picture": "The same spray, frozen. A speedometer graphic next to it ticks up to '40 m/s'. A slow arrow on the blade compares with a fast arrow on the droplets."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "Gas hits eye nerves"
+   ],
+   "say": "The gas reaches your eyes and sets off the nerves on their surface. Your eyes react the only way they can: they flood with tears to wash it away.",
+   "picture": "Animated cross-section of an eye: yellow gas particles land on its surface, small nerve lines light up red, and blue tear drops pour out of the tear gland and rinse the particles off."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "Dull knife = more spray"
+   ],
+   "say": "The same study found that blunter blades and faster cuts throw out more droplets, and with more force.",
+   "picture": "Split screen of two high-speed shots. Left, labeled 'DULL + FAST', sends up a big droplet burst. Right, labeled 'SHARP + SLOW', gives off only a few droplets."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "Sharp knife. Cut slowly."
+   ],
+   "say": "So here's the fix: use a sharp knife and cut slowly.",
+   "picture": "The cook from the first shot slices an onion slowly with a freshly sharpened knife. Their eyes stay dry, and they smile at the camera."
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "Onions cry so you do"
+   ],
+   "say": "The onion's tears are a defense against being eaten. You just get caught in the crossfire.",
+   "picture": "A pull-back shot of the neatly diced onion on the board, with the cook's dry-eyed face behind it. Final title card: 'Why onions make you cry'."
+  }
+ ],
+ "own_sources": "- The tear-causing compound in onions (the 'lachrymatory factor') is not formed by accident. A separate enzyme, lachrymatory-factor synthase, makes it on purpose. This was reported in 2002 by researchers in Japan.: Imai S., Tsuge N., Tomotake M., et al., 'Plant biochemistry: An onion enzyme that makes the eyes water', Nature 419:685, 2002, https://www.nature.com/articles/419685a (doi:10.1038/419685a)\n- Cutting an onion sprays out droplets at up to 40 m/s, faster than the blade moves. Blunter or faster blades increase both the number and the energy of the droplets, and sharpened blades produce fewer, slower droplets.: Wu Z., Hooshanginejad A., Wang W., Hui C.-Y., Jung S., 'Droplet Outbursts from Onion Cutting', Proceedings of the National Academy of Sciences, 2025, doi:10.1073/pnas.2512779122 (preprint: https://arxiv.org/abs/2505.06016, which gives initial droplet velocities of 1.0\u201340 m/s)\n- Advice to cut onions slowly with a sharpened blade; onion mist reaches up to 40 m/s while chefs cut at about 1 m/s.: Cornell Chronicle, 'Mist opportunity reveals how onions make cooks cry', 2025, https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry (press release for the PNAS paper above)",
+ "read_from": "answer.json"
+}

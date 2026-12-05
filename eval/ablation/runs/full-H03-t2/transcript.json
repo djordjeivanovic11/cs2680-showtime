@@ -1,0 +1,154 @@
+{
+ "run_id": "full-H03-t2",
+ "arm": "full",
+ "qid": "H03",
+ "trial": 2,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "thrown away.",
+    "why *back*?"
+   ],
+   "say": "Thrown as hard as anyone could, and it's coming *home*.",
+   "picture": "frame one (L9, L13 recon): camera LOCKED on the hub of a three-layer wooden long-distance boomerang (recon: two slim arms, dark varnish, a thin vermilion-free paint stripe in white), standing near-upright and spinning like a wheel in the frame's centre (separate arm positions at 10 fps, no blur disc); behind it the spring field at Kloten slides away below and backwards, a white throwing line on the grass and the thrower a dark speck on it (no face, no hands); the meter 'metres out' counting up from 0 beside the square; at 0.5 s a gust bends the grass in a wave that runs past under the boomerang (the first change); 'kloten, 1999 / reconstruction' in small type on the grass"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "not flat.",
+    "on its *side*."
+   ],
+   "say": "Not flat like a frisbee. Standing up, on its *side*.",
+   "picture": "the wrong picture, then the right one (L2): a pencil ghost of the same boomerang lying flat like a frisbee slides in beside it, is struck through in one stroke and drops out of frame; a short pencil plumb line drawn down the real boomerang's spin plane shows it leaning just off vertical"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Annika, hi. Mine never came back once, so I looked up *why*.",
+   "picture": "her hello, no plate (the picture carries one change): the camera holds on the hub as the field below tilts slowly, so the speck and the throwing line slide out of the bottom of frame; the meter keeps climbing"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "top arm:",
+    "*faster* air"
+   ],
+   "say": "Up top, spin and throw add up. Down low, the spin pulls *against* it.",
+   "picture": "the mechanism, drawn on the boomerang (L3): long paper-white air streaks pour past whichever arm is at the top of the spin, short ones past the arm at the bottom; the streaks hand over as each arm comes round (top always long), so the eye sees it's a position, not one arm"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "more *lift*",
+    "up top"
+   ],
+   "say": "Faster air, more lift, so the top gets shoved *harder*.",
+   "picture": "(L4) a fat lift arrow grows from the top of the spin and a thin one from the bottom; the two arrows show the lopsided push; the boomerang's spin plane wobbles a hair toward flat"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "so it should *tip*."
+   ],
+   "say": "A shove like that should knock it flat. It just doesn't *bother*.",
+   "picture": "TURN 1, the wrong idea shown and broken (L1, L4): a pencil ghost of the boomerang tips over flat and tumbles away out of frame (what should happen); the real one, lit, stays upright and keeps spinning on the 'bother' hit"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "pushed over,",
+    "it *turns*."
+   ],
+   "say": "Shove a spinning wheel and it swings sideways. That's *precession*.",
+   "picture": "(L5) show, then name: the fat lift arrow presses on the top; the whole spinning boomerang yaws sideways a few degrees and the field below swings across the frame with it (the camera stays on the hub, so the world turning is the event); the word arrives in her line only after the picture, never as a plate"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "so it flies",
+    "a *circle*"
+   ],
+   "say": "So it turns a bit every spin, and circles back to *you*.",
+   "picture": "THE ANSWER (L1, L5): each spin, a small pencil tick on the grass marks the new heading; the ticks join into a curve that bends round and points back toward the throwing line, far off, where the speck waits"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "throw it *harder*?"
+   ],
+   "say": "My bet? Bigger *circle*.",
+   "picture": "TURN 2 set-up (L6): on the grass beside the real path, a pencil arrow labelled 'x2 throw' and a pencil circle twice the size draw themselves (her bet, drawn as a guess, a '?' at its edge)"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "harder throw,",
+    "*same* circle."
+   ],
+   "say": "Nope. A Cambridge engineer did the *sums*.",
+   "picture": "the share line (L6, L12): the doubled pencil circle shrinks back onto the first one and the two lie exactly on top of each other, 'x1' and 'x2' side by side on the one curve; the source cue holds through the beat"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "farthest out",
+    "and *back*?"
+   ],
+   "say": "Go on, guess: how far out has anyone ever sent one and still had it come *back*?",
+   "picture": "the guess (L9): the camera stays on the hub as the boomerang reaches the far end of its flight; three flags stand in the grass ahead, '50 m?', '120 m?', '238 m?' (options drawn); the meter's label reads 'metres out' and keeps climbing"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "",
+   "picture": "the held look, no voice: the boomerang slows its forward drift as it starts to swing round; the music drops out under the last word so the number lands in silence"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "*238* metres. and back."
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L9, L10): the meter lands on 238 and holds as the boomerang swings round at the far end (the field wheels 180 degrees past the hub, the turn of the flight is the camera event); the '238 m?' flag lifts and fills solid; the square hops; the voice rests"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "That far out, the thrower's a dot, and it still came *home*.",
+   "picture": "her reaction (L9, L13 recon): as the boomerang comes round, the field wheels so the far-off throwing line slides into view at the top of frame, the thrower a single dark pixel on it (the scale in this film's own world, no stock comparison); the meter starts counting down"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "heavy arms,",
+    "*less* lift"
+   ],
+   "say": "Manuel Sch\u00fctz didn't out-throw physics. He built a different *boomerang*.",
+   "picture": "how (L7 ours on the formula, L9): an x-ray of the real boomerang's arms shows weight packed toward the tips (small lead-grey slugs, recon) and a thin, flat aerofoil section; a big pencil circle on the grass grows to match the long flight; the meter keeps counting down"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "I read his notes twice. For *fun*.",
+   "picture": "the follow line (L12): one page of pencil equations peels off the grass and flutters up past the hub, 'cambridge' legible at its corner; then the boomerang alone over the field, the throwing line coming up from the bottom of frame"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "In Kloten, it crossed back over the *line*.",
+   "picture": "the leak, plain (L9, L10): the white throwing line slides in under the hub; the boomerang crosses it; the meter rolls to 0 as it does; the speck is ahead again, small, as in frame one, the field sliding the same way as b1 (the seam)"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly (hub locked, field sliding, speck, meter 0), collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h03 (why does a boomerang come back?)\n\nUpdated: 2026-12-03, at beat-sheet draft. No video was used as a source.\n\nGrades: **A** primary (the record-keeper's own entry; the engineer's own derivation); **B** reputable secondary;\n**C** other. **ours** = our arithmetic on ledger numbers. **recon** = a reconstruction we draw, labelled as one.\nStatus: **read** = read at the source on the date; **snippet** = read in a search result's quote of the page on\n2026-12-03, page to be opened and the line copied in before lock (nothing in the film rests on a snippet without\nthis note).\n\n## Sources\n\n- **S1** Hunt, Hugh (Cambridge University Engineering Department). \"Boomerang theory\" (lecture notes, PDF).\n  https://www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf. Primary: the derivation of the flight circle.\n- **S2** Hunt, Hugh. \"Bang, boomerang!\" *Plus* magazine, University of Cambridge. https://plus.maths.org/bang-boomerang.\n  Same author's popular version of S1, with the closed-form radius.\n- **S3** Guinness World Records, \"Farthest long distance boomerang throw (male)\".\n  https://www.guinnessworldrecords.com/world-records/626079-farthest-long-distance-boomerang-throw-male\n- **S4** Guinness World Records, \"Farthest long distance boomerang throw (female)\" (context only, not in the film).\n  https://www.guinnessworldrecords.com/world-records/626076-farthest-long-distance-boomerang-throw-female\n\n## Claims (each on-screen word or spoken claim maps to one line)\n\n| ID | Claim | Source | Grade | Status | Film use |\n|---|---|---|---|---|---|\n| L1 | A returning boomerang behaves as a gyroscope: aerodynamic forces make a twisting moment, which makes it precess, and it moves on a circular path. | S1 | A | snippet | b6-b8: \"should tip / it turns / flies a circle\" |\n| L2 | It's thrown nearly upright (spin plane near vertical), not flat. | S1, S2 | A | to confirm the wording on the page | b2 plate \"on its side\"; b2 line |\n| L3 | The arm at the top of the spin moves forward through the air faster than the arm at the bottom (spin adds to the forward speed on top, subtracts at the bottom). | S1, S2 | A | to confirm the wording on the page | b4 plate and line |\n| L4 | Faster air over a wing gives it more lift, so the top half gets more lift than the bottom: an uneven push that tries to tip it over. | S1, S2 | A | to confirm the wording on the page | b5, b6 |\n| L5 | A spinning body pushed to tip turns sideways instead (precession); here, a little every turn, which closes a circle. | S1 | A | snippet | b7 (names \"precession\" after the picture), b8 |\n| L6 | The radius of the circular path doesn't depend on the spin speed \u03c9 or the forward speed V; it's a constant for a given boomerang. | S1 (\"R ... is independent of spin speed \u03c9 and forward velocity V, and ... a constant for a given boomerang\") | A | snippet | b9-b10: \"throw harder? same circle.\" The share line. |\n| L7 | R = 4J / (\u03c1 C_L \u03c0 a\u2074): J moment of inertia, \u03c1 air density, C_L lift coefficient, a the boomerang's radius. So more weight out in the arms (bigger J) or less lift (smaller C_L) gives a bigger circle. | S2 | A | snippet | b15 plate \"heavy arms, less lift\"; ours: the direction of the effect read off the formula. The formula is never on screen. |\n| L8 | S2 notes good flight still needs the right spin and forward speed: the radius is fixed, the return isn't automatic. | S2 | A | snippet | constraint on wording: never \"any throw comes back\" |\n| L9 | Farthest long-distance boomerang throw (male): **238 m**, Manuel Sch\u00fctz, Kloten, Switzerland, 1 May 1999. | S3 | A | snippet | THE NUMBER (b13), src cue \"guinness world records, 1999\"; b15 names Sch\u00fctz; Kloten in the picture (b1, b17) |\n| L10 | A long-distance throw counts only if the boomerang comes back past the throwing line (the discipline's rule). | S3 (category) | A | to confirm: open S3 and the long-distance rule it cites; if the rule isn't stated there, find the federation's rulebook before lock | b13 \"and back\", b17 \"crossed back over the line\". If unconfirmed, b17 falls back to \"and it came back\" with no line. |\n| L11 | 238 m is more than two football pitches (a pitch is 100-110 m long under the Laws of the Game; 238 / 110 = 2.16). | ours on L9 + IFAB Laws of the Game, Law 1 (90-120 m, 100-110 m for international matches) | ours | to add the IFAB page | not used: cut as a stock comparison; b14 shows the thrower as a dot instead |\n| L12 | Hunt's S1 is from Cambridge's engineering department (the URL is his staff page, ~hemh1). | S1 | A | to confirm on the page | b10 \"A Cambridge engineer did the sums.\" (his name is kept out of the line until confirmed) |\n| L13 | The flight we draw (the record boomerang's shape, its path, the field, the meter's values between 0 and 238) is a reconstruction. Only 0, 238 m, Kloten and 1999 are sourced. | ours | recon | n/a | the small \"reconstruction\" tag on the field from b1; scene notes |\n\n## Not used (and why)\n\n- Spin rates, throw speeds and a typical returning circle's diameter: no primary source read; nothing on screen\n  needs them.\n- \"Most hunting boomerangs never came back\": true in the general literature but no primary source read; cut.\n- Which way it curves (left for a right-handed throw): true per standard accounts, not needed; cut.\n- The 427.2 m \"longest throw of an object with no tail\" (David Schummy, 2005): a different category (not a\n  returning throw); never conflate it with L9.\n",
+ "read_from": "beats.json"
+}

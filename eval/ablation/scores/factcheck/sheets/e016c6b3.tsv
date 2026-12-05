@@ -1,0 +1,20 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e016c6b3	1	1	plate	a jam with / no front?									
+e016c6b3	2	1	say	Go on, find the first car. I'll wait.									
+e016c6b3	3	2	say	It's a ring. Two hundred and thirty metres, twenty-two cars, no crash.	two hundred thirty twenty two								
+e016c6b3	4	3	say	Yuki Sugiyama's team in Japan told every driver to hold thirty. I'd have bet on them.	thirty								
+e016c6b3	5	4	plate	one car / eases off	one								
+e016c6b3	6	4	say	Barely a tap. The one behind brakes harder, the next harder again.	one								
+e016c6b3	7	5	say	Until somebody stops dead. So whose fault is it? Pick a driver.									
+e016c6b3	8	6	plate	told 30. / got 0.	30 0								
+e016c6b3	9	7	say	Nobody's. Twenty-two innocent drivers, one guilty jam.	twenty two one								
+e016c6b3	10	8	say	Packed this close, a little slowdown can't fade. Each driver hands it back bigger.									
+e016c6b3	11	9	plate	the jam goes / backwards									
+e016c6b3	12	9	say	Every car in it is driving forward. The jam didn't get the memo.									
+e016c6b3	13	10	say	Ooh. The paper says it moves 'like a solitary wave'. It's a queue. I love physicists.									
+e016c6b3	14	11	plate	same speed as / motorway jams									
+e016c6b3	15	11	say	Unroll the ring, and that's your drive home.									
+e016c6b3	16	12	say	A crash is only the trigger. Pack cars close enough, and you don't need one.	one								
+e016c6b3	17	13	plate	one calm car	one								
+e016c6b3	18	13	say	Later, another team slipped one self-driving car into a ring like this. It smoothed the waves out. Be that car.	one								
+e016c6b3	19	14	plate	no crash needed. / just cars too close.									

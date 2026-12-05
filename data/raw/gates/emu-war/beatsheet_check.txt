@@ -1,0 +1,22 @@
+# Beat sheet: did australia lose a war to emus?
+
+13 beats · 73.80 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.20 (12) | did australia lose / a *war* to emus? |  | frame one: a tall emu in thin gold wheat, close, her calm half-lidded face turned down the farm track at a very small army lorry coming through its own dust; she looks at it, then at us |
+| b2 | 7.20 | 6.00 (10) | about *20,000* emus / (an estimate) |  | the camera lifts over her shoulder: the paddock behind her is full of emus to the horizon, heads going down and up as they eat |
+| b3 | 13.20 | 7.20 (12) |  |  | low in the wheat: the lorry rolls in along the track and brakes, far off, two soldiers in slouch hats and a gun on its tray; in front of us one head after another comes up out of the crop to look |
+| b4 | 20.40 | 6.00 (10) |  |  | from above: the gun flickers on the lorry, dust jumps in a line across empty crop, and the mob bursts outward from it in every direction, a ring of running birds and dust |
+| b5 | 26.40 | 6.00 (10) |  |  | a tracking shot down the track: she runs flat out, neck forward, legs a blur; the lorry bounces along behind her, drops back, hits a rut and stops in its own dust |
+| b6 | 32.40 | 5.40 (9) | "the emus have / won every round / so far" |  | she stops, turns her head back over her shoulder at the stalled lorry, small and steaming far down the track, and goes back to eating |
+| b7 | 37.80 | 4.80 (8) |  |  | high and wide: the lorry drives out of the paddock along the track, loops round in a curl of dust and drives back in; the mob does not look up |
+| b8 | 42.60 | 4.20 (7) | the army's report / claimed *986* / emus killed |  | evening light: the lorry leaves for the last time, a dot and a dust line on the horizon; the paddock is as full as it was; the count drops by 986; the square hops |
+| b9 | 46.80 | 6.60 (11) |  |  | close on her in the low sun, an ear of wheat crosswise in her beak, chewing; behind her the heads go down and up |
+| b10 | 53.40 | 8.40 (14) | 1953: / a *fence* |  | turn two: the camera runs along a new wire fence; whole green-gold crop on our side, a line of emus on the other, looking over it; she walks up, pecks the top wire and tilts her head at it |
+| b11 | 61.80 | 7.20 (12) | *the emus won* |  | her face through the wires, close, calm; one slow blink |
+| b12 | 69.00 | 1.20 (2) |  |  | back to frame one exactly (the loop) |
+| b13 | 70.20 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

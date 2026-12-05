@@ -1,0 +1,33 @@
+{
+  "what": "API-equivalent Claude cost from local Claude Code logs (subscription use; not billed dollars). Lower bound: Azure machine, Codex and pre-Nov-1 sessions are not in the logs.",
+  "logs": "~/.claude/projects/<this repo's folder>",
+  "transcripts_read": 1298,
+  "assistant_messages_priced": 64799,
+  "unpriced_models": {},
+  "window": [
+    "2026-11-12",
+    "2026-11-30"
+  ],
+  "window_usd": 2295.1,
+  "window_tokens": {
+    "input": 58160,
+    "cache_write": 181901140,
+    "cache_read": 6526125906,
+    "output": 22583792
+  },
+  "films_in_repo": 114,
+  "all_in_usd_per_film": 20.13,
+  "films_with_direct_attribution": 102,
+  "direct_usd_per_film_median": 5.35,
+  "direct_usd_per_film_q1_q3": [
+    0.54,
+    21.82
+  ],
+  "direct_usd_per_film_min_max": [
+    0.16,
+    148.07
+  ],
+  "direct_share_of_window": 0.583,
+  "pricing": "Anthropic list prices per model (claude-api skill table, cached 2026-11-03); cache writes 1.25x (5 min) / 2x (1 h) input; cache reads per table or 0.1x input; web search $10 per 1,000",
+  "attribution_rule": "a transcript goes to a film when that film is >=60% of film-folder mentions in its tool calls (min 3)"
+}

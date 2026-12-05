@@ -1,0 +1,22 @@
+export const BEATS = [
+  { id: "b1", plate: ["a spider in its own *glue*?"] },
+  { id: "b2", plate: ["a spider in its own *glue*?", "and not stuck?"] },
+  { id: "b3", plate: ["spokes: *dry*.", "spiral: glue."] },
+  { id: "b4", plate: ["building? she *has* to touch it."] },
+  { id: "b5", plate: ["per web. per *leg*."] },
+  { id: "b6", plate: ["it only touches *hairs*."] },
+  { id: "b7", plate: ["pulled out *lengthwise*"] },
+  { id: "b8", plate: ["a *drip tip*"] },
+  { id: "b9", plate: ["the pull, in *copper* hooks"] },
+  { id: "b10", plate: ["hairs scraped off.", "how much *stickier*?"] },
+  { id: "b11", plate: [] },
+  { id: "b12", plate: ["*7×* the grip"] },
+  { id: "b13", plate: [] },
+  { id: "b14", plate: ["glue grabs hair, not *foot*"] },
+  { id: "b15", plate: ["washed feet stick *too*"] },
+  { id: "b16", plate: ["washed feet go in her *mouth*"] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+  { id: "b19", plate: [] },
+];
+export default { beats: BEATS };

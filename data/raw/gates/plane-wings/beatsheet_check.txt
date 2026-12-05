@@ -1,0 +1,21 @@
+# Beat sheet: why do plane wings bend so much?
+
+12 beats · 68.33 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.22 (13) | why do plane wings *bend*? |  | frame one: a test hangar under work lights; a white wing curls upward inside a yellow loading frame; a worker in a hard hat looks up as the tip rises past him; the camera slides along the span |
+| b2 | 7.22 | 5.55 (10) |  |  | a window seat in bright daylight: a kid with a face at the window, the wing outside; the plane hits a bump, the tip lifts and springs back; the kid's eyes go wide |
+| b3 | 12.78 | 6.67 (12) |  |  | outside, the plane flying head-on in a blue sky; rows of lift arrows rise all along both wings |
+| b4 | 19.44 | 6.67 (12) | *weight* |  | one fat arrow down from the body; the wings curve up, most at the tips; the camera slides out along the span |
+| b5 | 26.11 | 6.11 (11) | *stiff* wing |  | turn 1: the wing swells into a thick, stiff slab; it doesn't bend, and the plane sinks lower in the sky, straining |
+| b6 | 32.22 | 4.44 (8) |  |  | back to the slim wing: it flexes up over a gust and springs back, again and again; the thick slab beside it does not move and its plane sits lower |
+| b7 | 36.67 | 6.11 (11) | *1.5×* the worst load |  | turn 2: the hangar wide: the whole test plane under the yellow frame; a tall gauge on the wall marks the worst flight load, then a line half as high again |
+| b8 | 42.78 | 6.11 (11) |  |  | the jacks pull; the wing rises; the camera slides from root to tip as the meter climbs; workers step back and look up |
+| b9 | 48.89 | 3.33 (6) | *25 ft* up |  | the number: the tip at the top of its rise, held; the square hops; the workers' jaws drop |
+| b10 | 52.22 | 7.22 (13) |  |  | four workers stack up on each other's heads beside the raised tip; the tip is still above the top one; they wobble and grin |
+| b11 | 59.44 | 5.00 (9) |  |  | back at the window seat: the wing bounces over a bump; the kid grins and waves at it |
+| b12 | 64.44 | 3.89 (7) |  |  | close (overlay) |
+
+No plate problems.
+

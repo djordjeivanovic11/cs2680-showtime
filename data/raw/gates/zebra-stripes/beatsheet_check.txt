@@ -1,0 +1,22 @@
+# Beat sheet: why do zebras have stripes?
+
+13 beats · 61.45 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.77 (14) | why do zebras / have *stripes*? |  | frame one: head-on extreme close-up of a zebra's face in hard savanna sun, big dark eye with a catchlight, a biting fly buzzing across its muzzle, an ear flick; the camera trucks sideways to a three-quarter view and pulls back; three labels grow over the plain: heat? lions? flies? |
+| b2 | 6.77 | 4.84 (10) |  |  | heat? and lions? gray out, flies? lights up; the camera dives to the zebra's flank where a fly circles |
+| b3 | 11.61 | 3.87 (8) |  |  | macro on a plain bay horse's flank: the fly slows, legs reach, settles (label 'horse: lands') |
+| b4 | 15.48 | 5.81 (12) |  |  | macro slow-motion on the zebra's striped flank: the fly comes in fast, bumps the hide and tumbles back, twice, then three flies in a row (label 'bump, no landing') |
+| b5 | 21.29 | 4.84 (10) |  |  | a green Japanese pasture, six black cows grazing in a row; one cow in close side view as white stripes sweep on from rump to shoulder in wet gloss; orbit round the striped cow to its smiling face (label 'six cows') |
+| b6 | 26.13 | 4.84 (10) |  |  | a side track along a plain cow and a striped cow, flies drifting in; the plain cow's flanks fill with landed flies (the meter climbs to 100), tails swatting |
+| b7 | 30.97 | 3.87 (8) |  |  | the two cows side by side: the striped cow's flies lift off and bounce away, only about half stay (the meter falls toward 50) |
+| b8 | 34.84 | 3.39 (7) | striped cows / *50%* fewer flies |  | the number: the striped cow fills the frame facing us, happy, flies orbiting; the square hops |
+| b9 | 38.23 | 8.23 (17) |  |  | three bay horses; the middle one wears a striped coat; an orbit shows flies bouncing off the coat and settling on its bare head (labels 'coat', 'bare head'); a distant fly ignores the stripes (label 'far: no effect') |
+| b10 | 46.45 | 6.29 (13) |  |  | a herd of zebras walks across the golden plain at low sun, the camera rises and pulls back; a few flies bounce off the nearest zebra |
+| b11 | 52.74 | 4.36 (9) |  |  | a panda wanders into frame beside the zebra, both look at us; then the cut back to the zebra's face |
+| b12 | 57.10 | 1.45 (3) |  |  | back to frame one exactly (the loop): the zebra's face, the fly |
+| b13 | 58.55 | 2.90 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,73 @@
+{
+  "metrics": {
+    "words": 160,
+    "minutes (est.)": 1.1,
+    "sentences": 19,
+    "mean sentence length": 8.4,
+    "sd/mean": 0.36,
+    "sentences of 3 words or fewer": "11%",
+    "sentences of 16 words or more": "0%",
+    "sentences opening with So": "5%",
+    "questions per minute": 0.94,
+    "questions answered in the next sentence, no pause": "1 of 1",
+    "self-answered questions per minute": 0.94,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "1/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "vagueness term (name the thing)",
+      "text": "and so on",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "8.4",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "2 of 19",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "0 of 19",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "1 of 19",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "Physicists in Japan asked: does a jam need a cause? It holds.",
+      "detail": "1 in 1.1 min"
+    }
+  ]
+}

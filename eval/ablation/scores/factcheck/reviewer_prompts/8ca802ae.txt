@@ -1,0 +1,44 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8ca802ae	1	1	plate	boomerangs come back. how?									
+8ca802ae	2	1	say	A robot in Lausanne threw this, and now it's coming home.									
+8ca802ae	3	2	plate	boomerangs come back. how? / 1.9 s round trip	1.9								
+8ca802ae	4	3	plate	try one: / less spin	one								
+8ca802ae	5	3	say	I'm Annika, and try one flew straight into the wall.	one								
+8ca802ae	6	4	plate	two wings	two								
+8ca802ae	7	4	say	Each arm is a little wing, and spinning makes both of them fly.									
+8ca802ae	8	5	plate	thrown upright									
+8ca802ae	9	5	say	So the lift points sideways, and the path starts to bend.									
+8ca802ae	10	6	plate	top wing: / faster									
+8ca802ae	11	6	say	Up top, the spin adds to the throw; down low, it takes away.									
+8ca802ae	12	7	plate	should tip over									
+8ca802ae	13	7	say	Push a spinning boomerang off balance and it doesn't fall; it steers.									
+8ca802ae	14	8	plate	gyroscopic / precession									
+8ca802ae	15	9	plate	floats down									
+8ca802ae	16	9	say	As it goes round, it lies down, and the lift starts holding it up.									
+8ca802ae	17	10	plate	how much faster?									
+8ca802ae	18	10	say	I'd have said double. Double sounds so sensible.									
+8ca802ae	19	12	plate	6.7× faster	6.7								
+8ca802ae	20	13	say	Poor bottom wing; it's barely moving.									
+8ca802ae	21	14	plate	fast top wing + spin / = a circle									
+8ca802ae	22	14	say	Spun on its edge, the top wing lifts harder, and the spin turns that push into a circle.									
+8ca802ae	23	15	say	Me, I'm rooting for the robot.									
+8ca802ae	24	16	plate	most don't come back									
+8ca802ae	25	16	say	Most boomerangs were for hunting and fighting; the ones that return were often toys.									
+8ca802ae	26	17	say	So a lab robot learned a toy.									
+8ca802ae	27	18	plate	31 cm from the arm	31								
+8ca802ae	28	18	say	Honestly, I flinch with the arm every time.									
+

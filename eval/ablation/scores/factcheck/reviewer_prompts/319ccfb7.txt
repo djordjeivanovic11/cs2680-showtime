@@ -1,0 +1,42 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+319ccfb7	1	1	plate	why do your / fingers wrinkle / in water?									
+319ccfb7	2	1	say	A while in the bath and your fingertips go full raisin. I'm Annika, and no, that's not soggy skin.									
+319ccfb7	3	2	plate	cut nerve: / no wrinkles									
+319ccfb7	4	2	say	Soaking would wrinkle every finger. But one with a cut nerve stays smooth.	one								
+319ccfb7	5	3	plate	a nerve test									
+319ccfb7	6	3	say	Doctors use this as a test: a finger that won't wrinkle is a sign its nerve isn't working.									
+319ccfb7	7	4	plate	nerves / → blood vessels									
+319ccfb7	8	4	say	Here's how. In warm water, your nerves tell the tiny blood vessels in your fingertip to squeeze.									
+319ccfb7	9	5	plate	vessels squeeze									
+319ccfb7	10	5	say	They narrow, and less blood gets into the pad.									
+319ccfb7	11	6	plate	pad shrinks									
+319ccfb7	12	6	say	So the pad loses volume, and it pulls the skin down into folds.									
+319ccfb7	13	7	plate	28% less / blood flow	28								
+319ccfb7	14	7	say	Measured in warm salty water. And fingers with cut nerves? More blood, and still smooth.									
+319ccfb7	15	8	plate	your nerves / make them									
+319ccfb7	16	8	say	So the wrinkles aren't water damage. Your nervous system makes them.									
+319ccfb7	17	9	say	I collect body mysteries. Stick around.									
+319ccfb7	18	10	plate	rain treads?									
+319ccfb7	19	10	say	Why bother, though? One idea: the folds drain water away, like treads on a tyre.	one								
+319ccfb7	20	11	plate	wrinkled: / faster									
+319ccfb7	21	11	say	In 2013, wrinkled fingers moved wet marbles faster.	2013								
+319ccfb7	22	12	plate	40 people: / no difference	40								
+319ccfb7	23	12	say	Then a bigger test, with forty people, found no difference. Scientists are still arguing.	forty								
+319ccfb7	24	13	plate	next bath: / check									
+319ccfb7	25	13	say	Either way, next bath, check: wrinkly means your nerves are working.									
+319ccfb7	26	14	plate	why do your / fingers wrinkle / in water?									
+

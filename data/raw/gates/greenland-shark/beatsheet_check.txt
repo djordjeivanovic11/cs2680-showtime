@@ -1,0 +1,20 @@
+# Beat sheet: how is this shark 400 years old?
+
+11 beats · 67.50 s · 80 BPM (0.750 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.25 (7) | how is this shark / *400* years old? |  | frame one: a long side-on tracking shot at the shark's level; it glides left across the frame, dark Arctic water, a pale ice-green surface above, its small calm eye in the foreground; the years meter ticks up slowly |
+| b2 | 5.25 | 4.50 (6) |  |  | the climb: the meter races up; above the surface the seasons flash (floes grow and melt, light brightens and dims) and hulls pass overhead, a round wooden ship, a long steamer, a trawler; the shark glides on, unchanged; a calendar year ticks beside the meter |
+| b3 | 9.75 | 3.00 (4) | give or take *120* |  | the number lands: the shark fills the frame from the front, the meter holds 392; the square hops |
+| b4 | 12.75 | 6.75 (9) | 502 cm |  | a slow dolly along the whole body with a '5 m' marker; the meter's uncertainty bracket (272 to 512) opens |
+| b5 | 19.50 | 6.75 (9) |  |  | a flick down the body (no rings, soft cartilage), then the camera pushes into the eye until the lens glows |
+| b6 | 26.25 | 8.25 (11) | lens core / from before birth |  | the lens cut open as layered shells growing outward, the glowing core the oldest layer |
+| b7 | 34.50 | 10.50 (14) | bomb tests, 1950s |  | a row of lens cores of sharks from small to big: the small ones glow with the bomb carbon, the bigger ones dark; the biggest is dark and ancient |
+| b8 | 45.00 | 6.75 (9) | *1 cm* a year |  | back to the shark gliding in black cold water; a ruler beside its head advances a hair; the meter ticks |
+| b9 | 51.75 | 8.25 (11) |  |  | a timeline: the birth range 1500 to 1741 shaded, a 1776 flag; the shark swims along the range's end |
+| b10 | 60.00 | 3.00 (4) |  |  | back to frame one exactly (the loop) |
+| b11 | 63.00 | 4.50 (6) |  |  | close (overlay) |
+
+No plate problems.
+

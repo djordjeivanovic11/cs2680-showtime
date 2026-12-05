@@ -1,0 +1,21 @@
+# Beat sheet: are you more bacteria than human?
+
+12 beats · 74.18 s · 110 BPM (0.545 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.46 (10) | are you more / *bacteria* than human? |  | frame one: a person made of cells, half peach and half teal, on a rose plain; in front a gut microbe and a body cell pull a rope, the flag dead centre; question plate; meter ? : ? |
+| b2 | 5.46 | 6.54 (12) |  |  | the microbe hauls: the line on the person sweeps across until ten parts in eleven are teal, the body cell is dragged through the dust; label the old claim, 10 to 1; the meter reads 10 : 1, the old claim |
+| b3 | 12.00 | 5.46 (10) |  |  | a desk in lamplight: a pencil writes one line on the back of an envelope, then textbooks thump down on top of it one after another; label 1970s |
+| b4 | 17.45 | 8.18 (15) |  |  | the camera flies at the person's belly and through it into a rose tunnel crowded with teal microbes; the hero waves us in; label large intestine; the meter clears to ? : ? |
+| b5 | 25.64 | 6.54 (12) |  |  | inside: a glass cube closes on one gram of microbes, then the camera pulls back down the tunnel past cube after cube; the meter's bacteria count races to 38 : ? |
+| b6 | 32.18 | 4.36 (8) |  |  | the human side: body cells of four shapes hop through a brass tally gate that clicks for each; the meter's human count runs to 30 |
+| b7 | 36.55 | 7.64 (14) | about *38 trillion* / bacteria, 30 trillion / human cells |  | back on the plain: the line on the person slides back from ten to one and stops just past the middle; the rope snaps taut; the number lands; the square hops |
+| b8 | 44.18 | 4.91 (9) |  |  | close on the two pullers, heels dug in, the flag trembling a hand's width on the microbe's side; label 13 to 10 |
+| b9 | 49.09 | 8.18 (15) |  |  | first the two at their true sizes: the body cell fills the frame and the bacterium is a speck beside it, label a bacterium, to scale; then every teal cell pours out of the person into a bowl on a kitchen scale; the needle stops at about 200 g; the person stays almost all peach |
+| b10 | 57.27 | 6.54 (12) |  |  | a rose bathroom: three of the nine microbes dive into the bowl waving, the flush; then the rope: the flag slips over the middle and the body cell wins the pull; meter ~27 : 30 |
+| b11 | 63.82 | 6.00 (11) |  |  | the microbe and the body cell sit side by side on the slack rope under the person, half and half; the bowl on its scale beside them |
+| b12 | 69.82 | 4.36 (8) |  |  | close (overlay): both get up and take the rope again, frame one; the picture shrinks to the square window, collapses into the ? dot, loops |
+
+No plate problems.
+

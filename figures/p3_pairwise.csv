@@ -1,0 +1,4 @@
+rater_type,question,arm_x,arm_y,pairs_both_orders,x_wins_both,y_wins_both,split_or_tie,x_win_rate_both_orders
+llm-judge,preferred,bare,alone,18,16,1,1,0.889
+llm-judge,preferred,full,bare,18,7,7,4,0.389
+llm-judge,preferred,full,alone,18,16,0,2,0.889

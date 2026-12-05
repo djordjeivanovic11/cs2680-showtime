@@ -1,0 +1,7 @@
+id: why-arcade                  # folder name
+title: "Why Arcade"             # the example channel the films were made for: lit pixel films that answer one "why" each
+primary_language: en
+format: short                   # 9:16, about 60 s, music + effects + on-screen text + a light narrator
+platforms: [instagram, tiktok, youtube]
+narration:                      # Annika's pace for new films; skills/attention/scripts/short_map.py reads it
+  target_wps: [3.2, 3.7]        # measured words a second after tempo

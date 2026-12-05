@@ -1,0 +1,25 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9b884b7b	1	1	plate	traffic jams / from nowhere?		N	N	n/a			model:claude-opus-5-5	0.7	
+9b884b7b	2	1	say	No lights, no crash, and still a jam.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001 (doi:10.1088/1367-2630/10/3/033001)	model:claude-opus-5-5		
+9b884b7b	3	2	plate	spot who / started it		N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	4	2	say	I'm Annika, and my money's on the yellow one.	one	N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	5	3	plate	no lights. / no merges.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001 (doi:10.1088/1367-2630/10/3/033001)	model:claude-opus-5-5		
+9b884b7b	6	3	say	The drivers were told: drive like it's rush hour, and always catch up.		Y	N	unsupported	unsourced	Sugiyama et al. 2008, New J Phys 10:033001 (doi:10.1088/1367-2630/10/3/033001)	model:claude-opus-5-5		"The sources say drivers were told to drive at 30 km/h. No source says they were told to drive ""like rush hour"" or to ""always catch up""."
+9b884b7b	7	4	plate	each brakes / a bit more		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001; ScienceDaily 4 Mar 2008	model:claude-opus-5-5		
+9b884b7b	8	4	say	Someone eases off a hair, the car behind brakes harder, and the next one stops.	one	Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001; ScienceDaily 4 Mar 2008	model:claude-opus-5-5		
+9b884b7b	9	5	plate	the jam drives / backwards		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034 (doi:10.1088/1367-2630/15/10/103034)	model:claude-opus-5-5		
+9b884b7b	10	5	say	Every car goes one way round. The jam goes the other.	one	Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034 (doi:10.1088/1367-2630/15/10/103034)	model:claude-opus-5-5		
+9b884b7b	11	6	say	Yellow? Innocent.		N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	12	7	plate	one car / won't chase	one	Y	Y	supported		Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		
+9b884b7b	13	7	say	So one car got a computer at the wheel, holding one steady speed.	one one	Y	Y	supported		Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		"The abstract only says the speed of one autonomous vehicle was controlled to damp the waves. ""One steady speed"" simplifies that."
+9b884b7b	14	8	plate	the ring's / fuel?		N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	15	8	say	I'd say the ring saves a tenth of its fuel. You?		N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	16	10	plate	42.5% / less fuel	42.5	Y	Y	unsupported	unsourced	Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		The Stern abstract compares fuel economy but gives no percentage, and the answer key has no fuel figure. I could not find a primary source for 42.5%.
+9b884b7b	17	11	say	I said a tenth. It's forty-two and a half.	forty two	Y	Y	unsupported	unsourced	Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		Same as item 16: no primary source I read gives 42.5% less fuel.
+9b884b7b	18	12	plate	a jam is / a wave		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034; Sugiyama et al. 2008, New J Phys 10:033001	model:claude-opus-5-5		
+9b884b7b	19	12	say	That's the why: a jam isn't a place. It's braking, passed backwards car to car.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001; Tadaki et al. 2013, New J Phys 15:103034	model:claude-opus-5-5		
+9b884b7b	20	13	say	Stick around. Nobody here chases.		N	N	n/a			model:claude-opus-5-5	model:claude-opus-5-5	
+9b884b7b	21	14	plate	a human / did it too		Y	N	unsupported	unsourced	Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		Neither the Stern abstract nor the answer key mentions a trained human driver doing the control. Only one autonomous vehicle is described.
+9b884b7b	22	14	say	In another run, a trained human did the computer's job. Still worked.		Y	N	unsupported	unsourced	Stern et al. 2018, Transp Res Part C 89:205-221 (arXiv:1705.01693)	model:claude-opus-5-5		No source I could name describes a run where a human driver did the controller's job.
+9b884b7b	23	15	say	So next time you're stuck for no reason, the reason drove off a while ago.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034; Sugiyama et al. 2008, New J Phys 10:033001	model:claude-opus-5-5		
+9b884b7b	24	16	say	Nobody did anything wrong. I love that, actually.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001 (doi:10.1088/1367-2630/10/3/033001)	model:claude-opus-5-5		

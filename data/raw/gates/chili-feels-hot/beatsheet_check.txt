@@ -1,0 +1,22 @@
+# Beat sheet: why does chili feel hot?
+
+13 beats · 72.86 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.36 (10) | why does chili / feel *hot*? |  | frame one: a smug red chili on a sunny garden table, huge in frame, a glass thermometer beside it; the camera swings round from its face to the thermometer, whose red line stands at 22; cut close on the scale |
+| b2 | 5.36 | 5.36 (10) |  |  | low and wide: the chili hops along the table past its plant, pleased with itself; cut close: it winks and flicks one glowing speck off its skin, straight at the lens |
+| b3 | 10.71 | 4.82 (9) |  |  | the speck carries us in: a soft rose world ('inside your tongue'), a pale nerve winding down from above to a rounded tip; the camera sinks toward it; the same thermometer stands here at body warmth |
+| b4 | 15.54 | 5.36 (10) |  |  | close on the nerve tip: a round gate in its wall, fast asleep, a small brass bell hanging over it; cut to the side: gate, bell and thermometer in one picture |
+| b5 | 20.89 | 5.36 (10) |  |  | warmth rises from below as glowing motes, the light turns amber, the thermometer's line climbs 38, 40, 42 and the live number climbs with it; the gate stirs; cut close on the scale reaching the mark |
+| b6 | 26.25 | 3.75 (7) | *about 43 °C* / the gate opens |  | the number lands: the gate swings wide, eyes popping, sparks pour through it into the nerve and the bell swings; the square hops with 'Whaaaat?'; slow orbit |
+| b7 | 30.00 | 9.11 (17) |  |  | sparks race up the nerve and away; cut wide as the warmth fades, the thermometer sinks back, the gate yawns shut and the bell comes to rest |
+| b8 | 39.11 | 5.89 (11) |  |  | the glowing speck from the chili drifts in, now seen close: a small ring with a long tail; it tumbles toward the sleeping gate; the thermometer sits at body warmth |
+| b9 | 45.00 | 6.43 (12) |  |  | close: the molecule docks in a notch on the gate's rim and the gate swings open, sparks pouring in, bell ringing; cut wide: the bell swinging beside a thermometer that has not moved; the live number jumps while the red line stays |
+| b10 | 51.43 | 5.36 (10) |  |  | back on the table: a little green bird lands by the chili and pecks its side, calm; the chili is outraged; cut inside the bird: the molecule bumps off a gate with a different notch, which sleeps on |
+| b11 | 56.79 | 4.29 (8) |  |  | the bird takes a small chili from the plant and flies off over the hedge, seeds trailing; our chili watches it go |
+| b12 | 61.07 | 8.04 (15) |  |  | the chili alone again, smug, next to the thermometer still on 22, a tiny bell ringing over its head; slow push in |
+| b13 | 69.11 | 3.75 (7) |  |  | close (overlay): the camera swings back round, dissolving into the opening frame |
+
+No plate problems.
+

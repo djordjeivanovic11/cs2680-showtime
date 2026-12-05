@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/nohooks-H05-t3/output/film/short.js (skills/character): 11 lines; first person 2, stance 3, reaction 0, plain statements 6/11, length CV 0.26
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact

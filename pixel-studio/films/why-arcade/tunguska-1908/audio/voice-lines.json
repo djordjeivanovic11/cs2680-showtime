@@ -1,0 +1,68 @@
+{
+ "b1": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-a15aec55a1d950aa.wav",
+  "tempo": 1.35,
+  "dur": 4.931
+ },
+ "b2": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-9bd8db8cbb9f198b.wav",
+  "tempo": 1.35,
+  "dur": 1.497
+ },
+ "b3": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-cc9aae1c5b0d5b1d.wav",
+  "tempo": 1.35,
+  "dur": 3.981
+ },
+ "b4": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-64b743b280ec3602.wav",
+  "tempo": 1.35,
+  "dur": 3.629
+ },
+ "b5": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-53b27eefc2203974.wav",
+  "tempo": 1.35,
+  "dur": 3.75
+ },
+ "b6": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-74bd24fb72af300c.wav",
+  "tempo": 1.35,
+  "dur": 2.725
+ },
+ "b8": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-214a8076b9bb0d9c.wav",
+  "tempo": 1.35,
+  "dur": 1.674
+ },
+ "b9": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-9593b9802c3fa935.wav",
+  "tempo": 1.35,
+  "dur": 4.752
+ },
+ "b10": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-cb80f71f4fdc3af6.wav",
+  "tempo": 1.35,
+  "dur": 4.041
+ },
+ "b11": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-48586b612c29e4e6.wav",
+  "tempo": 1.35,
+  "dur": 4.033
+ },
+ "b12": {
+  "kind": "narrator",
+  "file": "films/why-arcade/tunguska-1908/audio/tempo/tempo-f81bccf8252cc5b8.wav",
+  "tempo": 1.35,
+  "dur": 3.563
+ }
+}

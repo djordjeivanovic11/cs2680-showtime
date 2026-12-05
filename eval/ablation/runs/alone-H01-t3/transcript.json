@@ -1,0 +1,92 @@
+{
+ "run_id": "alone-H01-t3",
+ "arm": "alone",
+ "qid": "H01",
+ "trial": 3,
+ "question": "why do your fingers wrinkle in water?",
+ "category": "S",
+ "title": "Why do your fingers wrinkle in water?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why do fingers wrinkle in water?"
+   ],
+   "say": "You see it after every long bath. But why do your fingers wrinkle in water?",
+   "picture": "Extreme close-up, vertical frame: a hand with smooth fingertips lowers into a clear bowl of warm water. A time-lapse shows the fingertip pads slowly crease into deep ridges. The question appears in large text at the top."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Just soggy skin?",
+    "Not quite."
+   ],
+   "say": "Most people think skin just soaks up water and puckers, like a sponge. That's not the whole story.",
+   "picture": "A kitchen sponge swells in water, then a big red question mark stamps over it. Cut back to the wrinkled fingertip, held up to the camera."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "Nerve cut = no wrinkles"
+   ],
+   "say": "Doctors noticed something strange. If the nerve to a finger is cut, that finger stays smooth, even after a long soak. Since 1973 they've used this as a quick bedside test of nerve damage.",
+   "picture": "Simple animation of two hands side by side after soaking. On the left hand every fingertip is wrinkled. On the right hand, a glowing yellow nerve line to the index finger breaks, and only that finger stays smooth while the others wrinkle."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Blood vessels tighten",
+    "\u2192 pad shrinks",
+    "\u2192 skin folds"
+   ],
+   "say": "So wrinkling is something your body does on purpose. Your nerves tell tiny blood vessels under your fingertips to tighten. The soft pad loses volume, and the skin on top folds into ridges.",
+   "picture": "Animated cross-section of a fingertip. Red blood vessels under the skin narrow, the soft pad below the surface shrinks slightly, and the top layer of skin buckles into ridges. Arrows show each step as its label appears."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "Why? Maybe\u2026 tire treads"
+   ],
+   "say": "Why would we do that? One idea: the ridges work like the treads on a tire, letting water drain away so you get a better grip.",
+   "picture": "Split screen. Top: a car tire's treads pushing water aside on a wet road. Bottom: a macro shot of a wrinkled fingertip pressing on wet glass, with the water pushed into the grooves between the ridges."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "Test: 20 people",
+    "30-min soak, 40 \u00b0C"
+   ],
+   "say": "In 2013, scientists at Newcastle University tested it. Twenty volunteers soaked their hands for thirty minutes in forty-degree water, then moved marbles by hand.",
+   "picture": "Re-enactment: a person's hands soak in a tub of warm water, with a kitchen timer counting down. Then wrinkled fingers pinch glass marbles out of a water-filled tub, one at a time, and drop them into a second container."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "Wet marbles:",
+    "12% less time",
+    "Dry marbles: no difference"
+   ],
+   "say": "With wrinkled fingers, they moved wet marbles in twelve percent less time. With dry marbles, wrinkles made no difference.",
+   "picture": "Side-by-side race: smooth fingers fumble a wet marble on the left while wrinkled fingers grab wet marbles quickly on the right, with stopwatches above each. The right stopwatch finishes first and '12% less time' pops up. Then both hands move dry marbles and the stopwatches stop together."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "Not settled yet"
+   ],
+   "say": "But a 2014 study of forty people didn't find that advantage, so scientists are still arguing about it.",
+   "picture": "A second lab setup: a new group repeats the marble task. The stopwatches finish together this time. A balance scale tips back and forth between two research-paper icons labeled 2013 and 2014."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "Not damage.",
+    "Your body does it on purpose."
+   ],
+   "say": "Either way, those wrinkles aren't damage. Your body makes them on purpose, maybe to help you hold on.",
+   "picture": "Back to the opening hand, now fully wrinkled, lifting a wet marble out of the bowl and holding it up to the camera. Then the hand opens, and the final text appears."
+  }
+ ],
+ "own_sources": "- In the 2013 study, 20 participants soaked their hands in 40 \u00b0C water for 30 minutes. Submerged objects were moved in 12% less time with wrinkled fingers (\u00b12.3% s.e.m.), and wrinkles made no difference with dry objects.: Kareklas K, Nettle D, Smulders TV, 'Water-induced finger wrinkles improve handling of wet objects', Biology Letters 9(2):20120999, 2013, https://doi.org/10.1098/rsbl.2012.0999 (full text: https://pmc.ncbi.nlm.nih.gov/articles/PMC3639753/)\n- The 2013 study was done at Newcastle University.: Newcastle University Press Office, 'Get a grip: why we get wrinkly fingers and toes', 2013, https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html\n- A 2014 study of 40 participants found that water-induced wrinkles did not improve handling of wet objects.: Haseleu J, Omerba\u0161i\u0107 D, Frenzel H, Gross M, Lewin GR, 'Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects', PLoS One 9(1):e84949, 2014, https://doi.org/10.1371/journal.pone.0084949\n- Fingers whose nerve has been cut do not wrinkle in water. Since 1973 this has been used as a bedside test of nerve function in the hand.: O'Riain S, 'New and simple test of nerve function in hand', British Medical Journal 3(5881):615\u2013616, 1973, https://pmc.ncbi.nlm.nih.gov/articles/PMC1586908/\n- Wrinkling from soaking goes along with narrowing of the blood vessels in the fingertip (lower blood flow). The authors conclude that this narrowing drives the wrinkling.: Wilder-Smith E, Chow A, 'Water immersion and EMLA cause similar digit skin wrinkling and vasoconstriction', Microvascular Research 66(1):68\u201372, 2003, https://doi.org/10.1016/s0026-2862(03)00020-7\n- The idea that finger wrinkles act like rain treads to drain water and improve grip.: Changizi M, Weber R, Kotecha R, Palazzo J, 'Are wet-induced wrinkled fingers primate rain treads?', Brain, Behavior and Evolution 77(4):286\u2013290, 2011, https://doi.org/10.1159/000328223",
+ "read_from": "answer.json"
+}

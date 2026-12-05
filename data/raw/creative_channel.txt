@@ -1,0 +1,7 @@
+exit 0
+films/why-arcade: 102 films with beats (13 with flagged skeletons)
+  films whose skeleton is within 2-3 edits of another film's: 6 of 102
+  first plate's first word: why 49, how 24, what 9, are 4
+  films with CHOICES: 1 of 102
+  films whose OPENINGS reword one picture: 3
+  most common skeletons: rtrtAtNFtrtt x1; -rrrNrtt-trr x1; rtrrNtNAFNNt x1

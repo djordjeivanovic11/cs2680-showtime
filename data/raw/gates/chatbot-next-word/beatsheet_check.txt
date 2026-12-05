@@ -1,0 +1,18 @@
+# Beat sheet: how does a chatbot pick its next word?
+
+9 beats · 70.96 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.65 (15) | how does a chatbot pick / *its next word*? |  | frame one: a paper desk at dusk; a sentence on a strip of paper ends in a blinking gap; a small round machine with a screen face leans over it; a slow push in |
+| b2 | 8.65 | 6.92 (12) |  |  | the camera drops through the machine's slot into an ink-blue room; the sentence becomes little glowing tiles — one per piece |
+| b3 | 15.58 | 9.23 (16) |  |  | the tiles flip into tall numbered totems, stacks of tiny bars, drifting toward a glow |
+| b4 | 24.81 | 8.65 (15) |  |  | a stack of twelve glowing slabs; the number-totems fall through and each slab pulses as they pass |
+| b5 | 33.46 | 10.38 (18) | pieces in its vocabulary: / *50,257* |  | the wall: a huge curved cliff of bars, one per piece, the camera flying along it as the count races to the top |
+| b6 | 43.85 | 6.92 (12) |  |  | close on the wall's crest: a handful of tall bars burning brighter; one tile slides off and heads back |
+| b7 | 50.77 | 6.35 (11) |  |  | the desk again: the tile drops into the gap, the sentence grows one piece, and a new gap starts blinking |
+| b8 | 57.12 | 8.08 (14) |  |  | a little time-lapse: the sentence filling in piece by piece while the picker rocks on its foot, watching |
+| b9 | 65.19 | 5.77 (10) |  |  | close (overlay) over frame one |
+
+No plate problems.
+

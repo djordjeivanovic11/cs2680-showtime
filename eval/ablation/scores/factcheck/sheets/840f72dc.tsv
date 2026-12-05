@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+840f72dc	1	1	plate	traffic jam, / no cause?									
+840f72dc	2	1	say	Nothing's in the road. Watch the red.									
+840f72dc	3	2	plate	traffic jam, / no cause?									
+840f72dc	4	3	plate	nothing ahead.									
+840f72dc	5	3	say	I'm Annika, and I'd bet on a crash up front. Circles don't have one.	one								
+840f72dc	6	4	plate	one rule: 30 km/h	30 one								
+840f72dc	7	4	say	Japan, 2008. Yuki Sugiyama's team paints a circle.	2008								
+840f72dc	8	5	plate	a tiny wobble									
+840f72dc	9	5	say	Then someone drifts a hair slow. Barely braking.									
+840f72dc	10	6	plate	copied, and bigger									
+840f72dc	11	6	say	The car behind overdoes it. The next overdoes the overdoing.									
+840f72dc	12	8	plate	the jam drives backward									
+840f72dc	13	8	say	My favourite bit: everyone drives forward, and look which way it goes.									
+840f72dc	14	9	plate	started it? long gone.									
+840f72dc	15	9	say	Whoever started it is out the front, looking innocent.									
+840f72dc	16	10	plate	the gaps were too small									
+840f72dc	17	10	say	Packed this tight, nobody has room to soak up a wobble, so each driver passes it back bigger.									
+840f72dc	18	11	plate	how many cars / does that take?									
+840f72dc	19	11	say	I'd have said a whole motorway's worth. What's yours?									
+840f72dc	20	13	plate	22 cars.	22								
+840f72dc	21	14	say	A car park with ambitions.									
+840f72dc	22	15	plate	no bottleneck needed.									
+840f72dc	23	15	say	A jam from nowhere is one small slowdown, copied harder by every driver behind.	one								
+840f72dc	24	16	plate	one calm car in 21	21 one								
+840f72dc	25	16	say	Later, a US team added one self-driving car that held a steady gap.	one								
+840f72dc	26	17	plate	the waves die out.									
+840f72dc	27	17	say	A trained human? Most of the way.									
+840f72dc	28	18	say	So leave the gap. Be nobody's 'out of nowhere'.									

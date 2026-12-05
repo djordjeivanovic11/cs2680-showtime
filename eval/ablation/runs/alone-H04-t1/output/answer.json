@@ -1,0 +1,82 @@
+{
+ "title": "Why don't spiders stick to their own webs? 3 tricks",
+ "beats": [
+  {
+   "plate": [
+    "Why don't spiders stick",
+    "to their own webs?"
+   ],
+   "say": "A spider's web is a sticky trap. So why doesn't the spider get stuck in it?",
+   "picture": "Macro close-up of an orb-weaver walking across its web at dawn. Glue droplets shine like beads along the spiral threads. A fly hangs stuck in one corner."
+  },
+  {
+   "plate": [
+    "It touches the glue",
+    "hundreds to thousands of times"
+   ],
+   "say": "While it builds one web, an orb-weaver pushes its legs against the sticky lines hundreds or even thousands of times. And it still walks away free.",
+   "picture": "Time-lapse of a golden silk orb-weaver laying down the sticky spiral. Each time a back leg taps a glue-beaded thread, a small yellow flash marks the touch, and the touches add up fast."
+  },
+  {
+   "plate": [
+    "Answer: 3 tricks"
+   ],
+   "say": "Biologists in Costa Rica filmed the spiders and tested their legs. They found three tricks working together.",
+   "picture": "Three numbered icons appear over a frozen frame of the spider: 1 a leg, 2 a hair, 3 a droplet. The spider stays in the background."
+  },
+  {
+   "plate": [
+    "Trick 1:",
+    "careful steps"
+   ],
+   "say": "Trick one: careful steps. The spider moves its legs so they touch the sticky silk as little as possible, and lifts them off cleanly.",
+   "picture": "Slow motion, side view: a leg tip presses one sticky thread and lifts straight off. The thread stretches a little and snaps back with no glue left behind."
+  },
+  {
+   "plate": [
+    "Trick 2:",
+    "branched hairs"
+   ],
+   "say": "Trick two: hairs. The legs are covered in branched hairs, so only a few tiny points touch the glue. Under a microscope, glue droplets slide along the hairs and drip off their pointed tips.",
+   "picture": "Microscope view of a spider leg covered in branching bristles. A glue droplet sits on the bristle tips, rolls along one hair to its pointed end, and falls away, like rain off a leaf tip."
+  },
+  {
+   "plate": [
+    "Trick 3:",
+    "non-stick coating"
+   ],
+   "say": "Trick three: a non-stick coating on the legs. When researchers washed that coating off with a solvent, the legs stuck to the silk much more strongly.",
+   "picture": "Split screen. Left, labeled 'natural leg': a detached leg is pressed onto a sticky thread and pulls off easily. Right, labeled 'washed leg': the same test, but the thread clings and stretches far before letting go."
+  },
+  {
+   "plate": [
+    "Steps + hairs + coating",
+    "= no sticking"
+   ],
+   "say": "Careful steps, branched hairs and a non-stick coating. Together, they let the spider walk on its own trap.",
+   "picture": "The three icons from earlier slide together over the live spider as it walks across the sticky spiral to the trapped fly and wraps it in silk."
+  },
+  {
+   "plate": [
+    "3 tricks.",
+    "Only the fly gets stuck."
+   ],
+   "say": "Three tricks. So only the fly gets stuck.",
+   "picture": "Wide shot of the finished web lit from behind. The spider waits in the center and the wrapped fly hangs below it."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Orb-weaving spiders are not trapped by their sticky silk because of three anti-adhesion traits: branched setae (hairs) that reduce contact area, leg movements that limit contact, and a chemical coating that reduces adhesion (on-screen number: 3)",
+   "source": "Brice\u00f1o, R.D. & Eberhard, W.G., 'Spiders avoid sticking to their webs: clever leg movements, branched drip-tip setae, and anti-adhesive surfaces', Naturwissenschaften 99:337\u2013341, 2012, https://doi.org/10.1007/s00114-012-0901-9"
+  },
+  {
+   "claim": "While building each orb, orb-weavers push their legs against sticky lines hundreds or thousands of times",
+   "source": "Brice\u00f1o, R.D. & Eberhard, W.G., 'Spiders avoid sticking to their webs: clever leg movements, branched drip-tip setae, and anti-adhesive surfaces', Naturwissenschaften, 2012 (abstract), https://doi.org/10.1007/s00114-012-0901-9"
+  },
+  {
+   "claim": "The researchers filmed Nephila clavipes (golden silk orb-weaver) and Gasteracantha cancriformis. Under a microscope, glue droplets slid along the leg hairs and drained off their pointed drip tips. Legs washed with hexane stuck to the silk more strongly. The researchers worked at the Smithsonian Tropical Research Institute and the University of Costa Rica.",
+   "source": "Smithsonian Tropical Research Institute, 'Why Spiders Do Not Stick to Their Own Sticky Web Sites' (press release about Brice\u00f1o & Eberhard 2012), 2012, https://dashboard.si.edu/newsdesk/releases/why-spiders-do-not-stick-their-own-sticky-web-sites"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# Beat sheet: why is one nostril always blocked?
+
+12 beats · 71.25 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.63 (9) | why is one nostril / always *blocked*? |  | frame one: a woman in a scarf, in profile on a snowy path at rose dawn, breathing out through her nose: two streams of breath, one thick, one thin; the clock meter starts; the camera swings round toward her face |
+| b2 | 5.63 | 5.00 (8) |  |  | close on her face from the front: a big puff from one nostril, a wisp from the other; she looks down her nose, cross-eyed, and blinks; labels 'more air' and 'less air' |
+| b3 | 10.63 | 6.88 (11) |  |  | from outside a snowy window: she leans to the cold pane and breathes out; two fog patches bloom on the glass, one big, one small; label 'try it' |
+| b4 | 17.50 | 6.88 (11) |  |  | dive: the camera pushes into her nostril, a Bayer dither takes us inside: a rose hall with two airways side by side, a wall between them, a soft cushion of tissue with a sleepy face in each; air motes drift through both; label 'soft tissue' |
+| b5 | 24.38 | 6.25 (10) |  |  | the left cushion flushes deep red, pulses and swells until the gap beside it is a slit; it shuts its eyes and dozes; the motes pile up on that side and stream through the other; label 'swollen with blood' |
+| b6 | 30.63 | 7.50 (12) |  |  | back on the path: the day runs fast, the sun climbs and the shadows swing while she walks on the spot, the thick stream staying on the same side; label '33 adults, 24 hours' |
+| b7 | 38.13 | 5.00 (8) |  |  | inside again: the swollen cushion sighs and shrinks and wakes, the other one flushes and swells and dozes off; the motes change sides; the clock stops on 2.15; label 'swap' |
+| b8 | 43.13 | 3.75 (6) | *2.15* hours / on average |  | the number: her face close, the thick stream now on the other side; her eyes go wide; the square hops |
+| b9 | 46.88 | 6.88 (11) |  |  | night: she sleeps in profile on a cream pillow under a rose quilt, the moon in the window, two soft streams over her nose, one thick, one thin, a slow clock on the bedside table; labels 'nasal cycle' and 'asleep: longer turns' |
+| b10 | 53.75 | 6.25 (10) |  |  | inside once more: the airway behind the swollen cushion glistens, droplets bead on its walls, while the open side carries all the air; label 'resting side' |
+| b11 | 60.00 | 7.50 (12) | they take *turns* |  | the path at dawn: she smiles, the two streams trade sides once more, and the camera swings back to her profile: frame one again; label 'taking turns' |
+| b12 | 67.50 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

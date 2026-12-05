@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e7ed0a11	1	1	plate	nothing ahead. / so why stop?									
+e7ed0a11	2	1	say	Twenty-two cars, one empty circle, nothing in the way.	twenty two one								
+e7ed0a11	3	2	plate	no crash. / no roadwork.									
+e7ed0a11	4	2	say	And that white van just stopped.									
+e7ed0a11	5	3	plate	22 cars, / 230 m	22 230								
+e7ed0a11	6	3	say	Physicists in Japan gave one rule: hold thirty, follow.	one thirty								
+e7ed0a11	7	4	plate	no bottleneck.									
+e7ed0a11	8	4	say	Three minutes in, five of them are standing still.	three five								
+e7ed0a11	9	5	plate	too many, / too close									
+e7ed0a11	10	5	say	I'd have blamed one bad driver. The paper blames the count.	one								
+e7ed0a11	11	6	plate	each brake a / bit harder									
+e7ed0a11	12	6	say	One tiny brake, and each car behind passes on a bigger flinch.	one								
+e7ed0a11	13	7	plate	cars go → / the jam goes ?									
+e7ed0a11	14	7	say	Guess which way the jam is moving.									
+e7ed0a11	15	8	plate	20 km/h / backwards	20								
+e7ed0a11	16	9	say	Oh, come on. Cars do forty one way, the jam does twenty the other.	forty one twenty								
+e7ed0a11	17	10	plate	a jam is a / wave									
+e7ed0a11	18	10	say	That's your jam from nowhere: made ahead by people already gone, driving back to meet you.									
+e7ed0a11	19	11	plate	1967 highway, / same 20	1967 20								
+e7ed0a11	20	11	say	My favourite bit, figure five: a 1967 highway, the same twenty.	1967 five twenty								
+e7ed0a11	21	12	say	I read traffic papers for fun. Somebody has to.									
+e7ed0a11	22	13	plate	one car that / won't chase	one								
+e7ed0a11	23	13	say	A US team added one car that won't chase gaps. It holds the average.	one								
+e7ed0a11	24	14	plate	hard brakes: / 8.58 → 0.12	8.58 0.12								
+e7ed0a11	25	14	say	Per car, per kilometre. Gone.									
+e7ed0a11	26	15	plate	a person did it / too									
+e7ed0a11	27	15	say	Run two, a trained human did it, a bit less perfectly.	two								
+e7ed0a11	28	16	say	Hold steady, leave a gap: same distance, same time, less braking.									

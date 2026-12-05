@@ -1,0 +1,86 @@
+{
+ "b1": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-dee080388577767c.wav",
+  "tempo": 1.08,
+  "dur": 4.162
+ },
+ "b3": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-7f3731412a4961e8.wav",
+  "tempo": 1.08,
+  "dur": 3.412
+ },
+ "b4": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-a998c7088bcb6615.wav",
+  "tempo": 1.08,
+  "dur": 3.792
+ },
+ "b5": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-c136ffcbb71da372.wav",
+  "tempo": 1.08,
+  "dur": 4.76
+ },
+ "b6": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-da371c2ad56d1667.wav",
+  "tempo": 1.08,
+  "dur": 4.389
+ },
+ "b8": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-8a098115bf0c1c2d.wav",
+  "tempo": 1.08,
+  "dur": 3.787
+ },
+ "b9": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-dd7199576e1fd44f.wav",
+  "tempo": 1.08,
+  "dur": 4.531
+ },
+ "b11": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-8941fd55108136b6.wav",
+  "tempo": 1.08,
+  "dur": 2.162
+ },
+ "b12": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-8dd5fcb65dadfdc6.wav",
+  "tempo": 1.08,
+  "dur": 3.866
+ },
+ "b13": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-40b7301e488509b7.wav",
+  "tempo": 1.08,
+  "dur": 3.641
+ },
+ "b14": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-02b243264ed5e2c8.wav",
+  "tempo": 1.08,
+  "dur": 3.352
+ },
+ "b15": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-0953e5acbaccc394.wav",
+  "tempo": 1.08,
+  "dur": 4.38
+ },
+ "b16": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-eac59e3a89cf392c.wav",
+  "tempo": 1.08,
+  "dur": 6.016
+ },
+ "b18": {
+  "kind": "narrator",
+  "file": "films/why-arcade/owl-head-270/audio/tempo/tempo-bd723098a33efdfa.wav",
+  "tempo": 1.08,
+  "dur": 2.98
+ }
+}

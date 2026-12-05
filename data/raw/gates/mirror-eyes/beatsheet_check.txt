@@ -1,0 +1,20 @@
+# Beat sheet: why can't you see your own eyes move?
+
+11 beats · 57.95 s · 88 BPM (0.682 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.14 (9) | why can't you see / your own eyes *move*? |  | frame one: front-on, a round bulb-lit vanity mirror filling the frame, the reflection of a kid with big brown eyes in plum light; labels 'left' and 'right' by the eyes; the eyes jump left, right |
+| b2 | 6.14 | 4.77 (7) |  |  | three-quarter: the kid at the mirror, a friend beside, watching the kid's eyes; macro of the kid's eyes snapping left-right in a clear jump; the friend's grin |
+| b3 | 10.91 | 6.14 (9) |  |  | a mirror frame and a phone frame side by side, the same face; the phone's copy of the eye jump arrives a beat late (labels 'mirror: live', 'phone: late') |
+| b4 | 17.05 | 5.46 (8) |  |  | macro of the kid's eyes then a side cutaway: both eyes snap together between three points on a poster wall, dots land, each jump ticks the counter |
+| b5 | 22.50 | 3.41 (5) | eyes jump / *2-3* times a second |  | the number: the gaze dots on the wall pulse, the square hops (rest) |
+| b6 | 25.91 | 5.46 (8) |  |  | the optic route: eye, nerve, brain; at each jump the signal pulses dim and the 'what you see' window goes dark, then lights again |
+| b7 | 31.36 | 7.50 (11) |  |  | the 'what you see' strip: stills between dark gaps slide together into one steady scene |
+| b8 | 38.86 | 6.14 (9) |  |  | back at the mirror: the eyes jump and the reflection shows still before, still after, a dark gap between (timeline ticks) |
+| b9 | 45.00 | 6.82 (10) |  |  | the phone playing back the recording on the vanity: the eyes visibly jump; the kid watches it with still eyes and laughs |
+| b10 | 51.82 | 2.04 (3) |  |  | back to frame one exactly (the loop): the mirror, the kid's eyes still |
+| b11 | 53.86 | 4.09 (6) |  |  | close (overlay) |
+
+No plate problems.
+

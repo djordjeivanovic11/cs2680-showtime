@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "words": 145,
+    "minutes (est.)": 1.0,
+    "sentences": 15,
+    "mean sentence length": 9.7,
+    "sd/mean": 0.43,
+    "sentences of 3 words or fewer": "0%",
+    "sentences of 16 words or more": "13%",
+    "sentences opening with So": "7%",
+    "questions per minute": 1.03,
+    "questions answered in the next sentence, no pause": "0 of 1",
+    "self-answered questions per minute": 0.0,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "1/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "1/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "mean sentence length below 11 words",
+      "text": "9.7",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "1 of 15",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 1 spoken question a minute",
+      "text": "1 in 1.0 min",
+      "detail": ""
+    }
+  ]
+}

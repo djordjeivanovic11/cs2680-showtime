@@ -1,0 +1,95 @@
+{
+ "run_id": "alone-H03-t2",
+ "arm": "alone",
+ "qid": "H03",
+ "trial": 2,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "Why Does a Boomerang Come Back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why does a boomerang come back?"
+   ],
+   "say": "You throw it away... and it flies back to you. Why?",
+   "picture": "Wide shot of an open grassy field. A thrower releases a boomerang almost upright. It sails away, curves left in a wide arc and comes back. The thrower catches it between both hands."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Each arm = a little wing"
+   ],
+   "say": "Each arm is shaped like a small wing: curved on one side, flat on the other. Air flowing over it makes lift.",
+   "picture": "Close-up of one arm, then an animated cross-section of it. The cross-section has a curved top and a flat bottom, and airflow lines bend around it. A 'LIFT' arrow points away from the curved side."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "Thrown upright + spinning"
+   ],
+   "say": "You throw it almost upright, with a hard flick so it spins. That means the lift pushes it sideways, not up.",
+   "picture": "Slow-motion release from behind the thrower. The boomerang leaves the hand nearly vertical, tilted slightly, with its arms blurring as it spins. A sideways 'LIFT' arrow appears, pointing left."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Top tip: FAST",
+    "Bottom tip: SLOW"
+   ],
+   "say": "Here's the trick. At the top, the spin adds to the forward motion. At the bottom, the spin works against it.",
+   "picture": "The spinning boomerang is frozen mid-air, seen side-on as it flies right to left. A long arrow at the top tip points forward. A short arrow at the bottom tip points backward. A 'flight direction' arrow runs below it."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "Spin speed \u2248 1.4 \u00d7 throw speed",
+    "(\u221a2)"
+   ],
+   "say": "Cambridge engineer Hugh Hunt worked out the right flick: the tips should spin about 1.4 times faster than the boomerang flies forward.",
+   "picture": "A speed bar for the throw is shown next to a longer bar for the tips' spin speed, labelled \u221a2 \u2248 1.4\u00d7. Under them, the top tip's arrow grows to about 2.4\u00d7 the length of the throw-speed bar."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "More lift on top \u2192 a twist"
+   ],
+   "say": "Faster air means more lift on the top than the bottom. That uneven push tries to tip the boomerang over.",
+   "picture": "On the spinning boomerang, a thick lift arrow points sideways from the top and a thin one from the bottom. A curved red 'twist' arrow shows it starting to tip over."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "Spin turns a tip into a turn"
+   ],
+   "say": "But it's spinning, so it acts like a gyroscope. Instead of tipping over, it steers, the way a rolling bike wheel steers when it leans.",
+   "picture": "Split screen. Left: a rolling bicycle wheel leans and curves to one side instead of falling over. Right: the boomerang's nose slowly swings left instead of tipping."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "Turn, turn, turn = a circle"
+   ],
+   "say": "It keeps turning a little every moment, so its path bends into a loop, back toward you. Hunt's maths says the loop's size is set by the boomerang itself, not by how hard you throw.",
+   "picture": "Drone shot from straight above. A glowing trail follows the boomerang around a near-circle that starts and ends at the thrower. A second, harder throw traces a loop of about the same size."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "About 8 seconds in the air"
+   ],
+   "say": "A good flight lasts about eight seconds and can climb as high as fifteen metres. Then the boomerang lies flat and floats down.",
+   "picture": "Side view with a timer counting 0 to 8 seconds in the corner. The boomerang climbs, tips over until it lies flat, hovers as it spins, and drifts down into the thrower's hands."
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "Uneven lift + spin = round trip"
+   ],
+   "say": "Uneven lift plus spin. That's why it comes back.",
+   "picture": "The opening throw and catch replay at normal speed and loop seamlessly into the first shot."
+  }
+ ],
+ "own_sources": "- A boomerang returns because it spins as it moves forward. The top blade moves faster through the air than the bottom blade, so it gets more lift. The resulting couple makes the boomerang precess like a gyroscope, which turns it along a circular path.: Hugh Hunt (University of Cambridge), 'Unspinning the boomerang', Plus Magazine issue 7, 1999, https://plus.maths.org/content/comment/3697\n- The right 'flick of the wrist' is a\u03c9 = \u221a2\u00b7V: the tip spin speed (radius a times spin rate \u03c9) is \u221a2 \u2248 1.4 times the forward speed V. The top tip's speed is V + a\u03c9, so it moves at about 2.4 times the forward speed (1 + \u221a2 \u2248 2.41).: Hugh Hunt, 'Unspinning the boomerang', Plus Magazine issue 7, 1999, https://plus.maths.org/content/comment/3697\n- The radius of the flight circle, R = 4J/(\u03c1\u00b7C_L\u00b7\u03c0\u00b7a\u2074), is constant for a given boomerang. It does not depend on throw speed or spin rate.: Hugh Hunt, 'Unspinning the boomerang', Plus Magazine issue 7, 1999, https://plus.maths.org/content/comment/3697\n- Each boomerang arm works like a wing. A returning boomerang typically flies for about eight seconds and can climb up to 15 metres. The faster-moving upper arm makes a pressure difference that pulls the boomerang around its circular path.: Stan Florek, 'The returning boomerang: how it flies', Australian Museum, updated 2023, https://australian.museum/learn/cultures/atsi-collection/boomerangs/the-returning-boomerang-how-it-flies/",
+ "read_from": "answer.json"
+}

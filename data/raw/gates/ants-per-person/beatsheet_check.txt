@@ -1,0 +1,21 @@
+# Beat sheet: how many ants are there per person?
+
+12 beats · 74.40 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | how many ants / *per person*? |  | frame one: a chestnut wood ant, face to the camera, a pale crumb in her jaws, on the forest floor among leaf litter and clover; the counter reads 1; she blinks, her feelers tap, she sets off |
+| b2 | 4.80 | 5.40 (9) |  |  | the camera lifts and pulls back: she walks into a line of ants on a root; the line runs across the litter to a mound of needles; the counter starts to run |
+| b3 | 10.20 | 7.20 (12) |  |  | higher: the mound swarming, tree trunks round it; higher still: the forest floor from above, mound after mound between the trees; then the canopy, then the coast of a continent |
+| b4 | 17.40 | 6.00 (10) |  |  | the pull-back leaves the air: the Earth fills the frame under the counter, then shrinks to a ball in the night sky, the counter still running; the ant stands on her leaf at the right, looking up at it |
+| b5 | 23.40 | 7.80 (13) | *20 quadrillion* / ants |  | the number: the counter lands on "20 quadrillion"; the square hops; the Earth glows with ant-coloured specks on the land; then the full figure, 20,000,000,000,000,000, is written under the counter |
+| b6 | 31.20 | 9.00 (15) |  |  | the Earth turns; pins light up on the land one after another (the studies: drawn places, not the real sites) until the land is dotted |
+| b7 | 40.20 | 7.20 (12) |  |  | a forest clearing: one person standing; ants pour in from every side and settle round them in a wide dark ring that keeps growing; the counter reads 2,500,000 per person; the ant with the crumb stops at their boot and looks up |
+| b8 | 47.40 | 9.00 (15) |  |  | a balance scale on the forest floor: an elephant, a deer and an owl in one pan; ants pour into the other, a heap grows, and that pan sinks to the ground; the ant with the crumb rides the top of the heap |
+| b9 | 56.40 | 6.00 (10) |  |  | people stand in the near pan instead; their pan drops and the ant heap rises, high and far, and the shot holds there; five equal blocks appear by the people and one by the ants, with the words "one fifth the weight"; the ant on the heap looks at the camera |
+| b10 | 62.40 | 7.20 (12) |  |  | the forest floor again: the one ant with her crumb, face to the camera, the counter back at 1 |
+| b11 | 69.60 | 1.20 (2) |  |  | back to frame one exactly (the loop) |
+| b12 | 70.80 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

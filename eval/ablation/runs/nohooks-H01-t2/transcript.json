@@ -1,0 +1,130 @@
+{
+ "run_id": "nohooks-H01-t2",
+ "arm": "nohooks",
+ "qid": "H01",
+ "trial": 2,
+ "question": "why do your fingers wrinkle in water?",
+ "category": "S",
+ "title": "why do your fingers wrinkle in water?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "fingers *wrinkle* in water.",
+    "why not this one?"
+   ],
+   "say": "Four fingertips pruned. The smooth one is the *clue*.",
+   "picture": "frame one (L6): locked on the waterline of a warm bath, the surface cutting the frame at 40% height; above, a brass lamp's warm glow and steam; below, in clear aqua water, one hand palm-up resting on the tub floor, the five fingertips big in the lower half, lit from above through the ripples (caustics drifting on the skin). Four fingertips are already deeply ridged (lit ridges, ink furrows); the index finger is smooth and glossy, catching a single specular. From 0.5 s the ripples' caustics sweep across all five: the four ridged pads deepen one more step, the index stays smooth (the change that makes the eye land on it). The HUD '???' beside the square. No wound, no blood (the cut nerve is shown only in b3's x-ray)"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "Everyone says skin soaks up water. I bought that for *years*.",
+   "picture": "the common answer, drawn as the thing she believed (L9): a slow push in on one ridged fingertip; tiny water droplets drift toward the skin and soak in as little dots of light, the pad swelling like a sponge; then the push reaches the smooth index finger beside it, bathed in the same drifting dots, and it does not change at all"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "nerve *cut*"
+   ],
+   "say": "That finger has a cut nerve. Same water, same skin, no *wrinkles*.",
+   "picture": "turn 1 (L6): the camera dips just under the waterline and the hand turns to a dithered x-ray: thin glowing nerve lines run up each finger to the palm; on the index, one line has a small clean gap (a pencil-thin cut mark, no injury shown); the four connected fingers' nerves pulse warm; the index's line goes dark past the gap. Hit on 'wrinkles' as the four pads ripple once more and the index stays still"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "*blood vessels*",
+    "squeezed"
+   ],
+   "say": "So your nerves do it: in warm water, they *squeeze* your fingertips' blood vessels.",
+   "picture": "the mechanism, shown (L7): punch in to one connected fingertip in x-ray; a nerve pulse travels down the line and reaches a branching tree of small red blood vessels in the pad; on 'squeeze' the vessels narrow (their glow thins from fat red ropes to threads) and the red light in the pad dims toward the skin's warm beige. The index fingertip at the frame edge keeps its fat red vessels"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "The pad shrinks, and the skin on top *folds* to fit.",
+   "picture": "the because, literal (L8): side cutaway of the same fingertip, half x-ray, half skin: the soft pad beneath sinks a little as the vessels stay thin; the skin over it, too big now, buckles into ridges in a steady wave from tip to joint (SDF surface, raking lamp light from above the water); a ruler-thin line marks the pad's old outline so the shrink reads"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "the wrinkle *test*",
+    "1973"
+   ],
+   "say": "In 1973 a surgeon, Seamus O'Riain, made it a nerve test, and all it needed was a *bowl* of warm water.",
+   "picture": "the real specific (L11, L12): the bath water becomes, by a Bayer dither on the same waterline, a white enamel hospital bowl seen from the side at the same height; the same hand rests in it; a paper clinic card floats on the surface, '1973' and a pencil sketch of a hand with four fingers ticked and the index circled; a wall clock above the waterline ticks forward a little. No faces, no second hand (the surgeon is never shown, only his bowl and card)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "but *what* for?"
+   ],
+   "say": "A body doing this on purpose wants something. My bet? *Grip*.",
+   "picture": "back in the bath by dither; the pruned fingertips rise slowly toward the camera; on 'grip' the four ridged pads press together against the thumb under water with a small squeak sound (no full grasp animation: the pads meet, ridges catch the light); the open question plate sits above the waterline"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "wet marbles"
+   ],
+   "say": "A Newcastle team soaked hands thirty minutes, then timed people moving wet *marbles*.",
+   "picture": "the test (L1, L2, L3): along the waterline two small trays appear, one under water full of glass marbles in three sizes, one dry on the tub's edge; the pruned fingertips pinch one marble and lift it through the surface (the only grasp in the film, one finger-and-thumb pinch, built to the anatomy rules); a lap counter ticks; a smooth ghost hand (dithered outline, same pose) runs the same task one step behind; the meter label 'faster with wrinkles' appears at '???'"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no voice, the music drops to a held note; the two hands, wrinkled and ghost, each reach the last marble at once; a slow push in on the two marbles about to drop into the dry tray"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "*12%* faster"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L1): the wrinkled hand's marble drops first with a clean glass click; the ghost hand's lands a beat later; the meter rolls 0 to 12%; the square hops with the 'Whaaaat?'; the voice rests. Under the tray, small type: 'wet marbles only. dry: no difference.'"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "Ha! Called *it*.",
+   "picture": "her reaction straight after the hop (L14, opinion): the wrinkled hand gives one small, smug wiggle of the fingertips under the water, a little burst of bubbles rising to the surface; the ghost hand fades"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "The grooves may drain water from under the pad, like tyre *treads*.",
+   "picture": "the idea, literal first (L13, a hypothesis: 'may'): extreme close-up from under the water of a ridged fingertip pressing on a marble; the water between them runs out along the furrows as little bright channels; only then, for 0.6 s, a pencil tyre-tread outline traces the same ridges over the skin and fades"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "*no* difference"
+   ],
+   "say": "Then a Berlin lab tried it with forty people and found no *difference*.",
+   "picture": "turn 2 (L4): the marble test runs again on the same tub edge, now forty tiny marble trays in a neat grid along the waterline (one per person, no people shown); wrinkled and smooth marbles drop in pairs at the same moment, click-click together; on 'difference' the meter's 12% unrolls and reads 'same' with the label 'berlin lab, 40 people'"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "your *nerves* do it"
+   ],
+   "say": "The how is settled: nerves, not just soaking. The why is still a *fight*.",
+   "picture": "the answer (L6, L7, L10, L5): the x-ray of the hand returns for one beat: the four connected nerves glow, their vessels thin (settled); then the marbles roll back and forth along the tub edge between the 12% tray and the 'same' tray and do not settle (open)"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "I'm keeping my bet on grip. But I always read the second *study*.",
+   "picture": "the follow line (L14, L15): the hand sinks back to rest on the tub floor; the marbles settle in the water around it; the camera eases back to frame one's height on the waterline; the four pads slowly relax smooth as the lamp warms (the loop is set up: frame one prunes them again)"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly (the waterline, the hand palm-up, four pads ridged, the index smooth, caustics phase-matched), collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why do your fingers wrinkle in water? (eval-h01)\n\nEvery claim the film makes, on screen or spoken, with its source. Grades: A = primary paper read at abstract or better and\nmatches the claim; B = primary paper cited through its institution's press release or an editor's news piece, figure to be\nre-read in the paper's own results before lock; \"ours\" = our wording or arithmetic on top of a source.\n\n## The number\n\n| ID | Claim (film words) | Where | Source | Grade |\n|---|---|---|---|---|\n| L1 | \"12% faster\": people with water-wrinkled fingers moved **wet** objects (marbles) about 12% faster than with smooth fingers; no difference with dry objects | b8, b10 plate, meter | Kareklas K, Nettle D, Smulders TV (2013). \"Water-induced finger wrinkles improve handling of wet objects.\" *Biology Letters* 9(2): 20120999. doi:10.1098/rsbl.2012.0999. The 12% figure as reported by Newcastle University Press Office, 9 Jan 2013 (\"Get a grip: why we get wrinkly fingers and toes\", ncl.ac.uk/press/articles/archive/2013/01/) and Physics Today news (physicstoday.aip.org, \"wrinkles on fingers appear beneficial for gripping wet objects\") | B (re-read the paper's results table for the exact percentage before lock; if the paper's figure differs, the paper wins) |\n| L2 | The Newcastle team soaked hands for 30 minutes (in warm water) before the test | b8 | Kareklas et al. 2013 (as L1); Newcastle press release: \"after having soaked their hands in warm water for 30 minutes\" | B |\n| L3 | \"a Newcastle team\" | b8 | Authors' affiliation: Newcastle University, Institute of Neuroscience (Kareklas et al. 2013) | A |\n\n## Turn 2: the replication\n\n| ID | Claim | Where | Source | Grade |\n|---|---|---|---|---|\n| L4 | \"a Berlin lab tried it with forty people and found no difference\" | b13, meter \"same\" | Haseleu J, Omerba\u0161i\u0107 D, Frenzel H, Gross M, Lewin GR (2014). \"Water-induced finger wrinkles do not affect touch acuity or dexterity in handling wet objects.\" *PLoS ONE* 9(1): e84949. doi:10.1371/journal.pone.0084949. Max Delbr\u00fcck Center for Molecular Medicine, Berlin. 40 subjects; conclusion: no significant effect on handling wet or dry objects | A |\n| L5 | \"the why is still a fight\" (the purpose of wrinkling is unsettled) | b14 | Follows from L1 vs L4; Davis (bioRxiv preprint 2020.11.07.372631) reports wrinkles lower the grip force needed for wet objects, a different measure; not peer reviewed at time of check, kept off screen | ours, on L1 + L4 |\n\n## The mechanism (turn 1)\n\n| ID | Claim | Where | Source | Grade |\n|---|---|---|---|---|\n| L6 | A finger whose nerve is cut does not wrinkle in water (\"same water, same skin, no wrinkles\") | b1 picture, b3 | O'Riain S (1973). \"New and simple test of nerve function in hand.\" *BMJ* 3(5881): 615-616 (22 Sep 1973): immersion in warm water as an objective test of nerve supply, matching findings at operation. Earlier observation: Lewis T, Pickering GW (1936), *Clinical Science* 2: 149-175 (denervated fingers do not wrinkle) | A (O'Riain abstract); Lewis & Pickering from secondary citation, not needed on screen |\n| L7 | \"your nerves do it: in warm water they squeeze the blood vessels in your fingertips\" (sympathetic vasoconstriction) | b4 | Wilder-Smith EP, Chow A (2003). \"Water immersion and EMLA cause similar digit skin wrinkling and vasoconstriction.\" *Microvascular Research* 66(1): 68-72: wrinkling goes with a fall in fingertip blood flow; vasoconstriction proposed as the cause | A (claim limited to \"squeeze the blood vessels\"; we do not claim the full chain is proven in detail) |\n| L8 | \"the pad shrinks a little, and the skin on top folds to fit\" | b5 | Wilder-Smith & Chow 2003 (as L7): loss of pulp volume from vasoconstriction; skin wrinkles over the reduced volume. Film wording simplified (\"folds to fit\"), labelled as the mechanism, not a measurement | A/ours (wording) |\n| L9 | \"Everyone says the skin soaks up water\" (the common belief) | b2 | The common explanation (water taken up by the outer skin layer) is the one O'Riain's test and L6 rule out as the whole story; the outer skin does take up water, so the film never says it doesn't, only that soaking alone does not make the wrinkles (L6) | ours, on L6 |\n| L10 | \"nerves, not just soaking\" | b14 | L6 + L7 | ours |\n\n## The real specific\n\n| ID | Claim | Where | Source | Grade |\n|---|---|---|---|---|\n| L11 | \"In 1973 a surgeon, Seamus O'Riain, made it a nerve test, and all it needed was a bowl of warm water.\" | b6 | O'Riain 1973 (as L6). Note: a letter in the BMJ the same year (J. Howard Binns) said the \"wrinkle sign\" was already known in Britain, so the film says \"turned it into a test\", never \"discovered\" | A |\n| L12 | Hand surgeons used it (the wrinkle test is a clinical test of nerve injury) | b6 plate \"the wrinkle test\" | O'Riain 1973; Phelps PE, Walker E (1977). \"Comparison of the finger wrinkling test results to established sensory tests in peripheral nerve injury.\" *Am J Occup Ther* 31(9): 565-572 (PubMed 907018) | A |\n\n## The metaphor and her guess\n\n| ID | Claim | Where | Source | Grade |\n|---|---|---|---|---|\n| L13 | \"The grooves may drain water from under the pad, like tyre treads\" (hypothesis, said as \"may\") | b12 | Changizi M, Weber R, Kotecha R, Palazzo J (2011). \"Are wet-induced wrinkled fingers primate rain treads?\" *Brain, Behavior and Evolution* 77(4): 286-290; also the hypothesis tested in Kareklas et al. 2013 | A (as a hypothesis only) |\n| L14 | \"My bet? Grip.\" / \"Ha! Called it.\" / \"I'm keeping my bet on grip.\" | b7, b11, b15 | Annika's opinion, not a claim of fact; b13-b14 give the counter-evidence on screen | opinion |\n| L15 | \"I always read the second study.\" | b15 (follow line) | Her habit; points to L4 | opinion |\n\n## Reconstructions (labelled in the picture or the notes)\n\n- The hand in the bath, the smooth index finger and the marbles test are drawn reconstructions, not footage of the studies.\n- The smooth finger in frame one stands for a finger with a cut digital nerve (L6); it is never shown as an injury (no wound, no blood), only as a thin cut line drawn on a nerve in the b3 x-ray.\n- The meter's \"same\" at b13 is the Berlin result as words, not a measured 0%.\n\n## Not used (kept off screen)\n\n- Wrinkling onset time (often quoted as about 5 minutes): no primary source in hand.\n- Toes, macaques, fresh vs salt water, babies: cut for one idea per beat.\n- Davis 2020 grip-force preprint (L5): not peer reviewed when checked.\n\n## Pronunciation (autonomy flag)\n\nO'Riain: say \"oh-REE-an\". The voiceover step should set an alias in the pronunciation dictionary; if the take still slips, the\nline can lose the name (\"In 1973 a surgeon turned it into a nerve test\") without losing a claim.\n",
+ "read_from": "beats.json"
+}

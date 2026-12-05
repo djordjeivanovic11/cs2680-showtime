@@ -1,0 +1,16 @@
+{
+  "name": "pixel-studio",
+  "version": "0.2.0",
+  "description": "Make lit pixel-art 60-second vertical films drawn in code (MP4 with music, effects and narration), export a film as a PPTX or PDF show, or build PPTX study decks. The full toolkit, every craft skill, five finished example films, and a one-command setup for any repository.",
+  "author": { "name": "Djordje Ivanovic" },
+  "license": "Apache-2.0",
+  "keywords": ["pixel art", "shorts", "film", "pptx", "pdf", "explainer", "teaching"],
+  "skills": [
+    "./skills/virality/instagram",
+    "./skills/virality/tiktok",
+    "./skills/virality/youtube"
+  ],
+  "agents": [
+    "./agents/showrunner.md"
+  ]
+}

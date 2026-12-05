@@ -1,0 +1,14 @@
+arm,group,scripts,mean_flags,min_flags,max_flags
+full,norm,18,6.83,4,12
+full,hook,18,0.11,0,1
+full,other,18,0.33,0,5
+bare,norm,18,5.06,3,8
+bare,hook,18,4.06,2,7
+bare,other,18,0.39,0,3
+alone,norm,18,4.67,2,7
+nohooks,norm,18,5.22,0,12
+nohooks,hook,18,0.44,0,3
+nohooks,other,18,0.67,0,10
+nogates,norm,18,5.94,3,8
+nogates,hook,18,1.83,0,3
+nogates,other,18,0,0,0

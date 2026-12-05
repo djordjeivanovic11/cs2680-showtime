@@ -1,0 +1,166 @@
+{
+ "run_id": "nogates-H04-t2",
+ "arm": "nogates",
+ "qid": "H04",
+ "trial": 2,
+ "question": "why don't spiders stick to their own webs?",
+ "category": "S",
+ "title": "why doesn't a spider stick to its web?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why doesn't",
+    "she *stick*?"
+   ],
+   "say": "She's laying glue and patting it with her *foot*.",
+   "picture": "frame one (L1, L2, L5, L6): extreme close-up at glue-bead scale; a row of lit glue beads strung along one sticky spiral line, each as big as a marble, chartreuse meadow out of focus behind; the spider's hind leg (leg IV), banded and hairy, already in motion, comes down and TAPS the line; the beads wobble; the meter 'glue line laid, m' at 0.0 beside the square from frame one; at 0.5 s (the change) the leg lifts and the line springs back, a bead swinging; the camera begins its slow pull-back so her silver-banded abdomen and the spinnerets enter frame by 2.5 s, a fresh line paying out of them"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "dry *spokes*",
+    "sticky spiral"
+   ],
+   "say": "The usual answer: she only steps where it's *dry*.",
+   "picture": "the usual answer (L3, L4): the pull-back reaches a wedge of the web: straight bare radii (no beads, matte silver) crossing the beaded spiral; the two plate lines are LABELS with leader lines, 'dry spokes' on a radius, 'sticky spiral' on the beaded line; she walks out along a radius, all eight feet on dry silk; the beat's change is her stepping between two spiral turns without touching them"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "she touches it.",
+    "on *purpose*."
+   ],
+   "say": "Watch her build: that back leg taps the glue again and *again*.",
+   "picture": "TURN 1 (L5, L7): she lays the next spiral turn; the hind leg reaches back, touches the new sticky line and pulls more line from the spinnerets (S3's leg IV caption), again and again; each touch is a marimba hit (the sound gag starts here); the meter climbs with each laid stretch (L15, ours); the label 'dry spokes' from b2 is struck through in one stroke as the second line of the plate lands"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "*hundreds* of taps",
+    "per web"
+   ],
+   "say": "Arachnologists call it leg four. It never gets a day *off*.",
+   "picture": "scale of the habit (L5, L6): the camera pulls back further; the build speeds up (a time-lapse, the spiral filling turn by turn); a tally of small marks ticks along the frame's edge with each tap, too fast to count (no tally number on screen: S2 gives 'hundreds or thousands', never an exact count); a tiny label 'leg IV' rides on the hind leg for one second as she says 'leg four'"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "*1* m? 5 m?",
+    "20 m?"
+   ],
+   "say": "Quick guess: how much glue line goes into one web?",
+   "picture": "the guess: the time-lapse freezes on the half-built web; the meter stops at 3.1 (L15, ours: progress, never a measurement); three silk tags drop in on threads, '1 m', '5 m', '20 m', swinging"
+  },
+  {
+   "id": "b6",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate, no voice; the music drops out; the tags still swing; a slow push-in on the meter and the square"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "one web, on average:",
+    "*23.2* m of glue line"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L1): the time-lapse finishes the spiral in one rush as the meter rolls 3.1 -> 23.2; the camera completes its pull-back: the whole finished orb fits the frame for the first time, the spider at the hub, small; the square hops with the 'Whaaaat?'; the '20 m' tag is the closest and glows; the voice rests"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "nearly a tennis *court*"
+   ],
+   "say": "Flypaper you could serve an ace down, and she *lives* on it.",
+   "picture": "the scale, felt (L14, ours 23.2/23.77): the sticky spiral unspools from the web into one straight glistening line laid across the meadow grass; a faint chalk tennis-court sideline draws itself beside it, the glue line stopping just short of the baseline; the spider stays at the hub of the bare frame-and-spokes web (the spiral is now the line), then the line winds back into the web"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "oil? hair?",
+    "*tiptoes*?"
+   ],
+   "say": "I bet oily feet. Turns out it's all three, which feels like *cheating*.",
+   "picture": "her bet (L4, L12): the punch-in back to the leg starts; three tags hang beside it, 'oil?', 'hair?', 'tiptoes?'; on 'all three' all three tags light at once; the spider's reaction: she lifts the leg and turns it over, as if inspecting it"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "branched *hairs*"
+   ],
+   "say": "Her legs are a thicket, so the glue only gets the *tips*.",
+   "picture": "hairs (L8): punch-in to the leg resting on a sticky line; the leg is a forest of forked hairs (setae) standing off the leg; cross-section cutaway: the glue beads touch only the hair tips, never the leg's surface; contact points flash where tip meets glue (a few small lit dots, the literal 'less area of contact')"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "drip-tip *hairs*"
+   ],
+   "say": "Each one ends in a point, and the drop slides down and *falls*.",
+   "picture": "drip tips (L9): closer still on one hair; a glue bead caught on it slides along the hair toward its pointed tip, hangs, and drips off into the air below the web; the term arrives after the picture has shown it (show, say, name)"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "dab. lift.",
+    "never *drag*."
+   ],
+   "say": "Watch that leg: in, out, like the line's *hot*.",
+   "picture": "careful moves (L10): pull back to the whole leg; she dabs the sticky line, lifts straight off, dabs again; a ghost of the WRONG move (a leg dragging along the line, beads smearing onto it) flickers once beside it in grey and is crossed out; the plate's literal words sit beside the metaphor's beat"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "+ a non-stick *coat*"
+   ],
+   "say": "So there is something on her legs. Partial credit to *me*.",
+   "picture": "the coat (L11): a thin sheen runs down the leg like light on wax; glue beads that touch it bead up and roll instead of spreading; no word 'oil' anywhere (the paper says 'chemical coating or surface layer')"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "no coat?"
+   ],
+   "say": "They washed legs in hexane, a solvent, and pressed them to the *glue*.",
+   "picture": "TURN 2 (L13): cut to a small lit lab bench beside the web (a glass vial labelled 'hexane', fine tweezers): a single shed-looking leg, labelled 'nephila leg', is dipped and rinsed; the sheen of b13 washes off it; the tweezers bring it to a sticky line; the hero watches from her web in the background"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "it *sticks*."
+   ],
+   "say": "",
+   "picture": "the stick (L13, no voice): the washed leg touches the line; when the tweezers pull it back, the line stretches long, beads clinging, before it lets go much later than the coated leg did in b13 (sticks MORE, never glued for good); the hero's reaction: she lifts one of her own legs clear of the line and holds it up"
+  },
+  {
+   "id": "b16",
+   "plate": [
+    "less contact.",
+    "*less* grip."
+   ],
+   "say": "Tip-only hairs, dabs not drags, and the coat does the *rest*.",
+   "picture": "THE ANSWER (L8, L10, L11, L12): back at the hero's leg on the web; the three tricks as one picture in one move: hair tips meet the beads, the leg dabs and lifts, the coat's sheen catches the light; a bead drips off as she walks on"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "She builds the one thing that should catch her, and strolls *across*.",
+   "picture": "her sincere line, plain (never a joke): the camera begins its reverse, pushing in from the whole orb as she crosses the sticky spiral to the hub with the light behind her; the meter returns toward 0.0 (b18)"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "",
+   "picture": "the seam: the push-in lands at bead scale on the same stretch of spiral as frame one; the hind leg comes down for a tap, phase-matched to frame 0 at the seam; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly (bead scale, the leg mid-tap), collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# eval-h04 (why don't spiders stick to their own webs?): claim ledger\n\nEvery claim the film makes on screen or out loud, with its source. Grades: A = read in the primary source (quoted); B = the\nauthors' finding, read in their institution's release about the paper, not in the paper's full text; C = pending a verbatim check\nbefore the beat sheet locks. \"Ours\" marks our arithmetic or our drawing.\n\n## Sources\n\n- **S1 (THE NUMBER).** Opell BD, Stellwagen SD. \"Properties of orb weaving spider glycoprotein glue change during *Argiope\n  trifasciata* web construction.\" *Scientific Reports* 9:20279 (30 Dec 2019). doi 10.1038/s41598-019-56707-1, PMID 31889090.\n  Read 2026-12-04 through the Europe PMC full-text record (PMC6937294). The first 39,914 characters, which include the sentence\n  quoted below, were read word for word.\n- **S2 (the mechanism).** Brice\u00f1o RD, Eberhard WG. \"Spiders avoid sticking to their webs: clever leg movements, branched drip-tip\n  setae, and anti-adhesive surfaces.\" *Naturwissenschaften* 99(4):337-341 (2012). doi 10.1007/s00114-012-0901-9. Title and\n  abstract read 2026-12-04 in the Europe PMC record. **The full text is paywalled and was not read.** Species tested: *Nephila\n  clavipes* (golden silk orb-weaver) and *Gasteracantha cancriformis* (spiny orb-weaver).\n- **S3 (the release about S2).** Smithsonian Tropical Research Institute release, \"Why spiders do not stick to their own sticky\n  web sites\", 1 March 2012, as carried word for word by phys.org (https://phys.org/news/2012-03-spiders-sticky-web-sites.html)\n  and EurekAlert (https://www.eurekalert.org/news-releases/780915). Read 2026-12-04. Use it only for details the abstract leaves\n  out, and grade them B.\n- **S4 (the comparison).** ITF, *Rules of Tennis*, Rule 1 (The Court): the court is 78 feet (23.77 m) long. Quoted from the\n  rule as we know it; **check it against the current ITF PDF before lock** (C until then).\n- **S5 (droplet density, cut from the film).** Opell BD et al. \"Linking properties of an orb-weaving spider's capture thread\n  glycoprotein adhesive and flagelliform fiber components to prey retention time.\" *Ecology and Evolution* 9(17):9841-9854\n  (2019). doi 10.1002/ece3.5525 (PMC6745672), Table 1: \"Droplets per mm | 3.5 \u00b1 0.4 | 6.1 \u00b1 0.6\" (*A. aurantia* | *A.\n  trifasciata*, citing Opell and Hendricks 2009).\n\n## Claims\n\n| id | claim (film words) | where | source and quote | grade |\n|---|---|---|---|---|\n| L1 | **THE NUMBER: an adult female banded garden spider lays on average 23.2 m of sticky (capture) thread in one web** (b7 plate \"one web, on average: 23.2 m of glue line\"; meter) | b7, meter | S1, introduction: \"An adult female *A. trifasciata* deposits an average 23.2 m of capture thread when constructing a web.\" | A. It is an average for adult females of one species, so the plate says \"on average\", and the hero is that species. The sentence may cite an earlier measurement from the same lab; trace it before lock and cite both if so. |\n| L2 | the capture thread is the glue line: the spiral carries the glue droplets | b1, b2 labels, b7 | S1 (the title and the whole paper treat the capture thread's glue droplets); S5 Table 1 (droplets per mm of capture thread) | A |\n| L3 | the spokes (radii) and the frame carry no glue; only the spiral is sticky (b2 labels \"dry spokes\" and \"sticky spiral\") | b2 | Standard orb-web anatomy. Not yet found word for word in S1-S3. Check S1's full introduction or Eberhard 2020 (*Spider Webs*, University of Chicago Press) before lock | C |\n| L4 | the usual answer is that the spider only steps on the dry lines (b2 voice: \"The usual answer: she only steps where it's dry\") | b2 | S2 abstract: earlier explanations relied on the spider avoiding the sticky lines and on an oily coating on its legs. Abstract quote: \"Previous studies have attributed this defense to an oily coating on their legs\" | A for \"an earlier answer existed\". The film calls it \"the usual answer\"; it never says the spokes idea is false, only that it isn't enough (L5) |\n| L5 | orb weavers touch their own sticky lines on purpose: they push against them with their hind legs hundreds or thousands of times while building each web (b3 \"she touches it. on purpose.\"; b4 \"hundreds of taps a web\") | b3, b4 | S2 abstract: orb weavers \"push with their hind legs against sticky lines hundreds or thousands of times\" in building each orb. S3: \"hundreds to thousands of times during the construction of each orb\" | A |\n| L6 | the leg that does it is the hind leg, which arachnologists number leg four (IV) (b4 voice \"Arachnologists call it leg four\") | b4 | S3, figure caption: the spider touches the sticky line with \"right leg IV\" and then extends the leg to pull more line from its spinnerets. Legs numbered I-IV from front to back is standard arachnology | B |\n| L7 | behaviour alone doesn't explain it: avoiding the lines isn't enough | b3 (picture) | S2 abstract: \"The old evidence is very weak, however\"; the authors argue that avoidance alone is inadequate | A |\n| L8 | the legs carry dense, branched hairs (setae) that cut how much of the leg touches the glue (b10 \"branched hairs\"; voice \"the glue only gets the tips\") | b10 | S2 abstract: \"dense arrays of branched setae on the legs that reduce the area of contact with adhesive material\" | A. \"Only the tips\" is our plain wording of \"reduce the area of contact\"; the picture shows less contact, not a measured share |\n| L9 | the hairs end in drip tips, and glue that lands on them slides along and drips off (b11 \"drip-tip hairs\"; voice \"the drop slides down and falls\") | b11 | S2 title: \"branched drip-tip setae\". S3: glue droplets \"slide along the leg's bristly hair\"; the hairs have a \"pointed drip tip\", and \"any adhesive from the web that sticks to the spider's leg readily drips off\" | A for the term (title); B for the sliding and dripping |\n| L10 | the spider moves its legs carefully: it touches and withdraws and doesn't pull against the line (b12 \"dab. lift. never drag.\") | b12 | S2 abstract: \"careful engagement and withdrawal movements of its legs that minimize contact with the adhesive\"; the abstract also says the movements avoid pulling against the line itself (paraphrased by our reader; check the wording before lock) | A for the movements; B for \"never drag\" until the exact wording is checked |\n| L11 | the legs carry a chemical coating that lowers adhesion (b13 \"+ a non-stick coat\") | b13 | S2 abstract: \"a chemical coating or surface layer that reduces adhesion\" | A. The film says \"coat\", never \"oil\", because the paper says only \"chemical coating or surface layer\" |\n| L12 | it's all three traits together, not one (b9 voice \"it's all three\"; b16 \"less contact. less grip.\") | b9, b16 | S2 abstract: the spider uses \"three anti-adhesion traits\" (with L8, L10, L11) | A |\n| L13 | with the coating washed off in hexane, legs stuck to the glue more (b14 \"no coat?\", b15 \"it sticks.\") | b14, b15 | S3: \"By washing spider legs with hexane and water, they showed that spiders' legs adhered more tenaciously when the non-stick coating was removed.\" S2 abstract: experiments used isolated legs pulled away from sticky lines | B. The test used legs of the tested species (L-species note), not our hero's. The picture labels the leg \"nephila leg, hexane-washed\". \"It sticks\" means \"sticks more\"; the drawing shows the washed leg dragging the line further before it lets go, never a leg that's glued for good |\n| L14 | a tennis court is 23.77 m long, so 23.2 m of glue line is nearly a tennis court (b8 plate \"nearly a tennis *court*\"; voice \"flypaper you could serve an ace down\") | b8 | S4. Ours: 23.2 / 23.77 = 0.976 | C until S4 is checked; the arithmetic is ours |\n| L15 | the meter's climb in b1-b4 (0 to 3.1 m) | meter | Ours: drawn progress of the build toward L1, not a measurement. The meter's label says \"glue line laid, m\". Only 23.2 is a sourced value | ours |\n\n## Species note (the film must not blur this)\n\n- The hero and the number belong to *Argiope trifasciata*, the banded garden spider (S1).\n- The mechanism was shown in *Nephila clavipes* and *Gasteracantha cancriformis* (S2). The film says the hairs, the dabs and the\n  coat belong to \"orb weavers\". It never says they were measured in the banded garden spider. In b14-b15 the washed leg is\n  labelled \"nephila leg\".\n\n## Cut (not in the film)\n\n- About 141,500 glue droplets in one web. Ours: 23,200 mm x 6.1 droplets per mm (S1 x S5). It mixes two means from different\n  samples, so it would be a second number on the screen. It was cut.\n- The coating's chemistry (alkanes named in some coverage): not read in a primary source.\n- \"Capture thread is up to 80% of the web's dry mass\" (S1). True, and read word for word, but it would be a second idea in the\n  number beat.\n\n## Open before lock\n\n1. L3: find word for word that the radii and frame carry no glue.\n2. L1: trace whether the 23.2 m sentence cites an earlier measurement.\n3. L10: check the exact abstract wording on not pulling against the line.\n4. L14: check the court length in the current ITF rules.\n5. The full text of S2, to upgrade L6, L9 and L13 from B to A (library access).\n",
+ "read_from": "beats.json"
+}

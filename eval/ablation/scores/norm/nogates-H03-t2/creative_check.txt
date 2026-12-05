@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/nogates-H03-t2/output/film/short.js (skills/creativity): skeleton r--rtrrrr-NrrtrArF; CHOICES 7/7; openings 4
+- WARN NEAR-OPENINGS: the 4 alternative OPENINGS all share "boomerang": one picture reworded, not 4 ideas; generate past the first five, each from a different lens and a different first picture

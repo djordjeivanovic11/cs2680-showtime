@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/full-H06-t1/output/film/short.js (skills/character): 14 lines; first person 3, stance 2, reaction 1, plain statements 9/14, length CV 0.33
+No empty-narrator tells. The scan is the floor: the fresh reviewer decides whether she is somebody.

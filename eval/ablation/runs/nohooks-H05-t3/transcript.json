@@ -1,0 +1,97 @@
+{
+ "run_id": "nohooks-H05-t3",
+ "arm": "nohooks",
+ "qid": "H05",
+ "trial": 3,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "why do onions make you cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do onions",
+    "make you *cry*?"
+   ],
+   "say": "A whole onion can't make anyone cry. One cut, though.",
+   "picture": "frame one, POV (the camera is your eye): looking down at a whole copper onion on a pale wooden board in morning light, a chef's knife raised over it, steel catching the sun; the bottom edge of the frame is already beaded with water (the promise); a slow push down toward the onion's crown"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "Something rises off the board that you can't see.",
+   "picture": "the blade drops (transient on the cut), the onion falls open in layers; from the cut face a faint shimmer lifts, almost invisible, curling up toward the lens; the water at the frame's edge creeps up one row"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Each onion cell keeps two things apart: a sulfur molecule, and an enzyme sealed in a sac.",
+   "picture": "dive into the cut face (dither): one pale green-gold onion cell as a room with soft walls; small gold beads with tails drift in the open space (label: 'sulfur molecule'); in the middle a round water sac holds tiny pairs of scissors, waiting (label: 'enzyme'); the camera floats between them; nothing touches"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "The knife rips the sac, they meet, and out comes an acid.",
+   "picture": "the steel edge slices through the top of the room; the sac tears and spills; the scissors snip the gold beads, each bead's tail falls away and it turns sharp and amber (label: 'acid'); cut close on one amber bead"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Then, in 2002, a team in Japan found a second enzyme.",
+   "picture": "the amber beads drift toward a corner nobody looked at; the camera follows and finds the hero: a small brass press, squat and smug, its lever twitching (label: 'enzyme no. 2'); a date stamp '2002' prints on the cell wall beside it"
+  },
+  {
+   "id": "b6",
+   "plate": [],
+   "say": "It turns that acid into a gas called the lachrymatory factor. The crying factor.",
+   "picture": "the press swallows an amber bead, pumps once and puffs out a pale wisp; again, again, the room filling with shimmering wisps (label: 'lachrymatory factor'); on 'the crying factor' the press does a tiny proud bounce"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "It floats up, stings the nerves on your eye, and your eye floods to rinse it off.",
+   "picture": "rise with the wisps out of the cut and back to POV over the board; the wisps reach the lens; water wells from every edge of the frame and the board goes wobbly behind it (the signature); a blink (eyelid sweeps down and up) clears it, and it starts to well again"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "Scientists in New Zealand turned that enzyme down. My bet: the onion makes tears anyway.",
+   "picture": "back inside a cell of a second onion: the same brass press, now with a small dial on its side being turned down notch by notch (label: 'switched down'); the live meter wakes and starts counting; the press droops"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "*1,544\u00d7* less",
+    "tear enzyme"
+   ],
+   "say": "",
+   "picture": "the number lands: the meter stops on 1,544, the dial clicks to its last notch, the press slumps flat; the square hops with 'Whaaaat?'; slow orbit round the sleeping press"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "Fifteen hundred and forty-four times less. And I lost my bet: the acid turns into other sulfur molecules instead.",
+   "picture": "amber beads drift past the sleeping press untouched and pair up into new knotted shapes (label: 'other sulfur molecules'); no wisps; cut back to POV over this second onion, cut open: the frame stays dry"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "The Japanese team got an Ig Nobel for it. Fair: we'd all been crying at the wrong enzyme.",
+   "picture": "the first press, awake again, puffing proudly while a tiny prize ribbon settles on its lever; cut back inside: the scissors from b3 look at the press, then at the camera, wrongly blamed"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Keep it whole, and it's just a quiet vegetable.",
+   "picture": "POV over the board: a fresh whole onion rolls into place, the knife rises back into frame, a few beads of water linger at the bottom edge"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): the knife held high over the whole onion, dissolving into the opening frame"
+  }
+ ],
+ "own_sources": "# Ledger: why do onions make you cry? (eval-h05)\n\nEvery line the film says or shows maps to a row here. Compiled 2026-12-04.\n\n**Read status, said plainly.** On 2026-12-04 the primary texts could not be opened from this session: PubMed Central\nreturned a reCAPTCHA page, PubMed a cookie wall, nature.com a login, Europe PMC a 503, and direct `curl` was not permitted.\nWhat was confirmed came from search-engine records of the papers (titles, citations, the PMC abstract snippet). Rows marked\n**READ BEFORE LOCK** must be read in the paper itself, with the exact words pasted into the \"Exact words\" column, before this beat\nsheet is locked or any voice is generated. Nothing here is from a video; no video is a source.\n\n## The number\n\n**Up to 1,544 times less** activity of the tear-making enzyme (lachrymatory factor synthase, LFS) in onions where its gene\nwas silenced.\n\n| Claim | Source | What was read | Exact words | Status |\n|---|---|---|---|---|\n| Silencing the onion LFS gene cut LFS activity by up to 1,544-fold | Eady C. C. et al. (full author list to copy from the paper), \"Silencing onion lachrymatory factor synthase causes a significant change in the sulfur secondary metabolite profile\", *Plant Physiology* 147(4):2096-2106 (2008), doi:10.1104/pp.108.123273, PMC2492635 | Abstract text as indexed by search (PMC record); full text not opened | indexed: \"reduced lachrymatory synthase activity by up to 1,544-fold\" | **READ BEFORE LOCK**: confirm the exact sentence, which tissue (bulb, leaf or callus) and how many lines; the film's source line says \"up to\" and names the paper |\n\n**What the number is.** Enzyme activity in silenced onion plants measured against ordinary onions; it is the best line\n(\"up to\"), not the average. It is not a measure of tears and not of the gas in the air. The film says \"fifteen hundred and\nforty-four times less\" of the enzyme, never \"1,544 times fewer tears\". The meter's \"\u00f7 1,544\" is the same figure.\n\n## Other claims\n\n| Claim in the film (beat) | Source | Read | Words / note | Status |\n|---|---|---|---|---|\n| Whole, the onion does not do it; the tear compound forms when the tissue is cut (b1, b2, b13) | Imai et al., \"Plant biochemistry: An onion enzyme that makes the eyes water\", *Nature* 419:685 (2002), doi:10.1038/419685a | Summary records (PubMed: no abstract) | The paper's subject is the lachrymatory factor released when onion tissue is disrupted | **READ BEFORE LOCK** (one page) |\n| In the cell the sulfur molecule (the cysteine sulfoxide precursor) and the enzyme alliinase are kept apart; alliinase sits in the vacuole, a sac inside the cell (b3) | Lancaster & Collin, \"Presence of alliinase in isolated vacuoles and of alkyl cysteine sulphoxides in the cytoplasm of bulbs of onion (*Allium cepa*)\", *Plant Science Letters* 22:169-176 (1981) | Title only | The title states the split: enzyme in vacuoles, precursors in cytoplasm | **READ BEFORE LOCK** |\n| Cutting breaks the sac, the two meet, and alliinase turns the precursor into an acid (1-propenyl sulfenic acid) (b4) | Imai et al. 2002; Eady et al. 2008 (introduction) | Summary records | Alliinase acts on trans-1-propenyl cysteine sulfoxide (PRENCSO), giving 1-propenyl sulfenic acid | **READ BEFORE LOCK** |\n| The tear compound is not a by-product of that first step; a second, previously unknown enzyme makes it, found in 2002 by a team in Japan (b5) | Imai et al. 2002 (authors at House Foods Corporation, Japan) | Summary records | indexed: LF \"is not formed as a by-product of this reaction, but ... is specifically synthesized by a previously undiscovered enzyme\"; garlic alliinase on the onion precursor gave no LF | **READ BEFORE LOCK** |\n| The second enzyme turns the acid into a gas, the lachrymatory factor (syn-propanethial S-oxide); \"lachrymatory\" means tear-causing, from Latin *lacrima*, tear (b6) | Imai et al. 2002; Silvaroli et al., \"Enzyme that makes you cry: crystal structure of lachrymatory factor synthase from *Allium cepa*\", *ACS Chemical Biology* 12(9):2296-2304 (2017), PMID 28708375; the Latin root from any dictionary | Titles and summary records | \"The crying factor\" is Annika's gloss of the Latin word, said as a gloss | **READ BEFORE LOCK** (the name syn-propanethial S-oxide and that it is volatile) |\n| The gas reaches the eye, stings its nerves, and the eye makes tears that wash it off (b7) | To be sourced: Silvaroli et al. 2017 abstract, or a physiology text on the reflex tear (corneal sensory nerves, trigeminal reflex) | Not read | The film keeps it to three plain steps; no named receptor | **SOURCE BEFORE LOCK**: if no primary or textbook source confirms the nerve-to-tear step, the line becomes \"it reaches your eye, and your eye floods to rinse it off\" |\n| Scientists in New Zealand turned the second enzyme down in onion plants (b8) | Eady et al. 2008 (New Zealand Institute for Crop & Food Research with House Foods, Japan) | Citation and abstract snippet | Gene silencing (RNA interference) of LFS in onion | **READ BEFORE LOCK** (affiliations) |\n| With the enzyme turned down, the acid does not make the gas on its own; it becomes other sulfur molecules (thiosulfinates) instead (b10) | Eady et al. 2008 (abstract); Imai et al. 2002 (no LF from alliinase alone) | Abstract snippet | indexed: silencing \"shifted the trans-S-1-propenyl-L-cysteine sulfoxide breakdown pathway\"; more 1-propenyl sulfenic acid went to di-1-propenyl thiosulfinate | **READ BEFORE LOCK** |\n| The Japanese team won an Ig Nobel Prize, in 2013 (b11) | Improbable Research, Ig Nobel Prize winners list, 2013, Chemistry Prize: Shinsuke Imai, Nobuaki Tsuge, Muneaki Tomotake, Yoshiaki Nagatome, Toshiyuki Nagata, Hidehiko Kumagai, \"for discovering that the biochemical process by which onions make people cry is even more complicated than scientists previously realized\" | Search records (Scientific American blog, 2013, \"IgNobels 2013: The Tearless Onion\") | The prize citation is the source; the blog is not | **READ BEFORE LOCK** on improbable.com |\n\n## Ours (jokes, guesses, arithmetic)\n\n- \"We'd been crying at the wrong enzyme\" (b11) is Annika's joke on the 2002 finding (before it, the tears were put down to the\n  first step). Not a claim that cooks knew any enzyme.\n- Annika's bet in b8 (\"the onion makes tears anyway\") is her guess, shown losing in b10.\n- 1 / 1,544 is about 0.065 % of the enzyme left; the film does not show the percentage.\n\n## Drawn, not measured\n\n- The onion cell is drawn as a pale room with a sealed sac; the sulfur molecules as small gold beads with tails; alliinase as\n  scissors; the second enzyme as a small press that puffs; the gas as pale shimmering wisps. Real molecules are far too small to see\n  and do not look like this.\n- One cell stands for the millions a knife opens.\n- The water welling at the edges of the frame is a picture of the viewer's own eyes; the timing (seconds after the cut) is drawn,\n  not measured.\n- The silenced onion in b9-b10 is an ordinary-looking onion; the real plants were lab lines, not a shop onion.\n",
+ "read_from": "beats.json"
+}

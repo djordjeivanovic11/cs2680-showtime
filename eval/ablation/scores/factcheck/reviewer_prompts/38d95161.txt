@@ -1,0 +1,34 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+38d95161	1	1	plate	Why do fingers wrinkle in water?									
+38d95161	2	1	say	You see it after every long bath. But why do your fingers wrinkle in water?									
+38d95161	3	2	plate	Just soggy skin? / Not quite.									
+38d95161	4	2	say	Most people think skin just soaks up water and puckers, like a sponge. That's not the whole story.									
+38d95161	5	3	plate	Nerve cut = no wrinkles									
+38d95161	6	3	say	Doctors noticed something strange. If the nerve to a finger is cut, that finger stays smooth, even after a long soak. Since 1973 they've used this as a quick bedside test of nerve damage.	1973								
+38d95161	7	4	plate	Blood vessels tighten / → pad shrinks / → skin folds									
+38d95161	8	4	say	So wrinkling is something your body does on purpose. Your nerves tell tiny blood vessels under your fingertips to tighten. The soft pad loses volume, and the skin on top folds into ridges.									
+38d95161	9	5	plate	Why? Maybe… tire treads									
+38d95161	10	5	say	Why would we do that? One idea: the ridges work like the treads on a tire, letting water drain away so you get a better grip.	one								
+38d95161	11	6	plate	Test: 20 people / 30-min soak, 40 °C	20 30 40								
+38d95161	12	6	say	In 2013, scientists at Newcastle University tested it. Twenty volunteers soaked their hands for thirty minutes in forty-degree water, then moved marbles by hand.	2013 twenty thirty forty								
+38d95161	13	7	plate	Wet marbles: / 12% less time / Dry marbles: no difference	12								
+38d95161	14	7	say	With wrinkled fingers, they moved wet marbles in twelve percent less time. With dry marbles, wrinkles made no difference.	twelve								
+38d95161	15	8	plate	Not settled yet									
+38d95161	16	8	say	But a 2014 study of forty people didn't find that advantage, so scientists are still arguing about it.	2014 forty								
+38d95161	17	9	plate	Not damage. / Your body does it on purpose.									
+38d95161	18	9	say	Either way, those wrinkles aren't damage. Your body makes them on purpose, maybe to help you hold on.									
+

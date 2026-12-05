@@ -1,0 +1,10 @@
+rater_type,question,arm_x,arm_y,pairs_both_orders,x_wins_both,y_wins_both,split_or_tie,x_win_rate_both_orders,judgements,x_judgement_wins,x_judgement_share
+llm-judge,preferred,bare,alone,18,16,1,1,0.889,36,33,0.917
+llm-judge,preferred,full,bare,18,7,7,4,0.389,36,18,0.5
+llm-judge,preferred,full,alone,18,16,0,2,0.889,36,34,0.944
+llm-judge,clearer,bare,alone,18,0,15,3,0.0,36,3,0.083
+llm-judge,clearer,full,bare,18,1,14,3,0.056,36,5,0.139
+llm-judge,clearer,full,alone,18,0,18,0,0.0,36,0,0.0
+llm-judge,trust_numbers,bare,alone,18,4,10,4,0.222,36,10,0.278
+llm-judge,trust_numbers,full,bare,18,8,4,6,0.444,36,21,0.583
+llm-judge,trust_numbers,full,alone,18,7,5,6,0.389,36,18,0.5

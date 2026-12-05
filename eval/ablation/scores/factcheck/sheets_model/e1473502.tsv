@@ -1,0 +1,31 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e1473502	1	1	plate	6 grams. / robot-thrown.	6	Y	Y	unsupported	unsourced		model:claude-opus-5-5	0.8	The answer key has no source for the 6 g boomerang or the robot throw, and a search found no Lausanne/EPFL boomerang-throwing robot.
+e1473502	2	1	say	A robot arm in Lausanne, and it's flinging a boomerang.		Y	N	unsupported	unsourced		model:claude-opus-5-5		No named source for a robot arm in Lausanne throwing a boomerang. A search of EPFL turned up only unrelated throwing and catching robots.
+e1473502	3	2	plate	why does it come back?		N	N	n/a			model:claude-opus-5-5		
+e1473502	4	3	plate	1.85 s. / four times.	1.85 four	Y	Y	unsupported	unsourced		model:claude-opus-5-5		The 1.85 s flight time and the four repeats have no named source.
+e1473502	5	3	say	Annika here. Mine land in hedges; this one's home in under two seconds.	one two	Y	Y	unsupported	unsourced		model:claude-opus-5-5		The presenter's comment about their own throws isn't checkable. The return time of under two seconds has no source.
+e1473502	6	4	plate	ice age. / 40,000 years.	40000	Y	Y	supported		Talamo S et al. 2025, PLOS ONE (Oblazowa boomerang re-dating), pone.0324911	model:claude-opus-5-5		
+e1473502	7	4	say	Carved from a mammoth tusk, found in a Polish cave.		Y	N	supported		Talamo S et al. 2025, PLOS ONE, pone.0324911; Valde-Nowak et al. 1987, Nature 329:436	model:claude-opus-5-5		
+e1473502	8	5	plate	it doesn't come back.		Y	N	supported		Talamo S et al. 2025, PLOS ONE, pone.0324911	model:claude-opus-5-5		
+e1473502	9	5	say	In test flights it flies fine. It just never comes back.		Y	N	unsupported	unsourced		model:claude-opus-5-5		"The key supports that it is a non-returning type, but it has no source for test flights or for ""flies fine""."
+e1473502	10	6	plate	coming back / is built in.		Y	N	supported		"Barazesh S / Maughmer MD, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		
+e1473502	11	6	say	So coming back is built: each arm's a little wing.		Y	N	supported		"Barazesh S / Maughmer MD, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		
+e1473502	12	7	plate	thrown on its edge.		Y	N	unsupported	overstated		model:claude-opus-5-5		"The Penn State explainer says only ""not flat like a Frisbee"" and ""roughly a 15-degree angle"", without saying which axis the angle is measured from. ""On its edge"" goes further than the source."
+e1473502	13	7	say	Standing up like a wheel, never flat like a frisbee.		Y	N	unsupported	overstated		model:claude-opus-5-5		"Never flat like a frisbee matches the Penn State explainer. ""Standing up like a wheel"" says the throw is near-vertical, which the source doesn't state, since its axis is unspecified."
+e1473502	14	8	plate	top: throw + spin. / bottom: throw − spin.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	15	8	say	Up top, spin adds to your throw. Down low, it subtracts.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	16	9	plate	how much faster?		N	N	n/a			model:claude-opus-5-5		
+e1473502	17	9	say	I'd bet the top's going twice as fast.		Y	Y	unsupported	unsourced		model:claude-opus-5-5		A guessed speed ratio with no source. It also disagrees with the 6.7x on screen.
+e1473502	18	11	plate	top arm: 6.7× faster	6.7	Y	Y	unsupported	unsourced		model:claude-opus-5-5		No source for 6.7x. The ratio depends on throw speed and spin rate, and the key has no verified spin rate.
+e1473502	19	12	say	Twice, I said. The top's in a whole different wind.		Y	Y	unsupported	unsourced		model:claude-opus-5-5		"The point that the top arm meets faster air is supported, but ""twice"" has no source and disagrees with the 6.7x plate."
+e1473502	20	13	plate	faster air, / more lift.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+e1473502	21	13	say	So the top pushes harder, trying to tip it over.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	22	14	plate	but it's spinning.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+e1473502	23	14	say	And push a spinning thing over, it swings round instead.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	24	15	plate	gyroscopic precession		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+e1473502	25	15	say	Section three of the paper. I'll be saying it at parties.	three	Y	Y	unsupported	unsourced		model:claude-opus-5-5		"The script never names ""the paper"", so its section 3 can't be checked."
+e1473502	26	16	plate	fast top arm, / it steers home.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	27	16	say	Each shove to tip it just turns it a bit more, round and home.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Cambridge boomerang theory notes	model:claude-opus-5-5		
+e1473502	28	17	plate	last metres: / it lies flat.		Y	N	unsupported	unsourced		model:claude-opus-5-5		The Penn State explainer says only that the boomerang hovers for a second before landing, not that it lies flat. The key notes layover matters but gives no source for this flight phase.
+e1473502	29	17	say	Near the end, that same push turns into lift and holds it up.		Y	N	unsupported	unsourced		model:claude-opus-5-5		No named source for lift-asymmetry torque turning into lift that holds it up near the end. Penn State mentions only hovering.
+e1473502	30	18	say	Right. Off to find a field with fewer hedges.		N	N	n/a			model:claude-opus-5-5		

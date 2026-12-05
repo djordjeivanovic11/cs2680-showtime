@@ -1,0 +1,37 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+7f0eb15f	1	1	plate	her own glue.									
+7f0eb15f	2	1	say	This web's built to grab whatever touches it. Her too, you'd think.									
+7f0eb15f	3	2	plate	oily feet?									
+7f0eb15f	4	2	say	Oily feet, everyone says. The proof's thin.									
+7f0eb15f	5	3	plate	no tiptoeing.									
+7f0eb15f	6	3	say	And she doesn't tiptoe: building one web, she shoves her back legs into that glue hundreds, even thousands, of times.	one								
+7f0eb15f	7	4	say	Two biologists, Briceño and Eberhard, filmed her toes up close. My kind of people.	two								
+7f0eb15f	8	5	plate	branched hairs									
+7f0eb15f	9	5	say	Branched hairs: the glue meets a few tips, not the whole foot.									
+7f0eb15f	10	6	plate	drip tips									
+7f0eb15f	11	6	say	Each hair ends in a point, so glue slides down it and drips off.									
+7f0eb15f	12	7	say	And no yanking.									
+7f0eb15f	13	8	plate	washed in hexane									
+7f0eb15f	14	8	say	Wash her toes in solvent and they stick harder. So: a coating.									
+7f0eb15f	15	9	plate	the rest of the leg?									
+7f0eb15f	16	9	say	Same hairs higher up, so I'd bet the whole leg's non-stick.									
+7f0eb15f	17	11	plate	one joint up: / about 2x stickier	2 one								
+7f0eb15f	18	12	say	Oh, come on. Lost to the metatarsus, which never even touches glue.									
+7f0eb15f	19	13	plate	only the toes / are non-stick									
+7f0eb15f	20	13	say	So spiders aren't non-stick. Their toes are: pointed hairs, gentle steps, a coating.									
+7f0eb15f	21	14	say	Every web is hundreds of close calls, and she wins every one.	one								
+

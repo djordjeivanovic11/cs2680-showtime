@@ -1,0 +1,19 @@
+# Beat sheet: is lightning hotter than the sun?
+
+10 beats · 71.54 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.50 (13) | is lightning hotter / *than the sun*? |  | frame one: a small watcher in a slicker under a black umbrella on a bare hill top at night, violet storm overhead, a far bolt at 0.6 s; a slow push in |
+| b2 | 7.50 | 8.08 (14) |  |  | wide: three bolts strike the moor in turn, each flash lighting the hills; the watcher holds the hill |
+| b3 | 15.58 | 9.23 (16) |  |  | the camera runs down one bolt from cloud to ground, the channel going white; it lands in a white flash |
+| b4 | 24.81 | 5.19 (9) | *50,000 °f* / air beside a bolt (27,800 °c) |  | the number: the white-hot channel stands glowing; the watcher at the foot of the hill looking up at it; the square hops; the voice rests |
+| b5 | 30.00 | 9.81 (17) |  |  | the sun's limb fills the frame: boiling granulation, a prominence at the edge; label 'the sun's surface: 5,500 °c' |
+| b6 | 39.81 | 5.77 (10) |  |  | side by side: the white-hot channel on the left, the ember sun limb on the right; '5 × hotter' |
+| b7 | 45.58 | 6.92 (12) | the sun's *core* |  | turn two: the sun cut open like a fruit, layers glowing from ember to white; the camera pushes into the white core; the meter runs to 15,000,000 |
+| b8 | 52.50 | 8.65 (15) |  |  | the lens pushes into the white core; the meter holds 15,000,000 |
+| b9 | 61.15 | 5.77 (10) |  |  | the watcher again; one last far flash, rain easing; the watcher lowers the umbrella a little |
+| b10 | 66.92 | 4.62 (8) |  |  | close (overlay) over frame one |
+
+No plate problems.
+

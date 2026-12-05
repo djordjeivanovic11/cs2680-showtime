@@ -1,0 +1,47 @@
+{
+ "b1": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/941ae497b80b6edf.mp3",
+  "dur": 5.84
+ },
+ "b2": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/d16c2d02976a0a0d.mp3",
+  "dur": 5.6
+ },
+ "b3": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/61791db39a4cfa03.mp3",
+  "dur": 4.88
+ },
+ "b4": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/69637612fb429e33.mp3",
+  "dur": 4.08
+ },
+ "b6": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/180d755861f64596.mp3",
+  "dur": 4.08
+ },
+ "b7": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/99ab28d664f31949.mp3",
+  "dur": 6.72
+ },
+ "b8": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/3e0f7cb799525515.mp3",
+  "dur": 9.28
+ },
+ "b9": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/5aca04abb943def3.mp3",
+  "dur": 11.36
+ },
+ "b10": {
+  "kind": "narrator",
+  "file": "films/why-arcade/yugo-cheapest-car/audio/chunks/577bce6ea66942eb.mp3",
+  "dur": 9.76
+ }
+}

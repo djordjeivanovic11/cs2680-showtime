@@ -1,0 +1,4 @@
+CHARACTER SCAN eval/ablation/runs/nogates-H04-t2/output/film/short.js (skills/character): 14 lines; first person 2, stance 2, reaction 0, plain statements 10/14, length CV 0.13
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.13): people talk unevenly; let one line be three words and another run on
+- NOTE NO-PERSON: no named person or role: who measured, dug or counted this? (only if the ledger names them)

@@ -1,0 +1,6 @@
+film,title,posted,read,views,reach,likes,comments,shares,saves,avg_watch_s,skip_rate_pct,source
+yugo-cheapest-car,why did america's cheapest car vanish?,2026-11-16T17:59:55+0000,2026-11-17T23:04:50+00:00,2293.0,1979.0,97.0,0.0,6.0,11.0,27.009,27.9,ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)
+gta-hotel-leak,how did a hotel tv leak gta 6?,2026-11-16T17:42:32+0000,2026-11-17T23:04:50+00:00,2000.0,1730.0,40.0,1.0,1.0,8.0,28.445,30.9,ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)
+gta-cop-bug,why do gta's cops never let go?,2026-11-16T17:54:19+0000,2026-11-17T23:04:50+00:00,1995.0,1791.0,32.0,0.0,0.0,2.0,21.199,31.3,ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)
+owl-head-270,why can an owl turn its head so far?,2026-11-17T17:00:06+0000,2026-11-17T23:04:50+00:00,1979.0,1768.0,60.0,2.0,0.0,2.0,34.747,25.5,ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)
+grand-theft-auto,"why is stealing a car called ""grand theft auto""?",2026-11-16T17:56:32+0000,2026-11-17T23:04:50+00:00,1889.0,1599.0,30.0,2.0,0.0,2.0,23.366,33.9,ops store social.sqlite post_metrics (Instagram Graph API via ops.social pull; read-only)

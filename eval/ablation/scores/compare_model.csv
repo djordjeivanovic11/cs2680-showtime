@@ -1,0 +1,11 @@
+pair,metric,questions,mean_a,mean_b,mean_diff,ci95_lo,ci95_hi,relative_drop,verdict
+full:bare,wrong_value,6,0.111,0.111,0.0,0.0,0.0,0.0,untestable on this set (floor); C1 not supported
+full:bare,unsourced,6,1.056,0.833,0.222,-0.333,0.889,-0.267,no difference shown (CI spans 0)
+full:alone,wrong_value,6,0.111,0.111,0.0,-0.222,0.278,0.0,untestable on this set (floor)
+full:alone,unsourced,6,1.056,0.556,0.5,-0.222,1.278,-0.9,no difference shown (CI spans 0)
+bare:alone,wrong_value,6,0.111,0.111,0.0,-0.222,0.278,0.0,untestable on this set (floor)
+bare:alone,unsourced,6,0.833,0.556,0.278,-0.056,0.722,-0.5,no difference shown (CI spans 0)
+nohooks:full,wrong_value,6,0.111,0.111,0.0,-0.333,0.333,0.0,untestable on this set (floor)
+nohooks:full,unsourced,6,0.944,1.056,-0.111,-0.722,0.444,0.105,no difference shown (CI spans 0)
+nogates:full,wrong_value,6,0.222,0.111,0.111,0,0.222,-1.0,untestable on this set (floor)
+nogates:full,unsourced,6,1.278,1.056,0.222,-0.611,1.333,-0.211,no difference shown (CI spans 0)

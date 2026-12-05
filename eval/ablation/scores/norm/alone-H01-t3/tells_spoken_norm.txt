@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "words": 205,
+    "minutes (est.)": 1.4,
+    "sentences": 19,
+    "mean sentence length": 10.8,
+    "sd/mean": 0.44,
+    "sentences of 3 words or fewer": "0%",
+    "sentences of 16 words or more": "21%",
+    "sentences opening with So": "5%",
+    "questions per minute": 1.46,
+    "questions answered in the next sentence, no pause": "2 of 2",
+    "self-answered questions per minute": 1.46,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "1/2",
+      "meta": "0/1",
+      "real-x": "1/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "1/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "mean sentence length below 11 words",
+      "text": "10.8",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "1 of 19",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 1 spoken question a minute",
+      "text": "2 in 1.4 min",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "But why do your fingers wrinkle in water? Most people think skin just soaks up water and puckers, like a sponge. | Why would we do that? One idea: the ridges wo",
+      "detail": "2 in 1.4 min"
+    }
+  ]
+}

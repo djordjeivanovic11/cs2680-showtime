@@ -1,0 +1,24 @@
+# Beat sheet: why do we hiccup?
+
+15 beats · 65.40 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | why do we *hiccup*? |  | frame one (C1, reconstruction: slowed about 700x): late afternoon, a weathered wooden dock over a duckweed pond, yellow-green light; a girl of about ten in a red cap lies on her front, arms folded under her chin, face over the edge, caught mid-hiccup: shoulders lifted a few pixels, eyes wide, cheeks a little puffed, frozen; a fat tadpole hangs in the water right under her face, tail curling slowly (the only thing moving at normal speed besides the light on the water and the clock); the meter ticks from 0.0 ms; at 0.5 s a single drop falls from her chin and hangs in the air, crawling down |
+| b2 | 4.80 | 3.60 (6) |  |  | the plunge (C2): the camera tips over and dives through her back into a simple lit cutaway of the chest (ledger: reconstruction): two pale lungs, and under them a taut dome of muscle that jerks down hard on the music hit; the lungs stretch; label 'diaphragm' arrives 0.3 s before the jerk |
+| b3 | 8.40 | 4.20 (7) |  |  | the camera drops one floor below the dome (C5): her stomach, round and full, lemonade bubbles rising in it and popping against the dome's underside; a can of lemonade lies on the dock planks seen through the cutaway's edge; label 'trigger' |
+| b4 | 12.60 | 4.20 (7) |  |  | turn 1 (C3, C5): the camera swings away from the stomach and up past the dropping dome; the stomach dims; the lungs fill like a bellows; on 'breath' a wide whoosh of pale air motes starts upward from the lungs, the first big change of direction in the film; label 'a breath in' |
+| b5 | 16.80 | 4.20 (7) |  |  | the camera rides the air up the windpipe (a straight lit tube, rings as rim-lit ribs) to the top, where it looks down from above at two pale folds, wide open, the air streaming between them; label 'vocal cords' arrives as the folds come into view; the meter passes 20 ms |
+| b6 | 21.00 | 4.20 (7) |  |  | the guess (C1): the folds begin to swing toward each other, slowly; three tags float into the open gap as options, '1 s?', '0.1 s?', 'less?' (drawn, never voiced); the music thins to a ticking hi-hat; the meter crawls past 30 ms; under the end of the question the music drops out |
+| b7 | 25.20 | 3.00 (5) | *35* milliseconds / breath in to slam |  | THE NUMBER (C1, C4): on the downbeat the folds slam shut, the air motes pile up against them and burst sideways; THE HIC finally plays (the sound withheld for the whole first half); the meter stops on 35 and the square hops; the 'less?' tag fills solid; label 'vocal cords shut'; the voice rests |
+| b8 | 28.20 | 4.80 (8) |  |  | her reaction (C4): the camera shoots back out of her mouth in one fast pull; real time resumes; the girl jolts, 'hic', her cap bumps up, she glares down at the water; a ripple rings out from her chin; no new label |
+| b9 | 33.00 | 3.60 (6) |  |  | turn 2 begins: the ripple reaches the tadpole; the camera follows the ripple down through the pond's surface (Bayer dither at the waterline), the girl's face wobbling above, the tadpole turning to look up at us |
+| b10 | 36.60 | 6.60 (11) |  |  | the tadpole's cutaway (C6, reconstruction): its mouth gulps, green water streams over feathery gills and out of a side opening; at the top of its tiny windpipe a slit snaps shut on each gulp, the same snap and the same order as her folds (pull, then shut); the camera holds the tadpole and a ghost of her folds side by side for one gulp; labels 'gills' and 'windpipe shut' |
+| b11 | 43.20 | 4.80 (8) |  |  | (C7, C8) a haze of grey CO2 dots drifts into the water and the tadpole's gulping slows; cut up through the surface: the girl, cheeks puffed, holding her breath, eyes squeezed; her next hiccup comes late and small; label 'more co2' |
+| b12 | 48.00 | 4.80 (8) |  |  | (C9, reconstruction) the pond's surface becomes a soft drawn ultrasound fan, warm grey on umber: a tiny curled shape jolts once, twice, in rhythm with the hiccup sound at low level; label 'in the womb'; no anatomy, no clinic, no medical frame |
+| b13 | 52.80 | 6.60 (11) | older than / your first *breath* |  | the answer (C3, C6, C10): the fan dissolves back into the pond; the camera rises through the waterline with the tadpole in the lower half and the girl above, both jolting on the same beat, a ripple and a 'hic' together; the plate sits in the waterline gap between them |
+| b14 | 59.40 | 4.20 (7) |  |  | (C10) the camera settles back on the dock at frame one's framing; the girl hiccups once more and freezes mid-hiccup, exactly frame one's pose; the tadpole swims back under her face |
+| b15 | 63.60 | 1.80 (3) |  |  | close (overlay): frame one exactly (the frozen hiccup, the hanging drop, the tadpole under her face, the meter at 0.0), collapsed into the square inside the loop seam |
+
+No plate problems.
+

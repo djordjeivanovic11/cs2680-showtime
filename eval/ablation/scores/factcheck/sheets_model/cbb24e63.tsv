@@ -1,0 +1,31 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+cbb24e63	1	1	plate	two fingers. / same water.	two	N	N	n/a			model:claude-opus-5-5	1.1	Scene setup, not a factual claim.
+cbb24e63	2	1	say	Half an hour in, and only one went pruney.	one	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9:20120999 (30 min soak protocol); Haseleu et al. 2014, PLoS ONE 9:e84949 (denervated fingers do not wrinkle, citing Lewis & Pickering 1936)	model:claude-opus-5-5		
+cbb24e63	3	2	plate	why won't this one / wrinkle?	one	N	N	n/a			model:claude-opus-5-5		Question, no claim.
+cbb24e63	4	2	say	Water doesn't usually play favourites.		N	N	n/a			model:claude-opus-5-5		Rhetorical setup.
+cbb24e63	5	3	plate	the sponge guess		N	N	n/a			model:claude-opus-5-5		Labels a hypothesis that the script later refutes.
+cbb24e63	6	3	say	My guess too: the skin soaks up water and swells.		N	N	n/a			model:claude-opus-5-5		Offered as a guess (the superseded osmotic-swelling view, per Kareklas et al. 2013) and refuted in items 8, 11 and 24. Not asserted as the cause.
+cbb24e63	7	4	plate	nerve cut. / no wrinkles.		Y	N	supported		Haseleu et al. 2014, PLoS ONE 9:e84949 (intro, citing Lewis & Pickering 1936); Wilder-Smith 2004, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	8	4	say	Except this finger's nerve is cut, and it stays a plum.		Y	N	supported		Haseleu et al. 2014, PLoS ONE 9:e84949 (intro, citing Lewis & Pickering 1936); Wilder-Smith 2004, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	9	5	say	Lewis and Pickering wrote that down in nineteen thirty-six.	nineteen thirty six	Y	Y	supported		Haseleu et al. 2014, PLoS ONE 9:e84949, ref 4: Lewis T, Pickering G (1936) Clin Sci 2:149-175	model:claude-opus-5-5		Attribution and year checked against S6's reference list; the 1936 original was not opened.
+cbb24e63	10	6	plate	blood vessels / narrow		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311 (doi:10.1002/mus.10323)	model:claude-opus-5-5		
+cbb24e63	11	6	say	So the bath isn't doing it. You are, on the nerve's orders.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14:125-131; Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311	model:claude-opus-5-5		
+cbb24e63	12	7	plate	smaller pad, / same skin		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311; Wilder-Smith 2004, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	13	7	say	Less blood in there, so the skin on top has to fold somewhere.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311	model:claude-opus-5-5		
+cbb24e63	14	8	plate	a doctor's test		Y	N	supported		Wilder-Smith 2004, Water immersion wrinkling: physiology and use as an indicator of sympathetic function, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	15	8	say	Doctors really use this: warm water, a clock, and smooth means trouble.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14:125-131 (doi:10.1007/s10286-004-0172-4)	model:claude-opus-5-5		
+cbb24e63	16	9	plate	wrinkles on purpose?		N	N	n/a			model:claude-opus-5-5		Question, no claim.
+cbb24e63	17	9	say	So your body prunes you deliberately. Rude. My money's on grip.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14:125-131 (active, sympathetically controlled process)	model:claude-opus-5-5		
+cbb24e63	18	10	plate	drain channels?		N	N	n/a			model:claude-opus-5-5		Hypothesis framed as a question.
+cbb24e63	19	10	say	Changizi's team, twenty eleven: they branch like rivers off a hill.	twenty eleven	Y	Y	supported		Changizi et al. 2011, Are wet-induced wrinkled fingers primate rain treads? Brain Behav Evol 77:286-290 (doi:10.1159/000328223)	model:claude-opus-5-5		
+cbb24e63	20	11	plate	wet marbles		N	N	n/a			model:claude-opus-5-5		Topic label.
+cbb24e63	21	11	say	Newcastle timed twenty soaked people moving wet marbles. How much faster?	twenty	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9:20120999 (PMC3639753; Newcastle University; n=20)	model:claude-opus-5-5		
+cbb24e63	22	13	plate	12% faster	12	Y	Y	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9:20120999 (PMC3639753)	model:claude-opus-5-5		
+cbb24e63	23	14	say	Oh, I love that. Free grip, wet hands only.		Y	N	supported		Kareklas, Nettle & Smulders 2013, Biol Lett 9:20120999 (no difference for dry objects)	model:claude-opus-5-5		
+cbb24e63	24	15	plate	not soggy. / squeezed.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311; Kareklas, Nettle & Smulders 2013, Biol Lett 9:20120999	model:claude-opus-5-5		
+cbb24e63	25	15	say	Your nerve narrows the vessels, the pad shrinks, and the skin folds.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle Nerve 27:307-311; Wilder-Smith 2004, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	26	16	plate	second lab: / no difference		Y	N	supported		Haseleu et al. 2014, PLoS ONE 9:e84949 (doi:10.1371/journal.pone.0084949)	model:claude-opus-5-5		
+cbb24e63	27	16	say	Ah. There goes my money.		N	N	n/a			model:claude-opus-5-5		Reaction, no claim.
+cbb24e63	28	17	say	A Berlin lab, and honestly? The nerves are settled; the grip's still a proper fight.		Y	N	supported		Haseleu et al. 2014, PLoS ONE 9:e84949 (MDC and Charité, Berlin); Davis 2021, PLoS ONE 16:e0253185; Kareklas et al. 2013, Biol Lett 9:20120999	model:claude-opus-5-5		
+cbb24e63	29	18	plate	wrinkles need / a working nerve.		Y	N	supported		Haseleu et al. 2014, PLoS ONE 9:e84949 (intro, citing Lewis & Pickering 1936); Wilder-Smith 2004, Clin Auton Res 14:125-131	model:claude-opus-5-5		
+cbb24e63	30	18	say	Next bath, you're running a nerve test.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14:125-131 (wrinkling as an indicator of sympathetic function)	model:claude-opus-5-5		

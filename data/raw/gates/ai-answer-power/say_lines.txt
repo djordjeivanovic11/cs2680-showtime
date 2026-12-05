@@ -1,0 +1,10 @@
+You ask a chatbot a question, and that answer costs electricity somewhere.
+Your question travels to a data centre, a building packed with computers.
+Chips there work out the answer, and fans and water carry their heat away.
+Google has measured its own chatbot, Gemini, and published the figure for a typical text question.
+Google says that's about as much as a TV uses in less than nine seconds.
+The water used for cooling comes to about a quarter of a millilitre.
+That's tiny for one answer.
+If a billion questions got answered, it would add up to that TV left on for about two hundred and eighty years.
+That's Google's estimate for its own system, for text only. It doesn't cover other companies, or pictures and video.
+Other estimates vary, by about ten times. One from twenty twenty-three put a ChatGPT answer near three watt-hours. Newer ones land close to Google's.

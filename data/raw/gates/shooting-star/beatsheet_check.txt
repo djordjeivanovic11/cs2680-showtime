@@ -1,0 +1,22 @@
+# Beat sheet: why is a shooting star so bright?
+
+13 beats · 70.75 s · 106 BPM (0.566 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.66 (10) | why is a / shooting star / so *bright*? |  | frame one: a kid in a sleeping bag on a snowy cabin roof among spruce tops, night; a yellow-white streak tears across the sky; the meter counts how high |
+| b2 | 5.66 | 5.09 (9) |  |  | turn 1, the scale reveal: the picture freezes and the camera flies along the streak to its head: a sand grain with a face, glowing, terrified; then the kid's mitten fingertip with a grain of sand and a pea (labels sand, pea) |
+| b3 | 10.76 | 5.09 (9) |  |  | the question: pull back far, side-on: the cabin tiny at the bottom, the streak high at the top; the meter holds at 100 km |
+| b4 | 15.85 | 7.36 (13) |  |  | space: Earth moves into a ribbon of grit; the hero grain rushes at the thin glowing edge of the air; the meter speed climbs |
+| b5 | 23.21 | 3.40 (6) | *35 km* / every second |  | the number: the grain hits the edge of the air, a flash; the square hops |
+| b6 | 26.60 | 5.66 (10) |  |  | the grain laps the whole Earth; the meter counts minutes to 19 |
+| b7 | 32.26 | 5.66 (10) |  |  | close-up (not to scale, slowed down): sparse air molecules hit the grain one by one, each hit a spark |
+| b8 | 37.92 | 6.23 (11) |  |  | the grain goes red, orange, white; its surface bubbles and peels off as gas |
+| b9 | 44.15 | 6.79 (12) |  |  | turn 2: the gas lights up as it hits the air; pull back: a long glowing trail, the grain a dot at its head |
+| b10 | 50.94 | 6.79 (12) |  |  | two grains side by side (1x and 2x speed): the faster one's trail four times as bright; the meter energy 1 to 4 |
+| b11 | 57.74 | 6.79 (12) |  |  | back on the roof: streak after streak; the kid counts on her fingers; label dec 13-14; the meter per hour to 120 |
+| b12 | 64.53 | 2.26 (4) |  |  | back to frame one exactly (the loop) |
+| b13 | 66.79 | 3.96 (7) |  |  | close (overlay) |
+
+No plate problems.
+

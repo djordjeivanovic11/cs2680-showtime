@@ -1,0 +1,21 @@
+# Beat sheet: why don't spiders stick to their webs?
+
+12 beats · 63.00 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.20 (7) | why don't spiders / stick to *their* webs? |  | frame one, deep violet dusk, warm light behind the web: a fly already caught on the glowing spiral, buzzing, gold glue beads trembling; the banded garden spider (adult female, eight eyes catching the light) turns her face to it at the hub; on 0.5 s she sprints down the web towards the fly, the camera low and racing with her; cut to her face arriving over the fly |
+| b2 | 4.20 | 4.80 (8) |  |  | a raking light sweeps the whole web: the spokes and frame stay dry and dark, only the spiral lights up bead by bead in gold (labels: dry spoke, glue spiral); the spider, unbothered, sits on a spoke and cocks her head at camera |
+| b3 | 9.00 | 5.40 (9) |  |  | macro dive along one turn of spiral: a row of evenly spaced glue droplets on the thread like a string of lit beads, a dust mote sticking to one; cut across to a dry spoke beside it, bare and taut (labels: dry frame, glue beads) |
+| b4 | 14.40 | 5.40 (9) |  |  | the same spot, an empty frame and spokes: the spider starts a new web (the live number drops to 0, 'new web'); she walks the spokes, then cut close as she reaches back with a hind leg, draws fresh sticky line from her spinnerets and presses it onto a spoke; her face, mid-work |
+| b5 | 19.80 | 5.40 (9) | *hundreds* to *thousands* / of glue touches |  | the build sped up from above: the spiral winds inwards turn by turn while a small spark marks every touch of a leg on glue, sparks multiplying across the web; cut low to her legs flicking on and off the glowing line |
+| b6 | 25.20 | 6.00 (10) |  |  | slow motion on one foot meeting the sticky line: it sets down on a sliver of thread, the glue bead stretches a little and lets go as the leg lifts away cleanly; cut to the whole leg repeating it in rhythm (label: footwork) |
+| b7 | 31.20 | 6.00 (10) |  |  | microscope zoom into the leg: a dense forest of branched hairs; a glue bead rests on a few hair tips, held off the leg's surface; cut out to the spider finishing the last turns of spiral (label: branched hairs) |
+| b8 | 37.20 | 7.20 (12) | *23.2* metres / of glue line |  | the number lands and the voice rests: the finished web, every turn of spiral lit gold at once, the spider settling head-down at the hub and looking at camera; then the spiral pulled out straight and laid along a tennis court beside her web, reaching nearly baseline to baseline as she watches from its end (label: 23.77 m court) |
+| b9 | 44.40 | 6.00 (10) | light steps, / hairy legs, / *non-stick* coat |  | a lab bench under a warm lamp: a single spider leg (not the hero's) dipped in a clear wash, then touched to a sticky line: the glue clings and stretches long; side by side with an unwashed leg that lets go (labels: washed leg, unwashed leg); cut back to the hero at the hub, untouched |
+| b10 | 50.40 | 3.00 (5) |  |  | the hero at the hub turns to camera, the whole web glowing behind her, one leg raised as if waving |
+| b11 | 53.40 | 6.00 (10) |  |  | next evening, the web sagging and dusty: she rolls the old spiral into a ball and eats it (the number falls to 0, 'eaten'); fast build of the fresh web, spiral winding in and the number climbing back; a fly drifts towards the new web |
+| b12 | 59.40 | 3.60 (6) | why don't spiders / stick to *their* webs? |  | the fly hits the new web and sticks; the spider at the hub turns her face to it, so the last frame is frame one |
+
+No plate problems.
+

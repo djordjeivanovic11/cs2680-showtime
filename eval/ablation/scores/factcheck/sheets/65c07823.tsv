@@ -1,0 +1,17 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+65c07823	1	1	plate	Why don't spiders stick to their own webs?									
+65c07823	2	1	say	Spiders build traps out of glue. So why don't they get stuck in their own webs?									
+65c07823	3	2	plate	They touch the glue / hundreds to thousands of times per web									
+65c07823	4	2	say	They don't just avoid the glue. While building one web, an orb weaver presses its legs against sticky threads hundreds to thousands of times.	one								
+65c07823	5	3	plate	The answer: / 3	3								
+65c07823	6	3	say	Biologists Rafael Lucas Briceño and William Eberhard filmed spiders and tested their legs. They found three tricks.	three								
+65c07823	7	4	plate	1. Hairy legs / less contact	1								
+65c07823	8	4	say	One: the legs are covered in dense, branched hairs. The glue mostly touches the hair tips, not the leg, so there's less surface to stick to.	one								
+65c07823	9	5	plate	2. Non-stick coating	2								
+65c07823	10	5	say	Two: a non-stick coating. When the researchers washed it off with a solvent, the legs stuck to the silk more strongly.	two								
+65c07823	11	6	plate	3. Careful moves	3								
+65c07823	12	6	say	Three: technique. The spider moves its legs so it doesn't pull hard against the glue.	three								
+65c07823	13	7	plate	Hairs + coating + moves / = 3 tricks	3								
+65c07823	14	7	say	Fewer touch points, a non-stick surface and careful steps. Together they let a spider walk across its own trap.									
+65c07823	15	8	plate	Briceño & Eberhard, 2012 / Naturwissenschaften	2012								
+65c07823	16	8	say	The glue still catches flies. The spider just has three ways around it.	three								

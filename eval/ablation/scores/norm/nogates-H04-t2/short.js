@@ -1,0 +1,22 @@
+export const BEATS = [
+  { id: "b1", plate: ["why doesn't", "she *stick*?"] },
+  { id: "b2", plate: ["dry *spokes*", "sticky spiral"] },
+  { id: "b3", plate: ["she touches it.", "on *purpose*."] },
+  { id: "b4", plate: ["*hundreds* of taps", "per web"] },
+  { id: "b5", plate: ["*1* m? 5 m?", "20 m?"] },
+  { id: "b6", plate: [] },
+  { id: "b7", plate: ["one web, on average:", "*23.2* m of glue line"] },
+  { id: "b8", plate: ["nearly a tennis *court*"] },
+  { id: "b9", plate: ["oil? hair?", "*tiptoes*?"] },
+  { id: "b10", plate: ["branched *hairs*"] },
+  { id: "b11", plate: ["drip-tip *hairs*"] },
+  { id: "b12", plate: ["dab. lift.", "never *drag*."] },
+  { id: "b13", plate: ["+ a non-stick *coat*"] },
+  { id: "b14", plate: ["no coat?"] },
+  { id: "b15", plate: ["it *sticks*."] },
+  { id: "b16", plate: ["less contact.", "*less* grip."] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+  { id: "b19", plate: [] },
+];
+export default { beats: BEATS };

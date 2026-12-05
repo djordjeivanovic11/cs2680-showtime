@@ -1,0 +1,60 @@
+{
+ "film": "films/why-arcade/tongue-map",
+ "verdict": "REVIEW",
+ "items": [
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "short-form mode: on-screen words, covers and the new-account ramp are checked"
+  },
+  {
+   "level": "WARN",
+   "area": "audio",
+   "rule": "X-RIGHTS",
+   "msg": "films/why-arcade/tongue-map/audio/music/eleven-08baefcf9e58.mp3: provider \"\" is not a source we own; check the licence covers YouTube, TikTok and Instagram"
+  },
+  {
+   "level": "WARN",
+   "area": "audio",
+   "rule": "X-RIGHTS",
+   "msg": "films/why-arcade/tongue-map/audio/music/m01.wav: music cue without a provenance sidecar (Content ID and licence unknown)"
+  },
+  {
+   "level": "INFO",
+   "area": "audio",
+   "rule": "X-RIGHTS",
+   "msg": "2 music cue(s), 0 library sound(s) checked"
+  },
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "no publish manifests yet: packaging checks skipped (run again before release)"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "compared with 111 short(s); closest films/why-arcade/contagious-yawn at 17%"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "-",
+   "msg": "cover sameness skipped (no out/cover.png or out/thumbnail.png, or Pillow not installed)"
+  },
+  {
+   "level": "INFO",
+   "area": "cadence",
+   "rule": "H-CAD",
+   "msg": "why-arcade: nothing scheduled (ramp: 1-2 a day week one, 3-6 to day 28, ceiling 12)"
+  },
+  {
+   "level": "INFO",
+   "area": "register",
+   "rule": "-",
+   "msg": "42 rules, all verified within 30 days (oldest 2026-11-10)"
+  }
+ ]
+}

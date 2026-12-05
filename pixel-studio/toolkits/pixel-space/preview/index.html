@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pixel Films preview</title>
+<style>
+  :root { --bg: #0d0b1a; --panel: #15132a; --ink: #f4f1e8; --dim: #8a8aa8; --accent: #ffd447; --line: #2a3064; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font: 13px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; }
+  body { display: grid; grid-template-rows: 1fr auto; }
+  #stage { position: relative; display: grid; place-items: center; overflow: hidden; min-height: 0; }
+  #wrap { position: relative; }
+  canvas { display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+  #overlay { position: absolute; inset: 0; pointer-events: none; }
+  #bar { background: var(--panel); border-top: 1px solid var(--line); padding: 8px 12px; display: grid; gap: 6px; }
+  #row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  #scrub { width: 100%; accent-color: var(--accent); }
+  button { background: #22204a; color: var(--ink); border: 1px solid var(--line); padding: 3px 8px; font: inherit; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.beat { color: var(--dim); padding: 1px 5px; }
+  button.beat.on { color: var(--accent); border-color: var(--accent); }
+  #status { color: var(--dim); white-space: nowrap; }
+  #beats { display: flex; gap: 4px; flex-wrap: wrap; }
+  #err { color: #ff5a5f; white-space: pre-wrap; }
+  .keys { color: var(--dim); margin-left: auto; }
+</style>
+</head>
+<body>
+<div id="stage"><div id="wrap"><canvas id="view"></canvas><canvas id="overlay"></canvas></div></div>
+<div id="bar">
+  <input id="scrub" type="range" min="0" value="0" step="1">
+  <div id="row">
+    <button id="play">play</button>
+    <span id="status">loading…</span>
+    <span class="keys">space play · ←/→ frame · shift+←/→ beat · G grid · M mute</span>
+  </div>
+  <div id="beats"></div>
+  <div id="err"></div>
+</div>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>

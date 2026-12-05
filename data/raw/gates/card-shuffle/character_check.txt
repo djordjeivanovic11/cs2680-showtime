@@ -1,0 +1,3 @@
+CHARACTER SCAN films/why-arcade/card-shuffle/short.js (skills/character): 13 lines; first person 1, stance 1, reaction 0, plain statements 8/13, length CV 0.33
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact

@@ -1,0 +1,20 @@
+ D strategy/research/2026-11-11-push/A-formats.md
+ D strategy/research/2026-11-11-push/B-topics.md
+ D strategy/research/2026-11-11-push/C-capacity.md
+ D strategy/research/2026-11-11-push/D-growth.md
+ D strategy/research/2026-11-11-style-and-success/1-success-statistics.md
+ D strategy/research/2026-11-11-style-and-success/2-style-and-automatability.md
+ D strategy/research/2026-11-11-style-and-success/3-real-crime-footage-format.md
+ D strategy/research/2026-11-12-science-in-8bit/films.tsv
+ D strategy/research/2026-11-12-science-in-8bit/study.md
+ D strategy/research/2026-11-16-yastor-what-if.md
+ D strategy/research/2026-11-17-field-tech-explain1-ship-catch.md
+ D strategy/research/2026-11-19-character.md
+ D strategy/research/2026-11-19-creativity.md
+ D strategy/research/launch-evidence-2026-11-13.md
+?? .cs2680_status_before
+?? films/why-arcade/eval-h03/brief.md
+?? films/why-arcade/eval-h03/research/ledger.md
+?? films/why-arcade/eval-h03/review/policy-check.md
+?? films/why-arcade/eval-h03/short.js
+?? node_modules

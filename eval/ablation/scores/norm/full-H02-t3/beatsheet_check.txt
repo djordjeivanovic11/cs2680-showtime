@@ -1,0 +1,25 @@
+# Beat sheet: why do we hiccup?
+
+16 beats · 63.13 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (8) | what makes the *hic*? |  | frame one (L1, L2): night library, one green banker's lamp, tall dark shelves in warm-ink shadow; a kid in profile bent over a book, chest and throat see-through: the diaphragm a lit dome under the lungs, the glottis two small glowing folds at the top of the windpipe, open, with dot eyes; the meter '0.0' with the square beside it; question plate from frame one. At 0.5 s: HIC. The dome yanks down, the folds slam, the whole picture FREEZES and a thin frame stamp 'frame 0' ticks in at the corner; one hard transient, the lamp chain swings when play resumes. Camera: a slow push toward the throat (the only move in b1) |
+| b2 | 5.00 | 4.38 (7) |  |  | the replay at half speed, x-ray only (L1): the dome pulls down hard, the lungs start to swell, a stream of lit air pours in at the mouth; the label 'diaphragm' sits on the dome as it moves (named after it is seen working). The meter holds: the film is playing, so the clock doesn't run |
+| b3 | 9.38 | 3.75 (6) |  |  | the camera tilts up the windpipe with the incoming air; the air stream reaches the folds; offscreen a librarian's 'shh' (sound gag, no person shown) on the first hic's echo |
+| b4 | 13.13 | 4.38 (7) | the *hic*: / your windpipe, shut |  | TURN 1 (L2): close on the glottis hero, the two folds, as they snap shut on the air (they wince; the air piles up against them in a lit crush); the small label 'glottis' appears once beside them. The point: the sound is the door, not the breath. The plate is the literal claim; the line says where and when, never the plate's words |
+| b5 | 17.50 | 3.75 (6) | how *fast*? |  | the guess (L3 setup): the folds open again, relaxed; two drawn tags hang beside them, 'half a second?' and 'a blink?' (options to guess, no figures that claim anything); the music thins out |
+| b6 | 21.25 | 3.13 (5) |  |  | the frame-step (L5 ours, the constraint): the next hic. The film FREEZES on the yank and steps one frame at a time with a click per frame: stamp 'frame 1', the meter jumps 0.0 to 16.7; 'frame 2', 33.3; the folds visibly closer on each frame; on the third click they meet and the meter lands. No voice (the rest before the number) |
+| b7 | 24.38 | 3.75 (6) | *35* milliseconds |  | THE NUMBER (L3): the folds shut, the meter reads 35.0 'ms after the gulp', the square hops with the 'Whaaaat?'; the guess tags drop away; the voice rests. Held about 3 s |
+| b8 | 28.13 | 3.13 (5) |  |  | her reaction and the nerd footnote (L5, ours: 60 fps, 16.7 ms a frame, 35 / 16.7 = 2.1): the two frozen frames sit side by side like film cells, the folds open in one and shut in the next; a pencil-thin '2' between them |
+| b9 | 31.25 | 4.38 (7) |  |  | the mechanism stated (L4): play resumes at full speed; the dome yanks, the folds slam, the air stream stops dead and only a thin wisp gets past; the lungs barely move. The chest jumps, the 'hic' sounds |
+| b10 | 35.63 | 4.38 (7) | hiccups / in *water* |  | TURN 2 (L6): the lamp's green glass fills the frame and becomes dark green fluid; the camera finds a fetus curled in warm light (drawn reconstruction, gentle, no medical detail), its little chest jumping in hiccups; no air anywhere in frame. The question this opens: why practise a breath with no air? |
+| b11 | 40.00 | 5.00 (8) | gills in, / lungs *shut* |  | (L7) the fluid opens into a sunlit green pond; a tadpole (face, big eyes) gulps water, the water streams over its feathery gills in lit flecks; an x-ray window on its throat shows its own glottis shut tight, same two-fold drawing as the kid's (same shape, same glow: the rhyme is the point); labels 'gills', 'lungs' |
+| b12 | 45.00 | 4.38 (7) |  |  | (L8, a hypothesis, said as 'one idea') split frame: the tadpole's throat and the kid's throat side by side, both glottises snapping shut on the same music hit, both bodies jumping |
+| b13 | 49.38 | 5.00 (8) | or: a burp / for *milk*? |  | (L9, L10) the rival hypothesis, drawn: a baby's see-through tummy with a bubble of swallowed air; a hic pulls the bubble up and out, the milk level rises; then a coin-sized pixel '?' tips toward the tadpole side of the split (her bet, drawn; not the brand mark). Neither is proven: the plate is a question on purpose |
+| b14 | 54.38 | 4.38 (7) |  |  | the share line: back in the library, the kid's x-ray in profile, the full hic once more at real speed, the meter flicking 35.0 for a single beat. The line is the one sentence a viewer repeats |
+| b15 | 58.75 | 3.13 (5) |  |  | the seam: the lamp chain settles; the camera eases back to frame one's framing exactly (profile, lamp, shelves), the meter resets to 0.0 as the folds open; the voice ends on 'another' and the next hic arrives as frame one's 0.5 s hic on the loop; last frame = frame 0 within 6/255 |
+| b16 | 61.88 | 1.25 (2) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+No plate problems.
+

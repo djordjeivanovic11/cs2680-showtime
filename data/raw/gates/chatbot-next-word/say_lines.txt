@@ -1,0 +1,8 @@
+A chatbot doesn't write its answer all at once. It writes one small piece, then runs everything again for the next.
+First your words are cut into pieces, often whole words, and sometimes only part of one.
+Each piece becomes a list of numbers the model learned in training, seven hundred and sixty-eight of them in GPT-2's smallest version.
+Those lists pass through layer after layer, and in each one, every piece takes in information from the pieces before it.
+At the end, it scores every piece in its vocabulary, and GPT-2's vocabulary is this big.
+Then it picks one by a random draw, weighted by the scores, so a high score usually wins.
+The winner goes on the end of the sentence, and the whole run starts over with it.
+A setting called temperature sets how random the draw is, so the same question can come back with a different answer.

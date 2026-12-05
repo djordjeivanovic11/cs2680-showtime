@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+840f72dc	1	1	plate	traffic jam, / no cause?		N	N	n/a			model:claude-opus-5-5	0.7	
+840f72dc	2	1	say	Nothing's in the road. Watch the red.		Y	N	supported		Sugiyama et al. 2008, Traffic jams without bottlenecks, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	3	2	plate	traffic jam, / no cause?		N	N	n/a			model:claude-opus-5-5		
+840f72dc	4	3	plate	nothing ahead.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	5	3	say	I'm Annika, and I'd bet on a crash up front. Circles don't have one.	one	Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	6	4	plate	one rule: 30 km/h	30 one	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001 (30 km/h via ScienceDaily 2008-03-04 and Tadaki et al. 2013, doi:10.1088/1367-2630/15/10/103034)	model:claude-opus-5-5		
+840f72dc	7	4	say	Japan, 2008. Yuki Sugiyama's team paints a circle.	2008	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		"Japan, 2008 and Sugiyama as lead author check out. ""Paints"" is a visual flourish that is not verified."
+840f72dc	8	5	plate	a tiny wobble		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	9	5	say	Then someone drifts a hair slow. Barely braking.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	10	6	plate	copied, and bigger		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	11	6	say	The car behind overdoes it. The next overdoes the overdoing.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	12	8	plate	the jam drives backward		Y	N	supported		Tadaki et al. 2013, Phase transition in traffic jam experiment on a circuit, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+840f72dc	13	8	say	My favourite bit: everyone drives forward, and look which way it goes.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+840f72dc	14	9	plate	started it? long gone.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+840f72dc	15	9	say	Whoever started it is out the front, looking innocent.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+840f72dc	16	10	plate	the gaps were too small		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+840f72dc	17	10	say	Packed this tight, nobody has room to soak up a wobble, so each driver passes it back bigger.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001; Tadaki et al. 2013, New J Phys 15:103034	model:claude-opus-5-5		
+840f72dc	18	11	plate	how many cars / does that take?		N	N	n/a			model:claude-opus-5-5		
+840f72dc	19	11	say	I'd have said a whole motorway's worth. What's yours?		N	N	n/a			model:claude-opus-5-5		
+840f72dc	20	13	plate	22 cars.	22	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001 (22 cars via ScienceDaily 2008-03-04 and Tadaki et al. 2013)	model:claude-opus-5-5		
+840f72dc	21	14	say	A car park with ambitions.		N	N	n/a			model:claude-opus-5-5		
+840f72dc	22	15	plate	no bottleneck needed.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	23	15	say	A jam from nowhere is one small slowdown, copied harder by every driver behind.	one	Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+840f72dc	24	16	plate	one calm car in 21	21 one	Y	Y	unsupported	unsourced	Stern et al. 2018, Transportation Research Part C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		"The Stern abstract says only ""more than 20 vehicles."" An exact total of 21 is not verified, and ""in 21"" could be read as either 21 or 22 total cars."
+840f72dc	25	16	say	Later, a US team added one self-driving car that held a steady gap.	one	Y	Y	unsupported	unsourced	Stern et al. 2018, Transportation Research Part C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		"S6 supports one controlled autonomous vehicle damping the waves. ""US team"" and ""held a steady gap"" as the control strategy are not verified in the named sources."
+840f72dc	26	17	plate	the waves die out.		Y	N	supported		Stern et al. 2018, Transportation Research Part C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		Supported for the ring-track experiment only. It is not a claim about roads in general.
+840f72dc	27	17	say	A trained human? Most of the way.		Y	N	unsupported	unsourced		model:claude-opus-5-5		"No named source tests trained human drivers damping the waves or puts a number on ""most of the way."""
+840f72dc	28	18	say	So leave the gap. Be nobody's 'out of nowhere'.		N	N	n/a			model:claude-opus-5-5		

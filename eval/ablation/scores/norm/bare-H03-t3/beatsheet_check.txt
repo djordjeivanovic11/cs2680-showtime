@@ -1,0 +1,22 @@
+# Beat sheet: why does a boomerang come back?
+
+13 beats · 58.80 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | why does a / *boomerang* / come back? |  | frame one: golden-hour red-dirt clearing, low camera; a kid in a cap (right-handed, alert face) at the end of the release, the boomerang just leaving her hand almost upright, tilted a little off vertical, already a spin blur; a faint dotted loop runs ahead of it, curving left and back to her; dust lit in the low sun; a galah on a ghost-gum branch watches. At 0.5 s the boomerang leaves frame and the clock starts; cut to it from behind, climbing away into the amber sky |
+| b2 | 4.80 | 3.60 (6) |  |  | straight overhead, high: the boomerang's trail in the dust-gold air is one unbroken left-hand curve, no straight stretch anywhere (label: always turning left); the galah's head follows it round |
+| b3 | 8.40 | 4.20 (7) |  |  | the boomerang freezes mid-air (label: slow motion on the clock); the camera glides along one arm and slices it: the cross-section is an airfoil, rounded on top, flat below (label: wing); a small airliner wing slides in beside it for a beat, same shape, then out |
+| b4 | 12.60 | 4.20 (7) |  |  | side view at the boomerang's height, it spinning slowly upright as it flies right to left: the top arm sweeps forward in the same direction as the flight, the bottom arm sweeps backward; two speed bars grow from the tips, the top one long (label: throw + spin), the bottom one short (label: throw − spin); streaks of air rush past the top arm, barely move past the bottom |
+| b5 | 16.80 | 4.20 (7) |  |  | same side view, closer: lift arrows bloom off the arms, a fat glowing one on the top arm, a thin one on the bottom (label: more lift); the boomerang strains as if it wants to lean over |
+| b6 | 21.00 | 4.20 (7) | so why doesn't / it *tip over*? |  | a ghost image of the boomerang topples sideways and falls, the way a still one would (label: not spinning); the real one keeps spinning and refuses; cut to the kid's face, one eyebrow up; the galah tilts its head |
+| b7 | 25.20 | 5.40 (9) |  |  | the picture before the word: a bicycle wheel, spinning fast, hangs from a rope by one end of its axle; gravity pulls the free end down (label: push) but the wheel does not fall, it swings round sideways in a slow circle (label: moves 90° on); cut back to the boomerang, the same arrows: the extra lift on top becomes a sideways swing of its nose to the left (label: tip → turn) |
+| b8 | 30.60 | 5.40 (9) | uneven lift / + spin = *circle* |  | pull up to overhead: the trail closes into a full circle round the clearing, the top of the loop high over the ghost gums; as it comes round, the spin plane lies down from upright to nearly flat and it glides in toward the kid, who opens her hands |
+| b9 | 36.00 | 6.00 (10) | *8* seconds / in the air |  | clap catch at chest height, both palms flat (the sandwich catch), a puff of dust; the clock lands on 8.0 and freezes; the galah ducks flat on its branch as the boomerang passes, then peeks up; the kid grins at camera |
+| b10 | 42.00 | 3.00 (5) |  |  | the kid spins the boomerang on one finger like a trophy, low camera, sun flare behind her; the galah hops one step closer |
+| b11 | 45.00 | 5.40 (9) | *harder* throw / same size |  | the kid winds up and throws hard; overhead, the new trail draws over the first circle's ghost and lies on it, the same size (label: same size); a close on the boomerang with its arms, its weight and its wing section lighting up one after another |
+| b12 | 50.40 | 4.80 (8) |  |  | objects only, in warm museum light on red earth: a long, heavy, shallow-bent hunting boomerang drops and thuds flat into the dirt (label: hunting); beside it the small light returner lifts off and curves away (label: returning) |
+| b13 | 55.20 | 3.60 (6) |  |  | back in the clearing: the kid sets her grip, boomerang upright beside her ear, and starts the throw; the camera settles to the frame-one angle and the dotted loop fades in, so the last frame is frame one |
+
+No plate problems.
+

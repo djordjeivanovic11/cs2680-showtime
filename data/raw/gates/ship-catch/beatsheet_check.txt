@@ -1,0 +1,23 @@
+# Beat sheet: why catch a starship?
+
+14 beats · 50.81 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.36 (9) | why *catch* a / starship? |  | frame one: a stainless-steel ship, half steel and half black tile, no legs, flame under it, settling toward two open steel arms on a lattice tower in a cloudy afternoon; slow push in; the clock reads ?? |
+| b2 | 4.36 | 2.90 (6) |  |  | close: the arms swing shut under the ship's pins, the flame cuts, a puff of steam; the ship hangs in the arms |
+| b3 | 7.26 | 4.36 (9) | about a *jet's* / length |  | a passenger jet glides in beside the hanging ship, nose and tail lined up with it: about the same length; labels 'jet: flies again', 'rocket: thrown away' |
+| b4 | 11.61 | 2.90 (6) | it left *here* |  | rewind to the evening before: the ship stacked on its booster lifts off from the table beside the tower, the camera tilting up; the clock starts |
+| b5 | 14.52 | 2.42 (5) |  |  | low orbit: the ship small above the curving Earth, sun glare; the clock climbs; label 14 laps |
+| b6 | 16.93 | 3.39 (7) |  |  | re-entry: the ship lying on its black-tiled belly in orange plasma, then swinging upright, engines relighting |
+| b7 | 20.32 | 3.87 (8) |  |  | the catch seen from the side: the ship drops out of cloud, hovers, the open arms close under its pins |
+| b8 | 24.19 | 3.87 (8) | *22.5* hours / tower to tower |  | the number holds: the ship hanging quiet in the arms, engines off, the camera easing round; the square hops; the voice rests |
+| b9 | 28.07 | 4.84 (10) | legs are / *weight* |  | the camera drops to the ship's bare base: a ghost runway with a dashed centre line lights up on the tower's face; labels 'skip the legs', 'the tower is the runway' |
+| b10 | 32.90 | 1.94 (4) |  |  | the ship in the arms, wide shot, the lattice tower and the sun |
+| b11 | 34.84 | 6.29 (13) | shuttle: *months* / ship: *?* |  | two rows of calendar pages: the shuttle's row crawls and piles up past the frame with a tiny worker on top holding a 'still waiting' sign; the ship's row is a few pages and a question mark |
+| b12 | 41.13 | 4.36 (9) |  |  | the booster comes down beside the tower, the arms open, then it veers off and away; label 'booster: missed' |
+| b13 | 45.48 | 4.36 (9) |  |  | back to frame one: the ship above the open arms, flame under it, the tower, the cloud |
+| b14 | 49.84 | 0.97 (2) |  |  | close (overlay): frame one again, collapsed into the square |
+
+No plate problems.
+

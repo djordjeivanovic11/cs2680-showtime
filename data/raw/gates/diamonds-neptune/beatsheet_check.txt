@@ -1,0 +1,22 @@
+# Beat sheet: does it rain diamonds on neptune?
+
+13 beats · 72.60 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | does it rain / *diamonds* on neptune? |  | frame one: a blue planet hangs in the black, cut open like a fruit: a cool blue rind, a brighter inside, a small hot core; bright stones fall slowly through the cut; the camera pushes in toward the cut |
+| b2 | 6.00 | 6.00 (10) |  |  | inside the blue cloud tops: one methane molecule drifts up to the lens, a dark carbon ball with a face holding four small pale hydrogen balls; it blinks and looks around; others drift behind it (labels 'carbon', 'hydrogen') |
+| b3 | 12.00 | 6.60 (11) |  |  | it tips over and sinks; the blue thickens and brightens below; the pressure gauge wakes and climbs; the molecule's arms are pressed in, its face squashed |
+| b4 | 18.60 | 7.80 (13) |  |  | the long fall: the gauge races; the fluid goes from blue to a hot pale glow; crowded molecules press in from every side; the gauge stops on 150 GPa (label '10,000 km down') |
+| b5 | 26.40 | 7.20 (12) |  |  | turn 1: the four hydrogens are torn away and fly off; our carbon, startled, is pushed against other carbons; they click into a lattice, one by one, and the lattice flashes into a clear cut stone with the carbon's face |
+| b6 | 33.60 | 4.20 (7) |  |  | wide, looking up: our stone and dozens more sink past the lens through the glowing fluid, glinting, toward the core (label 'not to scale') |
+| b7 | 37.80 | 6.60 (11) |  |  | turn 2: cut to outside: the whole planet, closed, small and far; a tiny probe with a dish crosses in front of it and is gone (label 'voyager 2, 1989'); the gauge reads 'never' |
+| b8 | 44.40 | 6.60 (11) |  |  | a dark lab chamber: a small clear chip of plastic on a stalk under a lamp; the camera orbits it; inside the chip the same carbon and hydrogen balls sit in chains (label 'in a lab, on plastic') |
+| b9 | 51.00 | 5.40 (9) |  |  | a green laser beam snaps on and hits the chip: a bright shock front crosses it; the gauge jumps from 0 to 150 |
+| b10 | 56.40 | 1.80 (3) | *150 GPa* / in a lab, on plastic |  | the number lands on the flash; the square hops; the chip glows white |
+| b11 | 58.20 | 4.20 (7) |  |  | close on the chip in the afterglow: an X-ray pulse sweeps through it and tiny bright stones sparkle inside, one of them with a face (labels 'x-rays', 'diamond', 'a few billionths of a metre wide') |
+| b12 | 62.40 | 6.60 (11) |  |  | match cut from the sparkles in the chip to the stones falling inside the cut planet (label 'probably'); the camera pulls back out to the planet in the black, exactly as frame one (the loop) |
+| b13 | 69.00 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

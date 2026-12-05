@@ -1,0 +1,20 @@
+# Beat sheet: why does this beetle explode?
+
+11 beats · 59.40 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.40 (9) | why does this / beetle *explode*? |  | frame one: a golden dry meadow at low sun; a toad sits on a flat stone, mouth open, tongue half out toward a small blue-black beetle with an orange head, which has its tail end raised; at 0.4 s the beetle turns to look at us (the square's pop) with big eyes; the tongue stalls; the camera starts a slow push in |
+| b2 | 5.40 | 6.60 (11) |  |  | the camera dives into the beetle's abdomen, the shell goes clear to a cutaway: a big pale reservoir sac with a blue liquid and a small round reaction chamber beside it; label 'reservoir'; a drop of the liquid glints |
+| b3 | 12.00 | 4.80 (8) |  |  | the reaction chamber lights up with orange enzyme specks; the valve between the chambers closes like two lips; labels 'enzymes' and 'valve' |
+| b4 | 16.80 | 7.20 (12) |  |  | the valve opens a little, liquid squirts through, the chamber flashes white-hot, a burst of steam and spray leaves the nozzle; the meter starts to tick up with every burst |
+| b5 | 24.00 | 7.80 (13) |  |  | slow motion of one cycle: the pressure pushes the membrane, the valve slaps shut, the burst leaves, the membrane relaxes, the valve reopens, a new squirt; then the cycle repeats faster and faster as a pulse train |
+| b6 | 31.80 | 9.00 (15) |  |  | the cutaway fires continuously as a blur of tiny bursts at the nozzle; the meter races up to 368 as the voice reads out the range |
+| b7 | 40.80 | 2.40 (4) | *368-735* a second |  | the number: back outside, the beetle's whole tail end fires a hot mist at the toad's face in a freeze-frame glow; the square hops |
+| b8 | 43.20 | 6.00 (10) |  |  | slow motion: the toad flinches back, shuts its eyes, the tongue snaps in, the beetle drops onto the stone and scurries off; the toad hops away the other direction |
+| b9 | 49.20 | 4.20 (7) |  |  | the beetle trots to the edge of the stone and looks back at us, a little proud wiggle; it turns, tail up, facing the toad again, which comes back to its first pose: the loop |
+| b10 | 53.40 | 2.40 (4) |  |  | back to frame one exactly: the toad's tongue half out toward the beetle (the loop) |
+| b11 | 55.80 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

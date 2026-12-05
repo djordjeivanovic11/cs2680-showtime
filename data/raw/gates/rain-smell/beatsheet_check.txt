@@ -1,0 +1,21 @@
+# Beat sheet: why does rain have a smell?
+
+12 beats · 70.63 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.25 (10) | why does rain / have a *smell*? |  | frame one: across the dry soil of a raised garden bed, one raindrop hangs in slow motion just in front of a kid's nose; the kid watches it, cross-eyed (0) / from the side the drop slides down past the nose and the kid sniffs the air (2.6) |
+| b2 | 6.25 | 3.75 (6) | *one drop* |  | real time snaps back: the drop falls, flattens into a dome with a crown of droplets, and a dark wet stain spreads through the cracked soil as the kid ducks closer (0) / lower and closer, the dome in front, the kid's wide eyes above it (1.8) |
+| b3 | 10.00 | 6.25 (10) | *air bubbles* |  | the bed and the dome cut open like a slice of cake: air beads creep up the soil's pores into the water and swell into silvery bubbles under the kid's nose (0) / closer, drifting right, the big bubbles (2.6) |
+| b4 | 16.25 | 6.25 (10) | *tiny jets* |  | the bubbles reach the dome's skin and burst, each throwing a jet as fine as mist with a few glowing soil specks in it (0) / outside and low, looking up the jets at the kid (2.2) / on the kid's face as the cloud of specks drifts toward the nose (4.3) |
+| b5 | 22.50 | 5.00 (8) | *geosmin* |  | down into one pore between the soil's crumbs: root hairs, a shaft of wet daylight, and a web of branching bacterial threads with chains of spores, giving off glowing motes that wind up toward the light (0) / low from the left, the family and the motes (2.6) |
+| b6 | 27.50 | 6.88 (11) | soil *bacteria* |  | close on the hero, the spore with a face at the tip of one thread: its cheeks fill, a glowing mote swells at its mouth and lets go (0) / high and wide, the family cheering as the motes climb out of the pore (2.7) |
+| b7 | 34.38 | 3.75 (6) | rain *sprays* it up |  | wide over the whole bed: drop after drop lands, sits, fizzes and lifts its own little plume of glowing specks as the kid stands up into the cloud (0) / low along the soil, the plumes rising past the lens toward the kid (1.9) |
+| b8 | 38.13 | 5.00 (8) | your *nose* |  | three-quarter on the kid's face: the specks wind through the air into the nose as the kid breathes in, eyes shut (0) / front, close: the eyes snap wide open (2.2) / wide across the garden: the kid ducks for the jug on the bed (3.7) |
+| b9 | 43.13 | 8.75 (14) | *3.8 ng/L* |  | what the number means: a one-litre jug of rainwater on the soil; one glowing mote, far smaller than a grain of sand, drops in and is gone (0) / the kid bends over the rim and sniffs (2.4) / the jug on its own side of the frame, the kid on the other: one more sniff while the live number counts, it lands at 3.8 ng/L once the line is spoken, eyes wide (4.6) |
+| b10 | 51.88 | 6.25 (10) | *4 parts* / per trillion |  | scale: five swimming pools side by side in the rain, the kid on the edge of the first, and one glowing drop falling toward all that water (0) / low across the water at the kid as it lands and its rings spread (2.4) |
+| b11 | 58.13 | 7.50 (12) | next *rain* |  | the same bed on a dry bright afternoon: from the soil, the kid looks up as the light goes grey (0) / three-quarter over the bed, the first drops land and lift their plumes; the kid shuts both eyes and breathes in (2.4) |
+| b12 | 65.63 | 5.00 (8) |  |  | back to frame one exactly (the opening's own shot: the same drop comes down in front of the same nose), then the close (overlay) |
+
+No plate problems.
+

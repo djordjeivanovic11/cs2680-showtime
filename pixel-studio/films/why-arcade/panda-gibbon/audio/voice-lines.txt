@@ -1,0 +1,10 @@
+Spot the difference. Go on, you can't. But a computer called one a panda and the other a gibbon.
+Google researchers showed it the left photo, in twenty fourteen. Panda, fifty-eight percent sure.
+To a computer, a photo is just a grid of numbers, one for every dot.
+They nudged every number by the smallest step the file can store, too small for an eye to see.
+And it wasn't random, because each nudge was aimed, and all those tiny pushes add up.
+A new why every day.
+To you, nothing changed, but the machine is surer of gibbon than it ever was of panda.
+Later, a team put stickers on a stop sign, and in tests a sign reader called it a speed limit.
+It never sees an animal. It adds up numbers, so a change nobody can see tips the sum.
+Would you let it read a stop sign, if you can't spot the difference?

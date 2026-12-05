@@ -1,0 +1,160 @@
+{
+ "run_id": "nohooks-H03-t1",
+ "arm": "nohooks",
+ "qid": "H03",
+ "trial": 1,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "boomerangs come *back*. how?"
+   ],
+   "say": "A robot in Lausanne threw this, and now it's coming *home*.",
+   "picture": "frame one (L1, L2; reconstruction): low and close behind a safety-orange six-axis arm in a dim lab lit by amber work lamps, its gripper open toward camera-left; a palm-sized boomerang is already mid-curve coming back at it, big in the left third, spinning (separate arm positions stepping, no blur), a faint amber streak tracing the arc it has flown; the arm's camera eye (its face, ours) wide and tracking. The camera rides the inside of the flight circle, panning with the boomerang (the follow move). Meter top right: 'spins a second' 8.1 with the square. At 0.5 s the eye's iris snaps to the boomerang (the first change)"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "boomerangs come back. how?",
+    "*1.9 s* round trip"
+   ],
+   "say": "",
+   "picture": "the hook's second line (L2): the boomerang crosses close past the lens, the arm's eye following it; a thin amber timer arc traces the circle behind it as a label for '1.9 s'; line 1 holds steady across the cut"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "try one:",
+    "less *spin*"
+   ],
+   "say": "I'm Annika, and try one flew straight into the *wall*.",
+   "picture": "turn 1 (L4, L4a, L12): the circle rewinds (Bayer dither) to an earlier throw: the boomerang leaves the gripper slower-spinning, flies nearly straight and climbs, and smacks the lab wall on 'wall' (a dull tock, the arm's eye flinches shut); the meter dips to 7.2 under 'try one, spins a second'. Never imply spin was the only change (L4): the plate is a label, the line the event"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "two *wings*"
+   ],
+   "say": "Each arm is a little wing, and spinning makes both of them *fly*.",
+   "picture": "back on the good throw (L8): the boomerang freezes mid-circle in a lit slow orbit; the camera slides along one arm, then the other; each arm gets a short pair of air streaks over it as it turns. No airfoil cross-section (L8: the card boomerang's shape isn't described). Meter back to 8.1"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "thrown *upright*"
+   ],
+   "say": "So the lift points sideways, and the path starts to *bend*.",
+   "picture": "(L7) the camera drops behind the boomerang as it leaves the gripper standing nearly on its edge; one fat amber lift arrow points sideways, toward the centre of the circle, and the amber trail bends with it. One arrow only"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "top wing:",
+    "*faster*"
+   ],
+   "say": "Up top, the spin adds to the throw; down low, it takes *away*.",
+   "picture": "the key picture (L9, L9a): side view of the spinning boomerang moving left to right; the wing passing over the top drags LONG air streaks (moving with the throw), the wing passing the bottom drags short, lazy ones; a tick of light runs along the top tip each time it comes round. The arm's eye narrows (it has noticed)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "should *tip* over"
+   ],
+   "say": "Push a spinning boomerang off balance and it doesn't fall; it *steers*.",
+   "picture": "(L10) the counterfactual, drawn as a pale ghost: a non-spinning ghost boomerang feels the stronger top push and topples sideways out of the circle; the real, spinning one takes the same push and swings its nose round instead, the amber trail curling on 'steers'"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "gyroscopic",
+    "*precession*"
+   ],
+   "say": "",
+   "picture": "the name (L10), no voice: the camera rises above the circle; the spin axis is a short amber needle through the boomerang's middle that turns as it flies, always pointing to the circle's centre, while the trail completes the first half of the loop"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "*floats* down"
+   ],
+   "say": "As it goes round, it lies down, and the lift starts holding it *up*.",
+   "picture": "(L11) the boomerang tilts from edge-on toward flat over the second half of the circle; the lift arrow swings from sideways to upward as it tilts; the boomerang drifts down toward the gripper's height, the arm's eye following"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "how much *faster*?"
+   ],
+   "say": "I'd have said double. Double sounds so *sensible*.",
+   "picture": "the guess (L15 setup): freeze on the side view from b6; two tags swing in beside the tips, '2\u00d7?' on the top wing (her bet, drawn) and a blank '?' tag; the meter label flips to 'top \u00f7 bottom airspeed' with '?'"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate, no voice; a slow push-in on the top tip; the music drops out so the number slams in"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "*6.7\u00d7* faster"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L14, L15; ours on S1's measured hand throw, 5.95 m/s at U0 = 1.35): the top tip's streak stretches to 10.4 m/s, the bottom tip's shrinks to 1.5 m/s, both labelled small; the '2\u00d7?' tag is struck through; the meter rolls 1.0 to 6.7 and freezes, the square hops with the 'Whaaaat?'; the voice rests. The source cue says it's a person's throw: never put 6.7 on the robot's throw (that one is 2.7, ours)"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "Poor bottom wing; it's barely *moving*.",
+   "picture": "her reaction (L15a), on the underdog's side: the camera drops to the bottom tip, its three short streaks dawdling; the arm's eye tilts in sympathy"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "fast top wing + spin",
+    "= a *circle*"
+   ],
+   "say": "Spun on its edge, the top wing lifts harder, and the spin turns that push into a *circle*.",
+   "picture": "THE ANSWER (L7, L9, L10, L11): the whole flight plays once from above at speed, the long top streaks, the turning needle, the trail closing into one amber circle that ends at the gripper; plain, no gag"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "Me, I'm rooting for the *robot*.",
+   "picture": "the follow line, in her voice: the arm's eye looks straight down the lens, then back at the incoming boomerang; nothing else changes"
+  },
+  {
+   "id": "b16",
+   "plate": [
+    "most don't *come back*"
+   ],
+   "say": "Most boomerangs were for hunting and fighting; the ones that return were often *toys*.",
+   "picture": "turn 2 (L16): the lab dithers to red dirt and spinifex at low gold light; a long, heavy non-returning throwing stick flies dead straight, low and flat, across the frame and out of it, never turning (the one straight line in the film); object only, no people, no specific nation's design copied, nothing sacred. On 'toys' it dithers back to the small lab boomerang, which suddenly looks very small"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "So a lab robot learned a *toy*.",
+   "picture": "the joke (L16, said straight): the arm holds still, eye wide, as the toy curves toward it; a beat of comic hold before the downbeat"
+  },
+  {
+   "id": "b18",
+   "plate": [
+    "*31 cm* from the arm"
+   ],
+   "say": "Honestly, I flinch with the arm every *time*.",
+   "picture": "her leak and the seam (L2): the boomerang lands flat 31 cm from the arm's base (a ruler-length tick drawn on the floor); the arm's eye flinches on the landing, then reopens; the camera swings back onto the flight circle and the scene dithers into frame one's picture (the boomerang mid-curve, coming home), its spin phase matched to frame 0; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h03 (why does a boomerang come back?)\n\nUpdated: 2026-12-04, at the beat sheet. Each \"exact wording\" line was read on the page named, on 2026-12-04. No video\nwas used as a source.\n\nGrades: **A** primary (a peer-reviewable research paper with the measurements, a university's own release quoting\nthe researcher); **B** reputable secondary; **C** other, or our own reconstruction. SAFE = fine to show or say as\nwritten in \"Film use\". Arithmetic on ledger numbers is labelled **ours**.\n\n## Sources\n\n- **S1** Liu, Yang; Jones, Colin; Billard, Aude. \"Robotic Boomerang Throwing via Model-Based Release Design.\"\n  arXiv:2610.10472v1 [cs.RO], 7 Oct 2026. EPFL (LASA lab; Automatic Control Lab). HTML read at\n  https://arxiv.org/html/2610.10472. Section names below are the paper's.\n- **S2** Rosengreen, Carley. \"Boomerangs return with greater insights into ample uses.\" Griffith University News,\n  15 Apr 2021. https://news.griffith.edu.au/2021/04/15/boomerangs-return-with-greater-insights-into-ample-uses/\n  (quotes Eva Martellotta, PhD candidate, Griffith ARCHE).\n- **S3** Hess, F. (1975). *Boomerangs, aerodynamics and motion.* PhD thesis, University of Groningen. Known only as\n  S1's reference [1]; **not read**. The classic source for the mechanism; read it before lock (see open items).\n- **Not used:** Hunt, H. \"Boomerang theory\" (Cambridge, PDF): fetched but its text couldn't be extracted here, so\n  its claim that the flight circle's radius doesn't depend on throw speed or spin is **not** in the film. National\n  Museum of Australia boomerang page: HTTP 403, not read. A Met Museum line (\"Most, however, were non-returning\")\n  was seen only as a search snippet, not on the page; not used.\n\n## Claims\n\n### The robot and its throws (the film's world, reconstructed)\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L1 | A robot arm at EPFL throws a returning boomerang; authors and labs as above. | Title \"Robotic Boomerang Throwing via Model-Based Release Design\"; header \"arXiv:2610.10472v1 [cs.RO] 07 Oct 2026\" | S1 header | A | SAFE: \"a robot in Lausanne\" (EPFL's home city) throws a boomerang. The lab picture is a **reconstruction**: no photo was studied; the arm's face is ours (a stylised camera eye) |\n| L2 | Its best returning throw: 51 rad/s (8.1 rev/s), range 2.03 m, back to touch down 0.31 m from the robot's base after 1.9 s of flight. | \"the boomerang is released at 51 rad/s (8.1 rev/s), reaches 2.03 m from the robot base,\" / \"and returns to touch down 0.31 m from the base.\" (Abstract); \"touches down 0.31 m from the base after 1.9 s of free flight\" (Sec. IV-C (3)) | S1 | A | SAFE: meter \"spins a second\" 8.1; plate \"1.9 s round trip\"; plate \"31 cm from the arm\" |\n| L3 | Repeated: return distance 0.41 \u00b1 0.11 m, range 2.04 \u00b1 0.03 m, flight 1.85 \u00b1 0.04 s. | \"the return distance is 0.41\u00b10.11 m, the flight range is 2.04\u00b10.03 m,\" / \"the flight time is 1.85\u00b10.04 s.\" (Sec. IV-C, repeatability) | S1 | A | Background: the 0.31 m throw is the best one, not the typical one; the plate names that one throw (b18 picture is that throw) |\n| L4 | An earlier throw, at 45 rad/s, flew nearly straight, climbed and hit the wall before returning. | \"The boomerang is released at \u03c90=45 rad/s, follows a nearly straight path,\" / \"climbs, and strikes the wall before returning.\" (Sec. IV-C (1)) | S1 | A | SAFE: \"try one flew straight into the wall\"; plate \"less spin\" (45 < 51 rad/s). Never say the spin was the *only* difference: the grip and the boomerang variant also changed (L5, L6) |\n| L4a | 45 rad/s is about 7.2 spins a second. | 45 / 2\u03c0 = 7.16 | ours | C | SAFE: meter \"try one, spins a second\" 7.2 |\n| L5 | Changing the grip raised the spin to 53 rad/s: range 3.2 m, landed 1.91 m from the base. | \"the release spin increases to \u03c90=53 rad/s.\" / \"It reaches a range of 3.2 m and lands 1.91 m from the robot base.\" (Sec. IV-C (2)) | S1 | A | Not in the film (cut: the three-try ladder) |\n| L6 | The returning throw (L2) used the \"thin\" variant; Table I lists radius 85.00 mm. Table I gives masses of 4.000-9.375 g, but Sec. III-A's prose says \"44\u201350g\". | Table I cells; \"For the lightweight boomerangs considered here (44\u201350g\" (Sec. III-A) | S1 | A, conflicting | **Do not state a mass.** \"Palm-sized\" in the picture only; no size or mass on screen |\n| L7 | Released nearly vertical, much of the lift acts sideways and bends the path. | \"When released nearly vertical, with initial bank angle \u03b20\u22480 (\u03b2=0 denotes a vertical disk),\" / \"much of the lift acts sideways and bends the flight path.\" (Sec. III-A, \"Why a boomerang returns.\") | S1 | A | SAFE: plate \"thrown upright\"; line \"the lift points sideways, and the path starts to bend\" |\n| L8 | Its spinning blades make lift. | \"Released with sufficient forward speed and spin, its rotating blades generate lift,\" (Sec. I); \"A returning boomerang can be approximated as a spinning disk that generates aerodynamic lift.\" (Sec. III-A) | S1 | A | SAFE: \"each arm is a little wing\"; plate \"two wings\". Don't claim an airfoil cross-section: this card boomerang's shape isn't described |\n| L9 | The advancing blade meets the air faster than the retreating one, which makes a rolling moment. | \"The advancing blade also experiences a higher airspeed than the retreating blade,\" / \"producing an aerodynamic rolling moment.\" (Sec. III-A) | S1 | A | SAFE: plate \"top wing: faster\"; line \"up top, the spin adds to the throw; down low, it takes away\" (see L9a for \"top\") |\n| L9a | In a near-vertical overhand release, the advancing blade is the one at the top (the spin carries the top forward, with the throw). | (not stated in S1, which says \"advancing blade\") | ours, from the geometry; the standard account is S3 / Hess | C | Used as \"top wing\" and \"bottom wing\". **Open item:** confirm in Hess before lock; if the spin direction is ever drawn the other way, the faster wing must be the one moving with the throw |\n| L10 | On the fast-spinning boomerang, that moment causes gyroscopic precession, which turns the spin axis together with the flight path. | \"On the rapidly spinning boomerang, this moment causes gyroscopic precession\" / \"and turns the spin axis together with the flight path.\" (Sec. III-A) | S1 | A | SAFE: plate \"should tip over\" (the ghost tipping is a **counterfactual** picture, drawn as a ghost); line \"it doesn't fall; it steers\"; plate \"gyroscopic precession\" |\n| L11 | As it lays over, part of the lift turns upward against gravity. | \"As the disk gradually lays over, part of the lift rotates upward to oppose gravity.\" (Sec. III-A) | S1 | A | SAFE: plate \"floats down\"; line \"it lies down and the lift starts holding it up\" |\n| L12 | A returning flight needs enough forward speed and spin. | \"For the near-vertical release considered here, a returning flight therefore requires sufficient forward speed and spin.\" (Sec. III-A) | S1 | A | SAFE: supports \"less spin\" at try one (with L4's caveat) |\n| L13 | Advance ratio U = V/(\u03c9R): throw speed over blade-tip speed. | \"The advance ratio U=V/\u03c9R compares the translational speed with the characteristic blade-tip speed \u03c9R.\" (Sec. III-A) | S1 | A | Background for L15 |\n| L14 | The fastest-spin hand throw in the study: 51.9 rad/s at 5.95 m/s, U0 = 1.35; the robot's: 53.3 rad/s at 9.74 m/s, U0 = 2.15. | \"The fastest-spin human and robot throws in our experiments reach similar spin rates (51.9 and 53.3 rad/s),\" / \"but their release speeds differ (5.95 and 9.74 m/s), giving advance ratios of U0=1.35 and 2.15\" (Sec. IV-C, Discussion) | S1 | A | The inputs to the film's number (L15). Source cue names the hand throw |\n\n### The number (ours, from S1's measured hand throw)\n\n| # | Claim | Working | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L15 | **At release, the top wing tip meets the air about 6.7 times faster than the bottom wing tip** (the study's fastest-spin hand throw). | Tip speed \u03c9R = V/U0 = 5.95/1.35 = 4.41 m/s (R = 0.085 m, matching Table I). Top tip \u2248 V + \u03c9R = 10.36 m/s; bottom tip \u2248 V \u2212 \u03c9R = 1.54 m/s; 10.36 / 1.54 = 6.7. Same as (1 + 1/U0)/(1 \u2212 1/U0) = 2.35/0.35 = 6.71. | ours, on S1 L13, L14 | C (inputs A) | THE NUMBER: plate \"6.7\u00d7 faster\", source cue \"epfl hand throw, 2026 \u00b7 our sum\". Simplified: tips only, at the top and bottom of the spin, ignoring the air the boomerang itself sets moving. Say \"about\" if voiced (it isn't). Never \"6.7\u00d7 the lift\" (lift isn't simply proportional; not in S1). For the robot's own throw it is 3.15/1.15 = 2.7 (ours), so never put 6.7 on the robot's throw |\n| L15a | The bottom tip moves through the air at about 1.5 m/s. | from L15 | ours | C | SAFE: line \"poor bottom wing; it's barely moving\" (relative to 10.4 m/s on top) |\n\n### Most boomerangs don't come back\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L16 | Not all boomerangs come back; most were for hunting and fighting, and the returning ones are often children's toys or for games and learning. | \"Not all boomerangs come back. Most are used for hunting and fighting purposes,\" / \"whereas the returning ones are often children's toys or used for games and learning purposes,\" (Eva Martellotta) | S2 | A (the researcher, in her university's release) | SAFE: plate \"most don't come back\"; line \"most boomerangs were for hunting and fighting; the ones that return were often toys\". Picture: a long non-returning throwing stick in flight, **object only, no people**, no specific nation's design copied; never sacred or ceremonial objects |\n\n## Do not say\n\n- That throwing harder makes no bigger circle (Hunt's result: not read here).\n- A mass or size for the robot's boomerang (L6 conflict).\n- \"6.7 times the lift\", or 6.7 for the robot's throw (L15).\n- That spin alone made try one fail (L4: the grip and the variant also changed).\n- Anything about who invented the boomerang or how old the oldest is (not in the ledger).\n\n## Open items before lock\n\n1. Read Hess (S3) or Hunt for the spin direction (L9a) and the near-vertical overhand release, and grade L9a up.\n2. A reference image of the EPFL setup if the paper's figures show one (the arm's make and colour); until then the arm\n   is a generic six-axis arm, labelled reconstruction in the notes.\n",
+ "read_from": "beats.json"
+}

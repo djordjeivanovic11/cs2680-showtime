@@ -1,0 +1,17 @@
+[
+  {"slug": "popcorn-pop", "file": "popcorn-pop.png", "time_s": 30, "question": "why does popcorn pop?", "source_mp4": "films/why-arcade/popcorn-pop/out/film.mp4"},
+  {"slug": "voyager-distance", "file": "voyager-distance.png", "time_s": 45, "question": "how far away is voyager 1 now?", "source_mp4": "films/why-arcade/voyager-distance/out/film.mp4"},
+  {"slug": "zebra-stripes", "file": "zebra-stripes.png", "time_s": 48, "question": "why do zebras have stripes?", "source_mp4": "films/why-arcade/zebra-stripes/out/film.mp4"},
+  {"slug": "octopus-hearts", "file": "octopus-hearts.png", "time_s": 46, "question": "why does an octopus have 3 hearts?", "source_mp4": "films/why-arcade/octopus-hearts/out/film.mp4"},
+  {"slug": "napoleon-height", "file": "napoleon-height.png", "time_s": 18, "question": "was napoleon actually short?", "source_mp4": "films/why-arcade/napoleon-height/out/film.mp4"},
+  {"slug": "move-37", "file": "move-37.png", "time_s": 46, "question": "why did move 37 shock the world?", "source_mp4": "films/why-arcade/move-37/out/film.mp4"},
+  {"slug": "diamonds-neptune", "file": "diamonds-neptune.png", "time_s": 21, "question": "does it rain diamonds on neptune?", "source_mp4": "films/why-arcade/diamonds-neptune/out/film.mp4"},
+  {"slug": "lego-tower", "file": "lego-tower.png", "time_s": 54, "question": "how tall can a lego tower get?", "source_mp4": "films/why-arcade/lego-tower/out/film.mp4"},
+  {"slug": "emu-war", "file": "emu-war.png", "time_s": 51, "question": "did australia lose a war to emus?", "source_mp4": "films/why-arcade/emu-war/out/film.mp4"},
+  {"slug": "tunguska-1908", "file": "tunguska-1908.png", "time_s": 24, "question": "what blew up over siberia in 1908?", "source_mp4": "films/why-arcade/tunguska-1908/out/film.mp4"},
+  {"slug": "print-money", "file": "print-money.png", "time_s": 38, "question": "why can't we just print more money?", "source_mp4": "films/why-arcade/print-money/out/film.mp4"},
+  {"slug": "starlings", "file": "starlings.png", "time_s": 46, "question": "why don't starlings crash?", "source_mp4": "films/why-arcade/starlings/out/film.mp4"},
+  {"slug": "chameleon-tongue", "file": "chameleon-tongue.png", "time_s": 33, "question": "how fast is a chameleon's tongue?", "source_mp4": "films/why-arcade/chameleon-tongue/out/film.mp4"},
+  {"slug": "roller-coaster-loops", "file": "roller-coaster-loops.png", "time_s": 27, "question": "why aren't roller coaster loops round?", "source_mp4": "films/why-arcade/roller-coaster-loops/out/film.mp4"},
+  {"slug": "fall-through-earth", "file": "fall-through-earth.png", "time_s": 13, "question": "how long to fall through the earth?", "source_mp4": "films/why-arcade/fall-through-earth/out/film.mp4"}
+]

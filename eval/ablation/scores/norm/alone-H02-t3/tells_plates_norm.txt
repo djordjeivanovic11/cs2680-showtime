@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "words": 56,
+    "plates": 10,
+    "words per plate": 5.6,
+    "longest plate": 11
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "the same plate twice (fine only for a loop's opening line)",
+      "text": "why do we hiccup",
+      "detail": "x2"
+    }
+  ]
+}

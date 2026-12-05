@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "words": 42,
+    "plates": 7,
+    "words per plate": 6.0,
+    "longest plate": 7
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "\"It's not X, it's Y\" contrast",
+      "text": "it's not the onion. it's",
+      "detail": ""
+    }
+  ]
+}

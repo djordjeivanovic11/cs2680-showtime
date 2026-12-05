@@ -1,0 +1,79 @@
+{
+  "metrics": {
+    "words": 161,
+    "minutes (est.)": 1.1,
+    "sentences": 25,
+    "mean sentence length": 6.4,
+    "sd/mean": 0.68,
+    "sentences of 3 words or fewer": "32%",
+    "sentences of 16 words or more": "4%",
+    "sentences opening with So": "4%",
+    "questions per minute": 0.0,
+    "questions answered in the next sentence, no pause": "0 of 0",
+    "self-answered questions per minute": 0.0,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "1/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "1/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "6.4",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "8 of 25",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "1 of 25",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "run of 5 sentences of 5 words or fewer (staccato stack)",
+      "text": "No crash. No lights. No roadworks. And still, the cars stop. A real experiment in Japan.",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "three sentences in a row open with the same word (anaphora)",
+      "text": "No crash. No lights. No roadworks.",
+      "detail": "no"
+    },
+    {
+      "level": "WARN",
+      "rule": "parallel two-beat zinger (\"Room decides X. Speed decides Y.\")",
+      "text": "No crash. No lights.",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "parallel two-beat zinger (\"Room decides X. Speed decides Y.\")",
+      "text": "No lights. No roadworks.",
+      "detail": ""
+    }
+  ]
+}

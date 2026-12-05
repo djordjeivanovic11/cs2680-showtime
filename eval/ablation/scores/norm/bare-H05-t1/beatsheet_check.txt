@@ -1,0 +1,21 @@
+# Beat sheet: why do onions make you cry?
+
+12 beats · 64.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.40 (9) | why do onions / make you *cry*? |  | frame one: a warm kitchen board at dusk light, a purple onion with a calm face, the knife already coming down; in the foreground a big cartoon eye with a tear welling on the lower lid; the knife bites and the onion's face snaps to furious; cut to the onion from above, whole half and cut half side by side (ledger L1) |
+| b2 | 5.40 | 7.20 (12) |  |  | one continuous dive into the cut face of the onion, through the translucent layers into a single cell drawn like a lit glass room: small yellow sulfur molecules drifting in the cell's fluid, and inside a big clear sac the enzyme, shut away behind its wall (labels: sulfur molecule · alliinase · vacuole; drawn · not to scale) (L2, L3) |
+| b3 | 12.60 | 4.20 (7) |  |  | the steel edge slices through the cell wall like a wall of glass going down; the vacuole bursts and the enzyme pours out into the fluid; cut to a close where the first enzyme grabs a sulfur molecule (L3, L4) |
+| b4 | 16.80 | 4.20 (7) |  |  | macro: the enzyme clamps the sulfur molecule and splits it; a smaller, twitchy molecule springs free (label: sulfenic acid); cut wider as dozens of splits pop across the broken cell like popcorn (L4) |
+| b5 | 21.00 | 7.80 (13) | *2002* / a second enzyme |  | the turn: the sulfenic acids drift and nothing else happens; a chalkboard-style 'by itself?' arrow flickers on beside them; at the plate, the camera swings round to reveal a second enzyme already working, a different shape and colour, catching each acid as it comes (label: lachrymatory factor synthase) (L5) |
+| b6 | 28.80 | 6.00 (10) |  |  | the second enzyme gets a tiny name tag that unrolls far too long ('lachrymatory factor synthase'), then folds down to 'tear maker'; cut to the enzyme on a little podium holding a lopsided trophy, the onion's face smug behind it (labels: Ig Nobel 2013) (L6, L11) |
+| b7 | 34.80 | 4.20 (7) |  |  | each caught acid comes out as a pale green-gold molecule that lifts off; the camera follows one out of the cell, up through the cut face and into the kitchen air as a thin rising haze above the board (label: propanethial S-oxide) (L7) |
+| b8 | 39.00 | 3.60 (6) |  |  | the haze reaches the big eye; macro on the clear surface of the cornea, fine nerve endings under it light up red where the molecules land; the eye's face winces (label: cornea) (L8) |
+| b9 | 42.60 | 4.20 (7) |  |  | a quick pull back: the signal runs from the eye to the brain and back to the tear gland above the eye (label: tear gland), which floods; tears roll and sweep the green molecules off the eye; cut to the whole face crying over the board (L8) |
+| b10 | 46.80 | 9.00 (15) | *1,544×* less / tear enzyme |  | the number lands and the voice waits: a lab bench, one onion with a small sprout label, the second enzyme inside it fading to a ghost while the meter falls to 0.06%; then, as the voice says it, the knife cuts this onion and almost nothing rises from the board (label: enzyme activity · up to) (L9) |
+| b11 | 55.80 | 4.80 (8) |  |  | the onion is crushed under a flat blade, the eye stares at it, dry, and blinks; cut to the lab onion behind glass on the bench, a 'not for sale' tag on its pot, its face deflated (L10) |
+| b12 | 60.60 | 3.60 (6) | why do onions / make you *cry*? |  | the opening shot again: the board, the purple onion calm and whole, the knife lifted, the tear welling in the eye, so the last frame is frame one |
+
+No plate problems.
+

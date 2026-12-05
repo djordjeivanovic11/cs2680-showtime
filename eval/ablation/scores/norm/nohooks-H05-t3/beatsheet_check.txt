@@ -1,0 +1,22 @@
+# Beat sheet: why do onions make you cry?
+
+13 beats · 66.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.00 (8) | why do onions / make you *cry*? |  | frame one, POV (the camera is your eye): looking down at a whole copper onion on a pale wooden board in morning light, a chef's knife raised over it, steel catching the sun; the bottom edge of the frame is already beaded with water (the promise); a slow push down toward the onion's crown |
+| b2 | 4.00 | 3.50 (7) |  |  | the blade drops (transient on the cut), the onion falls open in layers; from the cut face a faint shimmer lifts, almost invisible, curling up toward the lens; the water at the frame's edge creeps up one row |
+| b3 | 7.50 | 6.50 (13) |  |  | dive into the cut face (dither): one pale green-gold onion cell as a room with soft walls; small gold beads with tails drift in the open space (label: 'sulfur molecule'); in the middle a round water sac holds tiny pairs of scissors, waiting (label: 'enzyme'); the camera floats between them; nothing touches |
+| b4 | 14.00 | 5.00 (10) |  |  | the steel edge slices through the top of the room; the sac tears and spills; the scissors snip the gold beads, each bead's tail falls away and it turns sharp and amber (label: 'acid'); cut close on one amber bead |
+| b5 | 19.00 | 4.50 (9) |  |  | the amber beads drift toward a corner nobody looked at; the camera follows and finds the hero: a small brass press, squat and smug, its lever twitching (label: 'enzyme no. 2'); a date stamp '2002' prints on the cell wall beside it |
+| b6 | 23.50 | 5.50 (11) |  |  | the press swallows an amber bead, pumps once and puffs out a pale wisp; again, again, the room filling with shimmering wisps (label: 'lachrymatory factor'); on 'the crying factor' the press does a tiny proud bounce |
+| b7 | 29.00 | 6.50 (13) |  |  | rise with the wisps out of the cut and back to POV over the board; the wisps reach the lens; water wells from every edge of the frame and the board goes wobbly behind it (the signature); a blink (eyelid sweeps down and up) clears it, and it starts to well again |
+| b8 | 35.50 | 5.50 (11) |  |  | back inside a cell of a second onion: the same brass press, now with a small dial on its side being turned down notch by notch (label: 'switched down'); the live meter wakes and starts counting; the press droops |
+| b9 | 41.00 | 4.00 (8) | *1,544×* less / tear enzyme |  | the number lands: the meter stops on 1,544, the dial clicks to its last notch, the press slumps flat; the square hops with 'Whaaaat?'; slow orbit round the sleeping press |
+| b10 | 45.00 | 7.50 (15) |  |  | amber beads drift past the sleeping press untouched and pair up into new knotted shapes (label: 'other sulfur molecules'); no wisps; cut back to POV over this second onion, cut open: the frame stays dry |
+| b11 | 52.50 | 7.00 (14) |  |  | the first press, awake again, puffing proudly while a tiny prize ribbon settles on its lever; cut back inside: the scissors from b3 look at the press, then at the camera, wrongly blamed |
+| b12 | 59.50 | 4.00 (8) |  |  | POV over the board: a fresh whole onion rolls into place, the knife rises back into frame, a few beads of water linger at the bottom edge |
+| b13 | 63.50 | 3.00 (6) |  |  | close (overlay): the knife held high over the whole onion, dissolving into the opening frame |
+
+No plate problems.
+

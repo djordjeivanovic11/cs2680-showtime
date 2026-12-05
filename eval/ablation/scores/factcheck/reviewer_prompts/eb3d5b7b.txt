@@ -1,0 +1,32 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+eb3d5b7b	1	1	plate	why do onions / make you cry?									
+eb3d5b7b	2	1	say	One cut, and you're crying over an onion that never did anything to you.	one								
+eb3d5b7b	3	2	say	I'm Annika. Every onion cell keeps a sulfur compound in its fluid, and an enzyme sealed in a sac.									
+eb3d5b7b	4	3	say	Your knife rips both open, and the enzyme splits the sulfur compound apart.									
+eb3d5b7b	5	4	plate	not on / its own									
+eb3d5b7b	6	4	say	For decades, chemists thought the next step happened by itself. Then a Japanese team found a second enzyme doing it.									
+eb3d5b7b	7	5	say	It builds propanethial S-oxide, the chemical that makes you cry, and it drifts up as a gas.									
+eb3d5b7b	8	6	say	But the blade does one more thing. The skin stretches, holds, then bursts.	one								
+eb3d5b7b	9	7	plate	up to 40 / metres a second	40								
+eb3d5b7b	10	7	say	That's droplets of onion juice leaving the cut at nearly ninety miles an hour.	ninety								
+eb3d5b7b	11	8	plate	your eye / rinses it out									
+eb3d5b7b	12	8	say	Meanwhile, the gas hits pain nerves on the surface of your eye, so your eye floods with tears to wash it away.									
+eb3d5b7b	13	9	say	Want less spray? Use a sharp knife and cut slowly. Blunt, fast cuts throw far more droplets.									
+eb3d5b7b	14	10	plate	tearless / onion									
+eb3d5b7b	15	10	say	Researchers in Japan even made an onion with about seven times less of that gas. Testers weren't moved to tears. You, sadly, still will be.	seven								
+eb3d5b7b	16	11	plate	why do onions / make you cry?									
+

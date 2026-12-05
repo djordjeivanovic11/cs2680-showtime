@@ -1,0 +1,6 @@
+CHARACTER SCAN films/why-arcade/sneeze-speed/short.js (skills/character): 11 lines; first person 0, stance 0, reaction 0, plain statements 9/11, length CV 0.22
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN NO-STANCE: no line holds an opinion or a feeling about the fact: what does she think of it?
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.22): people talk unevenly; let one line be three words and another run on

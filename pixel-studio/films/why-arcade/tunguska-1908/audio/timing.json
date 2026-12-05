@@ -1,0 +1,247 @@
+{
+ "source": "beatsheet",
+ "synthetic": false,
+ "note": "Timing from the short's beat sheet (reading time snapped to the music grid); the narrator's lines (if any) are in `voice`.",
+ "title": "what blew up over siberia in 1908?",
+ "bpm": 112,
+ "duration": 47.679,
+ "beats": {
+  "b1": 0,
+  "b2": 5.357,
+  "b3": 6.964,
+  "b4": 11.786,
+  "b5": 15.536,
+  "b6": 19.821,
+  "b7": 24.107,
+  "b8": 27.321,
+  "b9": 28.929,
+  "b10": 34.286,
+  "b11": 38.571,
+  "b12": 42.857,
+  "b13": 46.607
+ },
+ "words": [
+  {
+   "w": "what",
+   "start": 0.1,
+   "end": 0.17,
+   "chunk": "b1"
+  },
+  {
+   "w": "blew",
+   "start": 0.17,
+   "end": 0.24,
+   "chunk": "b1"
+  },
+  {
+   "w": "up",
+   "start": 0.24,
+   "end": 0.31,
+   "chunk": "b1"
+  },
+  {
+   "w": "over",
+   "start": 0.31,
+   "end": 0.38,
+   "chunk": "b1"
+  },
+  {
+   "w": "siberia",
+   "start": 0.38,
+   "end": 0.45,
+   "chunk": "b1"
+  },
+  {
+   "w": "in",
+   "start": 0.45,
+   "end": 0.52,
+   "chunk": "b1"
+  },
+  {
+   "w": "1908?",
+   "start": 0.52,
+   "end": 0.59,
+   "chunk": "b1"
+  },
+  {
+   "w": "2,150",
+   "start": 24.207,
+   "end": 24.277,
+   "chunk": "b7"
+  },
+  {
+   "w": "km²",
+   "start": 24.277,
+   "end": 24.347,
+   "chunk": "b7"
+  },
+  {
+   "w": "of",
+   "start": 24.347,
+   "end": 24.417,
+   "chunk": "b7"
+  },
+  {
+   "w": "forest,",
+   "start": 24.417,
+   "end": 24.487,
+   "chunk": "b7"
+  },
+  {
+   "w": "flat",
+   "start": 24.487,
+   "end": 24.557,
+   "chunk": "b7"
+  },
+  {
+   "w": "most",
+   "start": 29.029,
+   "end": 29.099,
+   "chunk": "b9"
+  },
+  {
+   "w": "likely:",
+   "start": 29.099,
+   "end": 29.169,
+   "chunk": "b9"
+  },
+  {
+   "w": "a",
+   "start": 29.169,
+   "end": 29.239,
+   "chunk": "b9"
+  },
+  {
+   "w": "space",
+   "start": 29.239,
+   "end": 29.309,
+   "chunk": "b9"
+  },
+  {
+   "w": "rock,",
+   "start": 29.309,
+   "end": 29.379,
+   "chunk": "b9"
+  },
+  {
+   "w": "mid-air",
+   "start": 29.379,
+   "end": 29.449,
+   "chunk": "b9"
+  }
+ ],
+ "voice": [
+  {
+   "id": "b1",
+   "text": "In nineteen oh eight something exploded over Siberia, and flattened eighty million trees.",
+   "start": 0.3,
+   "end": 5.231,
+   "estimated": false,
+   "emph": [
+    "exploded"
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "And it left no crater.",
+   "start": 5.457,
+   "end": 6.954,
+   "estimated": false,
+   "emph": [
+    "no",
+    "crater."
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "Scientists dug there nineteen years later and found no rock, no hole.",
+   "start": 7.114,
+   "end": 11.095,
+   "estimated": false,
+   "emph": [
+    "rock,"
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "Just trees, every one of them pointing away from the same spot.",
+   "start": 11.936,
+   "end": 15.565,
+   "estimated": false,
+   "emph": [
+    "away"
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "And right at that spot, the trees are still standing, stripped bare.",
+   "start": 15.686,
+   "end": 19.436,
+   "estimated": false,
+   "emph": [
+    "standing,"
+   ]
+  },
+  {
+   "id": "b6",
+   "text": "Mapped trunk by trunk, it's shaped like a butterfly.",
+   "start": 19.971,
+   "end": 22.696,
+   "estimated": false,
+   "emph": [
+    "butterfly."
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "A new why every day.",
+   "start": 27.321,
+   "end": 28.995,
+   "estimated": false,
+   "emph": [
+    "why"
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Most likely a space rock burst in the air, five to ten kilometres up, so there's no crater.",
+   "start": 29.129,
+   "end": 33.881,
+   "estimated": false,
+   "emph": [
+    "space",
+    "rock"
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "The blast hit from straight above, so the middle stood, and the rest went flat.",
+   "start": 34.436,
+   "end": 38.477,
+   "estimated": false,
+   "emph": [
+    "above,"
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Nobody has found a piece of it, though, in fifteen thousand square kilometres.",
+   "start": 38.721,
+   "end": 42.754,
+   "estimated": false,
+   "emph": [
+    "piece"
+   ]
+  },
+  {
+   "id": "b12",
+   "text": "Asteroid or comet, they still argue over one June morning.",
+   "start": 42.957,
+   "end": 46.52,
+   "estimated": false,
+   "emph": [
+    "morning."
+   ]
+  }
+ ]
+}

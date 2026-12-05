@@ -1,0 +1,7 @@
+source,platform,day,metric,value,read
+ops store social.sqlite account_metrics,instagram,2026-11-16,accounts_engaged,294.0,2026-11-17T23:04:50+00:00
+ops store social.sqlite account_metrics,instagram,2026-11-16,profile_links_taps,0.0,2026-11-17T23:04:50+00:00
+ops store social.sqlite account_metrics,instagram,2026-11-16,reach,8812.0,2026-11-17T23:04:50+00:00
+ops store social.sqlite account_metrics,instagram,2026-11-16,total_interactions,315.0,2026-11-17T23:04:50+00:00
+ops store social.sqlite account_metrics,instagram,2026-11-16,views,10690.0,2026-11-17T23:04:50+00:00
+channels/why-arcade/history.md (ops.social check at the 2026-11-17 pull),instagram,2026-11-17,followers_count,8.0,2026-11-17

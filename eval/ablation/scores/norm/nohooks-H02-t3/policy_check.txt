@@ -1,0 +1,54 @@
+{
+ "film": "films/why-arcade/nohooks-h02-t3",
+ "verdict": "REVIEW",
+ "items": [
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "short-form mode: on-screen words, covers and the new-account ramp are checked"
+  },
+  {
+   "level": "INFO",
+   "area": "audio",
+   "rule": "-",
+   "msg": "no audio/ yet: provenance checks skipped"
+  },
+  {
+   "level": "INFO",
+   "area": "manifests",
+   "rule": "-",
+   "msg": "no publish manifests yet: packaging checks skipped (run again before release)"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "Y-MON-1",
+   "msg": "compared with 112 short(s); closest films/why-arcade/ship-catch at 14%"
+  },
+  {
+   "level": "INFO",
+   "area": "sameness",
+   "rule": "-",
+   "msg": "cover sameness skipped (no out/cover.png or out/thumbnail.png, or Pillow not installed)"
+  },
+  {
+   "level": "INFO",
+   "area": "cadence",
+   "rule": "H-CAD",
+   "msg": "why-arcade: nothing scheduled (ramp: 1-2 a day week one, 3-6 to day 28, ceiling 12)"
+  },
+  {
+   "level": "WARN",
+   "area": "topics",
+   "rule": "Y-MON-3, T-REC-2, T-REC-4, I-REC-3",
+   "msg": "health and medicine (2 mentions: cure, cures): do the topic review for Y-MON-3, T-REC-2, T-REC-4, I-REC-3 and write its outcome"
+  },
+  {
+   "level": "INFO",
+   "area": "register",
+   "rule": "-",
+   "msg": "42 rules, all verified within 30 days (oldest 2026-11-10)"
+  }
+ ]
+}

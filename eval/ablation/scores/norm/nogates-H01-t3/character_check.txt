@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/nogates-H01-t3/output/film/short.js (skills/character): 13 lines; first person 4, stance 2, reaction 0, plain statements 6/13, length CV 0.36
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact

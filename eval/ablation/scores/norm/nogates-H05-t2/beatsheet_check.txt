@@ -1,0 +1,24 @@
+# Beat sheet: why do onions make you cry?
+
+15 beats · 66.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.00 (8) | why do onions / make you *cry*? |  | frame one: a golden onion with a stubborn little face, papery skin catching a warm kitchen key light, rolls up a pale wooden cutting board and squashes its cheek against a huge open eye that fills the right of frame; the eye doesn't blink; at 0.5 s the onion leans in harder, still nothing; meter reads 'tear gas 0' |
+| b2 | 4.00 | 4.00 (8) |  |  | cut to a cutaway of the whole onion: its rings glow amber, quiet, nothing rising; the onion looks smug; at the last word a steel blade drops into the top of frame and hangs over it; the onion's eyes go up |
+| b3 | 8.00 | 4.50 (9) |  |  | the camera dives through the rings into one cell: two rooms divided by a thin wall; outside, small yellow sulfur molecules drift (the precursor); inside the inner room (the vacuole), a round enzyme waits with a little pair of shears; tiny labels: 'sulfur molecule', 'enzyme' |
+| b4 | 12.50 | 4.50 (9) |  |  | the blade's edge slices through the top of the cell, the wall tears, the enzyme rolls out among the sulfur molecules and snips them; each becomes a wobbling acid molecule that jitters in place; meter still 0 |
+| b5 | 17.00 | 4.50 (9) |  |  | TURN ONE, the wrong idea: the jittering acid molecules sit there, and a faint dotted arrow draws itself from them straight up to a gas cloud labelled with a '?'; then the arrow wobbles and fades out |
+| b6 | 21.50 | 5.50 (11) | a *second* enzyme |  | a second, smaller enzyme bustles in from the dark edge of the cell, a curved worker with a folding tool; it grabs an acid molecule and folds it into a new, lighter shape that starts to rise; '2002' in tiny type on the cell wall |
+| b7 | 27.00 | 4.50 (9) | syn-propanethial / s-oxide |  | close on the new molecule: three carbons, a sulfur, an oxygen, small and light, lifting off the cut surface; the plate sits right beside it; then dozens more lift; meter starts climbing |
+| b8 | 31.50 | 6.00 (12) |  |  | the camera rides up with the molecules out of the cut onion, across the board, to the big eye's surface; tiny nerve endings in the clear front of the eye light up where they land; the eye squeezes and a flood of tears rolls over, washing the molecules off; meter jumps high |
+| b9 | 37.50 | 4.50 (9) |  |  | TURN TWO setup: back on the board, two half onions side by side, one ordinary, one with a small green sprout tag; the second enzyme from b6 is drawn small above the tagged one, with a dial turning down |
+| b10 | 42.00 | 3.50 (7) |  |  | the knife comes down once on each half at the same time; both cut faces glisten; a beat of silence before anything rises |
+| b11 | 45.50 | 3.50 (7) | up to *1,544×* / less tear enzyme |  | PAYOFF, the number as a picture: the ordinary half erupts with puffs that fill the upper frame, counted by the meter up to 1,544, while the tagged half sends up one small puff; the square hops with 'Whaaaat?'; hold wide |
+| b12 | 49.00 | 4.50 (9) |  |  | the puff cloud drifts off the ordinary half toward the eye; the tagged onion sits there, calm and proud, the eye beside it relaxed; the ordinary onion looks sheepish |
+| b13 | 53.50 | 4.00 (8) |  |  | the second enzyme from b6 takes a tiny bow on the cut face; a small paper medal on a string drops into frame beside it; slow push in |
+| b14 | 57.50 | 6.00 (12) |  |  | the share line as one picture: a fresh whole onion rolls back in; a ghosted cutaway shows the two rooms inside it, wall intact, the second enzyme asleep; the blade hovers above, not falling; meter sinks to 0 |
+| b15 | 63.50 | 3.00 (6) |  |  | close (overlay): the onion rolls up and squashes its cheek against the open eye again, dissolving into frame one; meter 0; the square collapses into the loop |
+
+No plate problems.
+

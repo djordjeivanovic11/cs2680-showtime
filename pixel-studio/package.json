@@ -1,0 +1,23 @@
+{
+  "name": "pixel-studio",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "A Claude Code plugin that makes lit pixel-art 60-second films (MP4), PPTX/PDF shows and decks, drawn in code.",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.1.0",
+    "pptxgenjs": "3.12.0",
+    "playwright": "1.55.1"
+  },
+  "scripts": {
+    "render": "node toolkits/pixel-space/render/render.mjs",
+    "preview": "node toolkits/pixel-space/preview/serve.mjs",
+    "determinism": "node toolkits/pixel-space/tools/determinism.mjs",
+    "lint": "node toolkits/pixel-space/tools/lint.mjs",
+    "test": "node --test toolkits/pixel-space/tools/carousel.test.mjs toolkits/pixel-space/runtime/framebuffer.test.mjs toolkits/pixel-space/runtime/beatsheet.test.mjs toolkits/pixel-space/render/draft-timing.test.mjs toolkits/pixel-space/render/hashing.test.mjs skills/voiceover/scripts/parse-script.test.mjs skills/voiceover/scripts/words.test.mjs skills/score-and-sfx/scripts/sound.test.mjs toolkits/pixel-space/tools/thumbnail.test.mjs toolkits/pixel-space/tools/colorcheck.test.mjs toolkits/pixel-space/tools/animatic.test.mjs toolkits/pixel-space/tools/youtube.test.mjs toolkits/pixel-space/tools/kitsheet.test.mjs skills/attention/scripts/attention-hook.test.mjs skills/virality/scripts/virality-hook.test.mjs skills/teaching/scripts/teaching-hook.test.mjs skills/continuity/scripts/continuity-hook.test.mjs skills/human-voice/scripts/human-voice-hook.test.mjs skills/creativity/scripts/creativity-hook.test.mjs skills/character/scripts/character-hook.test.mjs skills/channel-showrunner/scripts/director-hook.test.mjs skills/thumbnail/scripts/feed.test.mjs skills/field-study/scripts/field-study-hook.test.mjs skills/platform-policy/scripts/platform-policy-hook.test.mjs && python3 -m unittest discover -s skills/virality/scripts && python3 -m unittest discover -s skills/narration/scripts && python3 -m unittest discover -s skills/attention/scripts && python3 -m unittest discover -s skills/virality/instagram/scripts && python3 -m unittest discover -s skills/human-voice/scripts && python3 -m unittest discover -s skills/creativity/scripts && python3 -m unittest discover -s skills/character/scripts && python3 -m unittest discover -s skills/voice-performance/scripts && python3 -m unittest discover -s skills/audiovisual-director/scripts && python3 -m unittest discover -s skills/field-study/scripts && python3 -m unittest discover -s skills/platform-policy/scripts"
+  },
+  "license": "Apache-2.0"
+}

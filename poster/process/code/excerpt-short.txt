@@ -1,0 +1,9 @@
+// short.js
+{ id: "b5", plate: ["bubble"],
+  say: "The bubble swells, then the sea crushes it." }
+
+// scenes/s05-bubble.js
+reefShot(g, t, {
+  camera: swellCam(t),
+  objects: [shrimp(slowPose(t)), ...fx.objects],
+  spheres: fx.spheres, rays: 0.2 });

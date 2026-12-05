@@ -1,0 +1,34 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+49ae8a5f	1	1	plate	a boomerang arm, / going backwards?		Y	N	supported		Hunt H (Cambridge), Plus Magazine, Jan 1999, plus.maths.org/content/comment/2486 (bottom end moves at V−aω; aω=√2V makes this negative)	model:claude-opus-5-5	1.3	Only the outer part of the bottom arm moves backwards through the air, not the whole arm.
+49ae8a5f	2	1	say	And that's mid-flight, still on its way out.		N	N	n/a			model:claude-opus-5-5		Describes the footage.
+49ae8a5f	3	2	plate	and it still comes back?		N	N	n/a			model:claude-opus-5-5		A question, not a claim.
+49ae8a5f	4	3	plate	four arms	four	Y	Y	unsupported	unsourced	"Barazesh S / Maughmer MD, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		"Describes the boomerang on screen. S1 says ""most boomerangs consist of two blades"" and the key says a pair or trio. No source I opened mentions four-armed returning boomerangs."
+49ae8a5f	5	3	say	I'm Annika. I'd have bet on the curve. It's a plus sign.		Y	N	unsupported	unsourced	Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		"The ""plus sign"" shape is not in any source I opened (S1 says most have two blades). ""I'd have bet on the curve"" is the presenter's opinion and correctly sets up the curved-shape misconception."
+49ae8a5f	6	4	plate	not like a frisbee		Y	N	supported		"Barazesh S / Maughmer MD, psu.edu Probing Question (""Not flat, like a Frisbee"")"	model:claude-opus-5-5		
+49ae8a5f	7	4	say	You throw it standing up, like a wheel.		Y	N	unsupported	unsourced	Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		"S1 only gives ""roughly a 15-degree angle"" and does not say which axis it is measured from. I found no opened source saying the throw is near-vertical."
+49ae8a5f	8	5	plate	air over an arm: / lift		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	9	5	say	Each arm is shaped like a little wing.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Plus Magazine 1999	model:claude-opus-5-5		
+49ae8a5f	10	6	plate	a wing on its side		Y	N	supported		Hunt H, Plus Magazine 1999, plus.maths.org/content/comment/2486	model:claude-opus-5-5		
+49ae8a5f	11	6	say	So the lift doesn't hold it up. It pulls it round a bend.		Y	N	supported		Hunt H, Plus Magazine 1999, plus.maths.org/content/comment/2486	model:claude-opus-5-5		Hunt works out the radius of the circle by setting the sideways lift equal to the force needed to curve the path.
+49ae8a5f	12	7	plate	top arm: faster		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Plus Magazine 1999	model:claude-opus-5-5		
+49ae8a5f	13	7	say	The top arm whirls forward with the throw, the bottom back against it.		Y	N	supported		Hunt H, Plus Magazine 1999 (top end at V+aω, bottom end at V−aω)	model:claude-opus-5-5		
+49ae8a5f	14	8	plate	more speed, / more lift		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	15	8	say	So the top gets shoved harder than the bottom.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	16	9	plate	it should tip over.		Y	N	supported		Hunt H, Plus Magazine 1999; Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	17	9	say	A shove like that should tip it over.		Y	N	supported		Hunt H, Plus Magazine 1999; Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	18	10	plate	spinning, it swerves		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question (gyroscopic precession, 90 degrees)	model:claude-opus-5-5		
+49ae8a5f	19	10	say	Cambridge's Hugh Hunt: it is in fact a gyroscope.		Y	N	supported		"Hunt H, Plus Magazine 1999 (""A boomerang does funny things because it is in fact a gyroscope."")"	model:claude-opus-5-5		
+49ae8a5f	20	11	plate	arms spin vs / it flies?		N	N	n/a			model:claude-opus-5-5		A question, not a claim.
+49ae8a5f	21	11	say	How fast do the arms whirl, next to its flight? Half? Double?		N	N	n/a			model:claude-opus-5-5		A question, not a claim.
+49ae8a5f	22	13	plate	arms spin 1.41× / faster than it flies	1.41	Y	Y	supported		Hunt H, Plus Magazine 1999 (aω = √2V)	model:claude-opus-5-5		"This is the arm-tip speed condition in Hunt's simplified model, not a measured value. A caption saying ""tip speed"" would be more precise."
+49ae8a5f	23	14	say	Oh. So the bottom arm really is reversing, the whole flight.		Y	N	unsupported	unsourced	Hunt H, Plus Magazine 1999	model:claude-opus-5-5		Hunt gives the bottom-end speed as V−aω, which is negative only at the outer part of the arm. He does not say the arm reverses, or that this lasts the whole flight. Overstates the source.
+49ae8a5f	24	15	plate	a spinning wing / steers itself home		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question	model:claude-opus-5-5		
+49ae8a5f	25	15	say	It comes back because the top arm lifts harder, and spinning, it swerves instead of tipping.		Y	N	supported		Barazesh S / Maughmer MD, psu.edu Probing Question; Hunt H, Plus Magazine 1999	model:claude-opus-5-5		
+49ae8a5f	26	16	plate	throw it harder: / same circle.		Y	N	supported		"Hunt H, Plus Magazine 1999 (radius ""a constant for a given boomerang"")"	model:claude-opus-5-5		
+49ae8a5f	27	16	say	My favourite bit, on paper at least: it just comes back sooner.		Y	N	supported		Hunt H, Plus Magazine 1999	model:claude-opus-5-5		"Follows from a fixed radius flown at higher speed. ""On paper"" fairly flags it as a model result."
+49ae8a5f	28	17	plate	boomerang and air / set the size		Y	N	supported		Hunt H, Plus Magazine 1999	model:claude-opus-5-5		
+49ae8a5f	29	17	say	Your arm doesn't get a vote.		Y	N	supported		Hunt H, Plus Magazine 1999	model:claude-opus-5-5		This is about circle size only. The key notes that throw angle, layover and wind still affect the flight.
+49ae8a5f	30	18	plate	first explained: / 1838	1838	Y	Y	supported		"Australian Museum, ""Why a boomerang flies"", australian.museum"	model:claude-opus-5-5		Secondary source. I did not open the original magazine.
+49ae8a5f	31	18	say	Someone got this right in a Dublin magazine, and didn't sign it.		Y	N	supported		"Australian Museum, ""Why a boomerang flies"" (""anonymous author in a Dublin University Magazine in 1838"")"	model:claude-opus-5-5		Secondary source. I could not check what the 1838 article actually argued.
+49ae8a5f	32	19	say	I'm here for the unsigned ones.		N	N	n/a			model:claude-opus-5-5		Opinion.
+49ae8a5f	33	20	say	Thrown away, and it finds its own way home.		N	N	n/a			model:claude-opus-5-5		Closing line, not a claim.

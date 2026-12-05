@@ -1,0 +1,22 @@
+# Beat sheet: why did america stop making pennies?
+
+13 beats · 49.82 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.75 (7) | why did america / stop making *pennies*? |  | frame one: a steel coin press, its ram raised over a bright copper penny with a worried face lying on the die; the cost counter already past one cent and rolling up; at 0.4 s the ram strikes; the penny springs up on its edge, blinking; cut: the penny close, the ram rising behind it |
+| b2 | 3.75 | 3.21 (6) | every penny / *lost* money |  | the penny close, proud, then its face falls as the counter settles on 3.69 |
+| b3 | 6.96 | 3.21 (6) |  |  | a conveyor carries a river of pennies out of the press hall towards us; then from above, the river and the penny worried on it; label 'over 3 billion in 2024' |
+| b4 | 10.18 | 5.89 (11) |  |  | a slice slides out of the penny's rim; cut: the slice close and edge-on, a grey zinc core under a thin bright copper skin; labels '97.5% zinc', '2.5% copper' |
+| b5 | 16.07 | 3.21 (6) |  |  | nineteen stacks in a row along the belt, each taller than the one-coin mark; label '19 years in a row' |
+| b6 | 19.29 | 4.82 (9) | $1 in pennies / *$3.69* to make |  | two piles on the hall floor: a single disc beside it, labelled a dollar of pennies; the pile beside it shoots up to nearly four discs, labelled what it cost; the penny rides the top |
+| b7 | 24.11 | 4.29 (8) | so america / *stopped* |  | the pile held, the penny on top looking down at the single disc, the camera from above |
+| b8 | 28.39 | 3.75 (7) | *$85.3* million / lost in one year |  | the number: from straight above, the river of pennies and the penny lying on its back in it; the counter rolls to 85.3 and the square hops; the voice rests |
+| b9 | 32.14 | 2.14 (4) |  |  | the river drifting on, the penny watching it go |
+| b10 | 34.29 | 5.89 (11) |  |  | the hall goes quiet and dim; the press comes down once more and stops; one last penny under a single lamp; labels 'november 2025', '232 years' |
+| b11 | 40.18 | 3.21 (6) |  |  | the lights up; a steel tray heaped with pennies, more raining in, the penny landing on top; label 'still money' |
+| b12 | 43.39 | 5.36 (10) |  |  | a cut back to the hook's own state played backwards, ending exactly on frame one (the loop); the question the film leaves open: what is a coin worth when it costs more than it buys |
+| b13 | 48.75 | 1.07 (2) |  |  | close (overlay) |
+
+No plate problems.
+

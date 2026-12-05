@@ -1,0 +1,23 @@
+# Beat sheet: why do astronauts get 16 sunrises a day?
+
+14 beats · 71.79 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.82 (9) | why do astronauts / get *16* sunrises / a day? |  | frame one: inside the dome window, an astronaut's face lit gold from below as the sunrise band flares along Earth's edge and the sun pops over it; cut outside: the station with its gold wings, the dome, the face in the window |
+| b2 | 4.82 | 4.29 (8) |  |  | time-lapse out of the window: the Earth below goes dark (city lights), the band again, the sun pops: count 2; again: count 3; the gmt clock races; the astronaut squints, grins |
+| b3 | 9.11 | 4.82 (9) |  |  | pull far out: the whole Earth, sunlight from the left, its lit half and night half, the line between (labels day, night) |
+| b4 | 13.93 | 4.82 (9) |  |  | push in on the line between night and day: a pin (you) on the night side crosses into the light: a flash of sunrise on the pin |
+| b5 | 18.75 | 6.43 (12) |  |  | the globe turns once (a 24 h dial runs); the pin rides round and crosses the line once (label 1 a day) |
+| b6 | 25.18 | 4.82 (9) |  |  | the station on its orbit ring races round the globe while the pin barely moves; each crossing into the light flashes (label 90 min) |
+| b7 | 30.00 | 8.04 (15) |  |  | over North America: the station races coast to coast, New York to Los Angeles (labels, a stopwatch under 10 min); the astronaut's wide eyes |
+| b8 | 38.04 | 7.50 (14) |  |  | follow the station along the line between night and day: night below, then the band, the sun bursts; pull out: the orbit wound round the globe, a ring of sunrise flashes fills a 24 h dial, the count races to 16 as the clock hits 24:00 |
+| b9 | 45.54 | 3.75 (7) | *16* sunrises / every 24 hours |  | the number: 16 suns in a ring round the Earth, the station on its last lap; the square hops |
+| b10 | 49.29 | 4.29 (8) |  |  | turn 2: inside the station: the astronaut yawning by the window while the sun flares again; turns away from it |
+| b11 | 53.57 | 6.96 (13) |  |  | the station's clock reads gmt 21:30; the module lights shift from cool white to warm amber; the astronaut zips into a sleeping bag on the wall |
+| b12 | 60.54 | 5.36 (10) |  |  | the sleeping astronaut in warm light, the window behind flaring with another sunrise; drift back toward the dome |
+| b13 | 65.89 | 2.14 (4) |  |  | back to frame one exactly (the loop) |
+| b14 | 68.04 | 3.75 (7) |  |  | close (overlay) |
+
+No plate problems.
+

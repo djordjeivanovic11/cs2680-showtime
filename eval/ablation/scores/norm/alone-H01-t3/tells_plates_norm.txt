@@ -1,0 +1,22 @@
+{
+  "metrics": {
+    "words": 53,
+    "plates": 9,
+    "words per plate": 5.9,
+    "longest plate": 9
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "negated intensifier with no condition (say when)",
+      "text": "not quite",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "set-piece contrast (\"isn't about X, it's about Y\", \"less X, more Y\", \"more than just\", \"No X. No Y. Just Z.\")",
+      "text": "Just soggy skin? Not quite. Nerve cut = no wrinkles.",
+      "detail": "contrast-hard"
+    }
+  ]
+}

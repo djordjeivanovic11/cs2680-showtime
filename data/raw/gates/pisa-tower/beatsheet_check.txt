@@ -1,0 +1,20 @@
+# Beat sheet: why hasn't the tower of pisa fallen?
+
+11 beats · 64.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.60 (11) | why hasn't it / *fallen*? |  | frame one: a white marble tower leans on a green lawn under a pale Tuscan sky, a worried face in the arches of its bell chamber; a plumb bob drops from the top on a red line and lands metres out from the base; a tape runs out across the grass to it; the camera orbits low round the tower and pushes in |
+| b2 | 6.60 | 6.00 (10) |  |  | the camera follows the plumb line down and through the lawn; a Bayer dither opens the ground as a cutaway: a band of silt, a thick band of grey-blue clay, sand below; the tower's base sits in a dish in the clay, lower on the south side; labels 'soft silt', 'soft clay', 'drawing of the ground' |
+| b3 | 12.60 | 8.40 (14) |  |  | turn one: the years run back to 1178; the tower is three storeys of fresh stone with a crane on top, upright, the tape at 0.0; the work stops, the year counter runs a century while the clay under it darkens and packs closer; four more storeys rise, a second stop, then the bell chamber with its face; labels '1178', 'work stopped', 'twice' |
+| b4 | 21.00 | 6.60 (11) |  |  | the finished tower from the side, the year counter running from 1370; it tips a little more with every tick and the plumb bob creeps out along the tape, 1.3, 4.0, 4.5; a rope goes across the door; its eyes go wide; labels '1990', 'closed' |
+| b5 | 27.60 | 9.60 (16) | they dug under / the *high* side |  | turn two: a ghost spade comes at the ground on the low side, the tower shudders and its face flinches, the spade fades; the camera swings round to the north, the high side; a row of thin slanting drills goes into the lawn and down under the edge of the base; cut to the cutaway: the drills turn and bring up small plugs of soil, leaving little gaps under the high side; label 'the high side' |
+| b6 | 37.20 | 3.60 (6) | *38* m³ / of soil |  | the number: a heap of dark soil grows on the lawn beside the tower as the plugs land on it; the tower looks down at it sideways; the square hops; label 'final dig, 2000-01' |
+| b7 | 40.80 | 4.80 (8) |  |  | the cutaway: the gaps under the high side close, that side settles a little and the whole tower rotates back; on the lawn the plumb bob slides back along the tape from 4.5 to 4.1; the face breathes out; label 'half a degree' |
+| b8 | 45.60 | 6.00 (10) |  |  | wide, low: the small heap in front, the whole tower above it; the camera cranes up from the heap along the tower to its face; label '14,500 tonnes' |
+| b9 | 51.60 | 5.40 (9) | saved from *below* |  | the drills pull out, the lawn closes over, the rope comes off the door; the bell swings; the camera orbits back towards the opening side |
+| b10 | 57.00 | 3.60 (6) |  |  | the opening view again: the tower leaning as on frame one, the bob on the tape at 4.1; it looks at the camera, half a smile; label 'still leaning' |
+| b11 | 60.60 | 3.60 (6) |  |  | close (overlay): the tape reels in and the bob is drawn back up to the top: frame one again |
+
+No plate problems.
+

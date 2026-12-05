@@ -1,0 +1,10 @@
+Three colours down, and the middle country is still blank.
+Countries that share a border can't share a colour. Touching at one corner doesn't count.
+All three are next door, so this one needs a fourth.
+Any map, any size works, as long as each country is one piece.
+Proving that for every map was the hard part. A proof from eighteen seventy-nine lasted eleven years, until Percy Heawood found the mistake.
+In nineteen seventy-six, Kenneth Appel and Wolfgang Haken showed every map has to contain one of a fixed list of patterns.
+Then they showed none of those patterns can force a fifth colour, which was far too much checking for people, so a computer did it.
+The biggest ones took about twenty-five minutes each.
+Nobody could have checked all of that by hand.
+Real maps can break the one-piece rule. Alaska doesn't touch the rest of the US, and a country in two pieces can need a fifth colour.

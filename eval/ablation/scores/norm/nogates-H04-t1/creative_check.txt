@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/nogates-H04-t1/output/film/short.js (skills/creativity): skeleton -rtr-N-r--NrAF; CHOICES 7/7; openings 6
+- WARN NEAR-OPENINGS: the 6 alternative OPENINGS all share "leg": one picture reworded, not 6 ideas; generate past the first five, each from a different lens and a different first picture

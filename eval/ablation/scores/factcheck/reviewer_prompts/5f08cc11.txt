@@ -1,0 +1,43 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+5f08cc11	1	1	plate	why does a boomerang / come back?									
+5f08cc11	2	1	say	This dog has a plan, and the plan is doomed.									
+5f08cc11	3	2	plate	the bend does it.									
+5f08cc11	4	3	plate	this one's bent too.	one								
+5f08cc11	5	3	say	That's a hunting stick: same bend, flies dead straight.									
+5f08cc11	6	4	plate	each arm: a wing.									
+5f08cc11	7	4	say	Tipped up, not flat, so its lift pushes sideways.									
+5f08cc11	8	5	plate	top arm: faster.									
+5f08cc11	9	5	say	Up top, the spin adds to the throw. Down here, it subtracts.									
+5f08cc11	10	6	plate	more lift up top.									
+5f08cc11	11	6	say	That's a push, trying to tip it over.									
+5f08cc11	12	7	say	But spinning things don't tip. They turn.									
+5f08cc11	13	8	plate	gyroscopic precession									
+5f08cc11	14	8	say	Annika, hi, and yes, I say that one at parties.	one								
+5f08cc11	15	9	plate	it never stops turning.									
+5f08cc11	16	9	say	Little push, little turn, every spin, all the way round.									
+5f08cc11	17	10	plate	how far out / before it turns?									
+5f08cc11	18	10	say	Fifty metres is the legal minimum. Your guess?	fifty								
+5f08cc11	19	12	plate	238 m out.	238								
+5f08cc11	20	13	say	I'd have said sixty and felt brave.	sixty								
+5f08cc11	21	14	plate	and it came back.									
+5f08cc11	22	14	say	Manuel Schütz, 1999, and a throw that doesn't return doesn't count.	1999								
+5f08cc11	23	15	plate	faster top. / spin turns it.									
+5f08cc11	24	15	say	The faster top arm lifts harder, and the spin bends that push into a circle.									
+5f08cc11	25	16	say	Somebody explained this right in 1838, unsigned. Then we forgot for a century.	1838								
+5f08cc11	26	17	say	The dog's worked it out. Smartest one on the field.	one								
+5f08cc11	27	18	say	You throw it away, and it comes home.									
+

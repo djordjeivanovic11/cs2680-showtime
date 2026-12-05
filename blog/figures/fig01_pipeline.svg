@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="847.44pt" height="452.295pt" viewBox="0 0 847.44 452.295" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T16:20:51.353388</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 452.295 
+L 847.44 452.295 
+L 847.44 0 
+L 0 0 
+z
+" style="fill: #f3efe6"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 117.63 202.386 
+L 837.45 202.386 
+L 837.45 30.522 
+L 117.63 30.522 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #ebe5d8; stroke: #1f1a16; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 128.79 146.946 
+L 287.82 146.946 
+L 287.82 63.786 
+L 128.79 63.786 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #f3efe6; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 307.35 146.946 
+L 466.38 146.946 
+L 466.38 63.786 
+L 307.35 63.786 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #f3efe6; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 485.91 146.946 
+L 644.94 146.946 
+L 644.94 63.786 
+L 485.91 63.786 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #f3efe6; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 664.47 146.946 
+L 823.5 146.946 
+L 823.5 63.786 
+L 664.47 63.786 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #f3efe6; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 128.79 194.07 
+L 826.29 194.07 
+L 826.29 155.262 
+L 128.79 155.262 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #f3efe6; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 117.63 379.794 
+L 837.45 379.794 
+L 837.45 235.65 
+L 117.63 235.65 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #ddd5c6; stroke: #1f1a16; stroke-width: 1.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 128.79 368.706 
+L 254.34 368.706 
+L 254.34 266.142 
+L 128.79 266.142 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 271.08 368.706 
+L 396.63 368.706 
+L 396.63 266.142 
+L 271.08 266.142 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 413.37 368.706 
+L 538.92 368.706 
+L 538.92 266.142 
+L 413.37 266.142 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 555.66 368.706 
+L 681.21 368.706 
+L 681.21 266.142 
+L 555.66 266.142 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 697.95 368.706 
+L 823.5 368.706 
+L 823.5 266.142 
+L 697.95 266.142 
+z
+" clip-path="url(#pb7c6fa52d2)" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="126" y="52.418" transform="rotate(-0 126 52.418)">Claude Code writes text files in films/why-arcade/&lt;slug&gt;/ (steps 1-4)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #1f1a16" x="135.486" y="84.2139" transform="rotate(-0 135.486 84.2139)">1 question</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(135.486 103.56)">one "why"</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(135.486 122.118)">about the world</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #1f1a16" x="314.046" y="84.2139" transform="rotate(-0 314.046 84.2139)">2 research/ledger.md</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(314.046 103.745625)">each claim,</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(314.046 121.313625)">its source, where</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(314.046 139.746)">the film uses it</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 290.934501 105.366 
+Q 297.306528 105.366 301.442488 105.366 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 296.242488 102.766 
+L 301.442488 105.366 
+L 296.242488 107.966 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #1f1a16" x="492.606" y="84.2139" transform="rotate(-0 492.606 84.2139)">3 short.js</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(492.606 104.73)">beats on the music's</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(492.606 122.118)">bars: on-screen</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(492.606 138.636)">words + spoken line</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 469.494501 105.366 
+Q 475.866528 105.366 480.002488 105.366 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 474.802488 102.766 
+L 480.002488 105.366 
+L 474.802488 107.966 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #1f1a16" x="671.166" y="84.2139" transform="rotate(-0 671.166 84.2139)">4 scenes/*.js</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(671.166 103.445625)">JavaScript that</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(671.166 120.948)">calls the pixel</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #1f1a16" transform="translate(671.166 139.806)">and 3D kit</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 648.054501 105.366 
+Q 654.426528 105.366 658.562488 105.366 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 653.362488 102.766 
+L 658.562488 105.366 
+L 653.362488 107.966 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="137.16" y="178.626" transform="rotate(-0 137.16 178.626)">around every step: 31 skills (method files) · hooks run scanners after each write · a fresh Claude session reviews · I approve spend</text>
+   </g>
+   <g id="text_11">
+    <text style="font-style: italic; font-size: 12.5px; font-family: 'Instrument Sans'; text-anchor: middle; fill: #1f1a16" x="477.54" y="219.018" transform="rotate(-0 477.54 219.018)">below: code only. A frame is a pure function of its time, so the same files give the same frames</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 14px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="126" y="254.774" transform="rotate(-0 126 254.774)">sound and my renderer (steps 5-6); then step 7, the checks: 6 scripts, a reviewer session, me</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #f3efe6" x="135.486" y="286.5699" transform="rotate(-0 135.486 286.5699)">5 sound</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(135.486 306.101625)">ElevenLabs voice,</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(135.486 323.729625)">music, effects;</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(135.486 342.162)">mixer ducks music</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #f3efe6" x="277.776" y="286.5699" transform="rotate(-0 277.776 286.5699)">6a timing.json</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(277.776 305.736)">planner puts each</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(277.776 324.474)">beat on the bars</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 256.895275 316.038 
+Q 262.429382 316.038 265.727422 316.038 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 260.527422 313.438 
+L 265.727422 316.038 
+L 260.527422 318.638 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #f3efe6" x="420.066" y="286.5699" transform="rotate(-0 420.066 286.5699)">6b frame(t)</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(420.066 305.796)">360x640 pixels in</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(420.066 323.789625)">Node workers,</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(420.066 340.872)">lit.js light, sdf.js 3D</text>
+   </g>
+   <g id="patch_18">
+    <path d="M 399.185275 316.038 
+Q 404.719382 316.038 408.017422 316.038 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 402.817422 313.438 
+L 408.017422 316.038 
+L 402.817422 318.638 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #f3efe6" x="562.356" y="286.5699" transform="rotate(-0 562.356 286.5699)">6c x3 + type</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(562.356 305.916)">@napi-rs/canvas:</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(562.356 323.729625)">1080x1920, words</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(562.356 341.676375)">as vector text</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 541.475275 316.038 
+Q 547.009382 316.038 550.307422 316.038 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 545.107422 313.438 
+L 550.307422 316.038 
+L 545.107422 318.638 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11.5px; font-family: 'Geist Mono'; text-anchor: start; fill: #f3efe6" x="704.646" y="286.5699" transform="rotate(-0 704.646 286.5699)">6d ffmpeg</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(704.646 306.906)">the MP4:</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(704.646 323.729625)">1080x1920,</text>
+    <text style="font-size: 12px; font-family: 'Instrument Sans'; fill: #f3efe6" transform="translate(704.646 340.932)">60 fps</text>
+   </g>
+   <g id="patch_20">
+    <path d="M 683.765275 316.038 
+Q 689.299382 316.038 692.597422 316.038 
+" style="fill: none; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 687.397422 313.438 
+L 692.597422 316.038 
+L 687.397422 318.638 
+z
+" style="fill: #1f1a16; stroke: #1f1a16; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 15px; font-family: 'Instrument Sans'; text-anchor: start; fill: #1f1a16" x="114.84" y="21.75" transform="rotate(-0 114.84 21.75)">The Showtime pipeline</text>
+   </g>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 10.5px; font-family: 'Instrument Sans'; fill: #8a8178" transform="translate(7.2 429.66)">Files and tools named as in the repo: films/why-arcade/&lt;slug&gt;/, toolkits/pixel-space/ (runtime, kit/lit.js, kit/sdf.js, render/render.mjs).</text>
+   <text style="font-size: 10.5px; font-family: 'Instrument Sans'; fill: #8a8178" transform="translate(7.2 442.47)">The browser is used only for the preview scrubber. Skill count: ls -d skills/*/.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb7c6fa52d2">
+   <rect x="114.84" y="27.75" width="725.4" height="354.816"/>
+  </clipPath>
+ </defs>
+</svg>

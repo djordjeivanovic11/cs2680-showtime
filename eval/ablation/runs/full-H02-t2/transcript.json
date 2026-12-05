@@ -1,0 +1,138 @@
+{
+ "run_id": "full-H02-t2",
+ "arm": "full",
+ "qid": "H02",
+ "trial": 2,
+ "question": "why do we hiccup?",
+ "category": "S",
+ "title": "why do we hiccup?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "see the *hiccup*?"
+   ],
+   "say": "There. That jump was a breath, cancelled halfway.",
+   "picture": "frame one: a tall glass of water big in front on a kitchen table in chartreuse morning light; behind it, refracted and huge, a woman's face and shoulders; at 0.5 s HIC: her shoulders jump, the water surface leaps into rings, one drop hops over the rim; the square pops with it"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "why do we *do* that?"
+   ],
+   "say": "Annika here, and I rank it the worst breath you own.",
+   "picture": "slow-motion replay through the glass: her shoulders rise again in half speed, the rings spread outward and slosh back; the camera begins its push toward the glass"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "the *diaphragm*"
+   ],
+   "say": "First, the big muscle under your lungs jerks down, hard.",
+   "picture": "the push meets the glass: the water lenses her chest into a lit x-ray; the dome-shaped muscle under the lungs yanks down in one jolt and air rushes in toward the throat (L1)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "vocal cords *shut*"
+   ],
+   "say": "Then the folds in your throat snap shut. The hic is air smacking into them.",
+   "picture": "tilt up the x-ray to the throat: two pale folds slam together; the rising air column hits them and bounces (a ring jumps in the water at the same instant, the sound of the hic) (L2)"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "pull to slam:",
+    "how *long*?"
+   ],
+   "say": "Guess before the clock stops. I guessed a quarter second.",
+   "picture": "the same hic in extreme slow motion: the diaphragm starts to pull (meter starts), the folds swing toward each other; the meter crawls; a riser"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "*35* milliseconds"
+   ],
+   "say": "",
+   "picture": "THE NUMBER: the folds meet; the meter stops on 35 ms; the water freezes mid-ring; the square hops with the thunk and the 'Whaaaat?'; the voice rests (L3)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "at 60 fps: *2 frames*"
+   ],
+   "say": "Ha! Way off. I've spent longer picking a font.",
+   "picture": "the frozen moment splits into a strip of two film frames floating in the water, pull in the first, slam in the second; the woman, still mid-hic behind the glass, blinks (L4, ours)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "good for: *nothing*?"
+   ],
+   "say": "In grown-ups it does nothing. Your throat's shut before the air gets anywhere.",
+   "picture": "TURN 1: back in the x-ray, the air column stops dead at the shut folds; the lungs barely stir; the rings in the water die out (L5)"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "before *birth*"
+   ],
+   "say": "Yet babies do it in the womb, you can watch it on an ultrasound, and they start before they can even swallow.",
+   "picture": "the water darkens to an ultrasound's warm grey grain: a curled fetus jolts in a steady hic rhythm, each jolt sending a ring across the glass (L7)"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "*tadpoles*"
+   ],
+   "say": "My favourite guess: tadpoles pump water over their gills with their airway shut.",
+   "picture": "TURN 2: the camera dives through the surface; the glass is now a duckweed pond in chartreuse light; a tadpole with a face gulps water through its mouth and out past its gills, a tiny flap in its throat shut tight (L8, S2's hypothesis)"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "same pull, same *slam*"
+   ],
+   "say": "Shut tight, so water skips the lungs. It's your hic, underwater.",
+   "picture": "split by the glass wall: inside, the tadpole's pump; outside, refracted, the woman hics; the two jolts land on the same music hit, beat for beat (L8)"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "*CO\u2082* in the air"
+   ],
+   "say": "And the clue: add carbon dioxide, and both of them just stop.",
+   "picture": "fizzy bubbles drift up through the pond (CO2); the tadpole's gill pump slows and stops; through the glass the woman's next hic never comes; the music drops to one held note (L9)"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "probably *left over*"
+   ],
+   "say": "So a hiccup is probably an old tadpole breath, still wired into you.",
+   "picture": "pull back out of the pond through the surface: the glass on the kitchen table again, the tadpole a faint shape inside the water, the woman behind it (L10)"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "or a *burp* helper"
+   ],
+   "say": "One doctor bets it's for burping milky babies. Nobody's proved either one.",
+   "picture": "a small bubble rises from the bottom of the glass and pops at the surface with a tiny burp sound; the woman's eyebrows lift (L11)"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "Hic. Tadpole again.",
+   "picture": "she hics: shoulders jump, the water leaps into rings, the drop hops over the rim; the camera settles exactly on the frame-one view"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay)"
+  }
+ ],
+ "own_sources": "# Ledger: why do we hiccup? (research 2026-12-03)\n\nGrades: A primary paper or data; B peer-reviewed review, hypothesis paper or abstract only; C other. SAFE = ok to print\non screen or say. Facts are in our words, and short quotes are marked. **Ours** marks our own arithmetic. This is a\nhealth-adjacent topic, so the film explains with sources and never advises: no cures, remedies, drugs or \"try this\".\n\n## Sources (all opened 2026-12-03)\n\n- **S1. Howes, D. (2012).** \"Hiccups: a new explanation for the mysterious reflex.\" *BioEssays* 34(6):451-453.\n  DOI 10.1002/bies.201100194, PMID 22377831, PMCID PMC3504071. Full text read at https://pmc.ncbi.nlm.nih.gov/articles/PMC3504071/.\n  Verbatim: \"followed approximately 35 milliseconds later by closure of the glottis\"; \"Once initiated, hiccups usually\n  occur at a rate of 4\u201360 per minute.\"; \"Hiccups are suppressed by elevations in serum carbon dioxide\"; \"seen on\n  ultrasound occurring in the fetus in utero, before swallowing or respiratory reflexes appear\"; \"The hiccup may have\n  evolved to remove air from the stomachs of young suckling mammals.\"; \"There is, as yet, no proof for this hypothesis.\"\n- **S2. Straus, C., Vasilakos, K., Wilson, R. J., Oshima, T., Zelter, M., Derenne, J.-P., Similowski, T., Whitelaw, W. A.\n  (2003).** \"A phylogenetic hypothesis for the origin of hiccough.\" *BioEssays* 25(2):182-188. DOI 10.1002/bies.10224,\n  PMID 12539245. I read the abstract only, through the Europe PMC REST record; the full text needs a subscription.\n  Verbatim pieces: \"Hiccoughs are characterized by glottal closure during inspiration\"; \"They are inhibited when the\n  concentration of inhaled CO(2) is increased\"; \"they can be abolished by the drug baclofen\"; \"leading to the hypothesis\n  that hiccough is the expression of archaic motor patterns\". The abstract ties these features to gill ventilation in\n  amphibians (tadpoles), which shares them.\n- **S3. Kahrilas, P. J., Shi, G. (1997).** \"Why do we hiccup?\" *Gut* 41(5):712-713. DOI 10.1136/gut.41.5.712, PMID 9414986.\n  I confirmed the citation only; the PDF sat behind a browser check. It is used for no claim, and is kept as the classic\n  reference for the reflex.\n- **S4. Dartmouth Undergraduate Journal of Science, \"Why Do We Hiccup?\"** (https://sites.dartmouth.edu/dujs/?p=1372).\n  A secondary source (grade C). It summarises S2: tadpoles keep the glottis shut during gill breathing so that water\n  does not enter the lungs. It only supports the wording of L8. A video is never a source.\n\n## Claims\n\n| # | Claim (as the film uses it) | Number | Source | Grade | Status |\n|---|---|---|---|---|---|\n| L1 | A hiccup begins as a sudden, involuntary pull of the breathing-in muscles, the diaphragm (the big muscle under the lungs) chief among them. | none | S1, S2 (\"during inspiration\") | B | SAFE: b3 \"the big muscle under your lungs jerks down, hard\"; plate `diaphragm` |\n| L2 | The glottis (the vocal folds, the gap in the throat that air passes through) then snaps shut. The \"hic\" sound is that closure stopping the incoming air. | none | S1, S2 (\"glottal closure during inspiration\") | B | SAFE: b4 \"the folds in your throat snap shut. The hic is air smacking into them.\" |\n| L3 | **THE NUMBER:** the glottis closes about **35 milliseconds** after the breathing-in contraction starts. | **35 ms** | S1 (verbatim above) | B (a peer-reviewed paper reporting the measured timing; the original EMG measurement it rests on is not opened here) | SAFE: plate `35 milliseconds`, meter `pull to slam` 35 ms, source cue `howes, bioessays, 2012`. S1 says \"approximately\", so the plate never says \"exactly\" |\n| L4 | **Ours:** at this film's 60 frames a second, 35 ms is about 2 frames (0.035 \u00d7 60 = 2.1). | \u2248 2 frames | arithmetic on L3 | ours | SAFE: plate `at 60 fps: 2 frames` (labelled by its own arithmetic; \"about\" is implied by the 60 fps cue) |\n| L5 | Because the glottis shuts almost at once, a hiccup moves almost no air into the lungs; in adults it has no known use. | none | S1 (no proven function; \"no proof for this hypothesis\"), S2 (closure during inspiration) | B | SAFE as \"in grown-ups it does nothing\"; never claimed as measured airflow |\n| L6 | Hiccups once started usually repeat 4-60 times a minute. | 4-60 / min | S1 | B | NOT ON SCREEN; it sets the hero's hic rhythm in the picture (one hic every 4-5 s, inside the range) and may go in a caption |\n| L7 | Babies hiccup before birth: hiccups are seen on ultrasound in the fetus, before swallowing or breathing reflexes appear. | none | S1 (verbatim above; S1 gives it no citation) | B | SAFE: b9 \"babies do it in the womb, on ultrasound, before they can even swallow.\" No gestational week is claimed (not verified) |\n| L8 | Tadpoles (amphibian larvae) ventilate their gills with a move that closes the glottis while they draw water in, so water does not reach the lungs. | none | S2 abstract (gill ventilation shares glottal closure during inspiration); S4 (the water-out-of-lungs wording) | B + C | SAFE as the film's hypothesis beats b10-b11, always framed as \"my favourite guess\"; never stated as proven |\n| L9 | Raising the carbon dioxide in breathed air suppresses hiccups, and S2 notes the same of the amphibian pattern; baclofen also abolishes hiccups. | none | S2 abstract, S1 (\"suppressed by elevations in serum carbon dioxide\") | B | SAFE: b12 \"add carbon dioxide, and both of them stop.\" Baclofen is NOT used (a drug name reads as advice) |\n| L10 | The leading idea (S2): the hiccup is an archaic motor pattern, a leftover of gill ventilation, kept in mammals perhaps because the circuit was reused (S2 suggests suckling or normal breathing). | none | S2 abstract | B | SAFE: answer b13 \"probably an old tadpole breath, still wired into you.\" \"Probably\" is the hedge |\n| L11 | A rival idea (S1, Howes, a doctor at Queen's University, Ontario): hiccups evolved to get air out of a suckling baby's stomach, like a burp. Unproven, in its author's own words. | none | S1 (verbatim above) | B | SAFE: b14 \"One doctor bets it's for burping milky babies. Nobody's proved either one.\" |\n\n## Do not say\n\n- No cure or remedy (sugar, fright, holding the breath, paper bag) and no \"how to stop hiccups\". The CO2 fact (L9) is\n  told only as evidence for the hypothesis, never as a tip.\n- No record-holder story (it is unsourced here and is the field's default).\n- No gestational week (not verified), no \"exactly 35 ms\", no claim that tadpoles \"hiccup\".\n",
+ "read_from": "beats.json"
+}

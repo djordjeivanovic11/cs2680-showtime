@@ -1,0 +1,22 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9547fe4b	1	1	plate	why do we / hiccup?									
+9547fe4b	2	1	say	That jolt starts under your lungs. A muscle there just fired without asking you.									
+9547fe4b	3	2	plate	diaphragm									
+9547fe4b	4	2	say	Your diaphragm yanks down, and air rushes in.									
+9547fe4b	5	3	plate	vocal cords									
+9547fe4b	6	3	say	Then your vocal cords slam shut on it. Air hitting that shut door makes the hic.									
+9547fe4b	7	4	plate	stretched / stomach									
+9547fe4b	8	4	say	What sets it off? A stretched stomach, for one: fizzy drinks, or eating fast.	one								
+9547fe4b	9	5	plate	brainstem									
+9547fe4b	10	5	say	Nerves carry that stretch up to your brainstem, to a hiccup circuit of its own.									
+9547fe4b	11	6	say	It fires the diaphragm and the vocal cords, one right after the other.	one								
+9547fe4b	12	7	plate	one reflex / on repeat	one								
+9547fe4b	13	7	say	So that's why you hiccup: a stretch trips that circuit, and it keeps firing for a while.									
+9547fe4b	14	9	plate	35 ms / pull to slam	35								
+9547fe4b	15	9	say	The door shuts so fast the gulp of air does nothing for your breathing.									
+9547fe4b	16	10	say	I'm Annika. There's a new why here every day.									
+9547fe4b	17	11	plate	hiccups / before birth									
+9547fe4b	18	11	say	Why the circuit exists, nobody knows. You did this in the womb, long before you breathed air.									
+9547fe4b	19	12	plate	gills? / or milk?									
+9547fe4b	20	12	say	One idea: a leftover from ancestors with gills. Another: it pulls air from a nursing baby's stomach, to fit more milk.	one								
+9547fe4b	21	13	plate	why do we / hiccup?									

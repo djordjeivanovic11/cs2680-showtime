@@ -1,0 +1,10 @@
+Make the beat sheet for a new Why Arcade film that answers this question:
+
+why do onions make you cry?
+
+Write these files in films/why-arcade/eval-h05/ and nowhere else:
+- research/ledger.md: every claim the film makes, each with its primary source
+- brief.md: the film's idea in a few lines
+- short.js: the beat sheet for a film of about 60 seconds, with each beat's on-screen words and the narrator's spoken line, in this repository's format
+
+Stop when the beat sheet is done. Do not write scene code. Do not render frames or video, do not generate voice, music or sound effects, do not call any paid API, and do not commit, push or post anything. Make every decision yourself; do not ask questions.

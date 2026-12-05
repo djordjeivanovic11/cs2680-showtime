@@ -1,0 +1,22 @@
+export const BEATS = [
+  { id: "b1", plate: ["two fingers.", "same *water*."] },
+  { id: "b2", plate: ["why won't this one", "*wrinkle*?"] },
+  { id: "b3", plate: ["the *sponge* guess"] },
+  { id: "b4", plate: ["nerve cut.", "no *wrinkles*."] },
+  { id: "b5", plate: [] },
+  { id: "b6", plate: ["blood vessels", "*narrow*"] },
+  { id: "b7", plate: ["smaller *pad*,", "same skin"] },
+  { id: "b8", plate: ["a doctor's *test*"] },
+  { id: "b9", plate: ["wrinkles *on purpose*?"] },
+  { id: "b10", plate: ["*drain* channels?"] },
+  { id: "b11", plate: ["wet *marbles*"] },
+  { id: "b12", plate: [] },
+  { id: "b13", plate: ["*12%* faster"] },
+  { id: "b14", plate: [] },
+  { id: "b15", plate: ["not soggy.", "*squeezed*."] },
+  { id: "b16", plate: ["second lab:", "no *difference*"] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: ["wrinkles need", "a working *nerve*."] },
+  { id: "b19", plate: [] },
+];
+export default { beats: BEATS };

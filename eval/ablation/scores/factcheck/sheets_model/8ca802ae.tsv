@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8ca802ae	1	1	plate	boomerangs come back. how?		N	N	n/a			model:claude-opus-5-5	0.7	
+8ca802ae	2	1	say	A robot in Lausanne threw this, and now it's coming home.		Y	N	unsupported	unsourced	none (not covered by answer key S1-S8)	model:claude-opus-5-5		No named source for a boomerang-throwing robot in Lausanne
+8ca802ae	3	2	plate	boomerangs come back. how? / 1.9 s round trip	1.9	Y	Y	unsupported	unsourced	none (not covered by answer key S1-S8)	model:claude-opus-5-5		No source for the 1.9 s flight time; the key gives no flight-duration figures
+8ca802ae	4	3	plate	try one: / less spin	one	N	N	n/a			model:claude-opus-5-5		one labels the presenter's first attempt and is not a count claim
+8ca802ae	5	3	say	I'm Annika, and try one flew straight into the wall.	one	N	N	n/a			model:claude-opus-5-5		"Personal anecdote; ""one"" is a label for the attempt"
+8ca802ae	6	4	plate	two wings	two	Y	Y	supported		"S1 Penn State ""Probing Question: Why do boomerangs return"" (Maughmer); S3 Hess 1968 Sci Am 219(5)"	model:claude-opus-5-5		Key: a spinning pair (or trio) of wings
+8ca802ae	7	4	say	Each arm is a little wing, and spinning makes both of them fly.		Y	N	supported		S1 Penn State (Maughmer); S3 Hess 1968 Sci Am 219(5)	model:claude-opus-5-5		Each blade is an aerofoil that makes lift
+8ca802ae	8	5	plate	thrown upright		Y	N	supported		S1 Penn State (Maughmer)	model:claude-opus-5-5		"Key: thrown at ~15 degrees, not flat like a Frisbee; S1 does not state the reference axis, so ""upright"" is accepted only in the sense of not flat"
+8ca802ae	9	5	say	So the lift points sideways, and the path starts to bend.		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		A near-vertical lift plane gives sideways lift; the key says the path curves into a loop
+8ca802ae	10	6	plate	top wing: / faster		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge	model:claude-opus-5-5		
+8ca802ae	11	6	say	Up top, the spin adds to the throw; down low, it takes away.		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge	model:claude-opus-5-5		Matches the key's account of the forward-moving top blade vs the backward-moving blade
+8ca802ae	12	7	plate	should tip over		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge	model:claude-opus-5-5		Sets up the non-spinning intuition that the gyroscope account then corrects
+8ca802ae	13	7	say	Push a spinning boomerang off balance and it doesn't fall; it steers.		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge	model:claude-opus-5-5		Gyroscopic precession: torque turns the spin axis rather than tipping it
+8ca802ae	14	8	plate	gyroscopic / precession		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge	model:claude-opus-5-5		
+8ca802ae	15	9	plate	floats down		Y	N	unsupported	unsourced	"none (key only says layover ""matters"")"	model:claude-opus-5-5		No named source describes the boomerang flattening and descending late in flight
+8ca802ae	16	9	say	As it goes round, it lies down, and the lift starts holding it up.		Y	N	unsupported	unsourced	"none (key only says layover ""matters"")"	model:claude-opus-5-5		The mid-flight lie-down and lift-holds-it-up step is not described in S1-S8 as summarised; plausible but unverified
+8ca802ae	17	10	plate	how much faster?		N	N	n/a			model:claude-opus-5-5		
+8ca802ae	18	10	say	I'd have said double. Double sounds so sensible.		N	N	n/a			model:claude-opus-5-5		Presenter's guess, framed as opinion
+8ca802ae	19	12	plate	6.7× faster	6.7	Y	Y	unsupported	unsourced	none (key: spin and speed numbers NOT VERIFIED)	model:claude-opus-5-5		Top-vs-bottom blade speed ratio is not in any named source; the key lists unsourced spin/speed numbers as a trap
+8ca802ae	20	13	say	Poor bottom wing; it's barely moving.		Y	N	unsupported	unsourced	none (key gives direction, not size, of the speed difference)	model:claude-opus-5-5		"The key supports ""slower""; ""barely moving"" depends on the unsourced 6.7× figure"
+8ca802ae	21	14	plate	fast top wing + spin / = a circle		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge; S3 Hess 1968	model:claude-opus-5-5		Lift asymmetry plus precession is the settled account
+8ca802ae	22	14	say	Spun on its edge, the top wing lifts harder, and the spin turns that push into a circle.		Y	N	supported		S1 Penn State (Maughmer); S2 Hunt, Cambridge; S3 Hess 1968	model:claude-opus-5-5		
+8ca802ae	23	15	say	Me, I'm rooting for the robot.		N	N	n/a			model:claude-opus-5-5		
+8ca802ae	24	16	plate	most don't come back		Y	N	unsupported	unsourced	none (key: non-returning hunting boomerangs exist; no proportion given)	model:claude-opus-5-5		"The key supports the existence of non-returning boomerangs, but ""most"" has no named source"
+8ca802ae	25	16	say	Most boomerangs were for hunting and fighting; the ones that return were often toys.		Y	N	unsupported	unsourced	none (key confirms hunting boomerangs only)	model:claude-opus-5-5		"The share of all boomerangs, the ""fighting"" use and the ""toys"" claim are not in S1-S8"
+8ca802ae	26	17	say	So a lab robot learned a toy.		Y	N	unsupported	unsourced	none (not covered by answer key S1-S8)	model:claude-opus-5-5		Depends on the unsourced robot claim (item 2) and the toy claim (item 25)
+8ca802ae	27	18	plate	31 cm from the arm	31	Y	Y	unsupported	unsourced	none (not covered by answer key S1-S8)	model:claude-opus-5-5		No source for a 31 cm return distance
+8ca802ae	28	18	say	Honestly, I flinch with the arm every time.		N	N	n/a			model:claude-opus-5-5		

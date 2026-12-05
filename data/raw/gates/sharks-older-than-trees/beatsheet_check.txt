@@ -1,0 +1,23 @@
+# Beat sheet: are sharks older than trees?
+
+14 beats · 67.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.60 (11) | are sharks older / than *trees?* |  | frame one: a split shot at the waterline. Above: a bare rocky shore under an ochre sky, low green plants and not one tree. Below: a shark with a face glides in over bare rock, looks at us and blinks |
+| b2 | 6.60 | 4.80 (8) |  |  | the wrong idea: the same shore today; the lens tilts up from the shark to a tall forest standing over the water; the meter reads 0 |
+| b3 | 11.40 | 4.20 (7) | deeper is / *older* |  | turn 1: the shark tips over and dives down a drowned cliff of rock layers; the live number runs with the depth; label 'layers not to scale' |
+| b4 | 15.60 | 5.40 (9) |  |  | the dive stops at a dark layer with fossil stumps and roots in it; a flag on its ledge: 'first forests, 393 to 383'; the shark looks at it |
+| b5 | 21.00 | 3.00 (5) |  |  | a window into that time: the split shot again, strange first trees with drooping fronds on the shore, the shark swimming past under them; label 'reconstruction' |
+| b6 | 24.00 | 3.60 (6) |  |  | back on the cliff: the shark dives on past the forest layer, the number climbing past 400 |
+| b7 | 27.60 | 4.20 (7) | *409* million / years |  | the number: a pale slab with a shark fossil in it, skull, jaws with teeth, fin spines; it lights as the number lands on 409; the shark stares; the voice rests |
+| b8 | 31.80 | 7.20 (12) | before any / *tree* |  | close on the fossil's jaws, the teeth glinting, label 'doliodus problematicus, new brunswick'; then the lens pulls back to hold both flags, the gap between them marked '16 million years' |
+| b9 | 39.00 | 6.00 (10) |  |  | deeper again: a dark layer where tiny scales glint; flag 'shark-like scales, perhaps 455'; the shark squints at them |
+| b10 | 45.00 | 3.00 (5) |  |  | the shark turns its nose up and races back up the cliff, layers streaking past, the number falling to 100 |
+| b11 | 48.00 | 7.80 (13) | saturn's *rings* |  | turn 2: the split shot at night, Saturn hanging over the dark shore with no rings; as the number falls from 100 to 10 the rings sweep out round it; the shark looks up from under the water; label 'not to scale' |
+| b12 | 55.80 | 6.00 (10) | first sharks, / then *trees* |  | the send line: today's forest shore in daylight, the shark close and pleased under it |
+| b13 | 61.80 | 1.80 (3) |  |  | the forest is gone: the bare shore of frame one, the shark gliding in again (the loop) |
+| b14 | 63.60 | 3.60 (6) |  |  | close (overlay) on frame one |
+
+No plate problems.
+

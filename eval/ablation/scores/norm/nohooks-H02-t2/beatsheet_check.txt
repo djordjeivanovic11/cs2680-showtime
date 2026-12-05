@@ -1,0 +1,25 @@
+# Beat sheet: why do we hiccup?
+
+16 beats · 64.09 s · 88 BPM (0.682 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.77 (7) | hiccups: / what are they *for*? |  | frame one (C12, staged): a kitchen windowsill in cool morning light through pond-green glass; in the left two-thirds a jam jar of greenish water with one fat tadpole hanging mid-water, side-on, big round eye; behind it, slightly soft, a boy of about nine with his chin on his folded arms on the sill (no hands visible), mid-hiccup: shoulders jolt up, eyes pop; on the SAME frame the tadpole's throat pumps and a bubble line shivers. The promise reads muted in 1 s: a hiccup and a tadpole, linked. At 0.5 s the square pops; the camera holds locked (the jolts are the motion); at 1.6 s and 2.9 s the pair hics again in sync, each with a 'hic' transient and a ripple in the jar |
+| b2 | 4.77 | 4.77 (7) |  |  | push-in past the jar to the boy's neck and chest; a Bayer dither opens an x-ray through his pyjama top: two lungs, and under them the dome of the diaphragm; on the next hic the dome jerks DOWN hard and air streaks in through the throat; label 'diaphragm' (C1) |
+| b3 | 9.54 | 4.09 (6) | breathe in, / door *shut*. |  | tilt up the x-ray to the throat: the two vocal cords seen from above as a pale V; the in-rushing air streaks reach them and the V snaps shut on 'slam' with a hard 'hic' transient; the air streaks pile up against the closed cords; label 'vocal cords' (C2) |
+| b4 | 13.64 | 4.77 (7) | gulp to slam: / how *long*? |  | the guess (her hello, 'by the way' shape, at about 12 s; her wrong guess is the uncited figure on popular pages, ledger S-note): the x-ray holds; a pocket-watch-style dial appears beside the throat (vector) with a pencil wedge sketched at a quarter turn labelled '0.25 s?'; the meter shows '???' |
+| b5 | 18.41 | 1.36 (2) |  |  | the held look, no voice: the x-ray becomes a strip of film frames sliding up the screen in slow motion, one frame per diaphragm position: the dome dropping, dropping, the cords still open; the music drops out |
+| b6 | 19.77 | 3.41 (5) | *35* ms / gulp to slam |  | THE NUMBER (C3): the film strip stops; the cords close on the strip's third frame; the meter rolls 0 to 35 in slow motion and the square hops; the '0.25 s?' wedge on the dial is struck through; the voice rests |
+| b7 | 23.18 | 2.73 (4) |  |  | her reaction, arithmetic shape (C4, ours: 0.035 s x 60 fps = 2.1 frames): the strip pulls back to show its sprocket edge; exactly two frames light up between 'gulp' and 'slam'; label '2 frames' |
+| b8 | 25.91 | 4.09 (6) | air in. / door shut. *why*? |  | turn 1 (C5): back in the throat x-ray, the air streaks bunch against the shut cords and fizzle; almost none reach the lungs, which barely inflate; camera eases out of the neck to the boy, who hics again, unimpressed |
+| b9 | 30.00 | 4.09 (6) | hiccups / in the *womb* |  | (C6) the condensation on the window pane draws itself into a soft womb silhouette with a curled baby inside (simple, no face detail), lit from behind by the morning sun; the little body jolts, a hiccup; no air, only fluid around it; label 'no air yet' |
+| b10 | 34.09 | 5.46 (8) | a tadpole / breathes like *this* |  | turn 2 (C7): the camera slides along the sill into the jar; an x-ray through the glass: the tadpole gulps water, a tiny glottis snaps shut ahead of its lung buds, and the water streams out over the gill slits in a fan of bubbles; label 'gills'; the tadpole looks at camera, pleased with itself |
+| b11 | 39.55 | 4.77 (7) | an old / gill *breath* |  | THE ANSWER (C8): the signature match cut: split by the jar's glass edge, the tadpole's glottis and the boy's vocal cords close on the SAME frame, one 'hic'; label 'best guess' small and clear |
+| b12 | 44.32 | 4.77 (7) |  |  | the honest shrug (C9): the window's womb drawing re-forms as a nursing baby's silhouette with a little bubble rising out of its tummy; label 'or: a burp for milk?'; the tadpole, in the jar below, gives the bubble a look |
+| b13 | 49.09 | 2.73 (4) |  |  | the follow line (true of the channel: unproven ideas are labelled as guesses): the two labels 'best guess' and 'or: a burp for milk?' hang side by side on the pane like two notes; the square sits between them, level |
+| b14 | 51.82 | 6.82 (10) |  |  | the leak (C10 sourced; C11 ours, 'may'): the boy fills his cheeks and holds his breath, eyes crossed with effort; label 'more CO2: fewer hics'; the tadpole hangs still; no hic comes... for a beat |
+| b15 | 58.64 | 4.09 (6) |  |  | the boy lets the breath out, and HICS; the tadpole gulps on the same frame; the camera settles back to the frame-one framing (jar left two-thirds, boy soft behind), so the last frame matches frame one within 6/255 and the loop replays the sync as new |
+| b16 | 62.73 | 1.36 (2) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+No plate problems.
+

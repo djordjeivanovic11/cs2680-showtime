@@ -1,0 +1,1 @@
+{"slug":"owl-head-270","frames_drawn":60,"warmup":2,"frame_count":4320,"fps":60,"canvas":"360x640","overlay":true,"load_ms":23.3,"mean_ms":8745.86,"median_ms":3561.07,"p90_ms":22685.08,"max_ms":74064.21,"min_ms":427.8,"machine":"Apple M2 Max","cores":12,"node":"v20.19.4"}

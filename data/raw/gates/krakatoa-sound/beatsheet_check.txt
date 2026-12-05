@@ -1,0 +1,21 @@
+# Beat sheet: how loud was the loudest sound ever?
+
+12 beats · 67.50 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.08 (14) | how loud was the / *loudest sound* ever? |  | frame one: dusk on a small island in a storm, a police chief in a white helmet with a lantern on the shore; a pale ring crosses the sky from the east and he turns his head to it; cut closer on his face, listening |
+| b2 | 8.08 | 5.77 (10) |  |  | close on the chief: a second report, the lantern flame ducks, he looks east and frowns; cut wide from behind him: the empty sea he is looking at, no ship on it (label: rodrigues island) |
+| b3 | 13.85 | 4.62 (8) |  |  | the camera cranes up off the shore until the island is a lit dot on the ocean seen from orbit, a dotted line running away to the east |
+| b4 | 18.46 | 4.62 (8) |  |  | riding east along the dotted line high over the sea while the number runs down; an atoll passes below with its own small ring of sound (label: diego garcia) |
+| b5 | 23.08 | 6.35 (11) |  |  | the line ends between two big islands at a small glowing point under a tall plume, seen from far above; the number reaches 0 (label: krakatoa) |
+| b6 | 29.42 | 4.04 (7) |  |  | a ring leaves the point and spreads west over the ocean; the camera pulls back with it as the number climbs and the ring reaches the island's dot |
+| b7 | 33.46 | 5.77 (10) | heard *4,776 km* away |  | the number lands on the chief: the ring passes over him on the shore, the lantern flame ducks, the square's hop; then the whole path from the volcano to the island lit across the ocean |
+| b8 | 39.23 | 4.62 (8) |  |  | the globe turns to the Atlantic: the same length of line drawn from one city's light to another (labels: boston, dublin) |
+| b9 | 43.85 | 8.08 (14) |  |  | back over the Indian Ocean from farther out: the patch where it was heard glows round the volcano, pins lighting at its edge (label: heard here) |
+| b10 | 51.92 | 7.50 (13) |  |  | the whole globe: the ring runs on round it and crosses a pin at greenwich, out and back; cut to a recording barometer on a desk, a clerk watching its pen kick at each pass; the number counts the passages to 7 (labels: greenwich, reconstruction) |
+| b11 | 59.42 | 4.04 (7) |  |  | the shore again in calmer light: the chief lowers the lantern and looks at the quiet sea |
+| b12 | 63.46 | 4.04 (7) | how loud was the / *loudest sound* ever? |  | the opening shot again: dusk, the storm, the ring arriving, so the last frame is frame one |
+
+No plate problems.
+

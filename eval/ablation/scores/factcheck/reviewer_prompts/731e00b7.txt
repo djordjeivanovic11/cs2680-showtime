@@ -1,0 +1,34 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+731e00b7	1	1	plate	a whole onion: / 0 tear gas	0								
+731e00b7	2	1	say	Then why do I always cry over these?									
+731e00b7	3	2	say	I'm Annika, and I took that personally.									
+731e00b7	4	3	plate	sulfur · enzyme									
+731e00b7	5	3	say	Each cell keeps two things apart. Your knife smashes them together.	two								
+731e00b7	6	4	say	The enzyme turns the sulfur into a shaky new acid.									
+731e00b7	7	5	say	Everyone thought that acid did the rest alone.									
+731e00b7	8	6	plate	enzyme #2 / 2002	2 2002								
+731e00b7	9	6	say	Then a Japanese curry company caught a second enzyme. Curry people. Motive.									
+731e00b7	10	7	plate	c3h6os									
+731e00b7	11	7	say	It folds that acid into the tear molecule: syn-propanethial S-oxide. I practised that.									
+731e00b7	12	8	say	It evaporates up into your eyes, nerves there flag it, and tears rush in to rinse it off.									
+731e00b7	13	9	say	Now take that enzyme away.									
+731e00b7	14	10	say	A New Zealand lab turned its gene down. My bet: ten times less.	ten								
+731e00b7	15	11	plate	up to 1,544× less / tear enzyme	1544								
+731e00b7	16	12	say	Oh, come on. Off by a little. Somebody counted right down to the four.	four								
+731e00b7	17	13	say	Cut those, and barely any tear gas comes off. Lab onions only, sadly.									
+731e00b7	18	14	say	An onion isn't storing tears for you. It builds the tear gas fresh, every single cut.									
+

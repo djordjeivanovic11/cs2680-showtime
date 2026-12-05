@@ -1,0 +1,116 @@
+{
+ "run_id": "full-H05-t2",
+ "arm": "full",
+ "qid": "H05",
+ "trial": 2,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "why do onions make you cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "a whole onion:",
+    "*0* tear gas"
+   ],
+   "say": "Then why do I always cry over these?",
+   "picture": "frame one: a big golden onion with a deadpan face sits on a pale wooden board at the bottom of the frame; at the very top, filling the sky, one huge human eye looks down at it; a knife hangs between them, already sliding down; the live number beside the square reads 0 ('tear gas'); at 0.5 s the knife's shadow crosses the onion's face and it doesn't blink"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "I'm Annika, and I took that personally.",
+   "picture": "the eye squints at the onion; the onion stares back, dry; cut close on the knife edge glinting as it drops"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "sulfur \u00b7 enzyme"
+   ],
+   "say": "Each cell keeps two things apart. Your knife smashes them together.",
+   "picture": "the knife bites in; cut inside the onion's skin: a wall of glassy pixel cells, each with a gold speck (sulfur) and a blue speck (enzyme) in separate pockets, labelled once; the blade comes down through the row and the pockets burst into each other"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "The enzyme turns the sulfur into a shaky new acid.",
+   "picture": "close: a blue enzyme clamps a gold sulfur speck and snips it; out wobbles a small jittery shape (the acid), trembling in place; the meter ticks off 0 for the first time"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Everyone thought that acid did the rest alone.",
+   "picture": "TURN 1 SET-UP: the jittery acid sits alone on a cell floor; a faded old-textbook arrow draws itself from it straight up toward the eye, then stalls; the acid just shakes"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "*enzyme #2*",
+    "2002"
+   ],
+   "say": "Then a Japanese curry company caught a second enzyme. Curry people. Motive.",
+   "picture": "TURN 1: a second, rose-coloured enzyme slides in from the dark and grabs the acid; a curry-yellow beam of lab light sweeps across it like a torch finding a culprit; tiny steam curls (curry) at the frame edge"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "c3h6os"
+   ],
+   "say": "It folds that acid into the tear molecule: syn-propanethial S-oxide. I practised that.",
+   "picture": "close: the rose enzyme folds the jittery acid into a neat small molecule with a bright yellow tail; it pops free and glows; the meter climbs 0 to 100 ('tear gas %', drawn) as molecules start popping out across the cut face"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "It evaporates up into your eyes, nerves there flag it, and tears rush in to rinse it off.",
+   "picture": "SIGNATURE: the camera rides one tear molecule straight up the frame, a long crane from the board through the warm kitchen air to the huge eye at the top; molecules land on the glossy surface, a fine nerve flickers under it, and the lower lid wells and spills one fat tear; below, the onion watches, dry-eyed"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "Now take that enzyme away.",
+   "picture": "TURN 2: back down at the board: beside our onion, a second golden onion rolls in, identical except for a small lab tag on its root; the rose enzyme flickers out inside it"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "A New Zealand lab turned its gene down. My bet: ten times less.",
+   "picture": "the meter relabels to 'tear enzyme' and reads 1,544 as a tall stack of tiny rose pixels beside the lab onion; on 'ten times' a pencil line marks one tenth of the stack; the stack starts to fall"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "up to *1,544\u00d7* less",
+    "tear enzyme"
+   ],
+   "say": "",
+   "picture": "the number lands: the stack collapses past the pencil line all the way to one rose pixel; the meter hits 1; the square hops with 'Whaaaat?'; the eye above opens wide, dry"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Oh, come on. Off by a little. Somebody counted right down to the four.",
+   "picture": "close on the meter's last digit as the 1,544 flashes once on the plate; the single rose pixel hums alone in the lab onion"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "Cut those, and barely any tear gas comes off. Lab onions only, sadly.",
+   "picture": "the knife slices the lab onion: a thin wisp, a few molecules, drifts up and fizzles halfway; the eye stays dry; the lab onion is wheeled off on a little lab tray behind glass"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "An onion isn't storing tears for you. It builds the tear gas fresh, every single cut.",
+   "picture": "our onion alone again, half cut, deadpan, a steady column of yellow-tailed molecules rising from it to the eye at the top, which wells up again; slow push in on the onion's dry face"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): the cut halves pull back together into the whole onion, the meter falls to 0, the knife rises back to its frame-one place: the opening frame"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h05 (why do onions make you cry?)\n\nUpdated: 2026-12-03, at beat-sheet draft. No video was used as a source.\n\nGrades: **A** primary (the paper itself); **B** reputable secondary (a named science outlet, the prize's own\norganiser, a company's own site); **C** other. SAFE = ok to show or say as written under \"Film use\".\n**VERIFY** = read in a search abstract or summary only on 2026-12-03; must be checked against the full text before\nthe beat sheet locks. Arithmetic on ledger numbers is labelled **ours**.\n\n## Sources\n\n- **S1** Imai S, Tsuge N, Tomotake M, Nagatome Y, Sawada H, Nagata T, Kumagai H. \"An onion enzyme that makes the\n  eyes water.\" *Nature* 419, 685 (2002). https://www.nature.com/articles/419685a\n- **S2** Eady CC, Kamoi T, Kato M, Porter NG, Davis S, Shaw M, Kamoi A, Imai S. \"Silencing onion lachrymatory factor\n  synthase causes a significant change in the sulfur secondary metabolite profile.\" *Plant Physiology* 147(4),\n  2096-2106 (2008). https://pmc.ncbi.nlm.nih.gov/articles/PMC2492635\n- **S3** Improbable Research (organiser of the Ig Nobel Prizes), \"Interview with the tearless-onion inventors\",\n  28 Oct 2015. https://improbable.com/2015/10/28/interview-with-the-tearless-onion-inventors/ ; Ig Nobel 2013\n  coverage: https://phys.org/news/2013-09-ig-nobel-prizes-onions-enya.html\n- **S4** Belmonte C, Acosta MC, Gallar J. \"Neural basis of sensation in intact and injured corneas.\"\n  *Experimental Eye Research* 78(3), 513-525 (2004). (Corneal sensory nerves respond to chemical irritants and\n  drive reflex tearing.) VERIFY citation details.\n- **S5** House Foods Group, corporate site, https://housefoods-group.com/ (the company's curry roux lines, e.g.\n  Vermont Curry, Java Curry). VERIFY.\n- **S6** Scientific American blog, \"IgNobels 2013: The Tearless Onion\", Sept 2013.\n  https://www.scientificamerican.com/blog/scicurious-brain/ignobels-2013-the-tearless-onion/ (secondary; used to\n  find claims only).\n\n## Lines\n\n| ID | Claim | Source | Grade | Film use | Status |\n|---|---|---|---|---|---|\n| L1 | An intact onion does not contain the tear-making compound (the lachrymatory factor, LF); LF forms only when the tissue is damaged. | S1 (LF is produced \"when onion tissue is disrupted\"); S2 intro | A | b1 \"holds no tear gas. Not a drop.\"; meter 0 at frame one | SAFE |\n| L2 | In each onion cell the enzyme alliinase and its sulfur substrate (1-propenyl cysteine sulfoxide, isoalliin) are kept in separate compartments; cutting breaks the cells and lets them mix. | S2 intro; S1 | A | b3 \"keeps two things apart. Your knife smashes them together.\"; plate \"sulfur \u00b7 enzyme\" | SAFE |\n| L3 | Alliinase turns the sulfur compound into 1-propenylsulfenic acid, a short-lived, reactive compound. | S1; S2 | A | b4 \"a shaky new acid\" (\"shaky\" = unstable, reactive) | SAFE |\n| L4 | Before 2002 the LF was thought to form from that acid spontaneously, with alliinase as the only enzyme. | S1 (abstract: previously \"thought to be produced spontaneously\" / by alliinase alone) | A | b5 \"Everyone thought that acid did the rest alone.\" | SAFE |\n| L5 | Imai et al. (2002) found a second enzyme, lachrymatory factor synthase (LFS), which converts the acid into the LF. | S1 | A | b6 plate \"enzyme #2 \u00b7 2002\"; b7 | SAFE |\n| L6 | Imai and colleagues worked at House Foods Corporation, a Japanese food company; House Foods' best-known products are curry roux. | S1 author affiliations; S3; S5 | A (affiliation), B (curry) | b6 \"a Japanese curry company\" | VERIFY curry line on S5 |\n| L7 | The LF is (Z)-propanethial S-oxide, \"syn-propanethial S-oxide\", formula C3H6OS. | S1; S2 | A | b7 voice says the name; plate \"c3h6os\" | SAFE |\n| L8 | The LF is volatile: it evaporates from the cut surface and reaches the eyes as a vapour. | S1 (\"volatile\"); S2 | A | b8 \"It evaporates up into your eyes\" | SAFE |\n| L9 | Sensory nerves in the cornea respond to chemical irritants and trigger reflex tearing, which dilutes and washes the irritant away. | S4 | A | b8 \"nerves there flag it, and tears rush in to rinse it\" | VERIFY S4 page |\n| L10 | Eady et al. (2008), at New Zealand's Crop & Food Research with House Foods, silenced the LFS gene in onion plants (RNA interference). | S2 | A | b10 \"A New Zealand lab turned its gene down.\" | SAFE |\n| L11 | **The number:** LFS activity in the silenced onions fell by **up to 1,544-fold** (best line), and wounded bulbs produced significantly less LF. | S2 abstract | A | b11 plate \"up to 1,544\u00d7 less / tear enzyme\"; src \"eady et al., 2008 \u00b7 lab onions\" | VERIFY in full text (read in a search summary of the abstract) |\n| L12 | The silenced onions' sulfur went into other compounds instead (a \"significant change in the sulfur secondary metabolite profile\"). | S2 title and abstract | A | caption only (cut from the film) | SAFE |\n| L13 | The silenced onions are genetically engineered lab plants and are not sold as food. | S2; S6 | A/B | b13 \"Lab onions only, sadly.\" | SAFE |\n| L14 | Imai's team won the 2013 Ig Nobel Prize in Chemistry for the LFS discovery, presented at Harvard. | S3 | B | caption only (cut from the film) | SAFE |\n\n## Drawn, not measured\n\n- The meter's \"tear gas %\" is a drawn index: 0 in the whole onion (L1, true), 100 = what a normal cut onion releases\n  (a definition, not a measurement). It is labelled as a picture of L1 and L8, never as data.\n- In b10-b11 the meter relabels to \"tear enzyme\" and counts 1,544 down to 1: a picture of L11's ratio (normal LFS\n  activity relative to the best silenced line = 1). **ours**: the ratio framing only; the figure is S2's.\n- The eye at the top of the frame and the onion at the bottom are one vertical picture; no distance is claimed.\n\n## Not used (and why)\n\n- \"Onion gas plus the water in your eye makes sulfuric acid\": common in the field, no primary source found; never said.\n- Chill the onion / cut under water / a sharp knife: kitchen tips, no exact sourced number; out.\n- TRPA1 as the named receptor: plausible, not sourced here; the film says \"nerves\" only.\n",
+ "read_from": "beats.json"
+}

@@ -1,0 +1,21 @@
+# Beat sheet: how does an eel make 860 volts?
+
+12 beats · 70.80 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | how does / an eel make / *860* volts? |  | frame one (a reconstruction in the river, labelled as drawn; the reading itself was taken out of water): the eel's face in sunlit river water, charge glowing under its skin, the voltmeter behind with its needle at the record; it fires, current loops out through the water and the needle kicks; cut to the whole animal from above (label: drawn · measured out of water) |
+| b2 | 6.00 | 7.20 (12) |  |  | the skin opens from behind the head to the tail, the camera travelling with the cut; cut to the whole opened flank from above (label: electric organs) |
+| b3 | 13.20 | 6.60 (11) |  |  | darker water under the bank: macro on the stack of pale flat cells; cut to a look down the row, one cell picked out (label: electrocyte) |
+| b4 | 19.80 | 6.00 (10) |  |  | the number drops to zero and starts again: single cells light one by one, 0.15 volts each (1 cell, 2 cells ...); cut wider, where each drawn plate stands for about 200 cells: a short lit run against the whole stack, about 800 cells, 120 volts |
+| b5 | 25.80 | 6.60 (11) |  |  | current loops out of the head end, through the dark water and back in at the tail; cut to the same from straight above |
+| b6 | 32.40 | 4.80 (8) |  |  | back in the sunlit shallows, a spark of nerve signal starts behind the eyes; cut to it running the body, each cell answering (label: nerve signal) |
+| b7 | 37.20 | 5.40 (9) |  |  | every cell at once: the water flashes white-gold, every current loop lights round the eel together, fish roll over, 650; cut to the face in the afterglow |
+| b8 | 42.60 | 5.40 (9) |  |  | dusk water, the darkest of the film: the number falls to about 10 volts, bright rings widen from the eel; cut closer as each ring lights the small fish ahead |
+| b9 | 48.00 | 3.60 (6) |  |  | beside the opened stack as the cells light from the head end all the way to the tail and the number climbs |
+| b10 | 51.60 | 7.20 (12) | *860* volts / the record |  | the number lands and the voice rests: the whole eel from above discharging, the biggest flash of the film, every current loop lit, needle pinned; then the dial close with its needle at the record, the eel nosing round it, as the voice says how the reading was taken (label: measured out of water) |
+| b11 | 58.80 | 8.40 (14) |  |  | a slab of house wall with a socket on the riverbed, the meter wired to it; the eel swims up nose to nose (labels: 860 V, 120 V); cut wide as it gives one pulse, a blink long |
+| b12 | 67.20 | 3.60 (6) | how does / an eel make / *860* volts? |  | the opening shot again: the eel glides back to its mark, so the last frame is frame one |
+
+No plate problems.
+

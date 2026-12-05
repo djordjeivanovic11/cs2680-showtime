@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8bd73d66	1	1	plate	traffic jam, / nothing ahead?		N	N	n/a			model:claude-opus-5-5	0.8	
+8bd73d66	2	1	say	Nobody crashed, no roadworks, nobody's even merging.		Y	N	supported		Sugiyama et al. 2008, Traffic jams without bottlenecks, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	3	2	plate	the jam drives / backwards		Y	N	supported		Tadaki et al. 2013, Phase transition in traffic jam experiment on a circuit, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+8bd73d66	4	2	say	Annika, hi. Watch the red.		N	N	n/a			model:claude-opus-5-5		
+8bd73d66	5	3	say	Every car gets through it, and the jam just grabs whoever's next in line.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+8bd73d66	6	4	plate	22 cars, a circle, / no obstacles	22	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	7	4	say	Physicists in Japan did it on purpose: everyone told to hold thirty.	thirty	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		Source gives 30 km/h; script gives no unit, so viewers may hear mph.
+8bd73d66	8	5	plate	one tiny slowdown	one	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	9	5	say	Then somebody eases off. Barely a blink.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	10	6	plate	it grows		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	11	6	say	The driver behind brakes a bit harder, and the next, harder still.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	12	7	say	A few cars back, someone stops dead behind nothing at all.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+8bd73d66	13	8	plate	meet the culprit		N	N	n/a			model:claude-opus-5-5		
+8bd73d66	14	8	say	On a circle, your own jam comes round to collect you.		Y	N	supported		Tadaki et al. 2013, New J Phys 15:103034, doi:10.1088/1367-2630/15/10/103034	model:claude-opus-5-5		
+8bd73d66	15	9	plate	no obstacle. / just a wave.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	16	9	say	That's the cause: one small slowdown, made bigger by every driver behind.	one	Y	Y	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	17	10	say	The paper's verdict: a bottleneck's only the trigger.		Y	N	supported		Sugiyama et al. 2008, New J Phys 10:033001, doi:10.1088/1367-2630/10/3/033001	model:claude-opus-5-5		
+8bd73d66	18	11	plate	how many calm cars?		N	N	n/a			model:claude-opus-5-5		
+8bd73d66	19	11	say	Another team tried the fix. My bet? Half the ring.		Y	N	supported		Stern et al. 2018, Dissipation of stop-and-go waves via control of autonomous vehicles, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		
+8bd73d66	20	13	plate	1 steady car	1	Y	Y	supported		Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		
+8bd73d66	21	14	say	One. I lost by ten cars.	one ten	Y	Y	unsupported	unsourced	Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		"One is supported. ""Ten"" only works if half the ring was 11, which means a 22-car ring. The Stern abstract says only ""more than 20 vehicles"", and the key says not to credit Stern with exactly 22."
+8bd73d66	22	15	plate	holds its speed		Y	N	unsupported	unsourced	Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		The abstract says only that the vehicle was controlled. The control law (holding a steady speed) isn't described in the key or the abstract.
+8bd73d66	23	15	say	Everyone behind it stopped stopping. The waves just died out.		Y	N	supported		Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		
+8bd73d66	24	16	say	I read every paper to the fuel table.		N	N	n/a			model:claude-opus-5-5		
+8bd73d66	25	17	say	Up to forty percent less fuel.	forty	Y	Y	unsupported	unsourced	Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		The Stern abstract says fuel economy was compared but gives no percentage. The key has no fuel figure. The 40% isn't verified.
+8bd73d66	26	18	say	One calm car, for everybody behind it. Lovely, actually.	one	Y	Y	supported		Stern et al. 2018, Transp Res C 89:205-221, arXiv:1705.01693	model:claude-opus-5-5		Supported for the ring-track experiment only. On real roads it is still a proposal.

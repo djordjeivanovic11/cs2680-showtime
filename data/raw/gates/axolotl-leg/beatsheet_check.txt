@@ -1,0 +1,20 @@
+# Beat sheet: how does an axolotl regrow a leg?
+
+11 beats · 61.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.60 (11) | how does an / axolotl *regrow* a leg? |  | frame one: extreme close-up of the axolotl's face on a pond rock, gills perked, one eye on us; at 0.4 s (the square's pop) it blinks and smiles; the camera pulls back and rises to show the whole axolotl with one front leg a short stump |
+| b2 | 6.60 | 4.80 (8) |  |  | close on the stump: the wound edges draw together and a smooth cap closes over it, no scar line; a soft pulse of light at the seal |
+| b3 | 11.40 | 6.00 (10) |  |  | cutaway into the stump: skin, muscle and bone layers; the cells at the tip lose their colour and pull back from the cut, becoming a loose cloud |
+| b4 | 17.40 | 4.20 (7) | *blastema* |  | the loose cells drift to the amputation plane and pack into a rounded bud at the stump tip; label 'blastema' |
+| b5 | 21.60 | 6.60 (11) |  |  | the bud elongates into a leg: a white bone rod grows first, red muscle wraps it, a thin yellow nerve threads along; labels 'bone', 'muscle', 'nerve' |
+| b6 | 28.20 | 6.60 (11) | *32 billion* / letters of DNA |  | cut to the whole axolotl beside a long genome strip that fills with letter ticks as the counter climbs; the DNA-letters meter runs to 32 billion |
+| b7 | 34.80 | 4.80 (8) |  |  | the genome strip shrinks to a second strip labelled 'you' (2.85 billion); the axolotl strip stays long beside it; the meter switches to 'you' |
+| b8 | 39.60 | 7.80 (13) |  |  | the axolotl whole, small glowing icons appearing around it: a tail, a spinal cord, a heart, a brain; each pops with a glint |
+| b9 | 47.40 | 5.40 (9) |  |  | a simple arm cross-section with a red scar line that stops; beside it the axolotl's leg keeps growing, bone and muscle layering on |
+| b10 | 52.80 | 4.80 (8) |  |  | the leg is whole; the axolotl flexes it once and settles; the camera drifts back toward the face |
+| b11 | 57.60 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

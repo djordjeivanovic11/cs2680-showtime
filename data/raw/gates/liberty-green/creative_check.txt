@@ -1,0 +1,4 @@
+CREATIVITY SCAN films/why-arcade/liberty-green/short.js (skills/creativity): skeleton N------N; CHOICES 0/7; openings 0
+- WARN NO-CHOICES: no `export const CHOICES = { default, collision, ours, constraint, risk, cut, signature }`: name the field's default film, the collision, the choice that is ours, this film's one constraint, its risk, what was cut and the signature a viewer would retell (skills/creativity)
+- WARN STOCK-COMPARISON: b1: "Statue of Liberty" is the comparison every explainer reaches for; find the scale the viewer owns in this film's world, or keep it only if it is truly the clearest
+- WARN STOCK-COMPARISON: b1: "statue of liberty" is the comparison every explainer reaches for; find the scale the viewer owns in this film's world, or keep it only if it is truly the clearest

@@ -1,0 +1,22 @@
+# Beat sheet: why do dragonflies almost never miss?
+
+13 beats · 70.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (12) | why do dragonflies / almost *never miss*? |  | frame one: a sunny pond at insect height; close on a blue dragonfly on a cattail, huge eyes, a fly crossing the frame in front of it; its eyes and head follow the fly; twenty empty boxes (the tally); the camera slides sideways and back to show the pond (label 'a 2012 study, retold') |
+| b2 | 6.00 | 5.00 (10) |  |  | wide side view: the dragonfly idles on its reed, head tilting; a fly wanders across the pond; the dragonfly's head snaps round, wings blur, it lifts off (tag 'drawn large, slowed down') |
+| b3 | 11.00 | 6.00 (12) |  |  | from above the pond: the fly's path drawn as a pale dotted line, a ghost 'chase' path curling behind it (crossed out), and the dragonfly's real path: a straight line to a ring ahead of the fly (labels 'where the fly is', 'where it will be') |
+| b4 | 17.00 | 6.50 (13) |  |  | close on the dragonfly in flight from the front and above: the head swivels on the body while the body banks; a small bright ring on the top of the eye with the fly held inside it (label 'the fly stays here') |
+| b5 | 23.50 | 6.00 (12) |  |  | low side view against the bright sky: the fly drifts along, unaware, humming; the dragonfly rises under and behind it (label 'from below') |
+| b6 | 29.50 | 4.00 (8) |  |  | the catch: legs close around the fly, a flash; the first box fills; the dragonfly swings back to its reed and chews |
+| b7 | 33.50 | 9.00 (18) |  |  | wide over the pond: chase after chase, fly after fly, each one a straight dash and a flash; the boxes start filling (label 'nine dragonflies, 2,500 chases') |
+| b8 | 42.50 | 5.00 (10) |  |  | the boxes fill faster, to nineteen; the dragonfly lands on its reed, full, with a happy face; one box stays empty |
+| b9 | 47.50 | 3.00 (6) | *19 of 20* / the best of nine, on fruit flies |  | the number: the dragonfly on its reed, chewing, the tally at 19 of 20 |
+| b10 | 50.50 | 5.00 (10) |  |  | nine small dragonflies in a row on nine reeds, each with its own little bar; the lowest is marked '5 in 6' |
+| b11 | 55.50 | 6.50 (13) |  |  | from above again: the dragonfly dashes for the ring; the fly, not looking, wanders off its line; the dragonfly sails through empty air and looks back, puzzled (label 'a lucky turn') |
+| b12 | 62.00 | 4.50 (9) |  |  | back on the reed; the boxes empty; a new fly crosses the frame and the big eyes follow it: frame one |
+| b13 | 66.50 | 4.00 (8) |  |  | close (overlay) |
+
+No plate problems.
+

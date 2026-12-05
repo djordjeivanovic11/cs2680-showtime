@@ -1,0 +1,27 @@
+# Beat sheet: why do cats land on their feet?
+
+18 beats · 71.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.00 (6) | why do cats land / on their *feet*? |  | orbit, slow motion: the tabby upside down in mid-air over a sunny terrace, already twisting; the butterfly escapes |
+| b2 | 3.00 | 3.50 (7) |  |  | it finishes the flip and lands on the terracotta tiles, squash, smug |
+| b3 | 6.50 | 3.50 (7) |  |  | snap back: the cat frozen upside down in the air, bullet-time orbit around it |
+| b4 | 10.00 | 2.50 (5) |  |  | side on, slow: the body folds at the waist into a V |
+| b5 | 12.50 | 2.50 (5) |  |  | front legs tucked, head and chest roll over; the back half barely moves |
+| b6 | 15.00 | 4.00 (8) |  |  | back legs tucked, the rear rolls round to match |
+| b7 | 19.00 | 6.00 (12) |  |  | arrows: front turns a lot one way, back turns a little the other; then they swap |
+| b8 | 25.00 | 5.00 (10) |  |  | x-ray: the chest vertebrae twist, the lower-back ones hold |
+| b9 | 30.00 | 3.50 (7) |  |  | legs reach, the cat lands on the terrace at full speed, dust, a proud face |
+| b10 | 33.50 | 3.50 (7) |  |  | the camera rises off the terrace up a tall sunny apartment block, balconies everywhere |
+| b11 | 37.00 | 6.00 (12) |  |  | small cats pop onto the balconies, counted |
+| b12 | 43.00 | 4.00 (8) |  |  | the cats stream down into the clinic door |
+| b13 | 47.00 | 4.50 (9) | *90%* of those treated / survived |  | the class photo: plasters on the treated, nine in ten of them perk up, the number lands |
+| b14 | 51.50 | 4.00 (8) |  |  | pull back: the clinic window on the street; outside, uncounted outlines |
+| b15 | 55.50 | 4.50 (9) |  |  | our tabby in a cone with a cast, unimpressed |
+| b16 | 60.00 | 2.50 (5) |  |  | the tabby behind a window screen high up, the butterfly outside |
+| b17 | 62.50 | 5.00 (10) |  |  | back on the low garden wall: the butterfly, the lunge, the tumble into frame one (the loop) |
+| b18 | 67.50 | 3.50 (7) |  |  | close (overlay) |
+
+No plate problems.
+

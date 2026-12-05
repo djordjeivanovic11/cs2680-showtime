@@ -1,0 +1,37 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do your fingers wrinkle in water?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+2741a6ea	1	1	plate	why do your / fingers wrinkle / in water?									
+2741a6ea	2	1	say	Stay in the bath long enough and your fingertips turn into raisins.									
+2741a6ea	3	2	plate	it's your nerves									
+2741a6ea	4	2	say	But soak a finger whose nerve has been cut, and it stays smooth.									
+2741a6ea	5	3	plate	the wrinkle test									
+2741a6ea	6	3	say	Doctors have used that as a nerve test since the nineteen-seventies.	nineteen								
+2741a6ea	7	4	say	After a while in water, your nerves tell the tiny vessels in your fingertip to squeeze.									
+2741a6ea	8	5	say	Less blood flows in, so the soft pad under your skin shrinks.									
+2741a6ea	9	6	say	The skin on top doesn't shrink with it, so it buckles into folds.									
+2741a6ea	10	7	plate	pad shrinks / skin folds									
+2741a6ea	11	7	say	So the wrinkles are your fingertip shrinking from the inside, on your nerves' orders.									
+2741a6ea	12	8	plate	sewn back on / no wrinkles									
+2741a6ea	13	8	say	Fingers cut off and sewn back on? In a warm saltwater soak, their blood flow rose, and they stayed smooth.									
+2741a6ea	14	9	plate	−28% / blood flow	28								
+2741a6ea	15	9	say	Normal fingers in the same soak? Blood flow fell by more than a quarter.									
+2741a6ea	16	10	say	I'm Annika. Follow me for one weird why a day.	one								
+2741a6ea	17	11	plate	better grip?									
+2741a6ea	18	11	say	Does it help? One study found wrinkled fingers faster with wet objects. A later one found no difference.	one one								
+2741a6ea	19	12	plate	same places?									
+2741a6ea	20	12	say	Next bath, check if yours come back in the same places. In one small lab test, they did.	one								
+2741a6ea	21	13	plate	why do your / fingers wrinkle / in water?									
+

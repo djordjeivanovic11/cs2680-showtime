@@ -1,0 +1,80 @@
+{
+ "film": "films/why-arcade/pistol-shrimp",
+ "duration_s": 73.469,
+ "fps": 60,
+ "bpm": 98,
+ "frames": [
+  {
+   "file": "time/01-b1-t0.3.png",
+   "beat": "b1",
+   "t": 0.3,
+   "frame": 18,
+   "beat_start": 0,
+   "plate": "why is this shrimp hotter than lava?",
+   "say": "This shrimp is about as long as your finger. And it just made something hotter than lava."
+  },
+  {
+   "file": "time/02-b2-t9.0.png",
+   "beat": "b2",
+   "t": 9,
+   "frame": 540,
+   "beat_start": 6.735,
+   "plate": "",
+   "say": "Lava leaves a volcano at about eleven hundred and seventy degrees. This is a shrimp."
+  },
+  {
+   "file": "time/03-b3-t16.0.png",
+   "beat": "b3",
+   "t": 16,
+   "frame": 960,
+   "beat_start": 14.082,
+   "plate": "the claw",
+   "say": "Its trick is that one giant claw. It pulls it wide open, then snaps it shut, extremely fast."
+  },
+  {
+   "file": "time/04-b4-t24.0.png",
+   "beat": "b4",
+   "t": 24,
+   "frame": 1440,
+   "beat_start": 22.041,
+   "plate": "water jet",
+   "say": "That squirts a jet of water so fast that the water behind it tears open into a bubble."
+  },
+  {
+   "file": "time/05-b5-t31.0.png",
+   "beat": "b5",
+   "t": 31,
+   "frame": 1860,
+   "beat_start": 28.776,
+   "plate": "bubble",
+   "say": "The bubble swells, then the sea crushes it. That bang is the bubble, not the claw."
+  },
+  {
+   "file": "time/06-b6-t44.0.png",
+   "beat": "b6",
+   "t": 44,
+   "frame": 2640,
+   "beat_start": 36.122,
+   "plate": "flash",
+   "say": "Everything inside is squeezed into a tiny point, and for an instant it's hot enough to give off light. It's far too faint for your eyes to see."
+  },
+  {
+   "file": "time/07-b7-t47.0.png",
+   "beat": "b7",
+   "t": 47,
+   "frame": 2820,
+   "beat_start": 45.918,
+   "plate": "at least 4,700 °c",
+   "say": null
+  },
+  {
+   "file": "time/08-b9-t62.0.png",
+   "beat": "b9",
+   "t": 62,
+   "frame": 3720,
+   "beat_start": 58.163,
+   "plate": "",
+   "say": "The Sun's surface is about fifty-five hundred degrees. A shrimp gets most of the way there, just to stun its dinner."
+  }
+ ]
+}

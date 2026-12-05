@@ -1,0 +1,19 @@
+# Beat sheet: why did move 37 shock the world?
+
+10 beats · 72.00 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 9.00 (15) | why did *move 37* / shock the world? |  | frame one: a honey Go board seen from above the near edge, 36 black and white stones with small faces, and one black stone with a whole face hovering over an empty point on the right, a gold ring breathing on the point under it; every stone looks up at it; at 4.6 s it drops, lands with a ring of dust, the stones next to it jump; labels 'seoul, 10 march 2016, game two', then 'move 37' |
+| b2 | 9.00 | 7.80 (13) |  |  | close on the right side of the board: five lines light one after another from the edge inward, counted 1 to 5, the fifth gold, under the hero; the white stone on its shoulder leans away, wide-eyed; the hero looks left and right, pleased; label 'fifth line' |
+| b3 | 16.80 | 9.00 (15) |  |  | the far side of the board: an empty blue cushion, a wooden game clock whose hand sweeps a quarter of its face in gold, a bowl of white stones that peek over the rim at the hero and duck; one white stone finally climbs out and hops onto the board (move 38); labels 'white's turn', 'nearly 15 minutes' |
+| b4 | 25.80 | 7.80 (13) |  |  | the board again at move 36, darker: a bar grows on every empty point, tall where a person would likely play (near the stones already fighting), short elsewhere; the camera drifts across the bars to the hero's point, where there is almost nothing; labels 'how likely a person plays here' and 'a sketch, not the real values' |
+| b5 | 33.60 | 6.60 (11) |  |  | the hero stands on a dark floor among white stones; the camera pulls up and back and the stones become a square field, 100 by 100, ten thousand of them, one black stone in a pool of gold light; the counter runs to 10,000; label '10,000 players, the same board' |
+| b6 | 40.20 | 3.00 (5) | *1 in 10,000* / a person plays move 37 |  | the number: the field held from above, the one black stone lit; the square hops |
+| b7 | 43.20 | 9.00 (15) |  |  | boards to the horizon, each one filling with black and white stones, emptying and filling again, faster and faster; the near board plays itself in real stones while the hero watches from above; labels 'alphago v alphago', 'millions of games' |
+| b8 | 52.20 | 7.80 (13) |  |  | game two itself, replayed from the record: stones drop onto the board one after another from move 38 to move 211 while the hero glows in its place; a move number runs beside it; at 211 the white stones droop; labels 'game two, move by move', 'move 211: white resigns' |
+| b9 | 60.00 | 8.40 (14) |  |  | the game runs backwards: stones lift off the board in reverse order back to move 36, the hero rises off its point and hovers again over the gold ring; it ends exactly on frame one (the loop) |
+| b10 | 68.40 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

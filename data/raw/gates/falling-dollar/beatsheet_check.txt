@@ -1,0 +1,24 @@
+# Beat sheet: why can't you catch a falling dollar?
+
+15 beats · 65.63 s · 128 BPM (0.469 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.63 (12) | why can't you catch / a falling *dollar*? |  | frame one: a slate counter in front of a chalkboard wall; a friend's hand pinches the top of a grey-green bill with a face; the bill dangles between your open finger and thumb, wobbling, eyeing them; your fingers twitch |
+| b2 | 5.63 | 3.75 (8) |  |  | the drop: the friend's fingers spring open, the bill drops, your fingers snap shut on air; cut low: the bill flutters onto the counter and grins up |
+| b3 | 9.38 | 1.88 (4) |  |  | the replay, slowed right down: a ruler appears beside the bill, the gap from its middle to its top edge is the fall; the bill slides down past the fingertips, the ruler's ticks run past |
+| b4 | 11.25 | 4.69 (10) |  |  | a race lane opens: the bill lane's clock runs 0.00 to 0.13 s as the top edge passes the fingertips; the bill waves bye |
+| b5 | 15.94 | 3.75 (8) |  |  | cut to the catcher, a kid at the counter, wide-eyed; the picture turns inside-out (slate x-ray): a cyan spark leaves the eye and runs to the back of the head |
+| b6 | 19.69 | 3.28 (7) |  |  | the spark jumps to the top of the brain and races down the neck, the shoulder, the arm; the camera follows it to the hand |
+| b7 | 22.97 | 6.09 (13) |  |  | the race: split screen, the spark in the arm against the bill sliding past the fingers; the you lane's clock runs to 0.19 s, the bill lane stopped at 0.13 |
+| b8 | 29.06 | 3.75 (8) | gone *before* / you can move |  | the number: the fingers close on air with the bill already below them; the two lanes, 0.13 against 0.19; the square hops |
+| b9 | 32.81 | 5.16 (11) |  |  | real speed from below, a new angle: drop, the snap is late, the bill flutters down past the camera, smug |
+| b10 | 37.97 | 3.75 (8) |  |  | the fingers move down to the bill's bottom edge; drop; the whole bill slides through; whole-bill lane 0.18 s, still short of 0.19 |
+| b11 | 41.72 | 5.16 (11) |  |  | turn 2: the kid holds the bill in one hand over their own open fingers; lets go; snap: caught; the bill's face is shocked |
+| b12 | 46.88 | 5.16 (11) |  |  | x-ray again: two sparks leave the brain together, one down each arm; the catching hand starts to close as the other opens |
+| b13 | 52.03 | 5.63 (12) |  |  | a reconstruction: a hand pinches a little cup, the other drops a ball in; the grip glows cyan before the ball lands; a drawn grip-force line rises early |
+| b14 | 57.66 | 4.22 (9) |  |  | back at the counter: you hold the bill now, the friend's open fingers wait below; drift back to frame one |
+| b15 | 61.88 | 3.75 (8) |  |  | close (overlay) |
+
+No plate problems.
+

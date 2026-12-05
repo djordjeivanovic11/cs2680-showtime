@@ -1,0 +1,21 @@
+# Beat sheet: were mammoths alive for the pyramids?
+
+12 beats · 70.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.40 (14) | were mammoths alive / for the *pyramids*? |  | frame one is split by a hard line, each side named: above, 'egypt', a stepped pyramid going up in gold light, a team hauling a block up its ramp; below, 'wrangel island, arctic', a woolly mammoth in the snow, head down in the grass; at 0.4 s it lifts its head and curls its trunk; cut below the line: the mammoth faces us, chewing, breath steaming |
+| b2 | 8.40 | 6.60 (11) |  |  | the meter spins back to 10,000; the island alone, full frame (no Egypt panel: there is no pyramid yet); a small herd walks along a tongue of tundra towards the island, seen from the front, then tracked from the side |
+| b3 | 15.00 | 6.60 (11) |  |  | a high crane shot: the water closes over the land bridge behind the herd; cut low: the mammoth looks back at the sea where the way home was; label 'wrangel island' |
+| b4 | 21.60 | 6.00 (10) |  |  | the camera circles the island: three mammoths grazing in falling snow, hills behind, floes in the water |
+| b5 | 27.60 | 4.20 (7) |  |  | a time-lapse from one fixed camera: days and nights flick past, the aurora comes and goes, the herd jumps from place to place, the meter races down; label '6,000 years' |
+| b6 | 31.80 | 6.60 (11) |  |  | cut to Egypt, full frame: workers in white linen haul a block up the ramp on a sledge, the pyramid above them; label 'the great pyramid, about 2550 bce'; then the split frame: above the line the pyramid rises course by course and gets its white casing, below it the mammoth goes on grazing |
+| b7 | 38.40 | 7.80 (13) |  |  | split frame: the finished white pyramid above the line; below it the mammoth's face, breath steaming; then its camera pulls back, dusk falls on the island, the snow thickens and it stands alone |
+| b8 | 46.20 | 3.00 (5) | *4,000* years ago / the last mammoths |  | the number: below the line the last mammoth alone under the aurora, above it the finished pyramid in evening light, held; the square hops |
+| b9 | 49.20 | 6.00 (10) |  |  | the line drops: Egypt takes most of the frame, the finished pyramid with its gold tip; the mammoth stands in the snow under it; label 'about 500 years old' |
+| b10 | 55.20 | 5.40 (9) |  |  | the same snow with no mammoth in it: one tusk standing out of a drift, and two people in hide parkas walking in from the shore; the meter runs on to 3,600; label 'people arrive, about 400 years later' |
+| b11 | 60.60 | 6.00 (10) |  |  | a cut back to the hook's own state played backwards, ending exactly on frame one (the loop); the meter reads 4,575 from the cut |
+| b12 | 66.60 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

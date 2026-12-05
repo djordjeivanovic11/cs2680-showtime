@@ -1,0 +1,21 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+5883270d	1	1	plate	Why does a boomerang come back?									
+5883270d	2	1	say	You throw it away... and it flies back to you. Why?									
+5883270d	3	2	plate	Each arm = a little wing									
+5883270d	4	2	say	Each arm is shaped like a small wing: curved on one side, flat on the other. Air flowing over it makes lift.	one								
+5883270d	5	3	plate	Thrown upright + spinning									
+5883270d	6	3	say	You throw it almost upright, with a hard flick so it spins. That means the lift pushes it sideways, not up.									
+5883270d	7	4	plate	Top tip: FAST / Bottom tip: SLOW									
+5883270d	8	4	say	Here's the trick. At the top, the spin adds to the forward motion. At the bottom, the spin works against it.									
+5883270d	9	5	plate	Spin speed ≈ 1.4 × throw speed / (√2)	1.4 2								
+5883270d	10	5	say	Cambridge engineer Hugh Hunt worked out the right flick: the tips should spin about 1.4 times faster than the boomerang flies forward.	1.4								
+5883270d	11	6	plate	More lift on top → a twist									
+5883270d	12	6	say	Faster air means more lift on the top than the bottom. That uneven push tries to tip the boomerang over.									
+5883270d	13	7	plate	Spin turns a tip into a turn									
+5883270d	14	7	say	But it's spinning, so it acts like a gyroscope. Instead of tipping over, it steers, the way a rolling bike wheel steers when it leans.									
+5883270d	15	8	plate	Turn, turn, turn = a circle									
+5883270d	16	8	say	It keeps turning a little every moment, so its path bends into a loop, back toward you. Hunt's maths says the loop's size is set by the boomerang itself, not by how hard you throw.									
+5883270d	17	9	plate	About 8 seconds in the air	8								
+5883270d	18	9	say	A good flight lasts about eight seconds and can climb as high as fifteen metres. Then the boomerang lies flat and floats down.	eight fifteen								
+5883270d	19	10	plate	Uneven lift + spin = round trip									
+5883270d	20	10	say	Uneven lift plus spin. That's why it comes back.									

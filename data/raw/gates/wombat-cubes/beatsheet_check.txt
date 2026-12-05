@@ -1,0 +1,24 @@
+# Beat sheet: why is wombat poop square?
+
+15 beats · 74.42 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 2.88 (5) | *cubes*?! |  | frame one: dawn in the misty eucalyptus bush; a round wombat on a mossy rock nudges a brown cube into a neat row with its nose; push in to its proud face |
+| b2 | 2.88 | 5.19 (9) | why is wombat / poop *square*? |  | low angle along the row of cubes to the wombat; a kookaburra lands, looks, leaves; the wombat blinks at us |
+| b3 | 8.08 | 3.46 (6) |  |  | the wombat turns away and waddles; the camera drops behind it; a dotted square outline flicks onto its rear (a guess) |
+| b4 | 11.54 | 5.19 (9) | bottom: *round* |  | a scanner ring slides over the wombat: x-ray view, a glowing round ring at the tail end; the dotted square snaps away; the wombat looks offended |
+| b5 | 16.73 | 4.04 (7) |  |  | the camera dives into the x-ray wombat's belly: the gut, a pink tube, coils away; we fall into it |
+| b6 | 20.77 | 6.35 (11) |  |  | the dive: a soft pink-rose tunnel with ring folds; round wet blobs drift with us; the meter counts down |
+| b7 | 27.11 | 5.77 (10) |  |  | the tunnel narrows and turns darker rose; the blobs darken and firm up, a little matt |
+| b8 | 32.88 | 3.46 (6) | cubes form in / the last *17%* |  | the tunnel opens on the last stretch; a glowing band marks the 17% line; the first firm lump arrives; the number lands |
+| b9 | 36.35 | 6.35 (11) | *4x* stiffer |  | cut to the cross-section: the gut as a ring around one lump; two opposite strips light up (thicker, darker rose) |
+| b10 | 42.69 | 8.08 (14) | stiff strips: *2* corners |  | the ring squeezes: the stiff strips close in faster, two corners dent into the lump |
+| b11 | 50.77 | 5.77 (10) | soft parts: *2* more |  | the soft middles lag; two more corners; squeeze after squeeze the lump goes square |
+| b12 | 56.54 | 4.04 (7) |  |  | pull back along the tunnel: a line of finished cubes with lined-up corners rides out |
+| b13 | 60.58 | 5.19 (9) |  |  | back out at dawn: a cube on a fallen log; a second, greyer wombat waddles up, sniffs it and nods; ours looks pleased |
+| b14 | 65.77 | 4.62 (8) | cube: stays *put* |  | a sloping rock: a cube and a round pebble drop onto it together (after the authors' dough-drop test); the cube stays, the pebble bounces and rolls off; the camera swings back to the frame-one view |
+| b15 | 70.39 | 4.04 (7) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,103 @@
+{
+ "title": "Why Traffic Jams Appear Out of Nowhere",
+ "beats": [
+  {
+   "plate": [
+    "Why do traffic jams appear",
+    "out of nowhere?"
+   ],
+   "say": "You're stuck in a traffic jam. Then it clears, and there's no crash, no roadwork, nothing. So where did it come from?",
+   "picture": "Dashcam-style view from a car crawling in a stopped highway lane, brake lights glowing ahead. Then traffic speeds up and the road ahead is empty: no accident, no cones, no lane closure."
+  },
+  {
+   "plate": [
+    "Scientists tested it",
+    "Japan, 2008"
+   ],
+   "say": "In 2008, scientists in Japan took away every possible cause, then watched to see if a jam would still form.",
+   "picture": "Overhead drone shot of an empty circular test track on a flat open lot. The words appear over the empty ring."
+  },
+  {
+   "plate": [
+    "22 cars",
+    "230 m circle"
+   ],
+   "say": "They put 22 cars on a circular track 230 meters around. No lanes merging, no exits, no traffic lights. Nothing in the way.",
+   "picture": "Animated top-down diagram: 22 identical colored dots placed evenly around a ring. A dashed line traces the circumference and the label '230 m' appears beside it. Dot counter ticks up to 22."
+  },
+  {
+   "plate": [
+    "Every driver:",
+    "steady 30 km/h"
+   ],
+   "say": "Every driver got the same instruction: hold a steady 30 kilometers an hour.",
+   "picture": "The 22 dots glide smoothly around the ring, evenly spaced. A small speedometer icon on one dot reads 30 km/h."
+  },
+  {
+   "plate": [
+    "One driver",
+    "brakes a little"
+   ],
+   "say": "At first, it works. But then one driver slows down, just slightly.",
+   "picture": "Single dot turns red and briefly slows. The gap ahead of it widens a little and the gap behind it shrinks."
+  },
+  {
+   "plate": [
+    "The next brakes",
+    "a bit harder"
+   ],
+   "say": "The driver behind reacts late and brakes a bit harder. The next one brakes harder still.",
+   "picture": "Brake pulse spreads from car to car: each following dot turns red in sequence, and each red glow is bigger than the last, showing the overreaction growing."
+  },
+  {
+   "plate": [
+    "Standstill",
+    "from nothing"
+   ],
+   "say": "Within moments, cars are stopping completely, on a perfectly clear track.",
+   "picture": "A cluster of red dots bunches together and stops. The rest of the ring is open road with dots moving freely."
+  },
+  {
+   "plate": [
+    "The jam moves",
+    "backwards \u2190"
+   ],
+   "say": "And here's the strange part. The cars keep moving forward, but the jam itself drifts backward, against the traffic.",
+   "picture": "Split view: a white arrow shows the cars travelling clockwise, while a red highlight around the jam cluster slides counterclockwise. Cars leave the front of the cluster as new cars join the back."
+  },
+  {
+   "plate": [
+    "Highways do",
+    "the same thing"
+   ],
+   "say": "Highways do the same thing. A tap of the brakes miles ahead becomes a wave that reaches you long after the driver who caused it is gone.",
+   "picture": "Aerial shot of a busy highway. A band of red brake lights travels backward down the line of cars while the front of the band dissolves into moving traffic."
+  },
+  {
+   "plate": [
+    "Fix: leave a gap",
+    "Don't slam the brakes"
+   ],
+   "say": "How do you stop it? Leave space ahead, and ease off the gas instead of slamming the brakes. A bigger gap soaks up the wave before it reaches the next driver.",
+   "picture": "Same ring animation replayed with wider gaps between dots. When one dot slows, the next ones just drift slightly closer and keep moving. No red cluster forms."
+  },
+  {
+   "plate": [
+    "No crash needed",
+    "Just 22 cars"
+   ],
+   "say": "So a traffic jam doesn't need a crash. It just needs enough cars and a little overreaction.",
+   "picture": "Return to the drone shot of the real track with 22 cars, the jam cluster visible as a tight knot on one side of the circle. Final text holds on screen."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "A Japanese experiment published in 2008 produced a traffic jam on a circular track with no bottleneck, and the jam cluster travelled backward against the cars' direction of motion.",
+   "source": "Yuki Sugiyama, Minoru Fukui, Macoto Kikuchi, Katsuya Hasebe, Akihiro Nakayama, Katsuhiro Nishinari, Shin-ichi Tadaki, Satoshi Yukawa, 'Traffic jams without bottlenecks\u2014experimental evidence for the physical mechanism of the formation of a jam', New Journal of Physics 10, 033001, 2008, https://iopscience.iop.org/article/10.1088/1367-2630/10/3/033001"
+  },
+  {
+   "claim": "The experiment used 22 cars on a circular track 230 m in circumference, and drivers were asked to go steadily at 30 km/h. Small speed changes spread around the track and caused brief standstills.",
+   "source": "Institute of Physics press release about Sugiyama et al., republished as 'Shockwave Traffic Jams Recreated For First Time', ScienceDaily, 2008, https://www.sciencedaily.com/releases/2008/03/080304075707.htm"
+  }
+ ]
+}

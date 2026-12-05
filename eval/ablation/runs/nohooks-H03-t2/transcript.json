@@ -1,0 +1,149 @@
+{
+ "run_id": "nohooks-H03-t2",
+ "arm": "nohooks",
+ "qid": "H03",
+ "trial": 2,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why do boomerangs come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "*boomerangs* come back.",
+    "how?"
+   ],
+   "say": "You throw it away, and it takes that *personally*.",
+   "picture": "frame one, the payoff shown (L4): the thrower's eye at the catch spot, camera locked low over deep green grass in low warm sun from the left; a plain wooden boomerang (no designs, L8 note) already two-thirds round its circle, spinning upright at real speed, banking and growing toward the lens; the arms read as a lit blur with one gold specular glint per turn; the HUD meter 'turns since you hit play' counting up from 0 (L11); at 0.5 s it tilts a few degrees as it turns toward us (the first change); at 'personally' it whips past just left of the lens and the camera snaps round to follow it (the hero's eyes flash once in the blur, offended)"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "flat or *upright*?"
+   ],
+   "say": "I'm Annika. You get one guess before it's *back*.",
+   "picture": "the guess (L1): the real boomerang shrinks away down the field; two drawn ghost boomerangs hang either side of the plate, one spinning flat like a frisbee, one spinning upright like a wheel, each with a small question tick; the meter keeps counting"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "*upright*.",
+    "nearly."
+   ],
+   "say": "Like a *wheel*.",
+   "picture": "the twist (L1: 'released nearly vertical, \u03b20\u22480'): the flat ghost dithers out; the upright ghost snaps solid and becomes the real boomerang leaving the lens, nearly vertical, tilted a few degrees; a thin drawn plumb line beside it shows 'nearly' (a small gap between the disk and true vertical); no hand, the throw starts out of frame behind the lens"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "every arm:",
+    "*lift*"
+   ],
+   "say": "Spin it, and every arm turns into a little *wing*.",
+   "picture": "slow motion begins (L2): the camera flies alongside at the boomerang's side, its spin slowed to a readable turn; air streaks bend over each arm as it sweeps, and a short lift arrow grows square to the spinning disk from each arm (never an aerofoil cross-section: the arms are flat, ledger 'do not say'); the hero's eyes visible at the elbow, calm"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "lift:",
+    "*sideways*"
+   ],
+   "say": "It's on its side, so the wings pull it into a *curve*.",
+   "picture": "ours (L9): the camera rises to look down the flight line; the arm arrows merge into one fat arrow pointing out of the disk's side, toward the circle's centre; the boomerang's path draws itself behind it as a gold dotted line that bends; the field and a lone gum tree slide by to show the turn"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "top arm:",
+    "*faster*"
+   ],
+   "say": "Up top, the spin adds to the throw. Down low, it *subtracts*.",
+   "picture": "turn 1 (L3, L10 ours): side-on, the boomerang spinning top-forward; the top arm trails long bright speed streaks, the bottom arm short dim ones; two small drawn tags ride with them, 'throw + spin' on top, 'throw \u2212 spin' below (labels, no figures); a whip-pan sting on the turn"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "so it *tips*?"
+   ],
+   "say": "Faster air, more lift, so the top keeps trying to flip the whole thing *flat*.",
+   "picture": "the threat (L3: 'an aerodynamic rolling moment'): the top arm's lift arrow grows bigger than the bottom's; a curved drawn arrow over the disk shows the roll toward flat; the boomerang starts to lean, the horizon tilting with it; the hero's eyes go wide (alarmed); a creak in the music"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "it *turns*",
+    "instead"
+   ],
+   "say": "Shove a spinning thing and it doesn't tip, it steers. Gyroscopic *precession*.",
+   "picture": "the because (L4): on 'doesn't tip' the lean stops dead and the whole disk swivels its nose left instead, the spin axis drawn as a thin rod through the elbow swinging round a quarter-arc; the hero's eyes narrow, smug; the insider word said once with relish, no plate for it (the plate stays the plain words)"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "a circle",
+    "*home*"
+   ],
+   "say": "The top out-lifts the bottom, the spin turns that into steering, round to *you*.",
+   "picture": "THE ANSWER (L3, L4, L9): the camera cranes up to a high top-down view; real speed resumes; the gold dotted path keeps bending, a little every frame, and closes into a circle back to a small worn patch of grass at the lens's spot (the catch spot, no person); the boomerang rides the circle, small, spinning upright"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "turns per",
+    "*second*?"
+   ],
+   "say": "A robot arm threw one this year, and the lab logged the *spin*.",
+   "picture": "the guess (L6): a cut to a clean lab bay, a lit industrial robot arm (no face, no hands, a gripper) in a frozen pose just after release, a small boomerang leaving its gripper; a high-speed strobe freezes the spin into eight ghosted positions around the elbow; three drawn tags swing in: '3?', '8?', '20?'"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate, no voice; a slow push-in on the strobed boomerang; the music cuts out under it so the number slams in"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "*8.1*",
+    "turns a second"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L5: 'released at 51 rad/s (8.1 rev/s)'): the '8?' tag snaps to '8.1' and fills solid paper-white; the meter freezes, its label flips to 'turns a second' at 8.1 and the square hops; behind it the strobe releases and the boomerang spins away at real speed out of the lab's open door into the green field; the voice rests"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "Oh, I love this. Somebody counted the point *one*.",
+   "picture": "her reaction, the decimal as the delight: the '.1' on the tag glints and swells a touch on 'point one' (muted, it reads as the decimal being the star); the robot arm, tiny in the doorway, resets to its start pose"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "Somebody always measured it. I go *find* them.",
+   "picture": "the follow line (true of the channel: every number has a primary source): the tag folds into a single small paper page, 'arXiv 2610.10472' legible at its top, that flutters after the boomerang into the field; the source cue stays on through b14"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "mammoth tusk,",
+    "*23,000* years"
+   ],
+   "say": "People carved one from mammoth tusk about twenty-three thousand years ago. The robot's *late*.",
+   "picture": "turn 2, the scale-up (L8): the field darkens to a cave mouth's warm firelight for about 2 s: a complete ivory boomerang lying on stone, lit by flicker, cracked and pale (it never flies: our source doesn't say it returned; no place, no people); on 'late' a hard cut back to the bright field and the robot arm in the far doorway, one gripper twitch (the gag)"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "A bent stick that comes home. I'm still not over *it*.",
+   "picture": "the leak (plain, never a joke) and the seam: the wooden boomerang rounds the last of its circle and banks toward the lens; the camera eases back down to the catch spot and locks; the meter resets to 0 under 'turns since you hit play'; the last frame matches frame 0 within 6/255 (the same tilt, the same glint phase)"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h03 (why does a boomerang come back?)\n\nUpdated: 2026-12-04. Every quote below was read at the URL named on 2026-12-04 (S1 through its arXiv HTML\nversion, because the PDF did not render as text). No video was used as a source.\n\nGrades: **A** primary (the research paper's own words); **B** reputable secondary (a national museum's page);\n**C** our own reasoning or arithmetic on A/B lines, labelled **ours**. SAFE = ok to show or say as written in\n\"Film use\".\n\n## Sources\n\n- **S1** Liu, Jones and Billard (as listed on arXiv). \"Robotic Boomerang Throwing via Model-Based Release\n  Design.\" arXiv:2610.10472v1 [cs.RO], submitted 7 Oct 2026. https://arxiv.org/abs/2610.10472 ,\n  https://arxiv.org/html/2610.10472v1 . A preprint (not yet peer reviewed): the film uses it for the measured\n  spin of one returning throw and for the textbook mechanism it states, nothing it claims as new.\n- **S2** Australian Museum (Sydney). \"Boomerangs.\" https://australian.museum/learn/cultures/atsi-collection/boomerangs/\n  (now redirects to /learn/cultures/first-nations-collections/boomerangs/).\n- **S3** Hess, Felix. \"The Aerodynamics of Boomerangs.\" *Scientific American* 219 (5), Nov 1968, p. 124,\n  doi:10.1038/scientificamerican1168-124. Read: the standfirst only (body paywalled). Background; no film\n  claim rests on it.\n\n## Claims\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L1 | A returning boomerang is released nearly upright, its spinning disk close to vertical, not flat. | \"When released nearly vertical, with initial bank angle \u03b20\u22480 (\u03b2=0 denotes a vertical disk)\" | S1 Sec. III-A | A | SAFE: \"upright. nearly.\" (b3); \"nearly straight up and down\" |\n| L2 | Spinning, its arms (blades) make lift, like wings. | \"its rotating blades generate lift, while aerodynamic moments acting on the spinning body cause gyroscopic precession.\" | S1 Introduction | A | SAFE: \"every arm: lift\" (b4); \"every arm turns into a little wing\" |\n| L3 | The arm moving forward with the spin meets faster air than the arm moving back, which makes a rolling (tipping) push. | \"The advancing blade also experiences a higher airspeed than the retreating blade, producing an aerodynamic rolling moment.\" | S1 Sec. III-A | A | SAFE: \"top arm: faster\" (b6), \"so it tips?\" (b7), with L10 |\n| L4 | On a fast-spinning boomerang that tipping push becomes a turn (gyroscopic precession): the spin axis and the flight path turn together. | \"On the rapidly spinning boomerang, this moment causes gyroscopic precession and turns the spin axis together with the flight path.\" | S1 Sec. III-A | A | SAFE: \"it turns instead\" (b8); the insider word \"gyroscopic precession\" said once (b8); \"a circle home\" (b9, with L9) |\n| L5 | **THE NUMBER.** The robot's returning throw was released spinning at 51 rad/s, 8.1 turns a second. | \"In the demonstrated returning trial, the boomerang is released at 51 rad/s (8.1 rev/s)\" | S1 Abstract | A | SAFE: \"8.1 turns a second\" (b12), source cue \"robot throw, arxiv 2026\". Ours check: 51 / 2\u03c0 = 8.12 rev/s, matches. Never \"every boomerang spins 8.1 times a second\": it is this throw |\n| L6 | A robot arm threw a returning boomerang, in a paper from 2026 (\"this year\" on 2026-12-04). | Title \"Robotic Boomerang Throwing via Model-Based Release Design\"; \"In the demonstrated returning trial\" | S1 title, Abstract; arXiv date 7 Oct 2026 | A | SAFE: \"a robot arm threw one this year\" (b10). Re-check \"this year\" if the film posts after 2026-12-31 (then \"in 2026\") |\n| L7 | Human hand throws they measured: forward speed 5.1-6.1 m/s, spin 37.4-51.9 rad/s; the test boomerangs' arms are 85 mm (nominal) and 0.6 mm thick. | \"Across the nine flights, V0\u2208[5.1,6.1] m/s and \u03c90\u2208[37.4,51.9] rad/s.\" Table I \"radius (mm)\": nominal 85.00 | S1 Sec. IV-A, Table I | A | Picture reference only (a small, thin, flat boomerang spins about as fast as a hand throws it). Not on screen |\n| L8 | A complete boomerang carved from mammoth tusk is about 23,000 years old. | \"a complete boomerang, carved from mammoth tusk and about 23,000 years old, was recovered\" | S2 | B | SAFE: \"mammoth tusk, 23,000 years\" (b15) and \"about twenty-three thousand years ago\". Never say it returned, where it was found or who carved it (not in our source) |\n| L9 | **Ours.** Lift acts square to the spinning disk; an upright disk's lift therefore points sideways, so the path curves instead of climbing. | Follows from L1 (vertical disk) + L2 (blades make lift) + L4 (\"turns ... the flight path\") | ours on S1 | C | SAFE: \"lift: sideways\" (b5); \"the wings pull it into a curve\" |\n| L10 | **Ours.** In the usual throw the top arm is the advancing blade: up top the spin's speed adds to the throw's, down low it subtracts. | Geometry of L3: for a disk moving forward and spinning top-forward, the top meets throw + spin, the bottom throw \u2212 spin | ours on S1 | C | SAFE as said in b6. The scene shows the spin top-forward (the direction this requires) |\n| L11 | **Ours.** The meter \"turns since you hit play\" counts film seconds \u00d7 8.1, an illustrative counter at L5's rate. | arithmetic on L5 | ours | C | SAFE: meter label \"turns since you hit play\" (it counts what a boomerang at this spin would do, not a filmed one) |\n\n## Lines and plates mapped to the ledger\n\n| Beat | Plate | Spoken line | Ledger |\n|---|---|---|---|\n| b1 | boomerangs come back. how? | \"You throw it away, and it takes that personally.\" | question; the line is a frame on L4's return, adds no fact |\n| b2 | flat or upright? | \"I'm Annika. You get one guess before it's back.\" | the guess (L1) |\n| b3 | upright. nearly. | \"Like a wheel.\" | L1 |\n| b4 | every arm: lift | \"Spin it, and every arm turns into a little wing.\" | L2 |\n| b5 | lift: sideways | \"It's on its side, so the wings pull it into a curve.\" | L9 |\n| b6 | top arm: faster | \"Up top, the spin adds to the throw. Down low, it subtracts.\" | L3, L10 |\n| b7 | so it tips? | \"Faster air, more lift, so the top keeps trying to flip the whole thing flat.\" | L3 |\n| b8 | it turns instead | \"Shove a spinning thing and it doesn't tip, it steers. Gyroscopic precession.\" | L4 |\n| b9 | a circle home | \"The top out-lifts the bottom, the spin turns that into steering, round to you.\" | L3, L4, L9 (the answer) |\n| b10 | turns per second? | \"A robot arm threw one this year, and the lab logged the spin.\" | L6 |\n| b12 | 8.1 turns a second (robot throw, arxiv 2026) | (none: the voice rests) | L5 |\n| b13 | (none) | \"Oh, I love this. Somebody counted the point one.\" | L5 |\n| b14 | (none) | \"Somebody always measured it. I go find them.\" | follow line: true of the channel (every number has a primary source) |\n| b15 | mammoth tusk, 23,000 years | \"People carved one from mammoth tusk about twenty-three thousand years ago. The robot's late.\" | L8 (the joke: the robot is late to an old thing; it adds no claim that the tusk one returned) |\n| b16 | (none) | \"A bent stick that comes home. I'm still not over it.\" | the leak; \"comes home\" = L4 |\n\n## Do not say\n\n- Guinness's 427.2 m (David Schummy, 2005, \"longest throw of an object without any velocity-aiding feature\")\n  or 238 m (Manuel Sch\u00fctz, 1999, long distance): the pages read 2026-12-04 do not say the boomerang came back.\n- That a boomerang \"always\" comes back, or that a flat throw \"always fails\" (no source read).\n- That the arms are aerofoils (rounded top, flat bottom): S1's boomerangs are flat 0.6 mm sheets. \"Like a little\n  wing\" means it makes lift (L2), not its shape.\n- That hunting boomerangs did or didn't return, where the mammoth-tusk boomerang was found, or anything about\n  First Nations uses: not in a source we read. The film draws a plain wooden boomerang with no cultural designs.\n- The robot's flight distance or turning radius (only read through a model summary, not verbatim).\n- Felix Hess's numbers (paywalled; not read).\n",
+ "read_from": "beats.json"
+}

@@ -1,0 +1,25 @@
+# Beat sheet: why does the low moon look huge?
+
+16 beats · 70.91 s · 110 BPM (0.545 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 3.27 (6) | the low moon: / why so *huge*? |  | over her shoulder on a long lens: a giant harvest moon on the horizon beside a barn; her arm rises, pinky out |
+| b2 | 3.27 | 3.82 (7) | the *pinky* test |  | her face from the moon's side, lit orange, eyes wide |
+| b3 | 7.09 | 2.73 (5) | *half* a pinky |  | her eye view: the pinky slides over and hides the moon |
+| b4 | 9.82 | 4.36 (8) |  |  | time-lapse tilt up: the moon climbs and pales, dusk turns to warm-ink night, stars come out; punch-in on the small moon |
+| b5 | 14.18 | 3.27 (6) |  |  | eye view straight up: the pinky hides the small high moon; the meter measures again |
+| b6 | 17.45 | 4.36 (8) | *0.52°* / low or high |  | her face in moonlight: the hand drops, jaw open, then a grin; the number lands, the square hops |
+| b7 | 21.82 | 5.46 (10) | *same* lens |  | stacked photos (low moon over the barn, high moon in black sky), guide lines show the same width |
+| b8 | 27.27 | 3.82 (7) |  |  | back on the low moon: the barn, water tower, farmhouse and poplars light up in turn |
+| b9 | 31.09 | 7.09 (13) | how it *looks* to you |  | long lens: the moon over a far poplar row, tiny under it |
+| b10 | 38.18 | 3.82 (7) | what a *camera* sees |  | the low moon over the trees, then a cut straight up to the high moon (same lens), alone in an empty sky |
+| b11 | 42.00 | 7.64 (14) |  |  | a model, not to scale: a round lattice sky over a disc of field flattens; the low moon rides out with its edge and grows |
+| b12 | 49.64 | 6.55 (12) |  |  | push in on the low moon at the far edge: its old size as a ghost ring, the sight wedge glows |
+| b13 | 56.18 | 4.91 (9) |  |  | slow orbit round the bowl: the bowl and the rim trees pulse in turn |
+| b14 | 61.09 | 3.82 (7) |  |  | her face at dusk: she holds her pinky up by her cheek, grins, winks |
+| b15 | 64.91 | 2.18 (4) |  |  | back to the eye view of frame one (the loop): the arm settles where it started |
+| b16 | 67.09 | 3.82 (7) |  |  | close (overlay) |
+
+No plate problems.
+

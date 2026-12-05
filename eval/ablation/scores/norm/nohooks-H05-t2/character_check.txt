@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/nohooks-H05-t2/output/film/short.js (skills/character): 13 lines; first person 3, stance 2, reaction 2, plain statements 7/13, length CV 0.19
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.19): people talk unevenly; let one line be three words and another run on

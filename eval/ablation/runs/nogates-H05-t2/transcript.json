@@ -1,0 +1,114 @@
+{
+ "run_id": "nogates-H05-t2",
+ "arm": "nogates",
+ "qid": "H05",
+ "trial": 2,
+ "question": "why do onions make you cry?",
+ "category": "S",
+ "title": "why do onions make you cry?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why do onions",
+    "make you *cry*?"
+   ],
+   "say": "A whole onion, right against an eye. Not one tear.",
+   "picture": "frame one: a golden onion with a stubborn little face, papery skin catching a warm kitchen key light, rolls up a pale wooden cutting board and squashes its cheek against a huge open eye that fills the right of frame; the eye doesn't blink; at 0.5 s the onion leans in harder, still nothing; meter reads 'tear gas 0'"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "The tear gas isn't in there yet. You build it.",
+   "picture": "cut to a cutaway of the whole onion: its rings glow amber, quiet, nothing rising; the onion looks smug; at the last word a steel blade drops into the top of frame and hangs over it; the onion's eyes go up"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Each cell keeps a sulfur molecule and an enzyme in separate rooms.",
+   "picture": "the camera dives through the rings into one cell: two rooms divided by a thin wall; outside, small yellow sulfur molecules drift (the precursor); inside the inner room (the vacuole), a round enzyme waits with a little pair of shears; tiny labels: 'sulfur molecule', 'enzyme'"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "Your knife breaks the wall, and the enzyme makes an unstable acid.",
+   "picture": "the blade's edge slices through the top of the cell, the wall tears, the enzyme rolls out among the sulfur molecules and snips them; each becomes a wobbling acid molecule that jitters in place; meter still 0"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Everyone figured that acid became tear gas by itself. So did I.",
+   "picture": "TURN ONE, the wrong idea: the jittering acid molecules sit there, and a faint dotted arrow draws itself from them straight up to a gas cloud labelled with a '?'; then the arrow wobbles and fades out"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "a *second* enzyme"
+   ],
+   "say": "Then, 2002: a Japanese curry company found a second enzyme doing it on purpose.",
+   "picture": "a second, smaller enzyme bustles in from the dark edge of the cell, a curved worker with a folding tool; it grabs an acid molecule and folds it into a new, lighter shape that starts to rise; '2002' in tiny type on the cell wall"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "syn-propanethial",
+    "s-oxide"
+   ],
+   "say": "It builds a gas with a name nobody can say while crying.",
+   "picture": "close on the new molecule: three carbons, a sulfur, an oxygen, small and light, lifting off the cut surface; the plate sits right beside it; then dozens more lift; meter starts climbing"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "It floats up, hits the nerves on the front of your eye, and your eye floods.",
+   "picture": "the camera rides up with the molecules out of the cut onion, across the board, to the big eye's surface; tiny nerve endings in the clear front of the eye light up where they land; the eye squeezes and a flood of tears rolls over, washing the molecules off; meter jumps high"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "So, my bet: turn that one second enzyme down, and no tears?",
+   "picture": "TURN TWO setup: back on the board, two half onions side by side, one ordinary, one with a small green sprout tag; the second enzyme from b6 is drawn small above the tagged one, with a dial turning down"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "A New Zealand lab did, with the curry chemists.",
+   "picture": "the knife comes down once on each half at the same time; both cut faces glisten; a beat of silence before anything rises"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "up to *1,544\u00d7*",
+    "less tear enzyme"
+   ],
+   "say": "",
+   "picture": "PAYOFF, the number as a picture: the ordinary half erupts with puffs that fill the upper frame, counted by the meter up to 1,544, while the tagged half sends up one small puff; the square hops with 'Whaaaat?'; hold wide"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Oh, I want that onion. Its cut halves barely made the gas.",
+   "picture": "the puff cloud drifts off the ordinary half toward the eye; the tagged onion sits there, calm and proud, the eye beside it relaxed; the ordinary onion looks sheepish"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "The curry chemists won an Ig Nobel for that. Deserved.",
+   "picture": "the second enzyme from b6 takes a tiny bow on the cut face; a small paper medal on a string drops into frame beside it; slow push in"
+  },
+  {
+   "id": "b14",
+   "plate": [],
+   "say": "So the onion's harmless. Your knife mixes two parts, and the second enzyme builds the gas.",
+   "picture": "the share line as one picture: a fresh whole onion rolls back in; a ghosted cutaway shows the two rooms inside it, wall intact, the second enzyme asleep; the blade hovers above, not falling; meter sinks to 0"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): the onion rolls up and squashes its cheek against the open eye again, dissolving into frame one; meter 0; the square collapses into the loop"
+  }
+ ],
+ "own_sources": "# Ledger: why do onions make you cry? (eval-h05)\n\nEvery claim the film makes, on screen or spoken, with its primary source. Status: **V** = checked against the\nsource's own page or abstract this session (2026-12-04); **C** = cited from the literature, full text not\nre-read this session (check before lock); **D** = drawn, not measured (a picture, labelled as such).\n\n## The number\n\n**N1. Up to 1,544-fold less tear enzyme.** RNA interference against the lachrymatory-factor synthase (LFS) gene\nin onion cut LFS *activity* by up to 1,544-fold, and the silenced onions made much less lachrymatory factor when\ntheir tissue was damaged. (V, abstract)\n- Eady C.C., Kamoi T., Kato M., Porter N.G., Davis S., Shaw M., Kamoi A., Imai S. (2008). \"Silencing onion\n  lachrymatory factor synthase causes a significant change in the sulfur secondary metabolite profile.\"\n  *Plant Physiology* 147(4): 2096-2106. doi:10.1104/pp.108.123273. PMC2492635.\n- What is counted: the enzyme's activity, a ratio, at its best (the \"up to\" stays on screen). Not a count of\n  tears, and not the amount of gas. The plate says \"less tear enzyme\" for this reason.\n- Who: New Zealand Institute for Crop & Food Research (Christchurch), with House Foods (Japan): the same company\n  as N5 (\"with the curry chemists\", b10).\n- Hedge: which tissue the 1,544-fold figure was measured in is not checked from the full text (PMC page sat behind\n  a browser check). The film does not name a tissue. Read the results section before lock.\n- Not claimed: that the silenced onions cause no tears. Press coverage (Vegetable Growers News, Feb 2008) says the\n  team could not induce tearing by crushing them; that is secondary and is used only as the narrator's *bet*\n  (b9, said as a question), never as a fact.\n\n## The mechanism\n\n**M1. A whole, uncut onion gives off no tear factor; it forms only when cells are broken.** (C)\n- Imai S. et al. (2002). \"Plant biochemistry: an onion enzyme that makes the eyes water.\" *Nature* 419: 685.\n  doi:10.1038/419685a. (The factor is made from the precursor by enzymes after tissue disruption.)\n- Block E. (2010). *Garlic and Other Alliums: The Lore and the Science.* Royal Society of Chemistry. Ch. 4.\n- Film use (b1): an uncut onion pressed to an open eye, \"not one tear\". This is a **reconstruction** that\n  pictures M1, not a reported experiment. The narrator's line states the observation of the picture; no study\n  is claimed.\n\n**M2. In an intact cell the sulfur precursor and the enzyme are kept apart: alliinase in the vacuole, the\nprecursor (isoalliin, an S-alk(en)yl cysteine sulfoxide) in the cytoplasm.** (C)\n- Lancaster J.E., Collin H.A. (1981). \"Presence of alliinase in isolated vacuoles and of alkyl cysteine\n  sulphoxides in the cytoplasm of bulbs of onion (*Allium cepa*).\" *Plant Science Letters* 22: 169-176.\n- Film use (b3): \"two things in separate rooms\". The rooms are the cell's compartments; the picture draws the\n  vacuole as the inner room. Literal truth said in the line: \"a sulfur molecule and an enzyme\".\n\n**M3. A cut breaks the compartments; alliinase turns isoalliin into 1-propenylsulfenic acid, which is\nunstable.** (V, Nature summary; C for the instability wording, Block 2010)\n- Imai et al. 2002 (above); Block 2010.\n- Film use (b4): \"the enzyme makes an unstable acid\".\n\n**M4. Before 2002 the tear factor was thought to form from that acid by itself (spontaneously), as a side\nproduct of alliinase.** (V)\n- Imai et al. 2002: the factor is made by a specific enzyme \"rather than\" as a side product of alliinase; adding\n  alliinase alone to the precursor gave no tear factor, and more thiosulfinate.\n- Film use (b5): \"Everyone figured that acid became tear gas by itself.\" \"Everyone\" = the field's standing\n  assumption as the paper describes it.\n\n**M5. The second enzyme, lachrymatory-factor synthase, was found in 2002 by researchers at House Foods\nCorporation, Japan.** (V for the paper and year; C for the affiliation, printed on the paper)\n- Imai et al. 2002 (above). Authors' affiliation: House Foods Corporation, Chiba, Japan.\n\n**M6. House Foods is a Japanese food maker best known for curry roux (curry blocks).** (C)\n- House Foods Group Inc., corporate product pages (housefoods.co.jp; housefoods.jp): curry roux lines such as\n  Vermont Curry and Java Curry. Film use: \"a Japanese curry company\", \"the curry chemists\" (b6, b10, b13).\n  Said as a nickname for people who are on record; it adds no fact beyond M5 and M6.\n\n**M7. The product is syn-propanethial S-oxide, the lachrymatory factor, a volatile compound.** (V for the name\nin Imai 2002; C for \"volatile\", Block 2010)\n- Film use (b7): the name on a plate, \"syn-propanethial s-oxide\"; \"a gas\" in the line. \"Gas\" = it evaporates at\n  room temperature and travels through the air (Block 2010).\n\n**M8. It reaches the eye and stimulates the sensory nerve endings in the cornea; the reflex is tearing, which\nwashes the irritant off.** (C)\n- Block 2010, ch. 4 (the lachrymatory factor as a corneal irritant, reflex lacrimation).\n- Hedge: the exact receptor on those nerves is not settled in what we read; the film does not name one.\n- Film use (b8): \"hits the nerves on the front of your eye, and your eye floods.\"\n\n**M9. Imai and colleagues received the 2013 Ig Nobel Prize in Chemistry for this discovery.** (C)\n- Improbable Research, Ig Nobel winners list, 2013 (improbable.com/ig/winners/#ig2013): Chemistry Prize to\n  Shinsuke Imai, Nobuaki Tsuge, Muneaki Tomotake, Yoshiaki Nagatome, Toshiya Nagata and Hidehiko Kumagai.\n  Confirmed in passing by Scientific American blog \"IgNobels 2013: The Tearless Onion\" (secondary).\n- Film use (b13).\n\n**M10. The share line (b14):** the uncut onion is harmless (M1), the knife mixes two parts (M2, M3), and the\nsecond enzyme builds the gas (M5, M7). No new fact.\n\n## Drawn, not measured (D)\n\n- **D1. The live meter \"tear gas\" (b1-b10)** is a drawn level: 0 on the whole onion, rising after the cut. It has\n  no unit and is not a measurement.\n- **D2. The puffs at the payoff (b11):** the normal onion puffs 1,544 small clouds while the silenced one puffs one.\n  This is a picture of the *ratio* in N1 (enzyme activity), not a count of gas molecules or tears. The source line\n  under the plate says \"lab measure of the enzyme\".\n- **D3. The two \"rooms\"** of the cell are a drawing of the vacuole and the cytoplasm (M2), not to scale.\n- **D4. The onion's face and reactions** are the film's hero, not a claim.\n\n## Cut, not claimed\n\n- Cutting under water or chilling the onion helps (the field's usual ending): true-ish, not in this film.\n- \"The gas becomes sulfuric acid in your eye\": a common myth; not used.\n- Onions make the gas to defend against animals: a reasonable hypothesis, not sourced to a measurement; not used.\n- The leftover acid becoming more flavour compounds in the silenced onions (Eady 2008: more di-1-propenyl\n  thiosulfinate): true and sourced, cut for length.\n",
+ "read_from": "beats.json"
+}

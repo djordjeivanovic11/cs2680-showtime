@@ -1,0 +1,43 @@
+{
+  "metrics": {
+    "words": 157,
+    "minutes (est.)": 1.0,
+    "sentences": 14,
+    "mean sentence length": 11.2,
+    "sd/mean": 0.52,
+    "sentences of 3 words or fewer": "7%",
+    "sentences of 16 words or more": "29%",
+    "sentences opening with So": "0%",
+    "questions per minute": 0.96,
+    "questions answered in the next sentence, no pause": "0 of 1",
+    "self-answered questions per minute": 0.0,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences are 3 words or fewer",
+      "text": "1 of 14",
+      "detail": ""
+    }
+  ]
+}

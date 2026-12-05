@@ -1,0 +1,42 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+c1ace498	1	1	plate	this onion has / no tear gas. yet.									
+c1ace498	2	1	say	So why are you about to cry?									
+c1ace498	3	2	say	It builds it when you cut.									
+c1ace498	4	3	plate	two rooms. / one wall.	two one								
+c1ace498	5	3	say	Each cell keeps an enzyme in a sac, and its ingredient just outside.									
+c1ace498	6	4	say	Your knife bursts the sac, and they meet. Sorry, onion.									
+c1ace498	7	5	plate	one enzyme?	one								
+c1ace498	8	5	say	Everyone thought that was the whole trick: one enzyme, and you cry.	one								
+c1ace498	9	6	plate	a second enzyme									
+c1ace498	10	6	say	Then in 2002, a Japanese curry company's lab found a second one doing the real work.	2002 one								
+c1ace498	11	7	plate	it won an / ig nobel									
+c1ace498	12	7	say	That earned them an Ig Nobel Prize. A real prize, mostly.									
+c1ace498	13	8	say	It makes a gas, and the gas drifts up. Toward you.									
+c1ace498	14	9	plate	nerves on / your eye									
+c1ace498	15	9	say	It hits the nerves on your eye, and they order tears to wash it off.									
+c1ace498	16	10	plate	not sad. / rinsing.									
+c1ace498	17	10	say	So you cry because cutting lets an onion build a gas, and your eye rinses it away.									
+c1ace498	18	11	plate	so switch it off?									
+c1ace498	19	11	say	What if you deleted that second enzyme? My bet: it stops tasting like onion.									
+c1ace498	20	12	plate	1,544× less / tear enzyme	1544								
+c1ace498	21	13	say	Oh, I love that they kept the four.	four								
+c1ace498	22	14	plate	more of the / flavour chemical									
+c1ace498	23	14	say	And I lose: the would-be tear gas becomes onion flavour chemicals instead.									
+c1ace498	24	15	say	I keep a list of thankless enzymes.									
+c1ace498	25	16	plate	onions make tear gas / only once they're cut.									
+c1ace498	26	16	say	Next time, cry with dignity. You're rinsing, not grieving.									
+

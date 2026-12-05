@@ -1,0 +1,8 @@
+CHARACTER SCAN films/why-arcade/ant-sized-you/short.js (skills/character): 12 lines; first person 0, stance 0, reaction 0, plain statements 1/12, length CV 0.22
+- ERROR SAME-LINE: b5: "A new why every day." is also spoken in ai-cheat-test, autoresearch, cilantro-soap and 7 more; write it fresh from this film (or mark the beat `callback: true` if it is a deliberate callback)
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN NO-STANCE: no line holds an opinion or a feeling about the fact: what does she think of it?
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.22): people talk unevenly; let one line be three words and another run on
+- NOTE NO-PERSON: no named person or role: who measured, dug or counted this? (only if the ledger names them)

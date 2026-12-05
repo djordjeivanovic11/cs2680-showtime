@@ -1,0 +1,23 @@
+# Beat sheet: is the sun closer in winter?
+
+14 beats · 64.21 s · 114 BPM (0.526 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.21 (8) | is the sun closer / in *winter*? |  | frame one: bright jade space, the big gold Sun at the left edge, Earth tilted away from it on the right with a snowy north, a white axis line, the live distance ???, 'not to scale'; the camera pushes in and tips as the month choices (jan apr jul oct) tick on the orbit |
+| b2 | 4.21 | 6.32 (12) |  |  | whip to March: Earth runs round its orbit (months tick by on the ring), the meter follows the real distance up to 152 in July and down again; the camera orbits with it |
+| b3 | 10.53 | 3.68 (7) | *147.1* million km / closest in january |  | the number: Earth at its closest point, snow on the north, the meter lands on 147.1; the square hops |
+| b4 | 14.21 | 3.69 (7) |  |  | turn 1: the camera swings over the north: white snow cap, the night-and-day line; the month label reads january |
+| b5 | 17.89 | 7.37 (14) |  |  | Earth runs to July on the far-left of the ring, the meter climbs to 152.1; a ruler shows 5.0 million km against the 149 million km radius, a sliver |
+| b6 | 25.26 | 5.79 (11) | tilt *23.4°* |  | close on Earth: the axis line tips 23.4 degrees from straight up (arc and label), the Sun's rays all arrive from the left |
+| b7 | 31.05 | 5.79 (11) |  |  | four Earths round the Sun (dec, mar, jun, sep), all axes parallel; the December one on the right leans away, the June one on the left leans toward the Sun |
+| b8 | 36.84 | 4.74 (9) |  |  | ground level in the north, snow and a snowman: a beam of sunlight at 26 degrees; its patch on the snow is long (label 26° and the footprint) |
+| b9 | 41.58 | 4.21 (8) |  |  | the same beam at 73 degrees on summer grass: a short bright patch (label 73°); the long December patch ghosted beside it |
+| b10 | 45.79 | 2.63 (5) |  |  | the globe turns: the northern circle of latitude is mostly in the night, a short gold arc of day; a clock-less arc |
+| b11 | 48.42 | 4.74 (9) |  |  | turn 2: the camera swings under to the south: the lit south pole region, a beach umbrella and a palm in strong sun, the south's day circle mostly lit |
+| b12 | 53.16 | 6.84 (13) |  |  | pull back to the wide: the Sun, the tilted Earth in its December place; drift back toward frame one |
+| b13 | 60.00 | 1.05 (2) |  |  | back to frame one exactly (the loop) |
+| b14 | 61.05 | 3.16 (6) |  |  | close (overlay) |
+
+No plate problems.
+

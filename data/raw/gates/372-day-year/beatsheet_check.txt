@@ -1,0 +1,20 @@
+# Beat sheet: why did a year have 372 days?
+
+11 beats · 66.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (12) | why did a year have / *372 days*? |  | frame one: a green tyrannosaur on a fern ridge above a warm sea watches the sun go down; the calendar counter reads day 362 and ticks with each sunset; at about 2.8 s it passes 365 (a ring opens round the number, label: past 365) and keeps going. Cut (3.2): close on its face, the eye following the sun down, a blink at 366 |
+| b2 | 6.00 | 5.00 (10) |  |  | time-lapse from behind the animal: three suns arc over the sea and set, the counter ticks 367, 368, 369; its head follows each one. Cut (2.4): it turns and looks straight into the lens, head tilted |
+| b3 | 11.00 | 8.00 (16) | one layer / a day |  | turn one: under the same sea, a horn-shaped shell (a rudist) stands on the sand in shafts of light, fish passing; day and night flick over it and with each day a new pale band appears at its rim. Cut (4.2): close on the rim, bands stacking one per flash of daylight |
+| b4 | 19.00 | 8.00 (16) |  |  | today: the fossil shell on a lab bench under a desk lamp, a steel ruler in front of it, sawn in half, its polished cut face striped like tree rings (label: its fossil, cut open). Cut (3.0): macro along the cut face; a point of laser light walks the layers and the counter ticks with it, 370, 371; a bracket labelled one year grows beside the counted layers |
+| b5 | 27.00 | 3.00 (6) | 372 days / in one year |  | the number: the laser reaches the last layer of the year, the whole band of layers lights rose, the counter stops at 372; the square hops; the voice rests |
+| b6 | 30.00 | 9.00 (18) | 23½ hours / a day |  | from space: the old Earth (cloud and ocean, no modern map) going once round the sun on a ring, spinning visibly fast, a tick mark each turn. Cut (4.5): the ridge at full day, the sun crossing quicker than it should, the tyrannosaur's shadow swinging round it like a sundial's; it yawns |
+| b7 | 39.00 | 7.00 (14) |  |  | turn two: night on the ridge, the Moon rising over the sea, drawn at an ordinary size (the film never shows how much closer); the tyrannosaur looks up at it. Cut (3.0): at its feet the tide runs up the sand and round its toes; it lifts a foot |
+| b8 | 46.00 | 5.00 (10) |  |  | from space (label: not to scale): Earth spinning, its ocean bulge pulled a little ahead of the Moon; the bulge drags against the turning globe, sparks of foam along it, and the spin eases |
+| b9 | 51.00 | 9.00 (18) | 3.8 cm / a year |  | the Moon drifts outward on its ring, its old orbit left behind as a faint ring. Cut (3.0): the ridge at night, the Moon at its real size in the sky, the tyrannosaur watching it. Cut (5.8): dawn on the same ridge, the sun coming up slow on the right, long shadows; the tyrannosaur stretches, tail up |
+| b10 | 60.00 | 2.00 (4) |  |  | its face in the warm morning light, a slow blink; the voice rests |
+| b11 | 62.00 | 4.00 (8) |  |  | the day runs through to its end; the sun comes down to where it was on frame one, the counter rolls back to 362; frame one's own shot arriving at its first frame; the film loops |
+
+No plate problems.
+

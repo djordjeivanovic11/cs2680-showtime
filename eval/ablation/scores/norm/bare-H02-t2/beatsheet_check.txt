@@ -1,0 +1,23 @@
+# Beat sheet: why do we hiccup?
+
+14 beats · 61.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.00 (8) | why do we / *hiccup*? |  | frame one: a girl of about nine in a warm rose-lit kitchen at dusk, mid-sip of a fizzy drink through a straw, bubbles glowing; her shoulders jump on a hic, eyes going wide; the light inside her chest shows the domed diaphragm snapping down under the lungs; cut to a low close-up of her face, cheeks puffed, waiting for the next one (ledger C1) |
+| b2 | 4.00 | 4.50 (9) | vocal cords *shut* / 35 ms later |  | slow motion inside the throat: the air rushes up toward the larynx; seen from above, the two vocal folds swing shut like a pair of doors and the air hits them in a flash of gold; cut back to her face as the sound lands, the straw jumping out of her lips (ledger C2, C3) |
+| b3 | 8.50 | 4.50 (9) | full *stomach* / the trigger |  | the camera drops through the diaphragm to the stomach right under its left side, swelling with fizz; a bright nerve signal runs from it up to the base of the brain and straight back down to the diaphragm, which snaps again; cut wide to the girl hiccuping, the whole loop glowing in her silhouette (labels: stomach, diaphragm; ledger C4, C5) |
+| b4 | 13.00 | 3.50 (7) | but what's / it *for*? |  | the picture freezes mid-hic and drains to near-silence; the girl looks straight into the lens, eyebrows up; a slow push in on her face (ledger C6) |
+| b5 | 16.50 | 5.00 (10) | *tadpole* gills / same move |  | the one green world: a sunlit pond, a tadpole with a big-eyed face gulping water, the water streaming out over its feathery gills while a small door to its lungs stays shut (drawn from reference photos); cut to the girl's throat and the tadpole's side by side, the two doors closing on the same beat (label: glottis; ledger C7) |
+| b6 | 21.50 | 4.50 (9) | more *CO2* / calms both |  | a haze of CO2 bubbles drifts over both: the tadpole's gulping slows and its face relaxes; the girl's diaphragm settles; the tadpole and the girl blink at each other (ledger C8) |
+| b7 | 26.00 | 4.00 (8) |  |  | one continuous rewind: the girl grows younger through birthdays (cake candles un-lighting), a toddler, a newborn taking its first gasp in reverse; the light turns deep rose and liquid as the camera passes into the womb, the meter falling (ledger C9) |
+| b8 | 30.00 | 4.50 (9) | *9* weeks / into pregnancy |  | an ultrasound-style glow in deep rose: a tiny curled fetus floating in fluid gives one hic and bobs; the number lands, the square hops; a slow orbit as it hics again (label: drawn · seen on ultrasound; ledger C9) |
+| b9 | 34.50 | 6.00 (12) | *training* / the brain |  | from the hiccuping fetus a line of light runs up to its brain, which lights a little more with every hic; match cut to the girl hiccuping at the table, the same line lighting in her (ledger C10) |
+| b10 | 40.50 | 5.00 (10) | *3* brain waves / per hic |  | a hospital cot in warm night light, a sleeping newborn in a tiny glowing EEG cap; its tummy jumps on a hic and three waves ripple across the cap one after another; cut to a close-up of the baby's face, scrunching (ledger C11) |
+| b11 | 45.50 | 2.50 (5) |  |  | a quick pull back from the cot to the dark ward window, the girl's kitchen lit in the house across the street |
+| b12 | 48.00 | 5.00 (10) | hold your *breath* |  | the girl, cheeks puffed, holding her breath while a small glow of CO2 fills her chest; her diaphragm trembles and holds still; she looks pleased with herself (ledger C12, C13) |
+| b13 | 53.00 | 5.00 (10) | *68* years |  | a 1920s Iowa farmyard at sunset, a farmer in overalls weighing a hog on a scale, a hic jolting his shoulders; calendar pages fly from 1922 to 1990 as he grows old in the same spot, still hiccuping (label: Charles Osborne; ledger C14) |
+| b14 | 58.00 | 3.00 (6) | why do we / *hiccup*? |  | a cut back to the kitchen: the girl takes a breath, picks up her fizzy drink and sips, so the last frame is frame one |
+
+No plate problems.
+

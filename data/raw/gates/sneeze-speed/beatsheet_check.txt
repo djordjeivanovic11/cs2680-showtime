@@ -1,0 +1,21 @@
+# Beat sheet: how fast is a sneeze?
+
+12 beats · 74.42 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.19 (9) | how fast is / a *sneeze?* |  | frame one: a round face with a big pink nose, head tipping back, eyes screwed shut, mouth opening: the wind-up. A yellow speed camera on a pole is pointed at the nose, its board reading ??. A spring meadow, pollen in the air; question plate; meter ?? km/h |
+| b2 | 5.19 | 6.35 (11) |  |  | the board flips to 161; the face sneezes and the imagined cloud tears down the road past a car going flat out; label what people say: 100 mph |
+| b3 | 11.54 | 5.77 (10) |  |  | a flash goes off: the sneeze frozen mid-air, a spray of bright beads hanging in front of the face; the camera drifts round the frozen drops; label 1940s flash photos: the fastest drops |
+| b4 | 17.31 | 7.50 (13) |  |  | a dark lab: a box with a round hole in its front, fog rolling inside, a thin sheet of laser light cutting through it, a high-speed camera on a tripod; our hero steps up to the hole; label 10 people, 60 sneezes |
+| b5 | 24.81 | 6.35 (11) |  |  | inside the box, slow motion: the sneeze punches out of the hole and the fog in the laser sheet is shoved along, grain by grain, lit bright; label about 3,000 frames a second |
+| b6 | 31.15 | 6.92 (12) | *57 km/h* / about 36 mph |  | back on the road: the sneeze goes off, the speed camera flashes, the board reads 57; the number lands; the square hops |
+| b7 | 38.08 | 4.62 (8) |  |  | a tracking shot down the road: the front of the cloud and a little town car side by side, neck and neck; label about a car in town |
+| b8 | 42.69 | 6.35 (11) |  |  | two sneezes: a small polite one (board 36), then a huge one that blows the scarf out and rocks the speed camera on its pole (board 85); labels gentlest 36, wildest 85 |
+| b9 | 49.04 | 6.92 (12) |  |  | very slow motion from the side: the jet's tip streaks out bright for a blink, then the cloud balloons and slumps; a row of marker posts along the road shows how quickly it slows; labels top speed: 0.02 s; all over in 0.43 s |
+| b10 | 55.96 | 8.08 (14) |  |  | the cloud drifts down the road and a bicycle rolls up beside it and keeps pace easily, bell ringing; the board reads 16; label the cloud's front: 16 km/h at most |
+| b11 | 64.04 | 5.77 (10) |  |  | the hero, nose red, eyes open, pleased, looks at the speed camera; it flashes once more; the board reads 57; board 85; label even the wildest: about half of 100 mph |
+| b12 | 69.81 | 4.62 (8) |  |  | close (overlay): a speck of pollen drifts onto the nose, the head tips back again, eyes shut: frame one; the picture shrinks to the square window, collapses into the ? dot, loops |
+
+No plate problems.
+

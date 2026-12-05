@@ -1,0 +1,21 @@
+# Beat sheet: why does turkey make you sleepy?
+
+12 beats · 64.76 s · 126 BPM (0.476 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.71 (12) | why does turkey / make you *sleepy*? |  | frame one: a candlelit Thanksgiving table, a golden roast turkey big in front; behind it Uncle, fork up, mid-chew, his eyes drooping; his head drops (0.5 s); grandma and a kid turn to look; grandma points at the turkey |
+| b2 | 5.71 | 5.71 (12) | *tryptophan* |  | punch in on a slice of turkey on Uncle's fork: a little amber molecule with a face and a double-ring head pops out of the meat and waves; a dotted path runs from it up to a sleepy moon-and-z badge (melatonin) |
+| b3 | 11.43 | 1.43 (3) |  |  | on the table two tall glass measuring tubes appear, labelled turkey and chicken; the turkey's tube fills with glowing amber grains to 0.321; the meter climbs with it |
+| b4 | 12.86 | 5.24 (11) |  |  | the kid wheels in a roast chicken on a cart; the chicken's tube fills fast and passes the turkey's line; the family turns to stare at the chicken |
+| b5 | 18.09 | 3.81 (8) | chicken *0.362 g* / turkey 0.321 g |  | the number lands: the chicken tube tops out above the turkey's; a candle flares; the family's eyes go wide, the uncle snorts awake; then all look at the chicken |
+| b6 | 21.91 | 6.19 (13) | *amino* acids |  | the camera dives into a bite of turkey: the meat opens into a crowd of round building blocks with faces in many colours; our amber tryptophan is one among about twenty-five others |
+| b7 | 28.09 | 6.67 (14) | one *way* in |  | down a cranberry-red blood vessel, the crowd riding with red blood cells; ahead the vessel wall with a few carrier doors, the brain's side glowing amber beyond |
+| b8 | 34.76 | 5.71 (12) |  |  | the crowd jostles at a carrier door, one in at a time; the tryptophan at the back, squashed, waiting; a few others pop through; a tiny few tryptophans get in |
+| b9 | 40.48 | 9.52 (20) | eat *vs* spit |  | a sleep lab: one volunteer on two days; day one she eats the tray, day two she chews and spits into a bowl; then two beds, a wall clock; the one who ate falls asleep first (z's), the other stares at the ceiling |
+| b10 | 50.00 | 7.14 (15) | one *idea* |  | the volunteer in profile x-ray: a full stomach glows, dotted signal pulses climb a nerve line to a small spot deep in the brain, which dims like a lamp |
+| b11 | 57.14 | 4.29 (9) | it's the *meal* |  | back at the candlelit table: pull back over the whole spread (turkey, chicken, potatoes, pie, cranberry sauce); Uncle asleep, smiling; the camera swings back to the frame-one view |
+| b12 | 61.43 | 3.33 (7) |  |  | close (overlay) |
+
+No plate problems.
+

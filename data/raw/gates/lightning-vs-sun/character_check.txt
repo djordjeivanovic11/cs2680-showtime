@@ -1,0 +1,7 @@
+CHARACTER SCAN films/why-arcade/lightning-vs-sun/short.js (skills/character): 8 lines; first person 0, stance 0, reaction 0, plain statements 7/8, length CV 0.22
+- WARN NO-TAKE: no `export const CHARACTER = { take, delight, joke, after, bit }` with a `take`: write what the narrator thinks about this fact, in one sentence, before the lines
+- WARN NO-I: no first-person line: one or two a film where she bets, guesses or admits (present or conditional, never a biography)
+- WARN NO-STANCE: no line holds an opinion or a feeling about the fact: what does she think of it?
+- WARN NO-REACTION: no line reacts: plan one reaction (before the number, or straight after the hop) that isn't a sentence of fact
+- WARN ALL-DECLARATIVE: 88% of lines are third-person statements with no you, I, question or stance: a newsreader
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.22): people talk unevenly; let one line be three words and another run on

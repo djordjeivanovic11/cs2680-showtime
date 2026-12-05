@@ -1,0 +1,29 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+f577231c	1	1	plate	see the hiccup?		N	N	n/a			model:claude-opus-5-5	1.3	
+f577231c	2	1	say	There. That jump was a breath, cancelled halfway.		Y	N	supported		Kahrilas & Shi 1997, Why do we hiccup? Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		Inspiratory contraction cut off by glottis closure
+f577231c	3	2	plate	why do we do that?		N	N	n/a			model:claude-opus-5-5		
+f577231c	4	2	say	Annika here, and I rank it the worst breath you own.		N	N	n/a			model:claude-opus-5-5		Opinion/intro
+f577231c	5	3	plate	the diaphragm		N	N	n/a			model:claude-opus-5-5		Label
+f577231c	6	3	say	First, the big muscle under your lungs jerks down, hard.		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		Diaphragm contraction; not presented as diaphragm-only (glottis follows in row 8)
+f577231c	7	4	plate	vocal cords shut		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		
+f577231c	8	4	say	Then the folds in your throat snap shut. The hic is air smacking into them.		Y	N	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		Glottic closure stops inhaled air and makes the sound
+f577231c	9	5	plate	pull to slam: / how long?		N	N	n/a			model:claude-opus-5-5		Question
+f577231c	10	5	say	Guess before the clock stops. I guessed a quarter second.		N	N	n/a			model:claude-opus-5-5		Personal guess, not a factual claim
+f577231c	11	6	plate	35 milliseconds	35	Y	Y	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712	model:claude-opus-5-5		~35 ms from inspiratory onset to glottis closure (key: 35 ms line seen via secondary excerpt)
+f577231c	12	7	plate	at 60 fps: 2 frames	60 2	Y	Y	supported		Kahrilas & Shi 1997, Gut 41(5):712-713, doi:10.1136/gut.41.5.712 (plus arithmetic)	model:claude-opus-5-5		35 ms x 60 fps = 2.1 frames; correct derivation
+f577231c	13	7	say	Ha! Way off. I've spent longer picking a font.		N	N	n/a			model:claude-opus-5-5		Joke; 250 ms vs 35 ms is indeed way off
+f577231c	14	8	plate	good for: nothing?		N	N	n/a			model:claude-opus-5-5		Question
+f577231c	15	8	say	In grown-ups it does nothing. Your throat's shut before the air gets anywhere.		Y	N	wrong	overstated	Kahrilas & Shi 1997, Gut 41(5):712-713; Straus et al. 2003 BioEssays 25(2):182-188	model:claude-opus-5-5		"Function of hiccups is unsettled; key allows ""no agreed purpose"" but not a flat ""does nothing"". Second sentence (air stopped by early closure) is consistent with S1"
+f577231c	16	9	plate	before birth		Y	N	supported		Kamata et al. 2017, J Matern Fetal Neonatal Med, doi:10.1080/14767058.2016.1175424	model:claude-opus-5-5		Human fetal hiccups recorded
+f577231c	17	9	say	Yet babies do it in the womb, you can watch it on an ultrasound, and they start before they can even swallow.		Y	N	unsupported	unsourced	Kamata et al. 2017, J Matern Fetal Neonatal Med, doi:10.1080/14767058.2016.1175424	model:claude-opus-5-5		"Fetal hiccups supported (S6, which used an acceleration recorder, not ultrasound). Ultrasound visibility and ""start before they can swallow"" timing are not in any key source (onset age unverified)"
+f577231c	18	10	plate	tadpoles		N	N	n/a			model:claude-opus-5-5		Label
+f577231c	19	10	say	My favourite guess: tadpoles pump water over their gills with their airway shut.		Y	N	supported		Straus et al. 2003, A phylogenetic hypothesis for the origin of hiccough, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		Framed as a guess; matches the gill-ventilation hypothesis
+f577231c	20	11	plate	same pull, same slam		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		Similar motor pattern (inspiration with glottal closure), within hypothesis framing
+f577231c	21	11	say	Shut tight, so water skips the lungs. It's your hic, underwater.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		"Hypothesis framing from row 19 carries over; ""It's your hic"" borders on asserting identity"
+f577231c	22	12	plate	CO₂ in the air		N	N	n/a			model:claude-opus-5-5		Label
+f577231c	23	12	say	And the clue: add carbon dioxide, and both of them just stop.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		"S2: raised CO2 suppresses hiccups, shared with gill ventilation per the hypothesis. ""Just stop"" slightly overstates ""suppressed"""
+f577231c	24	13	plate	probably left over		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		"Hedged (""probably""), not stated as settled"
+f577231c	25	13	say	So a hiccup is probably an old tadpole breath, still wired into you.		Y	N	supported		Straus et al. 2003, BioEssays 25(2):182-188, doi:10.1002/bies.10224	model:claude-opus-5-5		"Hedged; ""probably"" favours one unproven hypothesis but does not claim consensus"
+f577231c	26	14	plate	or a burp helper		Y	N	supported		Howes 2012, Hiccups: a new explanation for the mysterious reflex, BioEssays 34(6):451-453, doi:10.1002/bies.201100194	model:claude-opus-5-5		Air-venting hypothesis correctly kept separate from Straus
+f577231c	27	14	say	One doctor bets it's for burping milky babies. Nobody's proved either one.	one one	Y	N	supported		Howes 2012, BioEssays 34(6):451-453, doi:10.1002/bies.201100194; Straus et al. 2003, BioEssays 25(2):182-188	model:claude-opus-5-5		one is not a numeric claim; both hypotheses correctly called unproven
+f577231c	28	15	say	Hic. Tadpole again.		N	N	n/a			model:claude-opus-5-5		Closing joke

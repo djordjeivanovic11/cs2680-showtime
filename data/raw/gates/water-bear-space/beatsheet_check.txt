@@ -1,0 +1,20 @@
+# Beat sheet: can a water bear survive space?
+
+11 beats · 70.50 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.50 (13) | can a water bear / *survive space*? |  | frame one: a plump moss-gold water bear sits on the open tray of a small round satellite, the Earth's blue limb filling the frame behind it; the camera arcs slowly round it and the Earth slides past; the counter reads 0 days in space (label: drawn big and awake; they flew dried out). Cut (3.2): close on its face, two dot eyes on the Earth, a blink, the snout lifts |
+| b2 | 6.50 | 6.00 (12) |  |  | wide: the round capsule over the Earth, its lid swung open, the sun flaring at the edge (label: reconstruction). Cut (2.8): down into the tray: rows of small wells, a dried water bear the size of a crumb in each, the hero leaning over the rim to look |
+| b3 | 12.50 | 8.50 (17) | it dries out / and stops |  | turn one, on Earth: the water bear walks across a cushion of wet moss, drops of water shining on the stems; the drops shrink away; it slows, draws its eight legs in one pair after another, shortens into a barrel and goes still, its skin dulling. Cut (4.4): close on the dried barrel, wrinkled and matte, not moving (label: dried out) |
+| b4 | 21.00 | 7.50 (15) |  |  | orbit: the capsule comes over the Earth's edge, lid shut (label: september 2007). Cut (2.6): at the tray's rim: the lid swings up and away and hard sunlight falls across the dried animals in their wells, the Earth's limb behind |
+| b5 | 28.50 | 7.00 (14) |  |  | the days run: top-down on the tray as the shadow of the lid sweeps across it once for each day and the counter climbs 1, 2, 3. Cut (2.8): level with one dried water bear on the tray's rim, the Earth turning behind it, day and night passing over the ground below; the counter climbs to 9 |
+| b6 | 35.50 | 3.00 (6) | 10 days / in open space |  | the number: the counter stops at 10; the dried water bear on the rim catches a rim of sunlight, the Earth behind; the square hops; the voice rests |
+| b7 | 38.50 | 8.00 (16) |  |  | a glass dish on a lab bench under a lamp, the dried barrel in the middle; a drop of water falls from a pipette and spreads round it (label: kept out of sunlight). Cut (3.0): close: it swells, the skin turns glossy and gold again, a leg pokes out, then the rest. Cut (6.0): it lifts its head, blinks and walks off across the dish, leaving a wet trail |
+| b8 | 46.50 | 7.00 (14) | full sunlight / *3* lived |  | turn two, orbit again: one half of the tray under a dark filter, the other half bare to the sun; the sun comes round the lid and the bare half goes white-hot, the dried animals there bleaching grey. Cut (3.6): the lab dish, water added: rows of grey barrels stay still; three turn gold, unfold and move (label: full sunlight) |
+| b9 | 53.50 | 5.00 (10) |  |  | the moss again: the water bear beside a clutch of round spiky eggs. Cut (2.2): an egg splits and a tiny water bear climbs out, then a second; the big one bends its snout down to them |
+| b10 | 58.50 | 8.50 (17) |  |  | night on the moss: the water bear rears up on its back legs and looks at the sky, where one bright point crosses among the stars. Cut (3.4): its face, the point of light reflected in its eyes; it blinks slowly |
+| b11 | 67.00 | 3.50 (7) |  |  | the camera rises off the moss into the dark, the Earth's limb comes up under it, the counter rolls back to 0; frame one's own shot arriving at its first frame; the film loops |
+
+No plate problems.
+

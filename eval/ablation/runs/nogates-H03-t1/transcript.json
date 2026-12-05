@@ -1,0 +1,154 @@
+{
+ "run_id": "nogates-H03-t1",
+ "arm": "nogates",
+ "qid": "H03",
+ "trial": 1,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why does a boomerang",
+    "come *back*?"
+   ],
+   "say": "This dog has a plan, and the plan is *doomed*.",
+   "picture": "frame one (R1): the camera rides beside a spinning plain honey-wood boomerang (two arms, elbow forward) at chest height, its plane tipped up near vertical, arms stepped at 10 fps so each arm reads; it fills the right third, already moving left to right; below and behind, a border collie sprints flat out after it through mown stubble, ears back; far behind, the chalk gate and line (L3) and a tiny thrower, no face, no hands; low morning sun from behind the camera; HUD 'out from the gate, m' 0 beside the square; the meter starts rolling at 0.5 s with the square's pop"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "the bend does it."
+   ],
+   "say": "",
+   "picture": "the camera slides along the boomerang to its elbow, the bend big in frame, grain of the wood lit gold; the dog still running below; the plate states the field's belief as a claim, set up to be broken next beat (the line from b1 finishes here)"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "this one's bent *too*."
+   ],
+   "say": "That's a hunting stick: same bend, flies dead *straight*.",
+   "picture": "the wrong idea broken by a picture (L4): from the right, a heavier, flatter throwing stick with the same bend whips past in the next lane, spinning flat and flying dead straight, out of frame; ours banks gently left; the dog's head snaps between them"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "each arm: a *wing*."
+   ],
+   "say": "Tipped up, not flat, so its lift pushes *sideways*.",
+   "picture": "no freeze: the camera dips to one arm as it passes; for 1 s a dithered cut-away of the arm shows its section, flat underneath, rounded on top, like a little aeroplane wing (L5); then back to the ride-along; 'not flat' shown by the boomerang's near-upright plane against the horizon (L6); 'sideways' is ours (L9), voice only"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "top arm: *faster*."
+   ],
+   "say": "Up top, the spin adds to the throw. Down here, it *subtracts*.",
+   "picture": "the core picture (L7): the camera holds level with the hub; air streaks peel off the arms: the arm at the top of the spin trails long bright streaks (forward plus spin), the arm at the bottom short faint ones (spin against forward); the streaks are the only new thing; 'up top' and 'down here' point at them"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "more *lift* up top."
+   ],
+   "say": "That's a push, trying to tip it *over*.",
+   "picture": "a warm glow gathers on the top half (more lift, L7); a ghost outline of the boomerang starts to topple over, as if it would fall flat; music holds a suspended chord"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "But spinning things don't tip. They *turn*.",
+   "picture": "TURN 1 (L8): the ghost topple fades; instead the real boomerang swings its leading edge left and the whole flight path bends; the camera, riding alongside, swings with it, so the field and the far tree line wheel across the frame; below, the dog overshoots, skids in the stubble and turns (the hero's reaction, a skid sound on 'turn')"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "gyroscopic *precession*"
+   ],
+   "say": "Annika, hi, and yes, I say that one at *parties*.",
+   "picture": "the name, once, after the picture showed it (L8): the boomerang keeps banking; a thin chalk arc draws itself on the grass below, tracing the path so far; Annika's hello rides this change (late, fused with the nerd word; her opener 'Annika, hi', shape: nerd confession)"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "it never stops *turning*."
+   ],
+   "say": "Little push, little turn, every spin, all the way *round*.",
+   "picture": "the camera rises a little so the chalk arc reads as the start of a circle; each spin pulses the top-arm glow once and the arc grows a notch, in rhythm with the music; the gate is now far off, tiny"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "how far out",
+    "before it *turns*?"
+   ],
+   "say": "Fifty metres is the legal minimum. Your *guess*?",
+   "picture": "THE GUESS (L3): the camera climbs high above the boomerang; three chalk lines draw themselves across the field ahead, tagged '50 m', '120 m', '238 m' (options drawn, the viewer has a basis: the legal minimum); the meter's digits blank to '???'; the boomerang still heading out past the first line"
+  },
+  {
+   "id": "b11",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate, no voice; the boomerang crosses the 120 m line and keeps going, slowing; the music cuts out under it so the number slams in"
+  },
+  {
+   "id": "b12",
+   "plate": [
+    "*238* m out."
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L1, L3): the boomerang reaches its farthest point exactly over the '238 m' chalk line and hangs there, still spinning; the meter snaps to 238 'out from the gate, m' and the square hops with the 'Whaaaat?'; the voice rests; the 120 m line is far behind it"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "I'd have said sixty and felt *brave*.",
+   "picture": "her reaction (a bet she'd lose, never the number read back): the boomerang begins its swing home; muted it needs its own event: the '50 m' tag in the distance flips to '60?' in chalk and gets crossed out by one stroke"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "and it *came back*."
+   ],
+   "say": "Manuel Sch\u00fctz, 1999, and a throw that doesn't return doesn't *count*.",
+   "picture": "TURN 2 (L1, L2, L3): the camera comes round with the boomerang so the gate and the 40 m line appear ahead, small; 'kloten, 1 may 1999' chalked beside the 238 m line as it falls behind; the dog, far off, sits up"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "faster top.",
+    "*spin* turns it."
+   ],
+   "say": "The faster top arm lifts harder, and the spin bends that push into a *circle*.",
+   "picture": "THE ANSWER (L7, L8): the camera pulls up so the whole chalk circle reads at once, the boomerang two-thirds round it, the long top streaks and the glow still on; the meter counts down as it comes home"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "Somebody explained this right in 1838, unsigned. Then we forgot for a *century*.",
+   "picture": "the nerd footnote (L11): the boomerang skims low over the stubble; a pale paper page lies pressed in the grass, 'dublin university magazine, 1838' legible at phone size, its corner lifting in the boomerang's wake; the camera doesn't stop for it"
+  },
+  {
+   "id": "b17",
+   "plate": [],
+   "say": "The dog's worked it out. Smartest one on the *field*.",
+   "picture": "the hero's payoff (R1): the dog is sitting at the gate, facing the incoming boomerang, tail sweeping the chalk; the camera rides in toward it"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "You throw it away, and it comes *home*.",
+   "picture": "the leak (plain, no joke) and the seam: the boomerang crosses back over the line (L3) low and still spinning; the dog launches after it again, so the composition becomes frame one (boomerang right third at chest height, dog sprinting below, gate behind); the arm phase matches frame 0; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly, collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h03 (why does a boomerang come back?)\n\nUpdated 2026-12-04. Every line below was read at the URL named, on 2026-12-04, with the exact wording quoted. No video was used as a\nsource. Grades: **A** primary (the record body, the sport's federation, the scientist's own paper); **B** reputable secondary (a\nuniversity physics reference, a university news article quoting a named aerospace professor, a national museum); **C** other.\n**ours** marks our own reasoning or arithmetic on ledger facts. SAFE = ok to show or say as written in \"Film use\".\n\n## Sources\n\n- **S1** Guinness World Records, \"Farthest Long Distance Boomerang throw (male)\".\n  https://www.guinnessworldrecords.com/world-records/626079-farthest-long-distance-boomerang-throw-male\n- **S2** United States Boomerang Association (USBA), \"World Records\". https://www.usba.org/world-records/\n- **S3** USBA, \"Long Distance\" (the event and its rules). https://www.usba.org/long-distance/\n- **S4** USBA, \"Boomerang History and Origins\". https://www.usba.org/history/\n- **S5** Nave, R. \"Boomerang\", HyperPhysics, Georgia State University. https://hyperphysics.gsu.edu/hbase/brng.html\n- **S6** Barazesh, Solmaz. \"Probing Question: Why do boomerangs return when you throw them?\" Penn State News, 12 Oct 2008,\n  quoting Mark D. Maughmer, professor of aerospace engineering, Penn State.\n  https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them\n- **S7** Australian Museum, \"Why a boomerang flies\".\n  https://australian.museum/learn/cultures/first-nations-collections/boomerangs/why-a-boomerang-flies/\n- **S8** Hess, Felix. \"The Aerodynamics of Boomerangs.\" *Scientific American* 219(5), November 1968, p. 124,\n  doi:10.1038/scientificamerican1168-124. Abstract only read (paywalled). Hess's thesis *Boomerangs, Aerodynamics and Motion*\n  (Groningen, 1975) is the full primary study; not read.\n\n## Claims\n\n### The number\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L1 | **THE NUMBER.** The farthest long-distance boomerang throw (men): 238 m, Manuel Sch\u00fctz, Switzerland, 1 May 1999, Kloten. | \"The farthest Long Distance Boomerang throw by a male, as recognized by the International Federation of Boomerang Associations, is 238 metres (780 feet 10 inches), by Manuel Sch\u00fctz (Switzerland) on 1 May 1999 in Kloten, Switzerland.\" | S1 | A | SAFE: `238 m out.`; \"Manuel Sch\u00fctz, 1999\"; source cue `guinness world records, 1999` |\n| L2 | The 238 m record is a *returning* throw. | Table row: \"Long Distance (Returning) \\| 238 m Manuel Sch\u00fctz (SUI, 1999)\" under \"Men's Record (IFBA / GWR)\" | S2 | A | SAFE: `and it came back.` (with L3) |\n| L3 | In the long-distance event a legal throw goes at least 50 m and must come back over the line, or it doesn't count. Distance is measured from the gate to the flight's farthest point. Throws are made from a 4 m gate in the centre of a 40 m line. | \"In a competition, throwers will make five throws from a 4m gate in the center of this line. A legal throw is at least 50m, and it must return over the line or it does not count.\" / \"the only requirement is to have it return over a line that is 40 meters wide.\" / \"The distance is counted in meter integers from the gate to the furthest point of the flight.\" | S3 | A | SAFE: \"fifty metres is the legal minimum\"; \"a throw that doesn't come back doesn't count\"; the meter label `out from the gate, m`; the chalk gate and line in the picture. Note: a later paragraph on the same page says \"return to stay within a valid 100-meter radius\"; the film uses only the return-over-the-line rule, which both readings share |\n\n### The wrong idea (turn 1)\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L4 | Non-returning boomerangs (throwing sticks) are bent too, but heavier and flatter, and fly straight to hit a target; returning ones were likely used mostly for sport and ceremony. | \"Non-returning boomerangs, or throwing sticks, are heavier and flatter and fly straight to hit a target.\" / \"Returning boomerangs were likely used mostly for sport and ceremony.\" | S4 | A (federation's history page; B if a museum source is preferred) | SAFE: `this one's bent too.`; \"That's a hunting stick: same bend, flies dead straight.\" Never say \"most boomerangs don't come back\" (no source for a majority) |\n\n### The mechanism\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L5 | The arms are shaped as aerofoils (wings), so they make lift. | HyperPhysics describes the return as the \"aerodynamic lift of its airfoil shape\" plus gyroscopic precession (wording from the page's search excerpt; confirm the sentence on the page before lock) | S5 | B | SAFE: `each arm: a wing.` |\n| L6 | It is thrown tipped up, not flat. | \"Not flat, like a Frisbee, but instead at roughly a 15-degree angle.\" | S6 | B | SAFE: \"tipped up, not flat\". Never put \"15\u00b0\" on screen: the article doesn't say 15\u00b0 from what |\n| L7 | The top of the spinning boomerang moves faster through the air than the bottom, so it gets more lift. | \"the top edge is traveling faster with respect to the air and gets more lift.\" (S5) / \"The greater wind velocity on the forward-moving blade causes it to produce more lift than the rearward-moving blade.\" (S6) | S5, S6 | B | SAFE: `top arm: faster.`, `more lift up top.`; \"up top, the spin adds to the throw; down here it subtracts\" |\n| L8 | The lift difference is a torque that keeps rotating the spin axis instead of tipping it over: gyroscopic precession, which curves the path back toward the thrower. | \"produces a torque on the spinning boomerang which continually rotates it's axis of spin\" / an \"example of gyroscopic precession\" / \"the precession causes it to fly in a curved path, circling back toward the thrower.\" (S5); \"the boomerang's axis shifts slightly, eventually making its circular path back to the hands of the thrower.\" / \"This process is called 'gyroscopic precession,' says Maughmer.\" (S6) | S5, S6 | B | SAFE: `gyroscopic precession` (named once, after the picture shows it); \"spinning things don't tip, they turn\"; `it never stops turning.`; the answer line |\n| L9 | **ours:** with the wings tipped up, their lift points sideways rather than up. | Reasoning from L6 and L7 (lift acts across the wing's plane, which is near upright); not a quoted sentence | ours | C | \"so its lift pushes sideways\" in the spoken line only; no plate |\n| L10 | Hess, a physicist, analysed boomerang flight by computer and tested it in the field (1968); the full study is his 1975 Groningen thesis. | \"A computer-assisted analysis of the forces that affect the flight path of a boomerang is tested by experiments in the field.\" | S8 | A | Caption or description only; not in the film |\n\n### The footnote\n\n| # | Claim | Exact wording in the source | Source | Grade | Film use |\n|---|---|---|---|---|---|\n| L11 | The first correct explanation was printed anonymously in the *Dublin University Magazine* in 1838 and then forgotten for over a century. | \"The first correct explanation of the boomerang's flight was given by an anonymous author in a _Dublin University Magazine_ in 1838.\" / it \"was subsequently forgotten for more than a century.\" | S7 | B | SAFE: \"Somebody explained it right in 1838, unsigned. Then we forgot for a century.\" Source cue `dublin university magazine, 1838` |\n\n### Reconstruction and picture (labelled)\n\n| # | Note | Grade | Film use |\n|---|---|---|---|\n| R1 | The single flight in the film is drawn as **a reconstruction** of a returning long-distance throw shaped like the record (out to its farthest point at 238 m, back over the line). The field, weather, light, the thrower (a tiny far figure, no face, no hands) and the **dog are ours**; we have no picture of the Kloten field in 1999. The meter's in-between readings (between 0 and 238) are illustrative; only 0, 50 (the legal minimum, L3) and 238 (L1) are facts. | C, ours | The plate at the number names the record (`238 m out.` + source cue); no plate claims the dog, the field or the flight time |\n| R2 | The flight time to 238 m and back is compressed into about 60 s. The record's real duration isn't in any source read. | ours | Never state a flight time |\n\n## Do not say (unverified or wrong)\n\n- A spin rate (a school page says 8-14 revolutions a second; not traced to a primary source).\n- \"15 degrees\" (S6 doesn't say from what).\n- \"The circle is the same size however hard you throw\" (common claim; not confirmed in any source read; Hugh Hunt's Cambridge note\n  `https://www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf` may hold it, but its text could not be extracted this session).\n- \"Most boomerangs never came back\" (no source for a majority; L4 says only how the two kinds differ).\n- An age for the oldest boomerang (USBA gives 23,000-30,000 years for Ob\u0142azowa Cave; newer dating exists; not in this film).\n- \"Bernoulli\" or \"air goes over the top faster\" (not this film's mechanism, and contested).\n- Anything about the women's record (USBA gives 124 m on one page and 125 m on another).\n",
+ "read_from": "beats.json"
+}

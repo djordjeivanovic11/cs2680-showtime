@@ -1,0 +1,22 @@
+# Beat sheet: can a jellyfish live forever?
+
+13 beats · 70.56 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.56 (10) | can a jellyfish / live *forever*? |  | frame one: a small rose jellyfish with a torn bell and a tired face sinks through deep teal-black water, glowing faintly; above it floats its life clock, a glowing ring whose hand is almost at the end mark; cut close on the face as the bell gives one weak pulse |
+| b2 | 5.56 | 5.00 (9) |  |  | wide from the sea floor: it drifts down between sand grains as big as boulders (label: about 2 mm); cut high: the clock's hand creeps the last notch |
+| b3 | 10.56 | 5.56 (10) |  |  | it settles on the sand between the grains and slumps; cut close: the tentacles shorten and vanish, the bell closes round itself into a small rose ball with sleeping eyes |
+| b4 | 16.11 | 5.00 (9) |  |  | the ball glows and beats softly; cut close and low on it as its colour comes back; cut wide: the ball on the sand, its glow lighting the grains |
+| b5 | 21.11 | 6.11 (11) |  |  | a root creeps out along the sand, a stalk rises from it, a club-shaped head swells at the top and opens a ring of small tentacles and two bright eyes; the camera rises with it (label: polyp); the clock reads zero |
+| b6 | 27.22 | 6.11 (11) |  |  | buds swell on the stalk, turn into tiny bells and pop free one after another, pulsing upward past the lens; the polyp watches them go; the clock starts forward again from zero |
+| b7 | 33.33 | 7.22 (13) |  |  | push into the ball's skin: a long striped muscle cell among round neighbours (label: muscle cell); its stripes fade, it rounds up and grows a whip tail that starts to beat (label: a new job); small print: seen in tissue under a microscope |
+| b8 | 40.56 | 6.11 (11) |  |  | a dark lab bench: one glass beaker of sea water with a hundred rose sparks pulsing in it; label: 100 in each beaker; the camera pulls up and back over row after row of beakers, forty in all |
+| b9 | 46.67 | 3.89 (7) | *about 4,000* / raised in one lab |  | the number lands over the forty glowing beakers, seen from above; the square hops with 'Whaaaat?'; a wave of light runs through the sparks |
+| b10 | 50.56 | 5.00 (9) | every adult / *turned back* |  | close on one beaker: the sparks sink to its floor and every one becomes a small pale stalk; cut back to the sea floor: our polyp beside two more, all budding |
+| b11 | 55.56 | 6.11 (11) |  |  | a shadow: a big dark fish glides out of the black toward a young jellyfish, mouth opening; the jellyfish pulses hard and slips under a sand grain; the fish passes; cut close: the young one peeks out |
+| b12 | 61.67 | 5.56 (10) |  |  | the young jellyfish rises into open water, pulsing, bright and whole, its clock ring beside it running forward again; slow orbit |
+| b13 | 67.22 | 3.33 (6) |  |  | close (overlay): the hand runs on round the ring toward the end mark as the jellyfish dims and tips, dissolving into the opening frame |
+
+No plate problems.
+

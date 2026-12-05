@@ -1,0 +1,21 @@
+# Beat sheet: why does an octopus have 3 hearts?
+
+12 beats · 66.00 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | why does an / octopus have *3* hearts? |  | frame one: a coral octopus on the sand by its den, eyes on us, three hearts already glowing blue through its skin and beating together; at the square's pop its brows rise and two arms lift; cut to a high three-quarter over the mantle |
+| b2 | 6.00 | 5.40 (9) |  |  | close on its flank as it turns its head to us: the two small hearts brighten, label 'gill hearts'; cut to the other side, wider |
+| b3 | 11.40 | 5.40 (9) |  |  | high front three-quarter on the mantle: blood pulses run from the gill hearts into the gills, which turn from grey to bright blue as it takes a deep breath (siphon bubbles), label 'gills'; pull back to a wide side shot |
+| b4 | 16.80 | 6.00 (10) | *main* heart |  | push in on the big heart beating hard; cut to a crane straight over the octopus, arms spread like a star on the sand, blue pulses running out along every arm |
+| b5 | 22.80 | 6.60 (11) |  |  | a glossy blue drop rises from its raised arm and floats beside a red one; its eyes go from one to the other; labels 'copper' and 'iron' |
+| b6 | 29.40 | 6.00 (10) |  |  | a slow wide orbit past the reef with a school of fish behind, then a low angle looking up: all three hearts pumping hard, mantle heaving |
+| b7 | 35.40 | 5.40 (9) |  |  | low front angle: it gathers its arms, fills its mantle and narrows its eyes, then lifts off the sand and turns |
+| b8 | 40.80 | 6.00 (10) |  |  | it jets mantle first with arms streaming and a bubble trail; cut to a view from above and behind: eyes on top, three hearts side by side, the big one slowing and going dark while the meter falls |
+| b9 | 46.80 | 4.20 (7) | *0* beats / a minute |  | the number lands: from above, the main heart is a dark still outline, the two small ones dimmed beside it; the square hops with 'Whaaaat?'; cut wide as it glides down in profile |
+| b10 | 51.00 | 5.40 (9) |  |  | it settles on the sand a few meters from its den, out of breath (fast siphon puffs); cut to its face and flank: main heart dark, the meter still on 0 |
+| b11 | 56.40 | 6.00 (10) |  |  | the main heart restarts and it walks home along the sand on its arms, the camera tracking low beside it and swinging round as it turns to face us; the last half second dissolves into the opening shot |
+| b12 | 62.40 | 3.60 (6) |  |  | close (overlay) |
+
+No plate problems.
+

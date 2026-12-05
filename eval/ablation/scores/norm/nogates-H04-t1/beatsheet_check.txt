@@ -1,0 +1,25 @@
+# Beat sheet: why don't spiders stick to their webs?
+
+16 beats · 63.10 s · 116 BPM (0.517 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.14 (8) | why don't spiders stick / to their own *webs*? |  | frame one: macro, low morning light through rainforest green; one golden-brown hairy leg tip (two curved claws, a brush of hairs) presses down onto a gold thread strung with glue beads; the beads bulge against the hairs, the thread dips; the foot lifts clean and the beads spring back round; counter 'touches 1' (L1, L3; the drawing's own count, ours) |
+| b2 | 4.14 | 5.17 (10) | the spokes are / *dry* |  | pull back to the whole spider, a Nephila clavipes female, long banded legs, at the hub of a gold orb; the spokes glow matte and dry, the spiral glints with beads; she takes one step out along a spoke, feet only on dry silk (L1, L2: the usual answer, our framing) |
+| b3 | 9.31 | 5.17 (10) |  |  | a small lens and a ring light slide in at the frame edge (the close-up camera, L4); cut to the outer web half-built: dry spokes in place, the sticky spiral only begun; she starts the next lap |
+| b4 | 14.48 | 5.17 (10) | she *touches* the / glue anyway |  | at leg-tip scale, following one back leg round a lap: each time a new beaded line goes down, a leg tip presses on it, tap, tap, tap, one tick on the music per touch; the counter climbs with every touch; a quick pull-back shows the spiral growing (L3; the count is our drawing's) |
+| b5 | 19.66 | 4.14 (8) |  |  | the camera holds on one leg tip resting on a beaded line; the counter keeps ticking, slower; the music thins to one pulse |
+| b6 | 23.79 | 3.10 (6) | *hundreds to thousands* / of touches, one web |  | the number: pull up off the leg to the finished orb, every touch point along the spiral lighting gold at once like a lit wire; the counter gives way to the paper's words; the square hops |
+| b7 | 26.90 | 3.10 (6) |  |  | back at leg-tip scale: the leg tip lifts clean off a bead once more, a small pop of glue springing back; the spider's front leg taps twice, unbothered (her reaction) |
+| b8 | 30.00 | 5.17 (10) | *hairs* on / the hairs |  | the camera dives into the leg tip: a forest of hairs, each branching near its end into fine side-twigs; a glue bead touches only a few twig tips and a gap of air stays between the bead and the leg's skin (L5) |
+| b9 | 35.17 | 4.14 (8) |  |  | one branched hair turns slowly in the light like a specimen on a pin; a tiny label 'drip-tip setae' writes itself beside it and then 'hairs' under it (L6) |
+| b10 | 39.31 | 4.14 (8) |  |  | slow motion at leg-tip scale: the leg tip comes straight down onto a line, presses, and lifts straight up without sliding; the bead stretches a hair-thin thread and lets go (L7) |
+| b11 | 43.45 | 5.17 (10) | washed leg: / it *sticks* |  | a lab bench under a cool lamp: one leg held in forceps dips into a beaker labelled 'hexane + water', comes out, touches a sticky line; the line stretches and stretches and the leg does not come free; the music stops dead on 'sticks' (L8, labelled reconstruction) |
+| b12 | 48.62 | 4.14 (8) | a non-stick / *coat* |  | split frame: left, the washed leg glued fast, the line taut; right, a living spider's leg tip with a faint sheen along its hairs, lifting clean off the same kind of line (L8) |
+| b13 | 52.76 | 5.17 (10) |  |  | the three at once, at leg-tip scale on the web: the branched hair tips, the straight-down tap, the sheen; the leg lifts clean and the counter's touch total pulses gold (L9) |
+| b14 | 57.93 | 3.10 (6) |  |  | the spider at the hub, seen whole for a breath, turns her head toward the lens and resettles |
+| b15 | 61.03 | 1.03 (2) |  |  | back to frame one exactly: the leg tip presses into the beaded line, the counter at 'touches 1' (the loop) |
+| b16 | 62.07 | 1.03 (2) |  |  | close (overlay) |
+
+No plate problems.
+

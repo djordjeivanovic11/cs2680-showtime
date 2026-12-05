@@ -1,0 +1,13 @@
+route,group,low_usd,central_usd,high_usd,kind
+Fliki,Explainer generator,0.1167,0.1556,1.8667,estimate from published price
+Showtime,This project,0.1997,0.4531,5.5472,logged credits + estimated compute
+Pictory,Explainer generator,0.4167,0.4833,0.9667,estimate from published price
+HeyGen,Explainer generator,0.16,0.9667,2.32,estimate from published price
+Veo 3.1 Fast,AI text-to-video,7.2,7.2,21.6,estimate from published price
+Runway Gen-4.5,AI text-to-video,7.2,7.2,21.6,estimate from published price
+InVideo AI,Explainer generator,0.24,9.2308,27.6923,estimate from published price
+Kling 3.0,AI text-to-video,10.08,10.08,30.24,estimate from published price
+Veo 3.1,AI text-to-video,24.0,24.0,72.0,estimate from published price
+Sora 2 Pro (closed),AI text-to-video,42.0,42.0,126.0,estimate from published price
+freelance animator,Hire a person,1000.0,3000.0,8000.0,estimate from published price
+animation studio,Hire a person,5000.0,9680.0,25000.0,estimate from published price

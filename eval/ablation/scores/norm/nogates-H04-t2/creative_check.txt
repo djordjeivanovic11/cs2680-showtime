@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/nogates-H04-t2/output/film/short.js (skills/creativity): skeleton rrtrr-Nrrrrrrt-A; CHOICES 7/7; openings 5
+- WARN NEAR-OPENINGS: the 5 alternative OPENINGS all share "glue, line": one picture reworded, not 5 ideas; generate past the first five, each from a different lens and a different first picture

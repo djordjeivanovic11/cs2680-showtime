@@ -1,0 +1,28 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+9ace9411	1	1	plate	thrown away. / why back?		N	N	n/a			model:claude-opus-5-5	0.9	
+9ace9411	2	1	say	Thrown as hard as anyone could, and it's coming home.		N	N	n/a			model:claude-opus-5-5		
+9ace9411	3	2	plate	not flat. / on its side.		Y	N	supported		"[S1] Barazesh/Maughmer, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		
+9ace9411	4	2	say	Not flat like a frisbee. Standing up, on its side.		Y	N	supported		"[S1] Barazesh/Maughmer, ""Probing Question: Why do boomerangs return when you throw them?"", psu.edu"	model:claude-opus-5-5		
+9ace9411	5	3	say	Annika, hi. Mine never came back once, so I looked up why.		N	N	n/a			model:claude-opus-5-5		
+9ace9411	6	4	plate	top arm: / faster air		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	7	4	say	Up top, spin and throw add up. Down low, the spin pulls against it.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	8	5	plate	more lift / up top		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	9	5	say	Faster air, more lift, so the top gets shoved harder.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	10	6	plate	so it should tip.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	11	6	say	A shove like that should knock it flat. It just doesn't bother.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	12	7	plate	pushed over, / it turns.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	13	7	say	Shove a spinning wheel and it swings sideways. That's precession.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	14	8	plate	so it flies / a circle		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	15	8	say	So it turns a bit every spin, and circles back to you.		Y	N	supported		[S1] psu.edu Probing Question (Maughmer); [S2] Hunt, Cambridge boomerang theory notes	model:claude-opus-5-5		
+9ace9411	16	9	plate	throw it harder?		N	N	n/a			model:claude-opus-5-5		
+9ace9411	17	9	say	My bet? Bigger circle.		N	N	n/a			model:claude-opus-5-5		
+9ace9411	18	10	plate	harder throw, / same circle.		Y	N	supported		"[S2] Hunt H, Cambridge, boomerang_theory.pdf (www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf); Hunt, ""How to make a cross-shaped boomerang"" (www3.eng.cam.ac.uk/~hemh1/boomerang00makeit.htm)"	model:claude-opus-5-5		Not in the answer key; Hunt's idealised model (via search excerpt) gives a path radius that doesn't depend on throw speed or spin speed. It assumes a fixed lift coefficient, so it's ideal-case only.
+9ace9411	19	10	say	Nope. A Cambridge engineer did the sums.		Y	N	supported		[S2] Hunt H, Cambridge, boomerang_theory.pdf (www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf)	model:claude-opus-5-5		Hugh Hunt (Cambridge Engineering) derives the speed-independent radius; read via search excerpt because the PDF text couldn't be read.
+9ace9411	20	11	plate	farthest out / and back?		N	N	n/a			model:claude-opus-5-5		
+9ace9411	21	11	say	Go on, guess: how far out has anyone ever sent one and still had it come back?	one	N	N	n/a			model:claude-opus-5-5		
+9ace9411	22	13	plate	238 metres. and back.	238	Y	Y	supported		"[S5] Guinness World Records, ""Farthest long distance boomerang throw (male)"", guinnessworldrecords.com/world-records/626079; [S6] usba.org"	model:claude-opus-5-5		
+9ace9411	23	14	say	That far out, the thrower's a dot, and it still came home.		Y	N	supported		[S5] Guinness World Records 626079; [S6] usba.org Long Distance rules	model:claude-opus-5-5		
+9ace9411	24	15	plate	heavy arms, / less lift		Y	N	unsupported	unsourced		model:claude-opus-5-5		No named source covers how long-distance boomerangs are designed (heavy arms, less lift).
+9ace9411	25	15	say	Manuel Schütz didn't out-throw physics. He built a different boomerang.		Y	N	unsupported	unsourced	[S5] Guinness World Records 626079 (name only)	model:claude-opus-5-5		The record holder's name is supported by S5. No source covers the claim about his boomerang being built differently.
+9ace9411	26	16	say	I read his notes twice. For fun.		Y	N	unsupported	unsourced		model:claude-opus-5-5		Suggests Schütz published notes on his build. No named source shows that.
+9ace9411	27	17	say	In Kloten, it crossed back over the line.		Y	N	unsupported	unsourced	[S5] Guinness World Records 626079 (Kloten); [S6] usba.org	model:claude-opus-5-5		Kloten is supported by S5. The baseline-crossing return rule appears only on a non-official site (baggressive.com), and the key's S6 describes return within a 100 m radius. No primary source says this throw crossed a line.

@@ -1,0 +1,86 @@
+{
+ "run_id": "alone-H01-t1",
+ "arm": "alone",
+ "qid": "H01",
+ "trial": 1,
+ "question": "why do your fingers wrinkle in water?",
+ "category": "S",
+ "title": "Why Do Your Fingers Wrinkle in Water?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "Why do your fingers wrinkle in water?"
+   ],
+   "say": "Why do your fingers go wrinkly in the bath?",
+   "picture": "Close-up, vertical frame: a hand rises out of bathwater. The fingertips are deeply pruned, with ridges like a walnut. Slow push-in on the fingertips."
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "Myth: skin soaks up water"
+   ],
+   "say": "Most people think the skin just soaks up water and swells. That's not the main reason.",
+   "picture": "Animated cartoon: a fingertip puffs up like a sponge, then a big red X stamps over it."
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "Your NERVES do it"
+   ],
+   "say": "Wrinkling is controlled by your nervous system. Doctors found that fingers whose nerve was damaged don't wrinkle at all.",
+   "picture": "Split screen of two hands after the same soak. Left: normal fingers, fully wrinkled. Right: a finger labeled 'nerve damaged' stays smooth. A glowing nerve line runs up the left arm and is cut on the right."
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "Nerves \u2192 blood vessels shrink"
+   ],
+   "say": "Water on the skin triggers a nerve signal that tightens the tiny blood vessels in your fingertips.",
+   "picture": "Animated cross-section of a fingertip: a signal pulse travels down a nerve, and red blood vessels under the skin narrow visibly."
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "Less volume \u2192 skin buckles"
+   ],
+   "say": "The soft pad under the skin loses volume. The outer skin is still the same size, so it folds into ridges.",
+   "picture": "The same cross-section: the pad under the skin shrinks inward and the top skin layer buckles into wrinkles. Below it, a real-life comparison shows a balloon losing air under a taped-on sheet of paper, which creases."
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "Lab test: 30 minutes",
+    "in 40\u00b0C water"
+   ],
+   "say": "In lab studies, people soak their hands for 30 minutes in water at 40 degrees Celsius. Then they move wet marbles from one box to another.",
+   "picture": "Overhead shot: two hands in a tub of water, a timer showing 30:00 counting down, and a thermometer reading 40\u00b0C. Cut to wrinkled fingers moving wet marbles one by one between two containers."
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "Better grip when wet?"
+   ],
+   "say": "One study found wrinkled fingers moved wet objects faster. The ridges may work like tire treads that channel water away.",
+   "picture": "Side-by-side: a smooth tire on a wet road and a treaded tire pushing water out through its grooves. A matching pan across a wrinkled fingertip shows the ridges doing the same."
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "Still debated"
+   ],
+   "say": "But a later study using the same soak found no advantage. Scientists are still testing that part.",
+   "picture": "Two paper icons labeled 'Study 1: faster' and 'Study 2: no difference', with a question mark bouncing between them."
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "Wrinkles = nerves at work"
+   ],
+   "say": "What we do know: those wrinkles mean your nerves are working. Doctors even use them as a nerve test.",
+   "picture": "A doctor's gloved hand gently holds a patient's wrinkled fingers after a water soak and checks them off on a clipboard. End on the wrinkled fingertip in close-up."
+  }
+ ],
+ "own_sources": "- Wrinkling depends on the sympathetic nervous system, and doctors use it as a bedside test of nerve function. Fingers with median nerve palsy do not wrinkle (Lewis & Pickering, 1936, as cited in Haseleu et al.).: Haseleu J, Omerba\u0161i\u0107 D, Frenzel H, Gross M, Lewin GR, 'Water-Induced Finger Wrinkles Do Not Affect Touch Acuity or Dexterity in Handling Wet Objects', PLOS ONE, 2014, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949\n- Absence of wrinkling in fingers with peripheral nerve lesions (median nerve palsy): Lewis T, Pickering G, 'Circulatory changes in the fingers in some diseases of the nervous system with special reference to the digital atrophy of peripheral nerve lesions', Clinical Science 2:149\u2013175, 1936 (no open link; reference verified via Haseleu et al. 2014, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949)\n- Water-immersion wrinkling is caused by blood vessels narrowing (vasoconstriction) in the fingertip: Wilder-Smith EPV, Chow A, 'Water-immersion wrinkling is due to vasoconstriction', Muscle & Nerve 27:307\u2013311, 2003 (reference verified via Haseleu et al. 2014, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949)\n- The lab protocol is 30 minutes of hand soaking in 40\u00b0C water: Haseleu J et al., PLOS ONE, 2014 (Methods: 'immersing both hands in 10 L of 40\u00b0C water for 30 min'), https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949\n- Wrinkled fingers moved submerged objects faster than unwrinkled fingers, with no difference for dry objects: Kareklas K, Nettle D, Smulders TV, 'Water-induced finger wrinkles improve handling of wet objects', Biology Letters 9(2), 2013, https://doi.org/10.1098/rsbl.2012.0999\n- A later study with the same soak found wrinkling did not improve handling of wet objects: Haseleu J et al., PLOS ONE, 2014, https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084949",
+ "read_from": "answer.json"
+}

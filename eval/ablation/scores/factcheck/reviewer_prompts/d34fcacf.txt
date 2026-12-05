@@ -1,0 +1,37 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do onions make you cry?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d34fcacf	1	1	plate	why do onions / make you cry?									
+d34fcacf	2	1	say	Right now, this onion holds no tear gas at all.									
+d34fcacf	3	2	say	One cut, and you're crying.	one								
+d34fcacf	4	3	say	I'm Annika, and this onion is a booby trap.									
+d34fcacf	5	4	say	Each cell keeps two things apart: a sulfur compound and an enzyme.	two								
+d34fcacf	6	5	say	The knife breaks the wall. They meet.									
+d34fcacf	7	6	say	Snip: the first enzyme turns it into an acid.									
+d34fcacf	8	7	plate	by itself?									
+d34fcacf	9	7	say	For decades, chemists figured that acid became tear gas by itself.									
+d34fcacf	10	8	plate	a second enzyme									
+d34fcacf	11	8	say	In 2002, a Japanese food company's lab found a second enzyme doing it.	2002								
+d34fcacf	12	9	say	So onions don't store tear gas. They make it fresh, after you attack.									
+d34fcacf	13	10	say	It drifts up, hits the nerve endings on your eye, and your eye floods to rinse it off.									
+d34fcacf	14	11	plate	ig nobel prize, 2013	2013								
+d34fcacf	15	11	say	That team won an Ig Nobel. For making crying more complicated.									
+d34fcacf	16	12	say	Then they tried the reverse. Neon ions, fifteen hundred seeds.	fifteen hundred								
+d34fcacf	17	13	plate	enzyme 1: under 1%	1 1								
+d34fcacf	18	13	say	How much less tear gas?									
+d34fcacf	19	14	plate	7.5× less / tear gas	7.5								
+d34fcacf	20	15	say	Twenty people chewed it raw. Not one teared up. Heroes.	twenty one								
+d34fcacf	21	16	say	An onion makes its tear gas only when you cut it. Your eyes are just rinsing it away.									
+

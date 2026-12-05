@@ -1,0 +1,129 @@
+{
+ "run_id": "nohooks-H06-t1",
+ "arm": "nohooks",
+ "qid": "H06",
+ "trial": 1,
+ "question": "why do traffic jams appear out of nowhere?",
+ "category": "S",
+ "title": "why do jams come from nowhere?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "a jam with",
+    "*no* front?"
+   ],
+   "say": "Go on, find the first car. I'll *wait*.",
+   "picture": "frame one (L5, O1): straight down on a closed asphalt ring round a sage-green infield, low sand-coloured light, long car shadows; at 12 o'clock a tight knot of cars sits stopped, brake lights lit red, and ahead of the knot's leading car the road is empty for half the ring; the mustard hatchback (the hero) is in the knot; the meter reads 0. From 1.2 s the camera drifts clockwise along the knot looking for its front; on 'wait' it is still drifting, the knot still going"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "It's a *ring*. Two hundred and thirty metres, twenty-two cars, no crash.",
+   "picture": "the reveal (L1, L2, L5): the camera pulls straight up and the knot's head turns out to be a car-length behind its own tail round the far side; small type '230 m' runs along the kerb and '22' counts the cars as the camera rises; the infield is empty grass, no cones, no wreck, no roadworks"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Yuki Sugiyama's team in Japan told every driver to hold thirty. I'd have *bet* on them.",
+   "picture": "rewind to the start (L3, L4): the knot unpicks itself backwards with a tape-scrub sound; all 22 cars sit evenly spaced like hour marks, then roll off together; the hero's meter climbs 0 to 30 and holds; a calm lap, even gaps, shadows sweeping round (the bet she will lose)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "one car",
+    "eases *off*"
+   ],
+   "say": "Barely a tap. The one behind brakes harder, the next harder *again*.",
+   "picture": "the wobble (L6, O2): on the far side one grey car's brake lights blink once, tiny; the gap behind it shrinks; the next car's lights glow brighter and longer, then the next, a red flicker growing car by car toward the hero; each brake light gets a rising pluck in the music"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "Until somebody stops *dead*. So whose fault is it? Pick a driver.",
+   "picture": "turn 1 (L7, L8): the flicker becomes a solid knot; a car halts with clear road a few car-lengths ahead of the knot's front; on 'pick a driver' small lit rings pop round three cars (the first blinker, the hardest braker, the hero) like a line-up; the music drops to a held note"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "told *30*.",
+    "got 0."
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L3, L8): punch-in on the hero inside the knot, its speedometer needle swings from the painted 30 mark to 0; the meter text flips to '0'; the square hops with the 'Whaaaat?'; the voice rests; brake lights glow round it like a ring of embers"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "*Nobody's*. Twenty-two innocent drivers, one guilty jam.",
+   "picture": "her verdict (O3): the three line-up rings blink out together; the camera pulls back to the knot from above, every car in it with its brake lights on, none of them at fault"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "Packed this close, a little slowdown can't fade. Each driver hands it back *bigger*.",
+   "picture": "THE ANSWER (L6, L7): a split ring, left half the cars spread wide (a blinker flickers and dies out), right half packed close (the same blinker grows into a stop); small labels 'spread' and 'packed'; the because is the picture, the line is the plain sentence"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "the jam goes",
+    "*backwards*"
+   ],
+   "say": "Every car in it is driving forward. The jam didn't get the *memo*.",
+   "picture": "turn 2, the signature (L9): wide top-down time-lapse; cars stream clockwise, small white arrows on their roofs; the red band of brake lights slides anticlockwise round the ring, cars entering it at its back edge and leaving at its front; the hero exits the front and its meter climbs back to 30 while the band keeps creeping the other way"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "Ooh. The paper says it moves 'like a solitary *wave*'. It's a queue. I love physicists.",
+   "picture": "the footnote (L9): a paper-white page edge slides in at the bottom of frame with the words 'like a solitary wave' underlined (small, legible, labelled 'new j. phys., 2008'); the red band rolls under it like a ripple"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "same speed as",
+    "*motorway* jams"
+   ],
+   "say": "Unroll the ring, and that's your drive *home*.",
+   "picture": "the ring unrolls (L10, O7): the circle is cut at 6 o'clock and straightens into a three-lane motorway seen from above, the same red band now crawling up the screen against traffic flowing down; small type 'reconstruction'"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "A crash is only the *trigger*. Pack cars close enough, and you don't need one.",
+   "picture": "L11, L7: on the motorway a stalled car on the hard shoulder sets off a red band (the trigger); then the shoulder is empty and a new band forms anyway in packed traffic with nothing on the road; the hero is back in it, meter dropping"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "one *calm* car"
+   ],
+   "say": "Later, another team slipped one self-driving car into a ring like this. It smoothed the waves out. Be that *car*.",
+   "picture": "back to a ring (L12, O5; their ring was 260 m with about 22 cars, drawn as a second ring, labelled 'a later test'): one white car keeps a long, steady gap while the red band reaches it; behind it the brake lights fade instead of growing; the band thins and is gone; on 'Be that car' the mustard hatchback drops back and opens its own gap; the meter holds steady (simulation)"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "no crash needed.",
+    "just cars too *close*."
+   ],
+   "say": "",
+   "picture": "the share line (L7, L11), no voice: the whole ring from above, evenly spaced, then one blink at 12 o'clock that starts to grow"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "",
+   "picture": "the loop: the blink grows into the stopped knot of frame one, the road ahead clear for half the ring; last frame = frame 0 within 6/255"
+  },
+  {
+   "id": "b16",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one collapsed into the square inside the loop seam"
+  }
+ ],
+ "own_sources": "# Ledger: why do jams come from nowhere? (eval-h06)\n\nEvery claim the film makes, on screen or spoken, with its source. \"Ours\" marks our own reading, geometry or opinion, never a\nmeasured fact. Checked 2026-12-04.\n\n## Sources\n\n- **S1 (primary, the paper).** Sugiyama Y, Fukui M, Kikuchi M, Hasebe K, Nakayama A, Nishinari K, Tadaki S, Yukawa S.\n  \"Traffic jams without bottlenecks: experimental evidence for the physical mechanism of the formation of a jam.\"\n  *New Journal of Physics* 10, 033001 (2008). doi 10.1088/1367-2630/10/3/033001.\n  Read: the abstract on the IOP landing page (iopscience.iop.org/article/10.1088/1367-2630/10/3/033001). The PDF body could not be\n  read in this pass (binary only); see Open items.\n- **S2 (the publisher's own release on S1).** Institute of Physics press release, 4 March 2008, EurekAlert news release 677375\n  (eurekalert.org/news-releases/677375). Used only for the set-up figures the abstract leaves out (track, cars, speed).\n- **S3 (primary, the follow-up).** Stern RE, et al. \"Dissipation of stop-and-go waves via control of autonomous vehicles: Field\n  experiments.\" *Transportation Research Part C* 89:205-221 (2018); arXiv 1705.01693. Read: abstract, sections 1-3.2 (arXiv HTML).\n\n## Claims\n\n| # | Claim (where it appears) | Source text | Source | Grade |\n|---|---|---|---|---|\n| L1 | The track is a ring 230 metres round (b2 line; the \"230 m\" label drawn in the b2 scene) | \"a circular track with a circumference of 230m\" | S2 | B (publisher release; confirm in S1 body) |\n| L2 | 22 cars on it (b2 line, b8 line; car count in every wide shot) | \"They put 22 cars on the road\" | S2 | B (as L1) |\n| L3 | Every driver was asked to hold 30 km/h (b3 line; THE NUMBER plate b7 \"told 30\") | \"asked the drivers to go steadily at 30km/h around the track\" | S2 | B (as L1) |\n| L4 | The team was in Japan, led by Yuki Sugiyama (b3 line) | S2: \"The researchers in Japan\"; S1 author list, first author Yuki Sugiyama | S1, S2 | A |\n| L5 | There was nothing in the road: no bottleneck (b1 picture, b2 line \"no crash\") | S1 abstract: \"an experiment on a circuit to show the emergence of a jam with no bottleneck\" | S1 | A |\n| L6 | A tiny slowdown grows instead of fading (b5 picture and line, b9 answer) | S1 abstract: \"Even a tiny fluctuation grows larger and then the homogeneous movement cannot be maintained.\" | S1 | A |\n| L7 | It happens when cars are packed closely enough (b9 \"packed this close\", b13 \"close enough\") | S1 abstract: the transition to a jam \"occurs spontaneously if the average vehicle density exceeds a certain critical value\" | S1 | A |\n| L8 | Cars came to a standstill (b6 \"stops dead\"; b7 plate \"got 0\") | S2: the speed change \"reverberated around the track and led to brief standstills\" | S2 | B (as L1) |\n| L9 | The jam itself moves backwards, against the cars; \"like a solitary wave\" (b10 plate, b11 quote) | S1 abstract: a jam cluster \"propagates backward like a solitary wave\" | S1 | A |\n| L10 | It moves at the same speed as jams on real highways (b12 plate) | S1 abstract: \"with the same speed as that of a jam cluster on a highway\" | S1 | A |\n| L11 | A crash or bottleneck is only the trigger, not the cause (b13 line) | S1 abstract: \"a bottleneck is only a trigger and not the essential origin of a traffic jam\" | S1 | A |\n| L12 | A later team put one self-driving car into a ring of cars and it damped the stop-and-go waves (b14 line and plate) | S3 title \"Dissipation of stop-and-go waves via control of autonomous vehicles\"; sec. 2.1: \"a single-lane circular track ... (260 meter circumference)\", \"A fleet of 22 passenger vehicles\" | S3 | A |\n| L13 | (caption and description only, never on screen) up to 40% less fuel and up to 15% more throughput than with waves | S3 sec. 1.2: \"Compared to when waves are present, the Lagrangian control results in up to 40% less fuel consumption, and a throughput increase of up to 15%.\" | S3 | A |\n\n## Ours (said or drawn, not measured)\n\n| # | What | Why it's honest |\n|---|---|---|\n| O1 | \"Find the front of this queue... there isn't one\" (b1) | Geometry of a closed ring (L1): a queue on a loop has no front. |\n| O2 | \"The one behind brakes a bit harder, the next harder again\" (b5) | Our plain picture of L6 (a fluctuation that grows as it passes from car to car). The film never gives a per-car figure. |\n| O3 | \"Nobody's. Twenty-two innocent drivers, one guilty jam.\" (b8) | Annika's verdict from L5 + L3: no obstacle, every driver doing what they were asked. Opinion, said as a joke. |\n| O4 | \"I'd have bet on them\" (b4), \"I love physicists\" (b11) | Her bet and her delight; no fact. |\n| O5 | \"So be the calm car.\" (b15) | Her dare, drawn from L12. L12 tested an automated controller, not human drivers: the line is advice in her voice, never stated as a result. |\n| O6 | The hero car's speedometer values between 30 and 0 (meter, b3-b14) | Our simulation of 22 cars on a 230 m ring, labelled \"simulation\" in small type on the meter. Only 30 (L3) and 0 (L8) are sourced. |\n| O7 | The ring \"unrolls\" into a motorway (b12 picture) | A picture of L10's comparison; labelled reconstruction. |\n\n## Not used (and why)\n\n- The jam's backward speed in km/h: not in S1's abstract or S2; S1's body unread. Never on screen until confirmed.\n- How long the jam took to form, the study site and the year of the runs: not in what was read.\n- S3's per-experiment figures (42.5% fuel, 80.8% speed spread): only seen through a summary, not verbatim.\n\n## Open items before lock\n\n1. Read S1's full text and confirm L1, L2, L3 and L8 in the paper itself (they rest on the publisher's release today).\n2. Field study (`skills/field-study`): the topic scan of 5-8 existing shorts was not run in this pass; the overlap check is owed\n   before lock. The Sugiyama ring clip is widely reposted, so the risk is sameness of the first picture (see brief).\n",
+ "read_from": "beats.json"
+}

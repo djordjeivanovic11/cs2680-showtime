@@ -1,0 +1,22 @@
+# Beat sheet: how long to fall through the earth?
+
+13 beats · 67.50 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.88 (11) | how long to fall / through the *earth*? |  | frame one: a child in a caving helmet, one boot already over the rim of a round shaft in a desert at dusk, the shaft glowing orange far below, the camera sinking with them; then from inside the shaft, looking up as they drop in |
+| b2 | 6.88 | 6.25 (10) |  |  | inside the shaft: the child tumbles past dark banded crust rock, embers streak upward, the walls turn to glowing red mantle; side view, then looking down past the boots |
+| b3 | 13.13 | 5.00 (8) | the centre |  | the walls go yellow, then pale and blinding: the core. The child, arms wide, shoots through the bright middle; the whole view rolls over, so down becomes up |
+| b4 | 18.13 | 5.00 (8) |  |  | rising: the walls cool from yellow to red to dark rock, the streaks get shorter, a small disc of dawn sky grows overhead |
+| b5 | 23.13 | 4.38 (7) |  |  | a meadow at dawn: the child floats up out of the shaft, hangs for a moment level with the rim, and steps onto the grass |
+| b6 | 27.50 | 3.13 (5) | *38* minutes |  | the number lands: close on the child at the rim in the dawn light, arms up, the clock stopped at 38; the square hops |
+| b7 | 30.63 | 8.13 (13) | classroom: *42* |  | space: a cutaway Earth drawn the classroom way, one even colour to the middle, a pale marker falling down the shaft; the child floats beside it in the foreground |
+| b8 | 38.75 | 7.50 (12) | denser core |  | the cut face turns into the real layers: thin crust, mantle, a bright heavy core that pulses; the camera pushes in on the core |
+| b9 | 46.25 | 7.50 (12) |  |  | the race in the cutaway: the classroom marker and the real one drop together; the real one pulls ahead through the core |
+| b10 | 53.75 | 3.75 (6) |  |  | the far end of the shaft: the real marker pops out while the classroom one is still short of the surface |
+| b11 | 57.50 | 4.38 (7) |  |  | the meadow: the child leans over the rim, tips in and drops; the shaft walls rush past the other way |
+| b12 | 61.88 | 1.88 (3) |  |  | the desert at dusk: the child rises out of the shaft to the rim, back in frame one's pose exactly (the loop) |
+| b13 | 63.75 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

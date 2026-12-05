@@ -1,0 +1,77 @@
+{
+ "lines": [
+  {
+   "id": "b1",
+   "text": "In 1985, America got a brand-new car for under four thousand dollars.",
+   "start": 0.5,
+   "end": 6.34,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b2",
+   "text": "The Yugo, from Yugoslavia. Orders ran thousands ahead of the ships.",
+   "start": 6.867,
+   "end": 12.467,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b3",
+   "text": "Then came the jokes. People said it doubled in value when you filled the tank.",
+   "start": 12.928,
+   "end": 17.808,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b4",
+   "text": "But in 1986, dealers still couldn't get enough.",
+   "start": 18.533,
+   "end": 22.613,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b6",
+   "text": "Bad reviews hurt sales, but they aren't what ended it.",
+   "start": 26.311,
+   "end": 30.391,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b7",
+   "text": "Its seats came from Kosovo, its plastic from Croatia, and other parts from Slovenia and Serbia.",
+   "start": 30.706,
+   "end": 37.426,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b8",
+   "text": "Then Yugoslavia broke apart. The historian Jason Vuic says you couldn't put the car together, just like you couldn't put the country back together.",
+   "start": 37.978,
+   "end": 47.258,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b9",
+   "text": "By April 1992 the maker had left America, unable to promise a steady supply. Weeks later, the United Nations banned imports from Serbia and Montenegro.",
+   "start": 47.928,
+   "end": 59.288,
+   "estimated": false,
+   "kind": "narrator"
+  },
+  {
+   "id": "b10",
+   "text": "The car outlasted its country. In 2010, a 1991 Yugo carried a radio host past the White House, and didn't break down.",
+   "start": 59.644,
+   "end": 69.404,
+   "estimated": false,
+   "kind": "narrator"
+  }
+ ],
+ "note": "the narrator's lines on the film's clock (from the beat plan and the measured line lengths)"
+}

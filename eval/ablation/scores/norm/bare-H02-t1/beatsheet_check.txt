@@ -1,0 +1,22 @@
+# Beat sheet: why do we hiccup?
+
+13 beats · 63.00 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | why do we / *hiccup*? |  | frame one: a kid's face fills the frame mid-hiccup, eyes popped wide, shoulders jumping, a fizzy soda under the chin with bubbles streaming up; a warm x-ray glow through the shirt shows the diaphragm dome snap down (meter HICCUPS 1); cut low and close as the kid hics again and the bubbles burst out of the can |
+| b2 | 4.80 | 4.80 (8) |  |  | dive through the shirt into the chest: the ribs arc overhead in coral light, the diaphragm a glowing dome below; it jerks down like a trampoline yanked from beneath and bright air streams down the windpipe into the lungs (label: diaphragm) |
+| b3 | 9.60 | 4.80 (8) |  |  | ride the air back up the windpipe to the throat: two lit vocal cords slam together like doors, the rushing air hits them and a ring of light bursts outward on the snap; cut out to the kid's whole face jolting with the hic (label: vocal cords; meter 2) |
+| b4 | 14.40 | 5.40 (9) | try it: / sniff + *clamp* |  | the viewer's test: the kid faces camera, nostrils flare on a sharp sniff, air streams in, the throat clamps with a tiny lit snap; a beat of quiet for the viewer to try it, the kid grinning at the lens (meter 3) |
+| b5 | 19.80 | 5.40 (9) |  |  | inside the stomach: fizz pours in and rises, gulped air bubbles tumble down the food pipe, a mountain of food lands; the stomach balloons and presses up hard against the underside of the diaphragm dome (label: stomach) |
+| b6 | 25.20 | 5.40 (9) | stomach → brain / → *hic* |  | the reflex as one lit path: a spark leaves the stretched stomach, runs up the nerves in the neck to the brain, which flashes and fires a signal straight back down to the diaphragm; diaphragm jerks, cords snap; cut wide to the whole kid in x-ray glow as the full path lights at once on the hic (label: nerves; meter 4) |
+| b7 | 30.60 | 4.80 (8) |  |  | a 1922 Iowa farmyard at golden dusk (label: drawn · 1922): Charles Osborne, overalls and hat, heaves a squealing hog onto a farm scale and HICS mid-lift, the hog's ears flapping; the meter flips to YEARS and starts counting; cut as the seasons sweep the farmhouse behind him, snow, leaves, sun, and he hics through every one |
+| b8 | 35.40 | 5.40 (9) | *68 years* / of hiccups |  | the number lands and the voice rests: Osborne, white-haired now, on his porch in the last light, still hicking, the scale and the hog's trough beside him; then a family picture fills the frame, two weddings and eight children as silhouettes in the windows of the farmhouse, every pane jumping on his hic (no invented faces for real people) |
+| b9 | 40.80 | 4.20 (7) | but *why* / have it? |  | back inside the kid's chest, the light dropped to a deep rose: the whole reflex path glows dim and still, the diaphragm waiting; the camera circles it slowly, then the dome twitches |
+| b10 | 45.00 | 4.80 (8) |  |  | warm womb light, an ultrasound shimmer at the edges: an unborn baby curled up gives tiny rhythmic jolts (label: before birth); cut to a newborn in a crib under a night-light, hicking, a milk bottle beside it |
+| b11 | 49.80 | 5.40 (9) |  |  | inside the newborn's milk-full tummy: one fat air bubble trapped on top of the milk; on the hic the chest drops its pressure, the gate at the top of the stomach opens and the bubble is sucked up the food pipe and out as a tiny burp; the baby looks surprised (label: idea 1 · a burp) |
+| b12 | 55.20 | 4.20 (7) |  |  | a lamplit pond at night: a tadpole with feathery gills pumps water through its throat, its airway snapping shut on each pump (label: idea 2 · gills); cut to the tadpole and the kid side by side in the same frame, both jolting on the same beat |
+| b13 | 59.40 | 3.60 (6) | why do we / *hiccup*? |  | the tadpole flicks away and the camera rises out of the pond into the kid's close-up with the soda, mid-hiccup, back on its mark, so the last frame is frame one (meter back to HICCUPS 1) |
+
+No plate problems.
+

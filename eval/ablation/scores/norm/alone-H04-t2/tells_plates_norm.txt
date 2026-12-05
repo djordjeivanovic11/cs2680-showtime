@@ -1,0 +1,16 @@
+{
+  "metrics": {
+    "words": 43,
+    "plates": 8,
+    "words per plate": 5.4,
+    "longest plate": 11
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "question reveal (\"The answer?\", \"Why? Because...\")",
+      "text": "The answer: 3.",
+      "detail": "reveal"
+    }
+  ]
+}

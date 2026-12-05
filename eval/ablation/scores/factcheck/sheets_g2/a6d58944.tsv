@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+a6d58944	1	1	plate	boomerangs come back. / how?									
+a6d58944	2	1	say	You throw it away, and it takes that personally.									
+a6d58944	3	2	plate	flat or upright?									
+a6d58944	4	2	say	I'm Annika. You get one guess before it's back.	one								
+a6d58944	5	3	plate	upright. / nearly.									
+a6d58944	6	3	say	Like a wheel.									
+a6d58944	7	4	plate	every arm: / lift									
+a6d58944	8	4	say	Spin it, and every arm turns into a little wing.									
+a6d58944	9	5	plate	lift: / sideways									
+a6d58944	10	5	say	It's on its side, so the wings pull it into a curve.									
+a6d58944	11	6	plate	top arm: / faster									
+a6d58944	12	6	say	Up top, the spin adds to the throw. Down low, it subtracts.									
+a6d58944	13	7	plate	so it tips?									
+a6d58944	14	7	say	Faster air, more lift, so the top keeps trying to flip the whole thing flat.									
+a6d58944	15	8	plate	it turns / instead									
+a6d58944	16	8	say	Shove a spinning thing and it doesn't tip, it steers. Gyroscopic precession.									
+a6d58944	17	9	plate	a circle / home									
+a6d58944	18	9	say	The top out-lifts the bottom, the spin turns that into steering, round to you.									
+a6d58944	19	10	plate	turns per / second?									
+a6d58944	20	10	say	A robot arm threw one this year, and the lab logged the spin.	one								
+a6d58944	21	12	plate	8.1 / turns a second	8.1								
+a6d58944	22	13	say	Oh, I love this. Somebody counted the point one.	one								
+a6d58944	23	14	say	Somebody always measured it. I go find them.									
+a6d58944	24	15	plate	mammoth tusk, / 23,000 years	23000								
+a6d58944	25	15	say	People carved one from mammoth tusk about twenty-three thousand years ago. The robot's late.	one twenty three thousand								
+a6d58944	26	16	say	A bent stick that comes home. I'm still not over it.									

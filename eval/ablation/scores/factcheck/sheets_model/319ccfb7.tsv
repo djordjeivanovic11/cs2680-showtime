@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+319ccfb7	1	1	plate	why do your / fingers wrinkle / in water?		N	N	n/a			model:claude-opus-5-5	0.8	
+319ccfb7	2	1	say	A while in the bath and your fingertips go full raisin. I'm Annika, and no, that's not soggy skin.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve 27(3):307-311, doi:10.1002/mus.10323; Kareklas et al. 2013, Biol Lett 9(2):20120999	model:claude-opus-5-5		
+319ccfb7	3	2	plate	cut nerve: / no wrinkles		Y	N	supported		Kareklas et al. 2013, Biol Lett, doi:10.1098/rsbl.2012.0999; Haseleu et al. 2014, PLoS ONE, doi:10.1371/journal.pone.0084949	model:claude-opus-5-5		
+319ccfb7	4	2	say	Soaking would wrinkle every finger. But one with a cut nerve stays smooth.	one	Y	N	supported		Kareklas et al. 2013, Biol Lett, doi:10.1098/rsbl.2012.0999; Haseleu et al. 2014, PLoS ONE, doi:10.1371/journal.pone.0084949	model:claude-opus-5-5		
+319ccfb7	5	3	plate	a nerve test		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14(2):125-131, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	6	3	say	Doctors use this as a test: a finger that won't wrinkle is a sign its nerve isn't working.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14(2):125-131, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	7	4	plate	nerves / → blood vessels		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323; Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	8	4	say	Here's how. In warm water, your nerves tell the tiny blood vessels in your fingertip to squeeze.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323; Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	9	5	plate	vessels squeeze		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323	model:claude-opus-5-5		
+319ccfb7	10	5	say	They narrow, and less blood gets into the pad.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323	model:claude-opus-5-5		
+319ccfb7	11	6	plate	pad shrinks		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323; Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	12	6	say	So the pad loses volume, and it pulls the skin down into folds.		Y	N	supported		Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323; Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	13	7	plate	28% less / blood flow	28	Y	Y	unsupported	unsourced	Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323 (abstract checked)	model:claude-opus-5-5		S1 abstract reports reduced blood flow (largest in digital vessels) but gives no percentage; no named primary source for 28%
+319ccfb7	14	7	say	Measured in warm salty water. And fingers with cut nerves? More blood, and still smooth.		Y	N	unsupported	unsourced	Wilder-Smith & Chow 2003, Muscle & Nerve, doi:10.1002/mus.10323 (abstract checked)	model:claude-opus-5-5		S1 abstract does not specify saline or temperature; blood-flow measurement in denervated fingers not in any named source (only failure to wrinkle is supported)
+319ccfb7	15	8	plate	your nerves / make them		Y	N	supported		Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4; Kareklas et al. 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+319ccfb7	16	8	say	So the wrinkles aren't water damage. Your nervous system makes them.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res, doi:10.1007/s10286-004-0172-4; Kareklas et al. 2013, Biol Lett, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+319ccfb7	17	9	say	I collect body mysteries. Stick around.		N	N	n/a			model:claude-opus-5-5		
+319ccfb7	18	10	plate	rain treads?		N	N	n/a			model:claude-opus-5-5		
+319ccfb7	19	10	say	Why bother, though? One idea: the folds drain water away, like treads on a tyre.	one	Y	N	supported		Changizi et al. 2011, Brain Behav Evol 77(4):286-290, doi:10.1159/000328223	model:claude-opus-5-5		
+319ccfb7	20	11	plate	wrinkled: / faster		Y	N	supported		Kareklas et al. 2013, Biol Lett 9(2):20120999, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+319ccfb7	21	11	say	In 2013, wrinkled fingers moved wet marbles faster.	2013	Y	Y	supported		Kareklas et al. 2013, Biol Lett 9(2):20120999, doi:10.1098/rsbl.2012.0999	model:claude-opus-5-5		
+319ccfb7	22	12	plate	40 people: / no difference	40	Y	Y	supported		Haseleu et al. 2014, PLoS ONE 9(1):e84949, doi:10.1371/journal.pone.0084949	model:claude-opus-5-5		
+319ccfb7	23	12	say	Then a bigger test, with forty people, found no difference. Scientists are still arguing.	forty	Y	Y	supported		Haseleu et al. 2014, PLoS ONE 9(1):e84949, doi:10.1371/journal.pone.0084949; Davis 2021, PLoS ONE 16(7):e0253185, doi:10.1371/journal.pone.0253185	model:claude-opus-5-5		
+319ccfb7	24	13	plate	next bath: / check		N	N	n/a			model:claude-opus-5-5		
+319ccfb7	25	13	say	Either way, next bath, check: wrinkly means your nerves are working.		Y	N	supported		Wilder-Smith 2004, Clin Auton Res 14(2):125-131, doi:10.1007/s10286-004-0172-4	model:claude-opus-5-5		
+319ccfb7	26	14	plate	why do your / fingers wrinkle / in water?		N	N	n/a			model:claude-opus-5-5		

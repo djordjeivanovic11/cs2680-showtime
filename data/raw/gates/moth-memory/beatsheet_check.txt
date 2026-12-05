@@ -1,0 +1,21 @@
+# Beat sheet: do moths remember being caterpillars?
+
+12 beats · 74.38 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.13 (13) | do moths remember / being *caterpillars*? |  | frame one: a fat green caterpillar with a face on a leaf in a tobacco field at sunrise, a wisp of scent drifting to it; it sniffs, flinches and backs away; cut to the whole animal on its leaf as the wisp passes |
+| b2 | 8.13 | 8.13 (13) |  |  | the lesson, shown as a flinch and never as hurt: the wisp arrives, a small jolt of light under its feet, it rears back; cut closer on the face as the wisp comes again and it turns its head away first (label: the smell) |
+| b3 | 16.25 | 5.00 (8) |  |  | a twig that forks: scent on one side, plain air on the other; our caterpillar walks to the fork and takes the plain side; cut wide: more caterpillars doing the same |
+| b4 | 21.25 | 3.75 (6) |  |  | it climbs down and burrows into the soil; cut to the chamber underground where its skin darkens and hardens into a brown pupa (label: pupa) |
+| b5 | 25.00 | 6.88 (11) |  |  | the camera goes in through the shell: the pupa in section, the stub legs shrinking away, wing buds unfolding along the sides |
+| b6 | 31.88 | 8.75 (14) |  |  | closer on the head end of the section: everything round it is being remade, one small knot stays lit and unchanged (label: kept) |
+| b7 | 40.63 | 5.00 (8) |  |  | night: the shell splits, a hawkmoth with a face pulls itself out onto a stem; cut closer as its wings pump up and it shakes them |
+| b8 | 45.63 | 8.13 (13) |  |  | the moth walks up a glass tube to a fork, the wisp coiling in one arm; cut to its face at the fork, antennae working (labels: the smell, plain air) |
+| b9 | 53.75 | 5.00 (8) |  |  | it flinches as the caterpillar did and takes the plain arm; cut wide: a rack of forks, moths choosing one after another as the number starts to climb |
+| b10 | 58.75 | 5.63 (9) | *77%* turned away |  | the number lands on its plate, a second's rest, then the voice adds what the plate does not say: twenty-seven moths on the bench, most by the plain arm, our moth in front lifting its wings (label: 27 moths) |
+| b11 | 64.38 | 5.00 (8) |  |  | a pupa rinsed under a drip of water; cut to the moth at night meeting the wisp on its plant and leaving all the same |
+| b12 | 69.38 | 5.00 (8) | do moths remember / being *caterpillars*? |  | the opening shot again: the caterpillar on its leaf, the wisp arriving, so the last frame is frame one |
+
+No plate problems.
+

@@ -1,0 +1,20 @@
+# Beat sheet: why don't spiders stick to their webs?
+
+11 beats · 57.27 s · 110 BPM (0.545 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.91 (9) | why don't / *spiders* stick / to webs? |  | frame one, dawn backlight through deep jungle green: a golden orb web, the glue beads on its spiral lit like lamps; a fly caught on the spiral, legs glued, buzzing hard (C1); the golden silk orb-weaver strolls past it on a spoke, close and low, face calm, a little smug (C2); cut to the whole web from below with both of them on it |
+| b2 | 4.91 | 6.00 (11) |  |  | the web splits in two: spokes and frame go cool and matt, the spiral lights warm with every bead shining (C3) (labels: glue, dry); macro along a bare spoke, then across the beaded spiral; the spider settles in the hub and runs down one spoke, camera low beside it, beads flicking past on either side (C4) (label: dry middle) |
+| b3 | 10.91 | 5.46 (10) |  |  | earlier that dawn, the same web half built: the spider lays the next loop of spiral, a hind leg pressing on the fresh beaded line (C5); the meter drops to 0 and ticks up with each touch (label: glue touches); cut wider, loop after loop going on, the count running |
+| b4 | 16.36 | 4.36 (8) |  |  | side-on macro: the body held high above the spiral, only one leg tip meeting one glue bead (C7) (label: tips only); cut to the tip lifting away clean, the meter still ticking |
+| b5 | 20.73 | 5.46 (10) |  |  | extreme macro down the leg: a forest of branched hairs (label: branched hairs); a glue bead slides out along one hair to its thin tip (C8), the hair springs free, then the next and the next, the meter climbing faster |
+| b6 | 26.18 | 5.46 (10) | *washed* leg |  | hard cut to a lab bench in cool white light, the sound dropping to near-silence (the meter holds): tweezers press a washed sample leg, not the hero's, onto a glue line and it stays stuck (C9) (label: hexane wash); cut back to the web, the hero's own leg tip on a bead with a faint sheen (label: non-stick coat), lifting clean, the count running again; the spider's face, a little offended |
+| b7 | 31.64 | 6.54 (12) | *100s* to *1,000s* / glue touches / per web |  | the number lands and the voice waits a beat: the finished web from below in full gold backlight, the meter frozen at 1,000 (label: up to, one web) (C6), the square hops with the Whaaaat?; then the spider in the hub, looking straight down the lens, not a strand on it |
+| b8 | 38.18 | 4.91 (9) | *tips* · *hairs* · *coat* |  | the answer in one shot: the camera travels down one leg from the knee, over the branched hairs with their sheen, to the tip lifting off a bead (C10); cut to the spider walking the spiral itself, step after step, nothing holding it |
+| b9 | 43.09 | 3.82 (7) | a new *why* / every day |  | back to the fly struggling on the spiral, close; the spider in soft focus behind it turns its head toward the buzz |
+| b10 | 46.91 | 6.00 (11) |  |  | the spider sprints straight across the spiral, not along a spoke, beads trembling under its tips (C11); the camera whips with it to the fly; it wraps the fly in fresh silk, turning it fast |
+| b11 | 52.91 | 4.36 (8) | why don't / *spiders* stick / to webs? |  | the opening shot again: the spider steps back to its mark on the spoke beside the fly, the light returns to dawn and the meter to 1,000, so the last frame is frame one |
+
+No plate problems.
+

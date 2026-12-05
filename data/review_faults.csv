@@ -1,0 +1,278 @@
+film,verdict,item,header,categories
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",1,"11.1-15.6 s, `short.js` b3 `say` and its take. Still spoken: ""the cells at the stump forget what they were, and what they are for.""",other
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",2,"19.5-25.9 s, `short.js` b5 `say` and its take. Still spoken: ""rebuilds bone, muscle and nerve in order.""",other
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",3,"32.4-36.0 s, b7.",other
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",4,"0-26.4 s, `short.js` `meter`. The live number still shows `??` for 46% of the film",meter_or_live_number
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",5,"32.4-36 s, `scenes/s07-ten.js`. ""you"" is still tiny.",other
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",6,"Small, 49-52 s, `scenes/art.js`.",other
+axolotl-leg,"fix first (two recorded lines, which need the owner's yes)",7,"Small, 43.2-48.6 s, `scenes/s09-scar.js`.",other
+blind-spot,ready for the owner,1,"26-38 s and 46-52 s, `short.js` `meter`. The counter shows a distance where no distance applies.",meter_or_live_number
+blind-spot,ready for the owner,2,"28-38 s, `scenes/` (retina shots). The nerve fibres are thick red ribbons and read as blood vessels.",other
+blind-spot,ready for the owner,3,"36-38 s, label ""no cells here"".",plate_or_label
+blind-spot,ready for the owner,4,Measured line timings.,other
+blind-spot,ready for the owner,5,"For the owner to decide, not a fault.",other
+blue-eyes,"fix first (one must-fix, a one-line patch; the rest is polish)",1,"53.8-54.8 s, `short.js` `meter`. The live number counts down 155, 148, 33, 0 under ""blue-eyed danes"" over the kid.",meter_or_live_number
+blue-eyes,"fix first (one must-fix, a one-line patch; the rest is polish)",2,"41.7-46.3 s, `scenes/s05-dna.js`. The DNA helix hangs in an empty black room.",empty_dark_or_unreadable_shot
+blue-eyes,"fix first (one must-fix, a one-line patch; the rest is polish)",3,"46.3-53.5 s, `scenes/s04-crowd.js` (the sky shot). Flatter than the rest, and the labels are small.",plate_or_label
+blue-eyes,"fix first (one must-fix, a one-line patch; the rest is polish)",4,"26 s, `scenes/art.js`. ""more melanin"" sits on the kid's hair, brown on orange.",other
+blue-eyes,"fix first (one must-fix, a one-line patch; the rest is polish)",5,"Structure, for the record.",other
+bombardier-beetle,fix first,1,"27-35 s and 50-52 s, `short.js` `meter`. ""bursts a second"" reads 4, 12, 40, 319, then later 735 falling to 0.",meter_or_live_number
+bombardier-beetle,fix first,2,"5.4-40.8 s, `scenes/s02-cut.js`, `s03-spray.js`. Thirty-five seconds inside one cutaway, with no shot that says where we are.",other
+bombardier-beetle,fix first,3,"The number, `research/ledger.md` L1. ""368-735 a second"" and ""about 100 °C"" are carried by a news article.",claim_vs_source
+bombardier-beetle,fix first,4,"48.8-52.6 s, `short.js` b9. The wombat line is 3.8 s long in a 1.2 s beat",other
+bombardier-beetle,fix first,5,"42 s, plate. Two numbers on the number plate",plate_or_label
+bombardier-beetle,fix first,6,Structure.,other
+cat-feet,"ready for the owner, after one label change (fix 1)",1,"47.5-62.5 s, `short.js` `meter`. The live number reads ""survived 90%"" for 15 s without its condition.",meter_or_live_number
+cat-feet,"ready for the owner, after one label change (fix 1)",2,"19-25 s and 33.5-37.3 s, `short.js` `meter`. `180°` is stale.",meter_or_live_number;stale_master
+cat-feet,"ready for the owner, after one label change (fix 1)",3,"25-30 s, `scenes/s04-spine.js`. The x-ray shot does not say which half twists more.",other
+cat-feet,"ready for the owner, after one label change (fix 1)",4,"0.9-3.5 s and 25.3-30.3 s, `short.js` b1, b8 (measured). Two lines end after their beats.",voice_timing_overrun
+cat-feet,"ready for the owner, after one label change (fix 1)",5,48 s. The percentage counts up through 72%.,other
+cat-pupils,"ready on picture, no narrator",1,"Before any voice, `short.js` b9 (55.6-61.9 s). The line ends 0.02 s before its beat.",other
+cat-pupils,"ready on picture, no narrator",2,"Whole film, `short.js`. 70.6 s and 153 words.",other
+cat-pupils,"ready on picture, no narrator",3,"55.6-57.6 s, `scenes/s09-horse.js`. Polish.",other
+cat-pupils,"ready on picture, no narrator",4,"42-47 s, `scenes/s07-pounce.js` and `art.js`. Polish.",other
+cat-pupils,"ready on picture, no narrator",5,"0 s, `scenes/s01-open.js`. For the owner.",other
+cat-pupils,"ready on picture, no narrator",6,"0-0.5 s, the meter. Small.",meter_or_live_number
+chameleon-tongue,fix first,1,"0-12 s and wherever the leaf is in frame, `scenes/common.js` (`cricket`). There is no cricket.",other
+chameleon-tongue,fix first,2,"25-28.4 s, `scenes/s04-front.js`. The number lands on an empty frame.",empty_dark_or_unreadable_shot
+chameleon-tongue,fix first,3,"55.6-56.8 s, `short.js` `meter`. The number runs 264 down to 0 on screen.",meter_or_live_number
+chameleon-tongue,fix first,4,"16-18.5 s and 43-45 s, `scenes/s03-bone.js` and `scenes/s06-spring.js`. The tongue in flight is a red pole on amber.",other
+chameleon-tongue,fix first,5,"14-15 s, 36-42 s, the cutaway.",other
+chameleon-tongue,fix first,6,"0-23 s. ""tongue 0 g"" for the first 23 s.",other
+chameleon-tongue,fix first,7,"48-50 s, the lineup.",other
+chameleon-tongue,fix first,8,Line gaps.,other
+cilantro-soap,"ready on picture, no narrator",1,Closed in pass 17: the release.,other
+cilantro-soap,"ready on picture, no narrator",2,`audio/sound-spend.json`.,other
+cilantro-soap,"ready on picture, no narrator",3,"48.9-51.9 s, `scenes/art.js` line 60.",other
+cilantro-soap,"ready on picture, no narrator",4,"18-25.2 s, `scenes/s04-receptor.js`, `scenes/art.js`.",other
+cilantro-soap,"ready on picture, no narrator",5,"28.6-31.8 s, the corner.",other
+cilantro-soap,"ready on picture, no narrator",6,37.5-40.8 s.,other
+cilantro-soap,"ready on picture, no narrator",7,"10-13 s, `scenes/s02-leaf.js`.",other
+cloud-weight,"fix first, small",1,"0.4-5.9 s, 6.2-13.3 s and 18.2-25.3 s, `short.js` b1, b2 and b4. Three lines end within 0.1 s of their beat.",other
+cloud-weight,"fix first, small",2,"36.1-39.0 s, `short.js` b7. The plate gives the number 2.9 s before the scale does.",plate_or_label
+coin-flip,"fix first (three small fixes, no new picture needed)",1,"13-47 s, `short.js` `meter`. ""flips 2,400"" for 30 seconds, and 2,400 is not in the ledger.",meter_or_live_number;claim_vs_source
+coin-flip,"fix first (three small fixes, no new picture needed)",2,"50.5-60 s, `short.js` b13-b15. Three numbers in five seconds.",other
+coin-flip,"fix first (three small fixes, no new picture needed)",3,"66.2-69.1 s, `short.js` b17 (measured). The last line ends 0.11 s after its beat, on the first frames of the close.",other
+coin-flip,"fix first (three small fixes, no new picture needed)",4,"8-9 s, `scenes/s02-again.js`. An empty table.",empty_dark_or_unreadable_shot
+coin-flip,"fix first (three small fixes, no new picture needed)",5,"29-32 s. The cue ""wobble exaggerated"" is about 14 px tall.",other
+contagious-yawn,fix first (small),1,"33.3-42 s, b7 scene (the couch). A finding about people is drawn with dogs.",other
+contagious-yawn,fix first (small),2,"Whole film, `short.js` `grade: { hue: 262 }`. The film is purple.",other
+contagious-yawn,fix first (small),3,"6-24 s, the audience. The lower rows of faces are under the bottom band",other
+contagious-yawn,fix first (small),4,"25.3-33.3 s, b6.",other
+dog-head-tilt,"ready for the owner, after the meter patch (fix 1)",1,"64.4-65.4 s, `short.js` `meter`. The number runs back down on screen: 43, 40, 14, 0.",meter_or_live_number
+dog-head-tilt,"ready for the owner, after the meter patch (fix 1)",2,"0-15 s, `short.js` `meter`. ""tilts per 100 asks: 0"" for the first 15 seconds",meter_or_live_number
+dog-head-tilt,"ready for the owner, after the meter patch (fix 1)",3,"59.7-64.7 s, `short.js` b12 (measured). The closing line ends 0.59 s after its beat",other
+dog-head-tilt,"ready for the owner, after the meter patch (fix 1)",4,"22-33 s, `art.js` labels. Small and pale on the orange floor.",plate_or_label
+dog-head-tilt,"ready for the owner, after the meter patch (fix 1)",5,"30 s, `scenes/s04-tally.js`. The mat label counts ""the 7: 9"" on its way to 43.",plate_or_label
+eel-volts,"ready on picture, no narrator",1,Closed in pass 23: the master on the release is now this head,stale_master
+eel-volts,"ready on picture, no narrator",2,"0-5 s, `scenes/art.js`: ""drawn · measured out of water"" is too small and arrives late.",other
+eel-volts,"ready on picture, no narrator",3,"Before voice, `short.js` b1 and b6.",other
+eel-volts,"ready on picture, no narrator",4,Length.,other
+eel-volts,"ready on picture, no narrator",5,"50.0-50.6 s, `scenes/s10-record.js` (polish).",other
+eel-volts,"ready on picture, no narrator",6,"58-62 s, `scenes/s11-socket.js` (polish).",other
+face-mites,"fix first (two takes, which need the owner's yes)",1,"25.6-30.9 s and 53.0-58.7 s, `short.js` b5 and b10. Two lines have no take.",other
+face-mites,"fix first (two takes, which need the owner's yes)",2,"28.9-31.6 s, `audio/` mix (b5's placeholder), found in pass 23. The whole mix is digital silence for 2.7 s, music included.",other
+face-mites,"fix first (two takes, which need the owner's yes)",3,"Before the takes, `short.js` b2 and b4.",other
+face-mites,"fix first (two takes, which need the owner's yes)",4,"Smaller, picture.",other
+fall-through-earth,"ready on picture, no narrator",1,Closed in pass 23: the master on the release is now this head,stale_master
+fall-through-earth,"ready on picture, no narrator",2,"0-28 s, `short.js` b1 and b5, before any voice is made.",other
+frozen-frog,ready for the owner,1,"18.5-27 s, `short.js` b5, and the plate. ""193 days in a row"" is an average.",plate_or_label
+frozen-frog,ready for the owner,2,"51.9-57.2 s, `short.js` b10. The cold comes after the thaw, and the line runs over.",other
+frozen-frog,ready for the owner,3,"34-44 s, labels.",plate_or_label
+frozen-frog,ready for the owner,4,"4-14 s, the counter.",meter_or_live_number
+frozen-frog,ready for the owner,5,"5.2-11 s, b2.",other
+giraffe-blood,ready for the owner,1,"47-54 s, `short.js` `meter`, b9. The voice says the pressure at the heart dips; the counter, labelled ""at the heart"", stays at 214.",meter_or_live_number;plate_or_label
+giraffe-blood,ready for the owner,2,"11.7-21 s, the plate and the counter.",meter_or_live_number;plate_or_label
+giraffe-blood,ready for the owner,3,"26-32 s, labels.",plate_or_label
+giraffe-blood,ready for the owner,4,34-40 s.,other
+giraffe-blood,ready for the owner,5,Small.,other
+greenland-shark,fix first,1,"51-59 s, `scenes/s08-range.js`, `art.js`. The second turn is unreadable.",empty_dark_or_unreadable_shot
+greenland-shark,fix first,2,"62.3-63.5 s, `short.js` `meter`. ""years old"" runs back down on screen: 378, 151, 3.",meter_or_live_number
+greenland-shark,fix first,3,"19.7-25.3 s, `short.js` b5. ""A shark has almost no hard bone to count rings in"" is wrong for sharks in general.",claim_vs_source
+greenland-shark,fix first,4,"0-12 s, the sub-label under the number (""the year, if it is 392: 1621 ... 2012""), and 14-20 s (""could be anywhere from 272 to 512"").",plate_or_label
+greenland-shark,fix first,5,"38-45 s, `scenes/s06-bomb.js`. The comparison's labels are tiny.",plate_or_label
+greenland-shark,fix first,6,Whole film. One blue for 66 seconds.,other
+greenland-shark,fix first,7,"5.25-12.75 s, b2 and b3. 7.5 s with no voice",other
+greenland-shark,fix first,8,Finish it.,other
+horizon-distance,"ready on picture, no narrator (was: fix first, small, pass 25)",1,"25.9-31.7 s, `short.js` b5: the line runs 0.07 s past its beat, into the number beat.",voice_timing_overrun
+horizon-distance,"ready on picture, no narrator (was: fix first, small, pass 25)",2,"57.3-64.3 s, `scenes/art.js` and `short.js` `meter` (b10): ""call it five kilometres"" is said and never shown.",meter_or_live_number
+horizon-distance,"ready on picture, no narrator (was: fix first, small, pass 25)",3,"16-22 s, 40 s and 58-60 s, `scenes/art.js`: ""not to scale"" on the three side views is faint and small.",other
+horizon-distance,"ready on picture, no narrator (was: fix first, small, pass 25)",4,"31.6-34.8 s, `short.js` b6 `src`: the source line reaches the right edge of the frame.",claim_vs_source
+hummingbird-pee,"ready for the owner, after the meter patch (fix 1)",1,"0-18 s and 63.2-64.6 s, `short.js` `meter`. Invented readings at both ends.",meter_or_live_number
+hummingbird-pee,"ready for the owner, after the meter patch (fix 1)",2,"Whole film, `scenes/art.js`. Labels about 18 to 20 px.",plate_or_label
+hummingbird-pee,"ready for the owner, after the meter patch (fix 1)",3,"Voice timing (measured), `short.js` b7, b10, b3.",other
+hummingbird-pee,"ready for the owner, after the meter patch (fix 1)",4,"36-38 s, `scenes/s05-you.js`. The bottle count is ahead of the picture.",other
+hummingbird-pee,"ready for the owner, after the meter patch (fix 1)",5,7 scene files,other
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",1,"0-53.6 s and 64.6-65.6 s, `short.js` `meter`. The number reads ""carbon age, years: 0"" for 53 seconds, then runs back down on screen.",meter_or_live_number
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",2,"57.9-65.2 s, `short.js` b13. The last line ends 0.87 s after its beat.",other
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",3,"40-43 s, `scenes/s05-siberia.js`, `art.js`. ""siberia"" is white on pale blue-white snow",other
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",4,"58-62 s, meter label.",meter_or_live_number;plate_or_label
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",5,Voice timing (measured).,other
+lake-ice-fire,"ready for the owner, after the meter patch (fix 1)",6,"23.6-25 s, `scenes/s03-dive.js`.",other
+liberty-green,fix first (one spoken line and the picture under it; everything else is ready),1,"53.5-60.2 s, `short.js` b9, and 54-59 s `scenes/skin.js`. ""In lots of places, the green crust is as thick as the copper under it"" is not on the Park Service page any more, and the picture draws it 1:1",other
+liberty-green,fix first (one spoken line and the picture under it; everything else is ready),2,"Whole film, `scenes/art.js`. Small labels.",plate_or_label
+liberty-green,fix first (one spoken line and the picture under it; everything else is ready),3,"Voice timing (measured), `short.js` b4, b1, b3.",other
+liberty-green,fix first (one spoken line and the picture under it; everything else is ready),4,"19-25.8 s, time-lapse.",other
+liberty-green,fix first (one spoken line and the picture under it; everything else is ready),5,Structure.,other
+low-moon,"ready for the owner, after the meter patch (fix 1)",1,"65.5-66.7 s, `short.js` `meter`. ""low moon"" runs down on screen: 0.49°, 0.16°, 0.00°.",meter_or_live_number
+low-moon,"ready for the owner, after the meter patch (fix 1)",2,"31-38 s, `scenes/s04-cues.js`. The swelling moon has no label.",plate_or_label
+low-moon,"ready for the owner, after the meter patch (fix 1)",3,"61.3-65.6 s, `short.js` b14. The last line ends 0.69 s after its beat.",other
+low-moon,"ready for the owner, after the meter patch (fix 1)",4,"42-61 s, `scenes/s05-bowl.js`, `s06-earth.js`. Nineteen seconds on the dome.",other
+low-moon,"ready for the owner, after the meter patch (fix 1)",5,Plates.,other
+mammoth-pyramids,"ready on picture, no narrator",1,Before the voice: every line time is an estimate.,other
+mammoth-pyramids,"ready on picture, no narrator",2,"30-35 s, `scenes/s05-giza.js`.",other
+mammoth-pyramids,"ready on picture, no narrator",3,26-30 s.,other
+mammoth-pyramids,"ready on picture, no narrator",4,"0-7 s, for the owner to judge.",other
+mirror-eyes,ready for the owner,1,"12-16 s, 26-30 s and 50 s, scenes for b3, b6 and b9. The thing the line is about sits under the bottom band.",other
+mirror-eyes,ready for the owner,2,"40-44 s, the strip ""dark / still / dark"".",empty_dark_or_unreadable_shot
+mirror-eyes,ready for the owner,3,Measured line timings.,other
+mirror-eyes,ready for the owner,4,"24 s, the source line under the plate",plate_or_label;claim_vs_source
+moth-memory,fix first (small),1,"25.25-25.5 s, `scenes/pupa.js` (the `cut` branch of the shape) and `scenes/s04-pupa.js` (`drawPupa`). The cut into the pupa fails the empty-picture gate. Third time listed; neither file changed in `dc",empty_dark_or_unreadable_shot
+moth-memory,fix first (small),2,"54.4-60.6 s, `scenes/s10-count.js`. The crowd stands on the opposite sides from the tube shot, and the two groups have no labels.",plate_or_label
+moth-memory,fix first (small),3,"Before any voice, `short.js` b1.",other
+moth-memory,fix first (small),4,70.0 s and 149 words.,other
+moth-memory,fix first (small),5,Polish.,other
+nostril-cycle,"ready on picture, no narrator",1,"Before any voice, `short.js` b11, b10, b3.",other
+nostril-cycle,"ready on picture, no narrator",2,Same topic as the research-only branch `nostril-blocked`.,other
+nostril-cycle,"ready on picture, no narrator",3,"Optional, 46.9-53.8 s.",other
+ocean-depth,"ready on picture, no narrator",1,The release. Nothing of this film is there.,other
+ocean-depth,"ready on picture, no narrator",2,When the master is rendered: run the empty-picture gate.,empty_dark_or_unreadable_shot;stale_master
+ocean-depth,"ready on picture, no narrator",3,"42.0-44.5 s, `scenes/art.js` MARKS and `scenes/s08-deepest.js`. The label ""deepest"" is printed across the sub.",plate_or_label
+ocean-depth,"ready on picture, no narrator",4,"Before any voice, `short.js`. Three lines are tight on the estimate.",voice_timing_overrun
+ocean-depth,"ready on picture, no narrator",5,"20-24 s, `scenes/s04-everest.js`. Polish.",other
+octopus-hearts,fix first (small: one counter segment),1,"51.0-56.9 s, `short.js` `METER_SEGMENTS` (the `WALK` constant) and `scenes/s09-rest.js`. The main heart reads 0 while the animal is at rest.",other
+octopus-hearts,fix first (small: one counter segment),2,"b11, wording (unchanged, the owner's call).",other
+octopus-hearts,fix first (small: one counter segment),3,"10-18 s, 34-48 s, 54-62 s. The mantle is still behind the live number in the close-ups",meter_or_live_number
+octopus-hearts,fix first (small: one counter segment),4,"0-42 s, the counter's label.",meter_or_live_number;plate_or_label
+octopus-hearts,fix first (small: one counter segment),5,24-29 s.,other
+panda-energy,"ready for the owner, after the meter patch (fix 1)",1,"7.4-19 s and 62.9-64.1 s, `short.js` `meter`. ""energy vs normal"" shows numbers nobody measured, then runs back up on screen.",meter_or_live_number
+panda-energy,"ready for the owner, after the meter patch (fix 1)",2,6.4-12 s and 44-51 s. The panda's white face is behind the live number.,meter_or_live_number
+panda-energy,"ready for the owner, after the meter patch (fix 1)",3,"34.5-41 s, `scenes/s04-couch.js`, `art.js`. The couch comparison is small.",other
+panda-energy,"ready for the owner, after the meter patch (fix 1)",4,"Voice timing (measured), `short.js`.",other
+panda-energy,"ready for the owner, after the meter patch (fix 1)",5,"52 s, label ""dashed: usual size"".",plate_or_label
+panda-energy,"ready for the owner, after the meter patch (fix 1)",6,Caption.,other
+penny-cost,"ready on picture, no narrator",1,"53.0-58.9 s, `short.js` b10: the send line runs 0.61 s past its beat, into the close.",voice_timing_overrun
+penny-cost,"ready on picture, no narrator",2,"14.3-24.0 s, `short.js` `meter.segments`: under ""cost to make, cents"" the counter runs through 1.06, 1.56 and 2.90 while the voice says ""ten years ago"".",meter_or_live_number
+penny-cost,"ready on picture, no narrator",3,"12.0-13.9 s, `scenes/art.js` (the cutaway labels): ""2.5% copper, the coat"" cannot be read.",plate_or_label
+penny-cost,"ready on picture, no narrator",4,"28.4-35.4 s, `scenes/s04-belt.js` (b6): ""lost money on every one"" has no picture.",other
+penny-cost,"ready on picture, no narrator",5,"0.4-1.2 s, `scenes/s01-press.js`: the ram covers the penny completely in the first second.",other
+penny-cost,"ready on picture, no narrator",6,"Small labels, 34-52 s, `scenes/art.js`.",plate_or_label
+penny-cost,"ready on picture, no narrator",7,"Frame one, `scenes/s01-press.js`: the hero is small and lying down.",other
+penny-cost,"ready on picture, no narrator",8,"53.0-58.9 s: the counter reads ""worth, cents 1.00"" while the voice says ""almost four cents to make"".",meter_or_live_number
+pisa-tower,"fix first, small",1,"0.4-6.1 s, `short.js` b1. The first line runs 0.10 s past its beat.",voice_timing_overrun
+pisa-tower,"fix first, small",2,`research/ledger.md` lines 12 and 44. The page cited for the number is one off.,claim_vs_source
+plane-wings,"ready for the owner, after the meter patch (fix 1)",1,"6.6-43 s, `short.js` `meter`. ""test wingtip 12ft"" sits over the flying plane for 37 s.",meter_or_live_number
+plane-wings,"ready for the owner, after the meter patch (fix 1)",2,"0-7 s and 53-57 s, `scenes/s01-hangar.js`, `s04-test.js`. People under the bottom band.",other
+plane-wings,"ready for the owner, after the meter patch (fix 1)",3,"53-57 s. The four workers stand in a T, arms straight out, identical.",other
+plane-wings,"ready for the owner, after the meter patch (fix 1)",4,"26-34 s, `scenes/s03-flight.js`. ""stiff wing"" does not look heavier.",other
+plane-wings,"ready for the owner, after the meter patch (fix 1)",5,14-27 s. The lift arrows are all the same length.,other
+plane-wings,"ready for the owner, after the meter patch (fix 1)",6,"10-13 s and 60 s, `scenes/s02-window.js`. The wing through the window is pale on pale cloud.",other
+plane-wings,"ready for the owner, after the meter patch (fix 1)",7,"Voice timing (measured), `short.js` b11.",other
+print-money,"ready for the owner, after the meter patch (fix 1)",1,"67.5-69.1 s, `short.js` `meter`, last segment. The bread price runs back down a million times on screen.",meter_or_live_number
+print-money,"ready for the owner, after the meter patch (fix 1)",2,"Six lines end after their beat, `short.js`.",voice_timing_overrun
+print-money,"ready for the owner, after the meter patch (fix 1)",3,"49.5-55.5 s, `scenes/s06-note.js`. The note is our own design and nothing says so.",other
+print-money,"ready for the owner, after the meter patch (fix 1)",4,0-6 s. The customer is cut by the left edge on frame one.,other
+print-money,"ready for the owner, after the meter patch (fix 1)",5,"6.5-12.5 s. ""an illustration"" is about 12 px",other
+print-money,"ready for the owner, after the meter patch (fix 1)",6,Caption.,other
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",1,"43.3-44.4 s, `scenes/art.js` line 88. The label ""no surface"" is cut by the left edge and reads ""surface"".",plate_or_label
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",2,"33.8-34.2 s, `short.js` `meter`. ""a litre of water"" reads 132 g.",meter_or_live_number
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",3,"All shots, `art.js`. ""thought experiment · not to scale"" is about 12 px",other
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",4,23.5-25 s. The dissolve from the hydrogen and helium faces to Earth's cutaway is a soft cross-fade,other
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",5,"5-9 s, `scenes/s01-rim.js`. The Earths on the balance are a pile of small blue balls",other
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",6,"Voice timing (measured), `short.js`.",other
+saturn-float,"ready for the owner, after two small fixes (1 and 2)",7,Caption.,other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",1,"0-8.5 s, `short.js` b1 and b2. The viewer gets 0.3 s to play.",other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",2,"Four lines run far past their beats, `short.js`.",other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",3,"42-52 s, `scenes/art.js` and `s03-towers.js`. The tower labels are cut by the left edge on the number shots.",plate_or_label
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",4,"46-52 s, `s03-towers.js`. The contestant is in the bottom right corner, cut by the edge, and at 50 s her face is under the band",other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",5,"24.5-42 s and 60-77.5 s, `short.js` `meter`. ""your time"" is the film's own clock.",meter_or_live_number
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",6,"26-36 s, `art.js`. The thought bubble ""blue"" sits on the ""?""",other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",7,"68-70 s, `s05-friend.js`. A giant ""yellow"" is cropped to its lower half along the top edge",other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",8,58 s. The reaction shot is mostly empty,empty_dark_or_unreadable_shot
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",9,Structure.,other
+say-the-color,"fix first (small: beat lengths and one framing pass; no new voice, no new scenes)",10,"Whole film, `short.js`. 77.5 s is over the limit (added in pass 27).",other
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",1,"55.5-56.9 s, `short.js` `meter`. ""seconds of falling"" runs 2.49 down to 0 on screen",meter_or_live_number
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",2,"0-8.6 s, frame one. The question is white on a pale sky.",other
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",3,"1-5 s, `scenes/art.js` line 32. The label ""31 m up"" is wrong.",plate_or_label;claim_vs_source
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",4,"11.7-21.4 s, 33-43 s, 43-48 s, `s03-dials.js`, `s05-memory.js`. Three sequences have no place.",empty_dark_or_unreadable_shot
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",5,"50-52 s, `s06-loop.js`. The faller's head is behind the live number",meter_or_live_number
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",6,48.3-55.4 s. The dollar.,other
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",7,"Voice timing (measured), `short.js`.",other
+scared-time,"fix first (small: a meter patch, one label, type contrast, and a place for three sequences)",8,"32 s, `s04-display.js`. A grey ball with a blue collar sits on the net's far wall.",other
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),1,"64.9-66.5 s, `short.js` `meter`. ""how high"" runs 100 km down to 0 on screen",meter_or_live_number
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),2,"51.5-53 s, `scenes/art.js` (the two-streak shot, `s06-speed.js`). ""2× speed"" is printed on top of ""1× speed"".",other
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),3,"58-64.5 s, `short.js` `meter`. ""per hour 120"" has no condition on it.",meter_or_live_number
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),4,"0-5.7 s, frame one. The darkest opening in the catalogue.",empty_dark_or_unreadable_shot
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),5,"5.7-7 s, `s02-sand.js`. The grain's top edge and its light beads are behind the live number",meter_or_live_number
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),6,"20-23 s, `short.js` `meter`. ""speed"" counts 0, 13, 35 km/s",meter_or_live_number
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),7,"34-46 s, `scenes/art.js`. The cue ""not to scale · slowed down""",other
+shooting-star,ready for the owner after a meter patch and one label fix (1 and 2),8,"Voice timing (measured), `short.js`.",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",1,"30-35 s, `s03-usa.js`. The station flies from New York to Los Angeles: east to west.",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",2,"6-71 s, `scenes/art.js`. The station clock (""gmt 06:24"") is about 12 px.",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",3,"12-14 s, 24 s, 28 s, `scenes/art.js`. Labels that cannot be read.",plate_or_label
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",4,"32-37 s, `s03-usa.js`. The stopwatch digits (""1:12"", ""5:12"") are pale, over cloud, at about y=1630, under the band.",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",5,"54-56 s, `s05-night.js`. The wall clock reads 21:29 while the corner holds 16.",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",6,"58-65 s, `s05-night.js`. The sleeping astronaut's face is in deep shadow",other
+sixteen-sunrises,"ready for the owner (one physics point to decide, 1; the rest is polish)",7,Caption.,other
+starlings,fix first,1,"28.6-38 s, `shots.js` and `art.js` (the ring shot). The proof is under the band.",other
+starlings,fix first,2,"0-58 s, `common.js` (sky and grade). The film is purple.",other
+starlings,fix first,3,"46.5-49 s, `shots.js`. An empty shot.",empty_dark_or_unreadable_shot
+starlings,fix first,4,"52.7-53.9 s, `short.js` `meter`. ""neighbours followed"" runs 7 down to 0 on screen",meter_or_live_number
+starlings,fix first,5,"0-21 s, `short.js` `meter`. The corner reads ""neighbours followed 0"" for the first 21 s",meter_or_live_number
+starlings,fix first,6,"13.6-20.2 s, `shots.js`. The two-photo shot and the 3D plot.",other
+starlings,fix first,7,"Voice timing (measured), `short.js`.",other
+starlings,fix first,8,"Structure, `scenes/`.",other
+starlings,fix first,9,"40-42 s. ""peregrine falcon""",other
+sun-winter,fix first (small),1,"45.8-46.8 s and 49.3-50.7 s, `short.js` `meter`. The counter slides between two different quantities.",meter_or_live_number
+sun-winter,fix first (small),2,"0 s, the cover.",other
+sun-winter,fix first (small),3,"53.2-59.8 s, b12. The line runs 1.40 s past its beat",other
+sun-winter,fix first (small),4,"22-24 s, the label ""7% less sunlight in july""",plate_or_label
+sun-winter,fix first (small),5,Small.,other
+tongue-map,"ready for the owner, with one decision",1,"47.9-61.7 s, b9-b11. The film's number does not answer the film's question (for the owner to decide).",other
+tongue-map,"ready for the owner, with one decision",2,"39.8-43 s, b8 scene. The taste buds are single-coloured domes",other
+tongue-map,"ready for the owner, with one decision",3,Labels.,plate_or_label
+tongue-map,"ready for the owner, with one decision",4,61.7-62.2 s.,other
+tongue-map,"ready for the owner, with one decision",5,Measured line timings.,other
+trees-vs-stars,"ready on picture, no narrator",1,Closed in pass 21: the released master was out of date.,stale_master
+trees-vs-stars,"ready on picture, no narrator",2,"24.4-39.4 s, `short.js` b4 and b5, before any voice is made.",other
+trees-vs-stars,"ready on picture, no narrator",3,It runs 69.4 s,other
+trees-vs-stars,"ready on picture, no narrator",4,"44-50 s, `scenes/s07-seven.js` (polish).",other
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),1,"0-11 s, `short.js` `meter`. The corner reads ""tryptophan 0.000g"" for the first 11 s",meter_or_live_number
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),2,"Voice timing (measured), `short.js`.",other
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),3,"11-22 s, `scenes/art.js`. ""per 100 g"" cannot be read.",other
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),4,"21.9-22.5 s, `short.js` `meter`. The number slides 0.362 down to 0.321 under the label ""turkey tryptophan""",meter_or_live_number;plate_or_label
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),5,"30-41 s, `s02-inside.js`. The gate has no name and the place has no label.",plate_or_label
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),6,"Structure, `scenes/`.",other
+turkey-sleepy,ready for the owner after a meter patch (1) and one beat of room (2),7,Eight plates,other
+venus-hotter,ready for the owner,1,"55.0-56.2 s and 45.4-46.3 s, `short.js` `meter`. The number slides between planets under the new planet's label.",meter_or_live_number;plate_or_label
+venus-hotter,ready for the owner,2,"6-10 s and 17-24 s, `scenes/art.js`. Small type.",other
+venus-hotter,ready for the owner,3,"26-31 s, `scenes/s03-air.js`. The two boxes of air are small.",other
+venus-hotter,ready for the owner,4,0-12 s and 26-46 s. Dark.,empty_dark_or_unreadable_shot
+venus-hotter,ready for the owner,5,"19 s, `scenes/s02-dive.js`.",other
+venus-hotter,ready for the owner,6,Voice timing (measured).,other
+venus-hotter,ready for the owner,7,`STATUS.md`.,other
+water-bear-space,fix first (small),1,"49.6-54.0 s (b8), `scenes/s08-sun.js`, the lab dish. The plate says ""3 lived"" and two are in the frame.",plate_or_label
+water-bear-space,fix first (small),2,"Before any voice, `short.js` b2, b9, b8. Three lines end on their beat.",other
+water-bear-space,fix first (small),3,"0-13.5 s (b1, b2), `scenes/art.js` line 26. The awake hero is in orbit for 13 s; the label that says so is on for 2.6 s.",plate_or_label
+water-bear-space,fix first (small),4,70.0 s.,other
+water-bear-space,fix first (small),5,"Polish, unchanged.",other
+whale-heart,ready for the owner,1,"39.8-52.6 s, `scenes/s04-blood.js`. The blood diagram is drawn inside the whale as fact; it was measured in seals.",other
+whale-heart,ready for the owner,2,"46-50 s, same shot. Two labels cannot be read.",plate_or_label
+whale-heart,ready for the owner,3,"24-38 s, `scenes/s03-deep.js`. The pink specks are krill and nothing says so.",other
+whale-heart,ready for the owner,4,Whole film. 71.6 s.,other
+whale-heart,ready for the owner,5,"65.8-67 s, `short.js` `meter`.",meter_or_live_number
+whale-heart,ready for the owner,6,34.3-39.8 s.,other
+wombat-cubes,ready for the owner,1,"13-21 s, the scan (b4, b5). The picture does not show ""round"".",other
+wombat-cubes,ready for the owner,2,"36.3-42.7 s, the ring (b9). The two bands are not labelled, and the model cue comes late.",plate_or_label
+wombat-cubes,ready for the owner,3,10 s and 62-64 s. The wombat changes colour.,other
+wombat-cubes,ready for the owner,4,36-56 s. Twenty seconds on one diagram.,other
+wombat-cubes,ready for the owner,5,Whole film. 74.4 s.,other
+wombat-cubes,ready for the owner,6,Line gaps.,other
+wombat-cubes,ready for the owner,7,"0-21 s, the number.",other
+zebra-stripes,fix first,1,"0-6.8 s, `scenes/s01-zebra.js`. The face on frame one.",other
+zebra-stripes,fix first,2,"56.9-57.7 s, `short.js` `meter`. The number runs 50 down to 0 on screen.",meter_or_live_number
+zebra-stripes,fix first,3,"31.5-34.5 s, `short.js` `meter`. The striped cow's number counts up from 0.",meter_or_live_number
+zebra-stripes,fix first,4,"0-27 s, `short.js` `meter`. ""landings vs plain cow 0%"" over a zebra.",meter_or_live_number
+zebra-stripes,fix first,5,"34.8-38.2 s, `scenes/s05-cows.js`. The number's plate sits on the wrong cow.",plate_or_label;claim_vs_source
+zebra-stripes,fix first,6,"21.3-26 s. ""six cows"" over two cows.",other
+zebra-stripes,fix first,7,Line gaps.,other

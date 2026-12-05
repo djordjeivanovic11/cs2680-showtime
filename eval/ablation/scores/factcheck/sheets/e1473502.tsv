@@ -1,0 +1,31 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+e1473502	1	1	plate	6 grams. / robot-thrown.	6								
+e1473502	2	1	say	A robot arm in Lausanne, and it's flinging a boomerang.									
+e1473502	3	2	plate	why does it come back?									
+e1473502	4	3	plate	1.85 s. / four times.	1.85 four								
+e1473502	5	3	say	Annika here. Mine land in hedges; this one's home in under two seconds.	one two								
+e1473502	6	4	plate	ice age. / 40,000 years.	40000								
+e1473502	7	4	say	Carved from a mammoth tusk, found in a Polish cave.									
+e1473502	8	5	plate	it doesn't come back.									
+e1473502	9	5	say	In test flights it flies fine. It just never comes back.									
+e1473502	10	6	plate	coming back / is built in.									
+e1473502	11	6	say	So coming back is built: each arm's a little wing.									
+e1473502	12	7	plate	thrown on its edge.									
+e1473502	13	7	say	Standing up like a wheel, never flat like a frisbee.									
+e1473502	14	8	plate	top: throw + spin. / bottom: throw − spin.									
+e1473502	15	8	say	Up top, spin adds to your throw. Down low, it subtracts.									
+e1473502	16	9	plate	how much faster?									
+e1473502	17	9	say	I'd bet the top's going twice as fast.									
+e1473502	18	11	plate	top arm: 6.7× faster	6.7								
+e1473502	19	12	say	Twice, I said. The top's in a whole different wind.									
+e1473502	20	13	plate	faster air, / more lift.									
+e1473502	21	13	say	So the top pushes harder, trying to tip it over.									
+e1473502	22	14	plate	but it's spinning.									
+e1473502	23	14	say	And push a spinning thing over, it swings round instead.									
+e1473502	24	15	plate	gyroscopic precession									
+e1473502	25	15	say	Section three of the paper. I'll be saying it at parties.	three								
+e1473502	26	16	plate	fast top arm, / it steers home.									
+e1473502	27	16	say	Each shove to tip it just turns it a bit more, round and home.									
+e1473502	28	17	plate	last metres: / it lies flat.									
+e1473502	29	17	say	Near the end, that same push turns into lift and holds it up.									
+e1473502	30	18	say	Right. Off to find a field with fewer hedges.									

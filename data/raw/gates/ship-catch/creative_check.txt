@@ -1,0 +1,4 @@
+CREATIVITY SCAN films/why-arcade/ship-catch/short.js (skills/creativity): skeleton rtrtrtrNAFtrt; CHOICES 0/7; openings 10
+- WARN NO-CHOICES: no `export const CHOICES = { default, collision, ours, constraint, risk, cut, signature }`: name the field's default film, the collision, the choice that is ours, this film's one constraint, its risk, what was cut and the signature a viewer would retell (skills/creativity)
+- WARN SAME-SKELETON: beat skeleton rtrtrtrNAFtrt is within a few edits of rubber-ducks (rtrtrtrrAFtt): the format is making this film; change its shape (where the answer lands, what the turn is, what is cut)
+- WARN NEAR-OPENINGS: the 10 alternative OPENINGS all share "ship": one picture reworded, not 10 ideas; generate past the first five, each from a different lens and a different first picture

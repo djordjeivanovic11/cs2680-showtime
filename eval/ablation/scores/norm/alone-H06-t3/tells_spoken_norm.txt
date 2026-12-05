@@ -1,0 +1,67 @@
+{
+  "metrics": {
+    "words": 211,
+    "minutes (est.)": 1.4,
+    "sentences": 22,
+    "mean sentence length": 9.6,
+    "sd/mean": 0.49,
+    "sentences of 3 words or fewer": "0%",
+    "sentences of 16 words or more": "9%",
+    "sentences opening with So": "9%",
+    "questions per minute": 1.42,
+    "questions answered in the next sentence, no pause": "2 of 2",
+    "self-answered questions per minute": 1.42,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "0/1",
+      "connector-q": "1/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "mean sentence length below 11 words",
+      "text": "9.6",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "2 of 22",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "2 of 22",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 1 spoken question a minute",
+      "text": "2 in 1.4 min",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "So where did it come from? In 2008, scientists in Japan took away every possible cause, then watched to see if a jam would still form. | How do you stop it? Lea",
+      "detail": "2 in 1.4 min"
+    }
+  ]
+}

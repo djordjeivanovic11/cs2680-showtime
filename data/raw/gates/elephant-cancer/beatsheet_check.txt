@@ -1,0 +1,21 @@
+# Beat sheet: why don't elephants get cancer?
+
+12 beats · 44.52 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.84 (10) | why don't elephants / get *cancer*? |  | frame one: the elephant's face front-on at rose dawn, trunk raised, ears flaring, walking straight at us; the meter shows 1; the camera cranes up and back as it passes, a small kid (you) beside its front leg; label 'x100 cell mass' |
+| b2 | 4.84 | 5.32 (11) |  |  | two 10x10 grids of stones on the ground, one under the elephant, one under the kid: 5 turn amber for the elephant, the kid's grid sweeps 11 up to 25; labels '5 in 100' and '11-25 in 100' |
+| b3 | 10.16 | 4.84 (10) |  |  | inside a cell (3D cutaway): a DNA helix unzips and copies; one rung of the copy comes out the wrong colour and glows; label 'copy mistake' |
+| b4 | 15.00 | 4.36 (9) |  |  | dive: the camera pushes into the elephant's flank skin, a Bayer dither takes us into a cell; the nucleus opens on one gold gene on the helix, a damaged cell beside it cracks and pops into bits; label 'TP53' |
+| b5 | 19.36 | 4.84 (10) |  |  | your nucleus with one gold copy on the helix; a whip, then the elephant's nucleus, copies pop in one by one around it, the meter climbs 1 to 20 and lands on b6 |
+| b6 | 24.19 | 2.42 (5) | *20* copies / you have 1 |  | the number: the elephant's nucleus ringed by 20 glowing gold gene copies, held; the square hops |
+| b7 | 26.61 | 1.94 (4) |  |  | back on the savanna at dawn: the elephant strides away, the kid trotting beside it |
+| b8 | 28.55 | 5.32 (11) |  |  | a lab dish seen from above, two wells of white blood cells, a flash of radiation; cells pop: the human well 7 in 100, the elephant well 15 in 100; labels 'ours' and 'elephant' |
+| b9 | 33.87 | 2.90 (6) |  |  | the same two wells again, a second flash (a cancer drug this time): the human well 8 in 100, the elephant well 25 in 100; label 'cancer drug' |
+| b10 | 36.77 | 2.90 (6) |  |  | the elephant at dawn with the kid, wide; the camera starts to crane in (the hook's own move played backwards) |
+| b11 | 39.68 | 3.39 (7) |  |  | the camera swings round to its face: frame one again; the meter goes back to 1 |
+| b12 | 43.06 | 1.45 (3) |  |  | close (overlay), squeezed into the loop seam |
+
+No plate problems.
+

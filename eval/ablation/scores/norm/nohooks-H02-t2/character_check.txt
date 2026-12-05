@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/nohooks-H02-t2/output/film/short.js (skills/character): 13 lines; first person 2, stance 4, reaction 1, plain statements 4/13, length CV 0.35
+- NOTE NO-PERSON: no named person or role: who measured, dug or counted this? (only if the ledger names them)

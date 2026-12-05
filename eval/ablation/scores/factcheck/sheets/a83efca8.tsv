@@ -1,0 +1,23 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+a83efca8	1	1	plate	Why do traffic jams appear / out of nowhere?									
+a83efca8	2	1	say	You're stuck in a traffic jam. Then it clears, and there's no crash, no roadwork, nothing. So where did it come from?									
+a83efca8	3	2	plate	Scientists tested it / Japan, 2008	2008								
+a83efca8	4	2	say	In 2008, scientists in Japan took away every possible cause, then watched to see if a jam would still form.	2008								
+a83efca8	5	3	plate	22 cars / 230 m circle	22 230								
+a83efca8	6	3	say	They put 22 cars on a circular track 230 meters around. No lanes merging, no exits, no traffic lights. Nothing in the way.	22 230								
+a83efca8	7	4	plate	Every driver: / steady 30 km/h	30								
+a83efca8	8	4	say	Every driver got the same instruction: hold a steady 30 kilometers an hour.	30								
+a83efca8	9	5	plate	One driver / brakes a little	one								
+a83efca8	10	5	say	At first, it works. But then one driver slows down, just slightly.	one								
+a83efca8	11	6	plate	The next brakes / a bit harder									
+a83efca8	12	6	say	The driver behind reacts late and brakes a bit harder. The next one brakes harder still.	one								
+a83efca8	13	7	plate	Standstill / from nothing									
+a83efca8	14	7	say	Within moments, cars are stopping completely, on a perfectly clear track.									
+a83efca8	15	8	plate	The jam moves / backwards ←									
+a83efca8	16	8	say	And here's the strange part. The cars keep moving forward, but the jam itself drifts backward, against the traffic.									
+a83efca8	17	9	plate	Highways do / the same thing									
+a83efca8	18	9	say	Highways do the same thing. A tap of the brakes miles ahead becomes a wave that reaches you long after the driver who caused it is gone.									
+a83efca8	19	10	plate	Fix: leave a gap / Don't slam the brakes									
+a83efca8	20	10	say	How do you stop it? Leave space ahead, and ease off the gas instead of slamming the brakes. A bigger gap soaks up the wave before it reaches the next driver.									
+a83efca8	21	11	plate	No crash needed / Just 22 cars	22								
+a83efca8	22	11	say	So a traffic jam doesn't need a crash. It just needs enough cars and a little overreaction.									

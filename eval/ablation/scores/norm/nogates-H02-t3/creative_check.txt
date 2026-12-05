@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/nogates-H02-t3/output/film/short.js (skills/creativity): skeleton --rt-rr; CHOICES 7/7; openings 3
+No template habits found. The scan is the floor: the fresh reviewer decides whether anything here is ours.

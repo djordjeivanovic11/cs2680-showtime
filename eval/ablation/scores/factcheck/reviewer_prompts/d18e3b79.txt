@@ -1,0 +1,32 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d18e3b79	1	1	plate	Why does a boomerang come back?									
+d18e3b79	2	1	say	You throw it away from you, and it flies right back. Why?									
+d18e3b79	3	2	plate	Each arm = a wing									
+d18e3b79	4	2	say	Each arm of a returning boomerang is a small wing, curved on top like an airplane wing. You throw it almost upright, with a hard spin.									
+d18e3b79	5	3	plate	Top arm: FAST / Bottom arm: SLOW									
+d18e3b79	6	3	say	Here's the trick. While it spins and flies forward, the top arm is spinning the same way it's flying, and the bottom arm is spinning against it. So the top arm cuts through the air faster.									
+d18e3b79	7	4	plate	Faster air = more lift on top									
+d18e3b79	8	4	say	Faster air means more lift. The top pushes harder than the bottom, so you'd expect the boomerang to tip over.									
+d18e3b79	9	5	plate	Spinning things TURN instead of tipping									
+d18e3b79	10	5	say	But spinning things don't just tip. Hang a spinning bike wheel from one end of its axle and it doesn't fall. It swings slowly around. That's gyroscope physics.	one								
+d18e3b79	11	6	plate	Constant turn → a circle									
+d18e3b79	12	6	say	The boomerang does the same thing. That extra push on top keeps turning it for the whole flight, so its path bends into a loop that leads back to the thrower.									
+d18e3b79	13	7	plate	Robot test: 8.1 spins per second / Landed 0.31 m from the robot	8.1 0.31								
+d18e3b79	14	7	say	In a 2026 lab test, a robot arm threw a boomerang spinning 8.1 times a second. It flew 2.03 metres out and touched down just 0.31 metres from the robot.	2026 8.1 2.03 0.31								
+d18e3b79	15	8	plate	Spin + uneven lift + gyroscope = it comes back									
+d18e3b79	16	8	say	Spin, uneven lift, and gyroscope physics. That's why a boomerang comes back.									
+

@@ -1,0 +1,25 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+8d45a10b	1	1	plate	WHY DO WE HICCUP?									
+8d45a10b	2	1	say	Hic! Everybody hiccups. But why does your body do this?									
+8d45a10b	3	2	plate	Diaphragm = breathing muscle									
+8d45a10b	4	2	say	It starts here, with the diaphragm, the dome-shaped muscle under your lungs that pulls air in.									
+8d45a10b	5	3	plate	Sudden spasm / Air rushes in									
+8d45a10b	6	3	say	A hiccup is a sudden spasm. The diaphragm yanks down hard and air rushes into your throat.									
+8d45a10b	7	4	plate	Vocal cords SLAM shut									
+8d45a10b	8	4	say	Then your vocal cords slam shut and block the air. That slam is the 'hic.'									
+8d45a10b	9	5	plate	35 milliseconds	35								
+8d45a10b	10	5	say	The whole thing is fast. The cords close about 35 milliseconds after the spasm starts, quicker than a blink.	35								
+8d45a10b	11	6	plate	Triggers: eating fast, fizzy drinks									
+8d45a10b	12	6	say	Eating too fast or gulping fizzy drinks can stretch your stomach and set it off.									
+8d45a10b	13	7	plate	Purpose? Not proven									
+8d45a10b	14	7	say	So why do we even have this reflex? Scientists still aren't sure. But they have clues.									
+8d45a10b	15	8	plate	Clue 1: Babies hiccup in the womb / From 9 weeks	1 9								
+8d45a10b	16	8	say	Clue one: we hiccup before we're born, starting at about nine weeks of pregnancy.	one nine								
+8d45a10b	17	9	plate	Hiccup → baby's brain responds									
+8d45a10b	18	9	say	In newborns, each hiccup sets off a wave of brain activity. That may help the brain learn to control breathing.									
+8d45a10b	19	10	plate	Clue 2: Tadpoles / Gulp water, shut airway	2								
+8d45a10b	20	10	say	Clue two: tadpoles. They pump water over their gills and snap their airway shut so water can't get into their lungs. The movement looks a lot like a hiccup.	two								
+8d45a10b	21	11	plate	A leftover from our ancestors?									
+8d45a10b	22	11	say	So your hiccup might be a leftover from ancient ancestors that once breathed water.									
+8d45a10b	23	12	plate	WHY DO WE HICCUP? / Probably an ancient reflex we never lost									
+8d45a10b	24	12	say	Short answer: a muscle spasm, a fast slam, and maybe a reflex we never lost. Hic!									

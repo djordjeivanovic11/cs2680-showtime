@@ -1,0 +1,25 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+0724c7a7	1	1	plate	why do fingers / wrinkle?		N	N	n/a			model:claude-opus-5-5	1.6	
+0724c7a7	2	1	say	Half an hour in the bath. Four went full raisin. One stayed a grape.	four one	Y	Y	supported		S3 Kareklas, Nettle & Smulders 2013 Biol Lett 9:20120999 (30 min soak); S3/S6 introductions (denervated digits fail to wrinkle)	model:claude-opus-5-5		Half an hour matches the 30 min S3 protocol. Four/one is an example hand (one finger with a cut nerve), not a measured count.
+0724c7a7	3	2	plate	its nerve / was cut		Y	N	supported		S3 & S6 introductions (denervated fingers fail to wrinkle; Lewis & Pickering 1936 original not read)	model:claude-opus-5-5		
+0724c7a7	4	2	say	Not a special finger. Its nerve was cut.		Y	N	supported		S3 & S6 introductions (denervation abolishes wrinkling)	model:claude-opus-5-5		
+0724c7a7	5	3	plate	not a soak		Y	N	supported		S1 Wilder-Smith & Chow 2003 Muscle Nerve 27:307; S3 (osmotic explanation superseded)	model:claude-opus-5-5		
+0724c7a7	6	3	say	If skin just soaked up water, it'd wrinkle too. It never does.		Y	N	supported		S3 & S6 introductions; S2 Wilder-Smith 2004 Clin Auton Res 14:125	model:claude-opus-5-5		
+0724c7a7	7	4	plate	nerve says: / squeeze		Y	N	supported		S1 Wilder-Smith & Chow 2003; S2 Wilder-Smith 2004	model:claude-opus-5-5		
+0724c7a7	8	4	say	So the wrinkle's an order. Your nerves tell the tiny vessels in the fingertip to tighten.		Y	N	supported		S1 Wilder-Smith & Chow 2003 (vasoconstriction, largest drop in digital vessels); S2	model:claude-opus-5-5		
+0724c7a7	9	5	plate	less inside, / skin folds		Y	N	supported		S1; S2	model:claude-opus-5-5		
+0724c7a7	10	5	say	Less blood, the pad shrinks, and the skin on top folds.		Y	N	supported		S1 Wilder-Smith & Chow 2003; S2 Wilder-Smith 2004	model:claude-opus-5-5		
+0724c7a7	11	6	plate	the bath test / since 1973	1973	Y	Y	supported		O'Riain S. 1973. New and simple test of nerve function in hand. BMJ 3(5881):615-616. doi:10.1136/bmj.3.5881.615 (PMC1586908)	model:claude-opus-5-5		Not in the answer key. I checked it against the bibliographic record and abstract: a warm-water immersion test of hand nerve function, BMJ 1973.
+0724c7a7	12	6	say	Surgeons dunk the hand: the smooth finger points to the cut nerve. The paper's two pages. Perfect.	two	Y	Y	supported		O'Riain 1973 BMJ 3:615-616 (two pages; test matched operative findings); S2 Wilder-Smith 2004 (wrinkling as an indicator of nerve function)	model:claude-opus-5-5		Not in the answer key. The page range 615-616 confirms two pages. I read only the abstract, not the full text.
+0724c7a7	13	7	plate	so why bother?		N	N	n/a			model:claude-opus-5-5		
+0724c7a7	14	7	say	My bet: grip. Tyre treads for your fingers.		Y	N	supported		S5 Changizi et al. 2011 Brain Behav Evol 77:286 (rain-tread hypothesis)	model:claude-opus-5-5		Presented as a guess, not as proven, which matches the hypothesis's proposed/disputed status.
+0724c7a7	15	8	plate	wet marbles		Y	N	supported		S3 Kareklas et al. 2013 (39 glass marbles + 6 lead weights, submerged)	model:claude-opus-5-5		
+0724c7a7	16	8	say	Newcastle raced them, tub to tub: smooth fingers, then pruney.		Y	N	supported		S3 Kareklas et al. 2013 (Newcastle University; objects moved between containers)	model:claude-opus-5-5		Newcastle affiliation confirmed by the Newcastle University press release (Jan 2013). I could not confirm the order of conditions ('smooth, then pruney'). I treated it as narration.
+0724c7a7	17	9	plate	12% faster	12	Y	Y	supported		S3 Kareklas et al. 2013 (12% faster with submerged objects, SEM 2.3%, n=20)	model:claude-opus-5-5		12% is task speed, not grip strength. The wet-marble context in beat 8 is what makes it the submerged-object result.
+0724c7a7	18	9	say	Team raisin! I'd have bet the bath on it.		N	N	n/a			model:claude-opus-5-5		
+0724c7a7	19	10	plate	40 people: / no difference	40	Y	Y	supported		S6 Haseleu et al. 2014 PLoS ONE 9:e84949 (n=40, no dexterity or touch benefit)	model:claude-opus-5-5		
+0724c7a7	20	10	say	Then a lab in Berlin ran it again with twice the people. I'd like my bath back.		Y	Y	supported		S6 Haseleu et al. 2014 (Max Delbrück Center, Berlin; repeated the Kareklas paradigm; 40 vs 20)	model:claude-opus-5-5		S6 tested 40 people (20 per group, between-subjects) against S3's 20 (within-subjects), so 'twice the people' holds.
+0724c7a7	21	11	plate	nerves fold / your fingers		Y	N	supported		S1; S2; S3/S6 introductions	model:claude-opus-5-5		
+0724c7a7	22	11	say	So the bath isn't soaking in. Your nerves shrink the pads, the skin folds. What for? Nobody's sure.		Y	N	supported		S1; S2; S3 vs S6 vs S7 Davis 2021 PLoS ONE 16:e0253185 (function disputed)	model:claude-opus-5-5		
+0724c7a7	23	12	say	Follow. I'm going back in.		N	N	n/a			model:claude-opus-5-5		
+0724c7a7	24	13	say	Your fingers aren't soggy. They're following orders.		Y	N	supported		S1 Wilder-Smith & Chow 2003; S3/S6 introductions (nerve-dependent)	model:claude-opus-5-5		

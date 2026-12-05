@@ -1,0 +1,22 @@
+# Beat sheet: why aren't roller coaster loops round?
+
+13 beats · 68.89 s · 108 BPM (0.556 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.56 (10) | why aren't loops / *round*? |  | frame one: a seaside fairground at midday, a yellow train of six riders sweeping into the bottom of a tall red teardrop loop, low camera, their faces towards us; then the camera rides with them up the side |
+| b2 | 5.56 | 5.55 (10) | the textbook loop |  | side on: a chalk circle is drawn over the teardrop and does not fit; cut to the cream round loop next door, the train dropping down the slope towards it |
+| b3 | 11.11 | 5.56 (10) | weightless |  | riding camera, looking back at the faces: up the side and over the top of the round loop, upside down, arms and hair floating, the fairground hanging overhead; the dial drops to 0 |
+| b4 | 16.67 | 5.56 (10) |  |  | from the ground: the train dives down the far side of the circle, faster and faster; the dial climbs through 3, 4, 5 |
+| b5 | 22.22 | 3.33 (6) | *6* g |  | the number lands: the bottom of the circle in slow motion, the riders pressed flat into their seats, heads sunk, eyes shut; the dial's needle deep in the red; the square hops |
+| b6 | 25.56 | 9.44 (17) | six times your weight |  | riding camera, close on the front two faces, squashed, cheeks down, "slowed down" under the dial; on "hold five or six for long" the edges of the picture drain to grey |
+| b7 | 35.00 | 6.67 (12) | no warning |  | again from the start: the train rolls along the level track at 1 g, riders grinning; it meets the circle and the needle snaps from 1 to 6 in one frame, the riders slam down |
+| b8 | 41.67 | 6.11 (11) |  |  | back at the red teardrop, side on: the train sweeps through the bottom; the camera pulls far back and a big gold circle, labelled "wide curve", stands in the plane of the loop touching the track there |
+| b9 | 47.78 | 3.89 (7) |  |  | the train climbs and slows; a small circle, "tight curve", sits in the tight top of the teardrop as the riders go over; then far back again, both circles on screen together |
+| b10 | 51.67 | 5.00 (9) |  |  | riding camera: down the far side of the teardrop, the riders laughing, arms up; the needle moves between 2 and 4 and never reaches the red |
+| b11 | 56.67 | 6.11 (11) | real loops are teardrops |  | wide: both loops side by side, the empty cream circle with "6 g" at its foot and the red teardrop with "4 g", the train climbing away from the teardrop |
+| b12 | 62.78 | 2.22 (4) |  |  | the train comes down the slope towards the teardrop again, into frame one's place exactly (the loop) |
+| b13 | 65.00 | 3.89 (7) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,27 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+c1ace498	1	1	plate	this onion has / no tear gas. yet.		Y	N	supported		"Imai et al. 2002 Nature 419:685 doi:10.1038/419685a; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5	1.5	
+c1ace498	2	1	say	So why are you about to cry?		N	N	n/a			model:claude-opus-5-5		
+c1ace498	3	2	say	It builds it when you cut.		Y	N	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	4	3	plate	two rooms. / one wall.	two one	Y	Y	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	5	3	say	Each cell keeps an enzyme in a sac, and its ingredient just outside.		Y	N	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	6	4	say	Your knife bursts the sac, and they meet. Sorry, onion.		Y	N	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	7	5	plate	one enzyme?	one	N	N	n/a			model:claude-opus-5-5		
+c1ace498	8	5	say	Everyone thought that was the whole trick: one enzyme, and you cry.	one	Y	Y	supported		Imai et al. 2002 Nature 419:685 doi:10.1038/419685a	model:claude-opus-5-5		
+c1ace498	9	6	plate	a second enzyme		Y	N	supported		Imai et al. 2002 Nature 419:685 doi:10.1038/419685a	model:claude-opus-5-5		
+c1ace498	10	6	say	Then in 2002, a Japanese curry company's lab found a second one doing the real work.	2002 one	Y	Y	supported		Imai et al. 2002 Nature 419:685 doi:10.1038/419685a (Europe PMC affiliation: House Foods Corporation, Chiba, Japan)	model:claude-opus-5-5		
+c1ace498	11	7	plate	it won an / ig nobel		Y	N	supported		Improbable Research Ig Nobel winners list, 2013 Chemistry (improbable.com/ig/winners/), citing Imai et al. 2002 Nature 419:685	model:claude-opus-5-5		
+c1ace498	12	7	say	That earned them an Ig Nobel Prize. A real prize, mostly.		Y	N	supported		Improbable Research Ig Nobel winners list, 2013 Chemistry (improbable.com/ig/winners/)	model:claude-opus-5-5		
+c1ace498	13	8	say	It makes a gas, and the gas drifts up. Toward you.		Y	N	supported		"RSC Magnificent Molecules ""Propanethial S-oxide""; Imai et al. 2002 Nature 419:685"	model:claude-opus-5-5		
+c1ace498	14	9	plate	nerves on / your eye		Y	N	supported		"RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	15	9	say	It hits the nerves on your eye, and they order tears to wash it off.		Y	N	supported		"RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	16	10	plate	not sad. / rinsing.		Y	N	supported		"RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	17	10	say	So you cry because cutting lets an onion build a gas, and your eye rinses it away.		Y	N	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	18	11	plate	so switch it off?		N	N	n/a			model:claude-opus-5-5		
+c1ace498	19	11	say	What if you deleted that second enzyme? My bet: it stops tasting like onion.		N	N	n/a			model:claude-opus-5-5		Framed as the narrator's guess and taken back in item 23, so it is not graded as a claim.
+c1ace498	20	12	plate	1,544× less / tear enzyme	1544	Y	Y	wrong	overstated	Eady et al. 2008 Plant Physiol 147:2096-2106 doi:10.1104/pp.108.123273	model:claude-opus-5-5		"Source says LFS activity fell by ""up to"" 1,544-fold across six RNAi plants. That is the best result, but the plate drops ""up to"" and presents it as a flat figure. The plate also says less enzyme when the source measured enzyme activity."
+c1ace498	21	13	say	Oh, I love that they kept the four.	four	Y	Y	supported		Eady et al. 2008 Plant Physiol 147:2096-2106 doi:10.1104/pp.108.123273	model:claude-opus-5-5		
+c1ace498	22	14	plate	more of the / flavour chemical		Y	N	unsupported	unsourced	Eady et al. 2008 Plant Physiol 147:2096-2106 doi:10.1104/pp.108.123273	model:claude-opus-5-5		"Abstract reports more di-1-propenyl thiosulfinate and downstream volatile sulfur compounds such as di-1-propenyl disulfide. It only says the onion's ""flavor attributes"" are ""discussed"". It never calls any one compound ""the flavour chemical"" and never says flavour increased."
+c1ace498	23	14	say	And I lose: the would-be tear gas becomes onion flavour chemicals instead.		Y	N	unsupported	unsourced	Eady et al. 2008 Plant Physiol 147:2096-2106 doi:10.1104/pp.108.123273	model:claude-opus-5-5		Source supports the shift to thiosulfinate. It does not support calling the products onion flavour chemicals or the implied point that the onion still tastes like onion. The abstract gives no taste or flavour result.
+c1ace498	24	15	say	I keep a list of thankless enzymes.		N	N	n/a			model:claude-opus-5-5		
+c1ace498	25	16	plate	onions make tear gas / only once they're cut.		Y	N	supported		"Imai et al. 2002 Nature 419:685; RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		
+c1ace498	26	16	say	Next time, cry with dignity. You're rinsing, not grieving.		Y	N	supported		"RSC Magnificent Molecules ""Propanethial S-oxide"""	model:claude-opus-5-5		

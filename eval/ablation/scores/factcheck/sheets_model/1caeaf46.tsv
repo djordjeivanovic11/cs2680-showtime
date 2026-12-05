@@ -1,0 +1,31 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+1caeaf46	1	1	plate	spiders walk on / their own glue		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5	1.2	
+1caeaf46	2	1	say	Every bead on that thread is glue. Now look at her feet.		Y	N	supported		Sahni, Blackledge & Dhinojwala 2010, Nature Communications 1:19, doi:10.1038/ncomms1019	model:claude-opus-5-5		
+1caeaf46	3	2	plate	so why don't / they stick?		N	N	n/a			model:claude-opus-5-5		
+1caeaf46	4	2	say	I'm Annika. My bet: she only walks the dry ones.		N	N	n/a			model:claude-opus-5-5		Hypothesis framed as a guess and corrected in rows 6–10; not asserted as fact
+1caeaf46	5	3	plate	dry spokes, / sticky spiral		Y	N	supported		Sahni, Blackledge & Dhinojwala 2010, Nature Communications 1:19, doi:10.1038/ncomms1019	model:claude-opus-5-5		
+1caeaf46	6	3	say	Fair, partly. The glue only goes on the part built to catch dinner.		Y	N	supported		Sahni, Blackledge & Dhinojwala 2010, Nature Communications 1:19, doi:10.1038/ncomms1019	model:claude-opus-5-5		
+1caeaf46	7	4	plate	legs in / the glue		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	8	4	say	Except she lays that spiral herself, back legs pressing fresh glue all the way round.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	9	5	plate	hundreds to thousands / of touches a web		Y	Y	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	10	5	say	Tiptoeing doesn't cover that.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	11	6	plate	oily feet?		N	N	n/a			model:claude-opus-5-5		
+1caeaf46	12	6	say	The other old answer. The evidence for it was, politely, thin.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	13	7	plate	briceño / & eberhard		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	14	7	say	So two biologists filmed her up close, then tested single legs. Yes. Just the leg.	two	Y	Y	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	15	8	plate	so there's / a coating		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	16	8	say	They rinsed one in hexane, a solvent, and it clung to the glue harder.	one	Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	17	9	plate	now the hairs / come off		Y	N	unsupported	unsourced		model:claude-opus-5-5		No named source describes removing or shaving setae; S1 abstract and S2 release describe only video work, isolated legs and hexane/water washing
+1caeaf46	18	9	say	Then the nerdiest haircut in biology. How much stickier would you guess?		Y	N	unsupported	unsourced		model:claude-opus-5-5		Implies a setae-removal experiment; none found in S1 abstract or S2 release
+1caeaf46	19	10	plate	about 7x / stickier	7	Y	Y	unsupported	unsourced		model:claude-opus-5-5		No fold-change figure in S1 abstract, S2 release or answer key; S1 body numbers not accessed
+1caeaf46	20	11	say	I'd have guessed double. I'd have lost.		Y	Y	unsupported	unsourced		model:claude-opus-5-5		Implies the increase was more than 2x, which depends on the unsourced 7x figure
+1caeaf46	21	12	plate	not non-stick		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	22	12	say	She's been negotiating with that glue the whole time.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	23	13	plate	three tricks, / all at once	three	Y	Y	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	24	13	say	Branched hairs hold the glue off her leg, a coating stops what does touch, and she lets go gently.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	25	14	plate	setae / (leg hairs)		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	26	14	say	Up close, every hair branches, and a glue bead slides along it instead of hugging the leg.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		"Source says dense arrays of branched setae; ""every hair"" goes slightly beyond what the source says"
+1caeaf46	27	15	plate	a careful / let-go		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	28	15	say	I'd have yanked. She takes her time.		Y	N	supported		Briceño & Eberhard 2012, Naturwissenschaften 99:337-341, doi:10.1007/s00114-012-0901-9	model:claude-opus-5-5		
+1caeaf46	29	16	say	I read the methods sections so you don't.		N	N	n/a			model:claude-opus-5-5		
+1caeaf46	30	17	say	All that glue, and she walks it like a floor. Lovely, actually.		N	N	n/a			model:claude-opus-5-5		

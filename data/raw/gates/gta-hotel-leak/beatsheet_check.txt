@@ -1,0 +1,22 @@
+# Beat sheet: how did a hotel tv leak gta 6?
+
+13 beats · 72.11 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.35 (11) | how did a hotel tv / leak *gta 6*? |  | frame one: a dark hotel room lit only by its TV, rose light breathing over the bed, the desk and the wall; a small stick glows in the side of the TV. Slow push-in, then a close three-quarter on the stick as its light blinks and the TV's own face (two soft eyes on the screen) glances at it |
+| b2 | 6.35 | 6.35 (11) |  |  | the TV's point of view: the room with nobody in it, a made bed, the door with light under it (label: bail: no internet); then the desk, a charger lead running to a clean rectangle where a laptop stood (label: laptop taken) |
+| b3 | 12.69 | 5.77 (10) |  |  | the desk, low three-quarter: each object wakes on its word and gets its label, the TV's face brightens, the stick's light comes on, the phone lights, a ripple runs over the keys, the mouse glows; the camera starts to fall towards the stick |
+| b4 | 18.46 | 6.35 (11) |  |  | into the stick's light and out along a wire on poles over dark fields, riding a pulse of rose light (a picture of 'he got in', not a method; label: reconstruction); it reaches a low office far away and runs through the desks, screen after screen flickering |
+| b5 | 24.81 | 5.77 (10) |  |  | blank tiles of light lift off the screens, race back up the wire and land on a big board in rows of nine while a crowd of small round fans gathers; the meter counts with the tiles (label: fan forum) |
+| b6 | 30.58 | 3.46 (6) | *90* clips |  | the number: the board full, nine by ten, ninety blank glowing tiles; the fans look up; the square hops |
+| b7 | 34.04 | 6.35 (11) |  |  | the office (our own, label: reconstruction): every screen turns the same rose at once with one message bubble on it, heads come up from the desks; then one desk close, a worker's face lit by the screen |
+| b8 | 40.38 | 4.62 (8) |  |  | the office from above: desk by desk the screens go back to paper white as the staff work through the night (labels: $5 million, the studio's figure) |
+| b9 | 45.00 | 4.04 (7) |  |  | the hotel room: the door swings open, corridor light falls in, a torch beam crosses the wall and stops on the stick; the TV's eyes slide to it (label: still in the tv). No figures |
+| b10 | 49.04 | 7.50 (13) |  |  | the same room at first light, quiet: the TV dark, the port empty, the curtain moving, dawn sliding over the wall; close on the TV, then a slow wide pull-back (label: december 2023). Said once, plainly |
+| b11 | 56.54 | 7.50 (13) |  |  | the night side of the globe: points of rose light come on in waves until the whole planet is covered (label: 128m views, 4 days); then the whole lit globe turning as the camera pulls back (label: 1,523 days, leak to launch day) |
+| b12 | 64.04 | 4.04 (7) |  |  | back to frame one exactly: the dark room, the TV's glow, the stick |
+| b13 | 68.08 | 4.04 (7) |  |  | close (overlay): the picture collapses into the square, the ? holds, the film loops |
+
+No plate problems.
+

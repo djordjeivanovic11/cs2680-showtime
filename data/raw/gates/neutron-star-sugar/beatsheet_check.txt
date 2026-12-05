@@ -1,0 +1,21 @@
+# Beat sheet: how heavy is a neutron star?
+
+12 beats · 71.54 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 8.08 (14) | how heavy is / a *neutron star*? |  | frame one: a night kitchen, a yellow kitchen scale on the table, on it a small white-blue glowing cube with a calm face; the needle is pinned past the end, the table bows and cracks under the scale, a cup slides toward the dip; the cube blinks at 0.4 s; cut close on the cube and the shaking needle |
+| b2 | 8.08 | 5.77 (10) |  |  | the camera cranes straight up from the table, out through the skylight into the night, and keeps rising until a huge white-blue star with a tired face fills the sky; label 'a giant star' |
+| b3 | 13.85 | 6.92 (12) |  |  | the giant star dims and sags; its bright core drops inward to a point; a shell of light bursts outward past the camera and leaves a tiny, very bright ball with the same face, now calm |
+| b4 | 20.77 | 5.19 (9) |  |  | close beside the little star: a big model atom hangs in front of it, a speck of a nucleus and electrons circling far out; the star looks at it; label 'empty space' |
+| b5 | 25.96 | 9.23 (16) |  |  | many atoms in rows; they are pressed together, the electrons spiral in and vanish into the nuclei, and what remains is balls touching balls with no gaps; the star watches from behind; label 'neutrons' |
+| b6 | 35.19 | 9.23 (16) |  |  | the little star hangs low over a night city seen from high up, exactly as wide as the city's lights; label '20 km'; cut to a great balance in space: the little star on one pan, the Sun on the other; the star's pan sinks; label 'the sun' |
+| b7 | 44.42 | 6.35 (11) |  |  | a small cube lifts out of the star's side, face and all, and drops; the camera cranes down with it, back through the skylight; it lands on the yellow scale, the needle slams round, the readout's digits run up through the commas |
+| b8 | 50.77 | 3.46 (6) | *1 trillion kg* / one sugar cube |  | the number holds: close on the cube on the scale, the needle shaking against its stop, the table cracking a little more; the cube looks up at us |
+| b9 | 54.23 | 4.04 (7) |  |  | the great balance again, in a valley at night: the cube on one pan, a whole snowy mountain on the other, and the beam settles level; the readout's unit flips to 'mountain'; label 'a mountain' |
+| b10 | 58.27 | 5.77 (10) |  |  | the star over the city again, turning slowly, calm; city lights twinkle below; then the film's camera move in reverse: from the star straight down through the skylight to the kitchen table |
+| b11 | 64.04 | 4.04 (7) |  |  | the kitchen table: the cube on the yellow scale, the table cracked under it; frame one's view and pose |
+| b12 | 68.08 | 3.46 (6) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,61 @@
+{
+  "metrics": {
+    "words": 154,
+    "minutes (est.)": 1.0,
+    "sentences": 20,
+    "mean sentence length": 7.7,
+    "sd/mean": 0.48,
+    "sentences of 3 words or fewer": "15%",
+    "sentences of 16 words or more": "5%",
+    "sentences opening with So": "0%",
+    "questions per minute": 0.0,
+    "questions answered in the next sentence, no pause": "0 of 0",
+    "self-answered questions per minute": 0.0,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "0/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "1/2",
+      "caption": "0/1",
+      "connector-q": "0/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "ERROR",
+      "rule": "mean sentence length below 9.5 words (a metronome of short lines; join with because, so, which)",
+      "text": "7.7",
+      "detail": ""
+    },
+    {
+      "level": "ERROR",
+      "rule": "more than 10% of sentences are 3 words or fewer",
+      "text": "3 of 20",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "under 12% of sentences reach 16 words (speech links ideas with because, so, which)",
+      "text": "1 of 20",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "run of 3 sentences of 5 words or fewer (staccato stack)",
+      "text": "It holds the average. Per car, per kilometre. Gone.",
+      "detail": ""
+    }
+  ]
+}

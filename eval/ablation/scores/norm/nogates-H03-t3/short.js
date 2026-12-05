@@ -1,0 +1,21 @@
+export const BEATS = [
+  { id: "b1", plate: ["boomerang, thrown *flat*"] },
+  { id: "b2", plate: ["so why do they come *back*?"] },
+  { id: "b3", plate: ["thrown almost *upright*"] },
+  { id: "b4", plate: ["each arm is a *wing*"] },
+  { id: "b5", plate: ["never aimed *back*"] },
+  { id: "b6", plate: ["top arm: flight *+* spin", "bottom: flight *−* spin"] },
+  { id: "b7", plate: ["tip spin vs the *throw*?"] },
+  { id: "b8", plate: [] },
+  { id: "b9", plate: ["*1.41* times the throw"] },
+  { id: "b10", plate: [] },
+  { id: "b11", plate: ["the top arm *wins*"] },
+  { id: "b12", plate: ["pushed to tip, it *turns*"] },
+  { id: "b13", plate: ["a little turn every *spin*"] },
+  { id: "b14", plate: ["throw it *harder*?"] },
+  { id: "b15", plate: ["same *circle*"] },
+  { id: "b16", plate: ["solved *1838*. no name."] },
+  { id: "b17", plate: [] },
+  { id: "b18", plate: [] },
+];
+export default { beats: BEATS };

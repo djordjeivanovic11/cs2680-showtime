@@ -1,0 +1,21 @@
+# Beat sheet: can a frog freeze solid and live?
+
+12 beats · 47.68 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.29 (8) | a *frozen* wood frog. / still *alive*? |  | frame one: a low macro of a brown masked wood frog already frozen solid on russet leaf litter in low gold sun, pale and dusted with frost, first snowflakes drifting down; a slow push toward its face; the days meter reads 0 |
+| b2 | 4.29 | 3.75 (7) |  |  | a cutaway of the frog's heart: one, two slowing beats, then still and frosted; the trace goes flat; label 'heartbeat 0' |
+| b3 | 8.04 | 4.82 (9) |  |  | a push into a block of round cells where blue-white ice shards grow in the gaps between them; label 'ice' |
+| b4 | 12.86 | 3.75 (7) |  |  | one cell cut open with ice growing inside it until the spikes break the wall (label 'ice inside'); then the block of whole round cells with ice only in the gaps (label 'ice outside') |
+| b5 | 16.61 | 5.36 (10) |  |  | cutaway: the dark red liver lights up and golden glucose grains stream out along the blood vessels; labels 'liver' then 'glucose' |
+| b6 | 21.96 | 6.43 (12) | *yes*: ice outside, / sugar *inside* |  | back among the cells: golden glucose grains drift into each cell, which glows warm and stays round while the blue ice sets in the gaps |
+| b7 | 28.39 | 4.82 (9) | about *193* days / in a row |  | time-lapse: the same frozen frog, the snow rises over it into a mound, the sun swings over, the meter races to 193 and lands; the square hops; the voice rests; the mound sits sparkling |
+| b8 | 33.21 | 2.14 (4) |  |  | the sparkling mound in low sun, the camera drifting past it |
+| b9 | 35.36 | 4.29 (8) |  |  | a slow tracking shot along a row of eighteen snow mounds in low sun (label '18 frogs'), then a rise to the whole grid; the snow slumps and eighteen brown frogs sit there, blinking |
+| b10 | 39.64 | 5.36 (10) |  |  | the frame-one spot: the snow melts off the mound, the frog thaws, a heartbeat trace starts, it blinks, crouches and hops away out of frame |
+| b11 | 45.00 | 1.61 (3) |  |  | back to frame one exactly (the frozen frog on the leaf litter: the loop) |
+| b12 | 46.61 | 1.07 (2) |  |  | close (overlay) |
+
+No plate problems.
+

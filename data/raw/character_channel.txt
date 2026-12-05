@@ -1,0 +1,5 @@
+exit 0
+films/why-arcade: 102 films, 1041 spoken lines (BEATS only)
+  first person 8 (0.8%), stance 50 (4.8%), reaction 3 (0.3%), plain statements 77%
+  repeated line x11: a new why every day
+  films with no first person, no stance and no reaction: 62 of 102

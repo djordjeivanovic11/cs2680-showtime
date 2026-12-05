@@ -1,0 +1,45 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+81c94624	1	1	plate	you and this tadpole: / same hic									
+81c94624	2	1	say	Hic. And the tadpole in the jar did it too.									
+81c94624	3	2	plate	diaphragm / yanks down									
+81c94624	4	2	say	Slow it down.									
+81c94624	5	3	plate	vocal cords / slam shut									
+81c94624	6	3	say	Then your vocal cords slam shut. That slam is the hic.									
+81c94624	7	4	plate	how long / between?									
+81c94624	8	4	say	Guess the gap. I'd have said a blink.									
+81c94624	9	6	plate	35 milliseconds	35								
+81c94624	10	7	plate	= 2 frames / of this video	2								
+81c94624	11	7	say	So much for my blink. Real speed:									
+81c94624	12	8	say	John Newsom Davis timed that in 1970. My hero.	1970								
+81c94624	13	9	plate	why block / your own breath?									
+81c94624	14	9	say	Gulp, then block it. Looks like a glitch.									
+81c94624	15	10	plate	a tadpole does it / on purpose									
+81c94624	16	10	say	Tadpoles do the same two moves, and for them it's breathing.	two								
+81c94624	17	11	plate	water to gills / lungs shut									
+81c94624	18	11	say	Gills and lungs at once, so that door keeps the pond out.									
+81c94624	19	12	plate	a leftover / gill breath									
+81c94624	20	12	say	In 2003, physiologists proposed you kept that move. My money's on them.	2003								
+81c94624	21	13	plate	more CO2, / fewer hics									
+81c94624	22	13	say	Raise the carbon dioxide in the air, and both of them calm down together, the tadpole's pumping and your hiccups.									
+81c94624	23	14	plate	hiccuping / before breathing									
+81c94624	24	14	say	You did it in the womb, before your first breath of air.									
+81c94624	25	15	plate	or a burp / for babies?									
+81c94624	26	15	say	Not settled, though. Rival idea: it helps nursing babies burp.									
+81c94624	27	16	plate	a gill move / you kept									
+81c94624	28	16	say	Best bet: a hiccup is a tadpole's breathing move you never threw out.									
+81c94624	29	17	say	So every hic, you're a tadpole, for two frames.	two								
+

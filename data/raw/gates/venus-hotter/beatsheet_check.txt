@@ -1,0 +1,24 @@
+# Beat sheet: why is venus hotter than mercury?
+
+15 beats · 71.88 s · 96 BPM (0.625 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (8) | mercury or venus: / which is *hotter*? |  | frame one: deep space, the Sun's huge boiling limb fills the left edge; little grey Mercury close to it squints and sweats; Venus farther right in sulfur-ochre clouds; both with faces; labels; the meter ??? |
+| b2 | 5.00 | 5.00 (8) |  |  | pull up to a tilted top view: the two orbits as thin rings, a ruler from the Sun: 58 and 108 million km; Mercury puffs up smug, Venus shrugs |
+| b3 | 10.00 | 5.00 (8) |  |  | turn 1: whip to Venus: its face flushes ember red, sweat flies; Mercury's jaw drops; the meter shows mercury avg 167; the camera starts to dive at Venus |
+| b4 | 15.00 | 5.00 (8) |  |  | the dive: through the sulfur cloud deck in layers, out into orange haze over an ember-red basalt plain; a lead bar on a rock; the meter climbs past mercury's 167; at 327 the bar slumps into a puddle |
+| b5 | 20.00 | 4.38 (7) | *464 °C* / on average |  | the number: the ground wide, the lead puddle shining, heat shimmer, a volcano in the haze; the square hops; then the camera rises back up through the clouds |
+| b6 | 24.38 | 5.63 (9) | *90×* our air pressure |  | two columns of air side by side: ours, a few molecules; Venus's, packed with carbon dioxide molecules (one black carbon, two red oxygens) jostling; Venus's face peeks in, puffing |
+| b7 | 30.00 | 3.75 (6) | *sunlight* in |  | in the Venus column: yellow sunlight streaks come down through the cloud band and hit the rock, which brightens |
+| b8 | 33.75 | 5.00 (8) | *infrared* out |  | red wavy infrared rises from the rock (labelled infrared) |
+| b9 | 38.75 | 6.25 (10) | co2 *catches* it |  | the red waves hit carbon dioxide molecules, which shake and send them back down; more and more red builds near the ground; the ground goes from dull red to bright ember |
+| b10 | 45.00 | 4.38 (7) | *no* air |  | turn 2: cut to Mercury's sunlit side, baking: red heat waves leave the bare rock and fly straight out into black space; the meter mercury day 430 |
+| b11 | 49.38 | 5.00 (8) | mercury's *night* |  | the camera orbits round Mercury to its night side: frost blue, Mercury's face shivering, frost on the brows; the meter plunges to -180 |
+| b12 | 54.38 | 5.63 (9) | venus at *night* |  | the camera swings round Venus to its night side: the clouds lit dull ember from below; Venus still sweating, fanning herself, can't sleep; the meter venus night 464 |
+| b13 | 60.00 | 5.63 (9) |  |  | pull back to the wide: the Sun, Mercury half frozen on its night side, Venus glowing, both faces; drift back toward frame one |
+| b14 | 65.63 | 2.50 (4) |  |  | back to frame one exactly (the loop) |
+| b15 | 68.13 | 3.75 (6) |  |  | close (overlay) |
+
+No plate problems.
+

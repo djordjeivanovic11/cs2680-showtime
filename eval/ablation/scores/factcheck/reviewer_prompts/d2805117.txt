@@ -1,0 +1,36 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d2805117	1	1	plate	why don't spiders stick / to their own webs?									
+d2805117	2	1	say	That's glue. And she's standing in it.									
+d2805117	3	2	plate	the spokes are / dry									
+d2805117	4	2	say	The usual answer: only the spiral's sticky, so she sticks to the spokes.									
+d2805117	5	3	say	I'm Annika, and I'd have bet on that too. Then Briceño and Eberhard filmed one building.	one								
+d2805117	6	4	plate	she touches the / glue anyway									
+d2805117	7	4	say	Lap after lap, her legs press right on the fresh glue.									
+d2805117	8	5	say	So how many times does she touch her own glue, building one web? Guess.	one								
+d2805117	9	6	plate	hundreds to thousands / of touches, one web	one								
+d2805117	10	7	say	Barefoot, every time. I'd be stuck at touch one.	one								
+d2805117	11	8	plate	hairs on / the hairs									
+d2805117	12	8	say	Trick one: her legs are covered in branched hairs, so the glue meets their tips, not the leg.	one								
+d2805117	13	9	say	The paper calls them drip-tip setae. Hairs. Fancy hairs.									
+d2805117	14	10	say	Trick two is footwork: a careful tap in, a careful pull out.	two								
+d2805117	15	11	plate	washed leg: / it sticks									
+d2805117	16	11	say	Trick three turned up in the lab. Wash a leg in solvent and it sticks.	three								
+d2805117	17	12	plate	a non-stick / coat									
+d2805117	18	12	say	So the clean leg's the sticky one. That's backwards, and I love it.	one								
+d2805117	19	13	say	That's the answer: hairs that barely touch, careful steps, and a coating the glue won't grab.									
+d2805117	20	14	say	I watch spiders build in slow motion. Recreationally.									
+

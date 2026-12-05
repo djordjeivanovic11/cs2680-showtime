@@ -1,0 +1,23 @@
+# Beat sheet: what if you shrank to ant size?
+
+14 beats · 58.55 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.84 (10) | what if you shrank / to *ant* size? |  | frame one: you, close and filling the frame, on a sunlit sandstone ledge, the weight meter already collapsing; the camera pulls straight back and the world grows round you: a black ant as long as you are tall turns its head to you, a coffee cup the size of a tower behind; cut low beside the ant, nose to nose |
+| b2 | 4.84 | 4.84 (10) |  |  | the ledge is the top of a sandstone tower: you step off the edge; the camera hangs above you looking straight down the warm facade, you spread out face down like a leaf, the stone courses streaming up, the street far below; the meter becomes your falling speed and settles at ~2 m/s; you touch down on the pavement at a jog, stumble, stand, and stroll off past a crack in the paving |
+| b3 | 9.68 | 3.87 (8) |  |  | a café table top: a spill of roasted coffee beans, crease up; you bend, get both hands under one bean and press it over your head, grinning, its creased face toward us; the meter: 50x your weight; label 'coffee bean' |
+| b4 | 13.55 | 4.84 (10) |  |  | beside you on the table: a cube of 27 pale blocks shrinks one direction at a time (width, height, depth) and the meter counts 27, 9, 3, 1; cut: four pillars, height, strength, air's grip, weight, all the same height, drop at different rates as you shrink 300 times; the weight pillar hits the floor |
+| b5 | 18.39 | 4.36 (9) | *27,000,000x* / lighter |  | the number lands: the four pillars still, the weight pillar a flat slab, the camera low; the meter flips to 27,000,000x; the square hops; music rests |
+| b6 | 22.74 | 5.32 (11) |  |  | strength and the air's grip glow side by side, still high; cut: you hop onto the strength pillar and flex; cut: a low hero shot |
+| b7 | 28.07 | 4.84 (10) |  |  | the light goes grey; a raindrop as big as your body smacks onto the table beside you and splashes; label 'one raindrop: 4 mg'; then you, soaked, haul yourself out of the puddle, a thick glossy skin of water clinging to your arms and back, sagging; you lean forward under it, slow |
+| b8 | 32.90 | 4.84 (10) |  |  | a giant sneaker and trouser leg plant beside the table leg on the pavement; you cup your hands and shout up; rings fly up from you and fade long before the giant leg; label '36,000 hz'; the leg walks away |
+| b9 | 37.74 | 5.32 (11) | too small / to stay *warm* |  | evening shade on a stone wall: you hug yourself and shiver, warm shimmer leaving you; then a grey-brown Etruscan shrew noses in beside you, seven times your height, whiskers working; label 'shrew: ~1.8 g, smallest mammal'; plate 'too small to stay warm' |
+| b10 | 43.06 | 4.84 (10) |  |  | music drops out for two beats before this beat and slams back on 'pupils': a push into your face, then into one eye, the pupil a tiny dark dot; label 'pupil: 0.01 mm'; light rays fan out of it and spread |
+| b11 | 47.90 | 4.36 (9) | nearly *blind* |  | your view: the ledge, the cup, the ant, sharp for a moment, then melting into soft blobs of colour; the shrew a brown smudge |
+| b12 | 52.26 | 3.87 (8) |  |  | back on the sunny ledge beside the ant, you squint out at the blur-free world (our view, not yours), shrug, and look straight at us |
+| b13 | 56.13 | 1.45 (3) |  |  | the camera pushes back in to frame one's close on you; the meter resets to 70,000,000 (the loop) |
+| b14 | 57.58 | 0.97 (2) |  |  | close (overlay) |
+
+No plate problems.
+

@@ -1,0 +1,38 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+a9e50eac	1	1	plate	why don't spiders / stick to their / own webs?									
+a9e50eac	2	1	say	That fly is stuck for good. The spider just walks across.									
+a9e50eac	3	2	say	Twist: not every thread is sticky. Spokes, frame and hub are dry. Only the spiral has glue.									
+a9e50eac	4	3	say	But she lays that spiral herself, pushing fresh glue with her back legs.									
+a9e50eac	5	4	plate	so why / no stick?									
+a9e50eac	6	4	say	Lap after lap, glue on her legs. So why doesn't it grab?									
+a9e50eac	7	5	plate	1 / barely touching	1								
+a9e50eac	8	5	say	One: she moves her legs so they barely touch it.	one								
+a9e50eac	9	6	plate	2 / branched hairs	2								
+a9e50eac	10	6	say	Two: branched hairs. Glue meets a few hair tips and drips off their points.	two								
+a9e50eac	11	7	plate	3 / non-stick coating	3								
+a9e50eac	12	7	say	Three: a non-stick coating. Wash it off, and her legs stick much harder.	three								
+a9e50eac	13	8	plate	up to 1,000s / of glue touches	1000								
+a9e50eac	14	8	say	She pushes against glue hundreds, even thousands of times per web.									
+a9e50eac	15	9	plate	dry roads, / non-stick legs									
+a9e50eac	16	9	say	So: she walks the dry threads, and where there's glue, her legs won't hold it.									
+a9e50eac	17	10	plate	stick around									
+a9e50eac	18	10	say	I'm Annika. Stick around.									
+a9e50eac	19	11	plate	glue drop: / protein + water									
+a9e50eac	20	11	say	And each glue drop? Sticky protein, wrapped in water it pulls from the air.									
+a9e50eac	21	12	plate	why don't spiders / stick to their / own webs?									
+a9e50eac	22	12	say	Bad news for that fly.									
+

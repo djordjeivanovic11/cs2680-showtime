@@ -1,0 +1,36 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do traffic jams appear out of nowhere?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+d853422e	1	1	plate	Why do traffic jams appear / out of nowhere?									
+d853422e	2	1	say	You're stuck on the highway. Then the traffic clears, and there was never a crash, a lane closure or anything else in the way. So why did you stop?									
+d853422e	3	2	plate	Scientists tested it / Japan, 2008	2008								
+d853422e	4	2	say	In 2008, researchers in Japan tested this with an experiment.	2008								
+d853422e	5	3	plate	22 cars / 230 m circle	22 230								
+d853422e	6	3	say	They put 22 cars on a circular track 230 metres around. There were no junctions, no lane closures and no obstacles.	22 230								
+d853422e	7	4	plate	Rule: hold 30 km/h	30								
+d853422e	8	4	say	Every driver was told to hold a steady 30 kilometres an hour.	30								
+d853422e	9	5	plate	One tiny brake…	one								
+d853422e	10	5	say	But nobody drives perfectly. One driver brakes a little, just for a second.	one								
+d853422e	11	6	plate	…the next brakes harder									
+d853422e	12	6	say	The driver behind reacts a moment late, so they brake a bit harder. The next driver brakes harder again.									
+d853422e	13	7	plate	JAM / 0 obstacles	0								
+d853422e	14	7	say	Soon the cars at the back come to a full stop, even though nothing is blocking the road.									
+d853422e	15	8	plate	The jam moves BACKWARD									
+d853422e	16	8	say	Here's the odd part. The cars keep driving forward, but the jam itself slides backward around the track, like a wave.									
+d853422e	17	9	plate	Too close = jam									
+d853422e	18	9	say	The researchers found the cause: when cars are packed closely enough, a small mistake grows instead of fading out. On a real highway, that's your jam out of nowhere.									
+d853422e	19	10	plate	Leave a gap. / Brake gently.									
+d853422e	20	10	say	Your fix: leave a gap in front of you and brake gently. That gives a small slowdown space to fade out.									
+

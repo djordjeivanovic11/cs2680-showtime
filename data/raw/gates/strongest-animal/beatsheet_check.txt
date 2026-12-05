@@ -1,0 +1,21 @@
+# Beat sheet: what is the strongest animal?
+
+12 beats · 71.25 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 7.50 (14) | what is the / *strongest animal*? |  | frame one: a winners' podium on the savanna at golden hour. An elephant on one side, a strongman on the other, and on the top step, close to the lens, a small horned beetle with its head up; cut close on the beetle's face |
+| b2 | 7.50 | 5.36 (10) |  |  | the beetle walks off the step and across the dust to a dung pat with a hole beside it; the camera follows low behind it, then looks down the hole (label: dung beetle) |
+| b3 | 12.86 | 7.50 (14) |  |  | a bench: a tilted glass tunnel on a stand, a pulley, a small pot. The beetle, a thread on its back, walks up into the glass tunnel; cut close on it inside (labels: thread, glass tunnel, drawn reconstruction) |
+| b4 | 20.36 | 5.89 (11) |  |  | the camera follows the thread up over the pulley and down to the pot; drops fall into it and the number starts to climb; the thread goes tight |
+| b5 | 26.25 | 4.82 (9) |  |  | close on the beetle in the tunnel: legs braced on both walls, eyes wide, shaking; cut to the pot nearly full; the number runs past a thousand |
+| b6 | 31.07 | 6.43 (12) | it held *1,141 times* / its own weight |  | the number lands: the beetle is pulled out of the tunnel and swings on its thread, blinking; the pot drops; the square's hop |
+| b7 | 37.50 | 4.82 (9) |  |  | the savanna: a strongman takes a rope over his shoulder and leans; the camera rises behind him along the rope (label: 70 kg) |
+| b8 | 42.32 | 4.29 (8) |  |  | the camera runs along the rope past a row of red double-decker buses, counting them, one to six |
+| b9 | 46.61 | 5.89 (11) |  |  | under the dung pat: the ground cut open, a tunnel going down, the horned male blocking it and a female below him; a second horned male comes down the tunnel (label: drawn reconstruction) |
+| b10 | 52.50 | 5.89 (11) |  |  | close in the tunnel: the two males head to head, horns locked, legs braced on the walls, pushing; the guard gives a little, then drives the rival back up and out |
+| b11 | 58.39 | 9.11 (17) |  |  | up on the savanna: the rival tumbles out of the hole and walks off; the guard puts his head out and lifts his horns; far behind him the elephant walks past |
+| b12 | 67.50 | 3.75 (7) | what is the / *strongest animal*? |  | the opening shot again: the podium, the beetle on the top step, so the last frame is frame one |
+
+No plate problems.
+

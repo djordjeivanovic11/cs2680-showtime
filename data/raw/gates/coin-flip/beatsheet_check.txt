@@ -1,0 +1,25 @@
+# Beat sheet: why isn't a coin flip 50/50?
+
+16 beats · 50.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (10) | why isn't a coin flip / *50/50*? |  | frame one: a thumb flicks a gold coin with a face, heads up; it spins up past us; we follow it up to the window light |
+| b2 | 5.00 | 3.00 (6) |  |  | it falls into the open palm, the hand closes, opens: the face winks up at us |
+| b3 | 8.00 | 4.00 (8) | *50.0%* heads |  | top-down: coins rain into two stacks, heads and tails, growing level |
+| b4 | 12.00 | 2.50 (5) | *same side* |  | flash: the coins re-sort by the side they started on; the same-side stack edges ahead |
+| b5 | 14.50 | 3.00 (6) | off-centre flick: / *wobble* |  | slow motion, side on: the thumb catches the edge off centre; the coin turns over on a tilted axis |
+| b6 | 17.50 | 3.00 (6) | *gold* = heads up |  | the face-up strip under the coin: gold while heads is up, bronze while tails is up; gold runs longer |
+| b7 | 20.50 | 3.50 (7) |  |  | the strip sorts into one bar, gold ahead; the coin drops onto the table face up |
+| b8 | 24.00 | 3.00 (6) | *48* flippers |  | pull back: a giant sunny table, 48 flippers, coins popping up all over |
+| b9 | 27.00 | 2.50 (5) | caught by *hand* |  | the camera rises: the table fills with coins to the horizon, the tally races |
+| b10 | 29.50 | 5.00 (10) | *50.8%* same side |  | two towers rise out of the coins, same side and other side; at the top, gold is a sliver taller |
+| b11 | 34.50 | 2.00 (4) |  |  | the towers hold, the gold one smug |
+| b12 | 36.50 | 4.00 (8) | one flipper: *60.1%* |  | one flipper's towers shoot up, 60 to 40; its coin wobbles like mad |
+| b13 | 40.50 | 2.50 (5) | practice *shrinks* it |  | the same flipper, flip after flip: the wobble calms, the flipper yawns |
+| b14 | 43.00 | 4.50 (9) |  |  | back in the kitchen: the coin lands in the palm, heads, and smiles |
+| b15 | 47.50 | 1.50 (3) |  |  | the thumb loads the coin, heads up: frame one again |
+| b16 | 49.00 | 1.00 (2) |  |  | close (overlay) |
+
+No plate problems.
+

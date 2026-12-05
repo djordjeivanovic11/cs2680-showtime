@@ -1,0 +1,46 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why don't spiders stick to their own webs?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+1caeaf46	1	1	plate	spiders walk on / their own glue									
+1caeaf46	2	1	say	Every bead on that thread is glue. Now look at her feet.									
+1caeaf46	3	2	plate	so why don't / they stick?									
+1caeaf46	4	2	say	I'm Annika. My bet: she only walks the dry ones.									
+1caeaf46	5	3	plate	dry spokes, / sticky spiral									
+1caeaf46	6	3	say	Fair, partly. The glue only goes on the part built to catch dinner.									
+1caeaf46	7	4	plate	legs in / the glue									
+1caeaf46	8	4	say	Except she lays that spiral herself, back legs pressing fresh glue all the way round.									
+1caeaf46	9	5	plate	hundreds to thousands / of touches a web									
+1caeaf46	10	5	say	Tiptoeing doesn't cover that.									
+1caeaf46	11	6	plate	oily feet?									
+1caeaf46	12	6	say	The other old answer. The evidence for it was, politely, thin.									
+1caeaf46	13	7	plate	briceño / & eberhard									
+1caeaf46	14	7	say	So two biologists filmed her up close, then tested single legs. Yes. Just the leg.	two								
+1caeaf46	15	8	plate	so there's / a coating									
+1caeaf46	16	8	say	They rinsed one in hexane, a solvent, and it clung to the glue harder.	one								
+1caeaf46	17	9	plate	now the hairs / come off									
+1caeaf46	18	9	say	Then the nerdiest haircut in biology. How much stickier would you guess?									
+1caeaf46	19	10	plate	about 7x / stickier	7								
+1caeaf46	20	11	say	I'd have guessed double. I'd have lost.									
+1caeaf46	21	12	plate	not non-stick									
+1caeaf46	22	12	say	She's been negotiating with that glue the whole time.									
+1caeaf46	23	13	plate	three tricks, / all at once	three								
+1caeaf46	24	13	say	Branched hairs hold the glue off her leg, a coating stops what does touch, and she lets go gently.									
+1caeaf46	25	14	plate	setae / (leg hairs)									
+1caeaf46	26	14	say	Up close, every hair branches, and a glue bead slides along it instead of hugging the leg.									
+1caeaf46	27	15	plate	a careful / let-go									
+1caeaf46	28	15	say	I'd have yanked. She takes her time.									
+1caeaf46	29	16	say	I read the methods sections so you don't.									
+1caeaf46	30	17	say	All that glue, and she walks it like a floor. Lovely, actually.									
+

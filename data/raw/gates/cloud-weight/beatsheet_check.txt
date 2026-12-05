@@ -1,0 +1,21 @@
+# Beat sheet: how heavy is a cloud?
+
+12 beats · 71.33 s · 90 BPM (0.667 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.33 (8) | how heavy / is a *cloud*? |  | frame one: one small cloud with a sleepy face over summer farmland, and a red market scale as big as the cloud sliding in under it; its needle sits on 0 (0) / close on the sleepy face: it yawns and peers down at the pan (2.9) |
+| b2 | 5.33 | 8.00 (12) | it *floats* |  | close on the dial: the needle on 0 and the cloud's shadow sliding over the brass pan above it (0) / low from the pan's rim looking up: the cloud bobs a hand's width over the brass, a wisp peels off (2.6) |
+| b3 | 13.33 | 5.33 (8) | *inside* |  | the camera pushes straight into the cloud's cheek: white, then a bright mist full of drifting drops, a few with faces (0) / closer, the drops turn and glint as they pass the lens (2.1) |
+| b4 | 18.67 | 6.00 (9) | *half a gram* |  | a glass box one metre wide hangs in the mist; the drops inside it run together into one bead (0) / close: the bead lands on a pocket scale, which reads 0.5 g (3.2) |
+| b5 | 24.67 | 6.00 (9) | a *kilometre* / each way |  | one long pull-out: from the box, out through the cloud's side, back and back until the barn, the trees and the road under the scale are specks; a ruler opens along the cloud: 1 km (0) |
+| b6 | 30.67 | 4.00 (6) | a *billion* boxes |  | three-quarter from above: a lattice of boxes sweeps through the cloud, front to back, as it holds its breath, cheeks out (0) / close on the puffed face inside the lattice (2.1) |
+| b7 | 34.67 | 8.00 (12) | about *500,000 kg* |  | the cloud eyes the pan and lowers itself while the line is spoken; then it sits: the brass sinks, the needle whips round the dial, the meter runs to 500 tonnes and lands after the voice; the square hops (0) / close on the dial, the needle shaking at the far end (5.1) / the cloud's eyes wide, looking down at its own weight (6.7) |
+| b8 | 42.67 | 6.00 (9) | about *83 elephants* |  | down on the brass pan, which is a plain: bull elephants walk in file under the cloud's flat grey base, the meter counting them (0) / the lead bull looks up, trunk raised (2.8) / high over the pan: the whole herd, 83, small under the cloud (4.4) |
+| b9 | 48.67 | 6.00 (9) | why not *fall*? |  | inside again: one drop with a face sinks slowly, a breath of rising air lifts it back, and all the drops ride up with it (0) / wide in the mist: thousands, none falling (2.7) |
+| b10 | 54.67 | 6.67 (10) | *heavier* air |  | side on, the scale gone: the air drawn as specks, packed thick under the cloud's flat base and thin inside it; the cloud bobs on the thick layer like a boat (0) / low under the base, looking up along it (2.7) |
+| b11 | 61.33 | 6.00 (9) |  |  | from a wheat field, low: the cloud far overhead, small again, smug; an elephant-shaped shadow of nothing, just its own shadow crossing the wheat (0) / the cloud settles back to sleepy (2.6) |
+| b12 | 67.33 | 4.00 (6) |  |  | back to frame one exactly (the opening's own shot: the same scale slides in under the same sleepy cloud), then the close (overlay) |
+
+No plate problems.
+

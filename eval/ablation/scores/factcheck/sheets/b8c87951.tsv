@@ -1,0 +1,25 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+b8c87951	1	1	plate	Why do traffic jams appear / out of nowhere?									
+b8c87951	2	1	say	You're on the highway. No crash, no roadwork, no lane closing. Then suddenly you're stopped. Why?									
+b8c87951	3	2	plate	2008 experiment / Nagoya, Japan	2008								
+b8c87951	4	2	say	In 2008, physicists in Japan tested this. They took away everything that could cause a jam.	2008								
+b8c87951	5	3	plate	22 cars / 230 m circle / 30 km/h	22 230 30								
+b8c87951	6	3	say	They put 22 cars on a circular track 230 meters around and asked every driver to keep a steady 30 kilometers per hour.	22 230 30								
+b8c87951	7	4	plate	Perfect flow… / for a while									
+b8c87951	8	4	say	At first, it works. Even gaps, smooth flow.									
+b8c87951	9	5	plate	One driver / brakes a little	one								
+b8c87951	10	5	say	Then one driver gets a bit too close and taps the brake. Just a little.	one								
+b8c87951	11	6	plate	The driver behind / brakes harder									
+b8c87951	12	6	say	The driver behind reacts a moment late, so they brake a bit harder. The next one brakes harder still.	one								
+b8c87951	13	7	plate	Full stop / No bottleneck									
+b8c87951	14	7	say	A few cars later, someone has to stop completely. A jam forms out of nothing.									
+b8c87951	15	8	plate	The jam / moves BACKWARD									
+b8c87951	16	8	say	And here's the strange part. Cars leave the front of the jam while new cars join at the back, so the jam itself drifts backward, against the traffic.									
+b8c87951	17	9	plate	Phantom jam / = a wave									
+b8c87951	18	9	say	Physicists call it a phantom jam. It's a wave that travels through the traffic, not a thing on the road.									
+b8c87951	19	10	plate	Too many cars / + slow reactions									
+b8c87951	20	10	say	Put enough cars close together, add human reaction time, and one small tap on the brakes can grow into a full stop.	one								
+b8c87951	21	11	plate	Leave a gap / Don't tailgate									
+b8c87951	22	11	say	What helps? Keep a bigger gap. Then you can ease off instead of slamming the brakes, and the wave dies out with you.									
+b8c87951	23	12	plate	22 cars. / No obstacle. / Still a jam.	22								
+b8c87951	24	12	say	Twenty-two cars, no obstacle, and they still made a traffic jam. Sometimes the cause of the jam is just us.	twenty two								

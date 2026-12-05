@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+.cache/
+**/out/
+toolkits/pixel-space/tools/out/
+__pycache__/
+*.pyc
+# decoded from audio/mix.flac by scripts/init.mjs (kept out of git; the FLAC is the shipped copy)
+films/**/audio/mix.wav
+films/**/audio/narration.wav
+films/**/audio/chunks/
+films/**/audio/music/
+films/**/audio/tempo/
+films/**/audio/scratch/

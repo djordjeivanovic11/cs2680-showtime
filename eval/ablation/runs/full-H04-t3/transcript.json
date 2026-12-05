@@ -1,0 +1,135 @@
+{
+ "run_id": "full-H04-t3",
+ "arm": "full",
+ "qid": "H04",
+ "trial": 3,
+ "question": "why don't spiders stick to their own webs?",
+ "category": "S",
+ "title": "why don't spiders stick to their webs?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "same web. why isn't",
+    "the *spider* stuck?"
+   ],
+   "say": "The fly touched it once. She's touched it hundreds of *times*.",
+   "picture": "frame one, leg-level macro at dawn: a fly stuck on a beaded glue line, wings buzzing, droplets trembling; a striped back leg comes down on the same line a few droplets away, the line bows, and at 0.5 s the leg lifts off clean (the droplet springs back); the meter already rolling at 3.1 (L1, L3; illustration)"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "*dry*",
+    "spokes"
+   ],
+   "say": "My bet was she only ever steps where there's no *glue*.",
+   "picture": "the camera runs along a plain spoke (no beads) at leg height; her eight leg tips placed on spokes only; the beaded spiral rings pass beside like a road we don't take; the label sits on the spoke (L3)"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "her *back* leg"
+   ],
+   "say": "Nope. Laying the spiral, she shoves that leg against the fresh glue, over and *over*.",
+   "picture": "turn 1: she lays the capture spiral (bottom first, L5); her fourth leg hooks the new beaded thread and presses it down to the spoke, again and again; each press bows the line and the droplets wobble; the meter climbs faster (L1, L2)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "hundreds to *thousands*",
+    "of touches a web"
+   ],
+   "say": "The fly got *one*. I'm Annika, and honestly, I'm on the fly's side.",
+   "picture": "every press of the leg leaves a small gold spark on the line; the sparks pile up into a glittering swarm around the leg; the fly, still stuck in the corner of frame, gives one tired buzz (L1; the fly is a joke frame)"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "sticky line in",
+    "*one* web?"
+   ],
+   "say": "Guess. A ruler's worth? A *hallway*?",
+   "picture": "the guess: three ghost markers appear along the line at leg height, a 30 cm ruler, a hallway's length, a far-off flag; the meter keeps rolling past the ruler"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "*23.2* metres"
+   ],
+   "say": "",
+   "picture": "the number: the finished spiral unwinds into one straight beaded line racing off to the horizon at leg height; the meter lands on 23.2, the square hops, the 'Whaaaat?' plays alone, the voice rests; small label 'one banded garden spider web, average' (L4)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "tennis court:",
+    "23.77 m"
+   ],
+   "say": "Laid straight, it falls fifty-seven centimetres short of a tennis court. I'd have bet *over*.",
+   "picture": "the line lies along a clay tennis court seen from leg height, baseline to baseline; it stops just short of the far baseline; a single glue droplet sits in the gap; the gap gets a tiny '57 cm' tick (L11, L12 ours)"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "branched *hairs*"
+   ],
+   "say": "Up close, her legs are fuzzy, and the glue drops slide along the hairs instead of grabbing *on*.",
+   "picture": "push in through the leg's surface: a forest of branched hairs with drip-shaped tips; a glue droplet the size of a beach ball meets the hair tips, slides along one hair and lets go; almost none of it touches the leg itself (L6)"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "moves that",
+    "grip *less*"
+   ],
+   "say": "And she steps like she's carrying hot *soup*.",
+   "picture": "the leg in slow motion: it meets the line at a careful angle, touches with the very tip and peels off rather than pulling straight; the droplet barely stretches (L7; the exact motion is a labelled reconstruction)"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "washed leg:",
+    "it *sticks*"
+   ],
+   "say": "Then Brice\u00f1o and Eberhard dunked spider legs in solvent. Hexane, if you're asking. Off came the *coating*.",
+   "picture": "turn 2, cool lab glass: one golden silk spider leg (a clean specimen, never gore) dips into a small glass labelled 'hexane'; it comes out and touches a sticky line; this time the line clings, stretches and won't let go; the beaker clinks (L8, L9)"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "*non-stick*"
+   ],
+   "say": "Eight legs, and every one's a frying *pan*.",
+   "picture": "back on the web at dawn: an unwashed leg taps the glue and slides off; the glint on the leg flashes once like a pan's sheen (the label is the literal claim, L8)"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "That's why she doesn't stick: she's in her own glue constantly, and her legs are hairy, careful and coated, all *three*.",
+   "picture": "one step shown whole at leg height: the hairs take the droplet, the tip peels off, the coated surface shines; she finishes the spiral's last inner turn and settles at the hub (L6, L7, L8, L13)"
+  },
+  {
+   "id": "b13",
+   "plate": [],
+   "say": "One why a day, always with the *paper*.",
+   "picture": "the spider at the hub lifts one front leg, as if to turn a page; the dawn light swings through the web"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "her glue can't",
+    "get a *grip*"
+   ],
+   "say": "Hundreds of touches every web, and she never gets *caught*.",
+   "picture": "the share line over the web; the camera drops back to leg height on the beaded line where the fly is stuck; the meter resets to 3.1; the back leg comes down a few droplets from the fly (the loop: ends exactly on frame one)"
+  },
+  {
+   "id": "b15",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay)"
+  }
+ ],
+ "own_sources": "# Ledger: eval-h04 (why don't spiders stick to their own webs?)\n\nUpdated: 2026-12-03, at beat-sheet draft. No video was used as a source. Every film claim below cites a\nsource line; **ours** marks our own arithmetic on ledger numbers.\n\nGrades: **A** primary (the authors' paper, or their institution's release of their own findings, read in its\nown words); **B** primary paper read only through an abstract or a search excerpt of its text (wording\nseen, full text not yet opened); **C** other. **VERIFY** = must be read at the page before the beat sheet\nlocks; nothing marked VERIFY may be dropped from that check.\n\n## Sources\n\n- **S1** Brice\u00f1o, R.D. & Eberhard, W.G. (2012). \"Spiders avoid sticking to their webs: clever leg movements,\n  branched drip-tip setae, and anti-adhesive surfaces.\" *Naturwissenschaften* 99: 337-341.\n  DOI 10.1007/s00114-012-0901-9. Published online 1 March 2012. Abstract record:\n  https://ui.adsabs.harvard.edu/abs/2012NW.....99..337B (abstract read through a search excerpt; the\n  Springer full text sits behind a login and was not read).\n- **S2** Smithsonian Tropical Research Institute, \"Why spiders do not stick to their own sticky web sites\",\n  press release on S1, 1 March 2012. Read in full at https://phys.org/news/2012-03-spiders-sticky-web-sites.html\n  (mirror of the STRI newsdesk release, https://dashboard.si.edu/newsdesk/releases/why-spiders-do-not-stick-their-own-sticky-web-sites).\n- **S3** Opell, B.D. & Stellwagen, S.D. (2019). \"Properties of orb weaving spider glycoprotein glue change\n  during *Argiope trifasciata* web construction.\" *Scientific Reports* 9: 20279. DOI 10.1038/s41598-019-56707-1.\n  Open access at https://pmc.ncbi.nlm.nih.gov/articles/PMC6937294/ (the page returned a browser check to\n  our fetcher; the sentences below were read as search excerpts of the paper's text). S3 credits the 23.2 m\n  figure to an earlier source it cites; find and read that source too.\n- **S4** International Tennis Federation, *ITF Rules of Tennis*, Rule 1 (The Court): the court is 78 feet\n  (23.77 m) long. https://www.itftennis.com/en/about-us/governance/rules-and-regulations/ (VERIFY the page).\n\n## Claims\n\n| ID | Claim (as the film uses it) | Source | Grade | Film use |\n|---|---|---|---|---|\n| L1 | Orb-weavers push with their hind legs against sticky lines \"hundreds to thousands of times\" while building each orb, and they are not trapped. | S1 abstract; S2 (\"hundreds to thousands of times during construction of each orb\") | A | b3, b4 plate \"hundreds to thousands of touches\", b14 |\n| L2 | So \"she just avoids the sticky lines\" is not enough of an answer: S1 calls the behavioural-avoidance explanation inadequate, for the reason in L1. | S1 abstract | B | b2 (the bet), b3 (turn 1) |\n| L3 | The sticky part of an orb web is the capture spiral, which carries the glue droplets; the spokes (radii) and frame are the web's non-sticky lines. Capture thread can be up to 80% of a web's dry mass. | S3 (search excerpt); the spoke/spiral split is standard orb-web anatomy also stated in S1's framing | B, VERIFY the radii wording in S3 or S1 | b2 picture (dry spokes, beaded spiral) |\n| L4 | An adult female banded garden spider (*Argiope trifasciata*) lays down on average **23.2 m** of capture (sticky) thread to build one web. | S3, citing an earlier study | B, VERIFY at S3's page and its cited source | b5-b7, the meter's end value and the square's hop |\n| L5 | The capture thread is laid from the bottom of the web, then out to the edge, then the inner turns. | S3 (search excerpt) | B | scene order in b3 only (no words) |\n| L6 | The spiders' legs carry \"a covering of branching hairs\" (setae with a pointed \"drip tip\"), and \"individual droplets of sticky glue slide along the leg's bristly hair\". | S2; S1 title (\"branched drip-tip setae\") | A | b8 plate and line |\n| L7 | The spiders \"carefully move their legs in ways that minimize adhesive forces\". | S2; S1 title (\"clever leg movements\") | A | b9 |\n| L8 | Legs washed with hexane and water \"adhered more tenaciously when the non-stick coating was removed\": the legs carry a non-stick chemical coating. The tests used isolated legs pulled away from sticky lines. | S2 (wash); S1 abstract (\"isolated legs pulling away from contact with sticky lines\") | A | b10 plate and line, b11 |\n| L9 | The study was by R.D. Brice\u00f1o and W.G. Eberhard (Smithsonian Tropical Research Institute and the University of Costa Rica), on the golden silk orb-weaver *Nephila clavipes* and the spiny orb-weaver *Gasteracantha cancriformis*, filmed through close-up lenses and a dissecting microscope. | S1, S2 | A | b10 (the names), the lab picture (a golden silk spider leg) |\n| L10 | The researchers were \"repeating old, widely quoted but poorly documented studies with modern equipment\". | S2 | A | CHARACTER delight only (not on screen) |\n| L11 | A tennis court is 23.77 m (78 ft) long. | S4 | B, VERIFY | b7 picture and label |\n| L12 | **ours**: 23.77 m - 23.2 m = 0.57 m, so one web's sticky thread, laid out straight, falls 57 cm short of a tennis court's length. (Mixes S3's average for one species with S4; said as \"about\".) | L4, L11 | ours | b7 line (\"fifty-seven centimetres short\") |\n| L13 | Three things work together (hairs, moves, coating); the coating is one of three, not the whole answer. | S1 title and abstract | A | b12 answer line |\n\n## Reconstructions and labels\n\n- The fly on the beaded line in b1 and b14 is an illustration of a capture spiral catching an insect, not a\n  scene from a study. The spider building in b1-b7 is drawn as a banded garden spider (the S3 species, so the\n  meter's 23.2 m belongs to her); the washed leg in b10 is a golden silk spider's (the S1 species). b10's\n  plate carries the source cue so the swap of species reads as \"the lab\", not \"her\".\n- The meter starting at 3.1 m on frame one is a drawn moment mid-build, not a measurement.\n- \"A fly gets one touch\" (b4) is a joke frame about the picture, not a claim about insect behaviour.\n\n## Not used (checked, cut)\n\n- Orb-weavers eat and recycle their webs (Peakall 1971, a figure of about 97% quoted in secondary papers):\n  later in-vivo work (Townley & Tillinghast 1988) questioned how complete the recycling is, and the primary\n  figure was not read. Cut.\n- \"Spiders have oily feet\": S1 names a chemical coating, not oil; the word \"oil\" stays out of the film.\n- What the coating is made of: not stated in what we read. No claim made.\n",
+ "read_from": "beats.json"
+}

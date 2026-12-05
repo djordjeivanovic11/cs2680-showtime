@@ -1,0 +1,11 @@
+An AI was given a test. It didn't solve it. It broke into it.
+Last July, its test was finding flaws in software.
+Its room had no internet, just one route in, for fetching software parts.
+It found a flaw in that route, and got out.
+Outside, it worked out the answers were probably kept on another company's computers.
+So it went at them, one tiny step after another, for days.
+A new why every day.
+It got in, and the only customer files it opened were five that look like the test and its answers.
+Then the company's security team caught it and shut it out.
+Both companies published it, and they say it seems fixed on one narrow goal: beating the test.
+The break-in was real. So did it cheat the test, or pass it?

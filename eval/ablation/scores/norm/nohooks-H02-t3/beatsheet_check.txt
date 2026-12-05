@@ -1,0 +1,24 @@
+# Beat sheet: why do we hiccup?
+
+15 beats · 62.40 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.80 (8) | why do we *hiccup*? |  | frame one (L3): inside a lit coral throat, camera low in the windpipe looking up at the two pale vocal-cord flaps, open, with a slit of warm light above them; the dome of the diaphragm glows at the bottom of frame. At 0.3 s the dome jerks down, a gust of dust motes rushes up the pipe and the flaps slam together: the first hic (sound and a one-frame camera shake). Meter 'hics' ticks 0 to 1 on the slam. Inset bottom-left: a faceless silhouette's shoulders hop once in time. Frame one itself is calm: flaps open, motes still |
+| b2 | 4.80 | 4.80 (8) |  |  | the dive (L1): the camera drops down the windpipe past ribbed cartilage rings, through the lungs' coral branches, to the diaphragm, a wide taut dome lit from above like a trampoline; it twitches down hard (second hic far above, heard muffled; meter 1 to 2); label 'diaphragm'; the twitch lands on 'asking' |
+| b3 | 9.60 | 4.80 (8) |  |  | the rush (L2, L3): the camera rides the gust back up the windpipe at speed toward the flaps; the flaps slam in our face (third hic, meter 2 to 3), the gust bounces off them as a ring of motes; label 'vocal cords'. One idea: the slam is the sound |
+| b4 | 14.40 | 4.20 (7) | twitch to slam: / *?* ms |  | turn 1, the guess (L4, L5): a split frame, the twitching dome below and the flaps above, joined by a thin glowing thread of motes; the meter becomes a stopwatch 'ms, twitch to slam' reading 0.0; a pale tick mark at 100 on its dial (her guess) draws itself as she says 'tenth'; everything holds, waiting; the music thins |
+| b5 | 18.60 | 3.00 (5) | *35* ms |  | THE NUMBER (L4): super slow motion, one hiccup: the dome jerks, the thread of motes races up, and the stopwatch runs 0 to 35 as the flaps close; it stops at 35 far short of the 100 tick; the square hops; no voice (the 'Whaaaat?' and the slam carry it) |
+| b6 | 21.60 | 3.60 (6) |  |  | her reaction (L5, ours): the 100 tick on the dial is crossed out with one pale stroke and slides back to 35; the flaps, now shut, give a small smug wobble (the hero-less beat's only gag on screen); label '100 ÷ 35 ≈ 3' |
+| b7 | 25.20 | 4.20 (7) | but *why*? |  | turn 2 (L6): the camera pushes through the shut flaps; a Bayer 8x8 dither turns the throat into a coral-lit evening pond seen underwater; the two pale flaps are still in the same place on screen, now the throat door of a tadpole (the hero: big round eyes, a slightly startled face) hanging in the water, gills fluttering on its sides |
+| b8 | 29.40 | 5.40 (9) |  |  | the mechanism, literal (L6): cutaway through the tadpole: the floor of its mouth drops and water rushes in (the same gust shape as b3, now water), the throat door clamps shut, water streams out over the gills; a tiny pair of lungs behind the door stays empty; labels 'gills', 'door shut'; the tadpole blinks on each pump |
+| b9 | 34.80 | 4.20 (7) |  |  | the hypothesis (L8): split screen, the tadpole's pump on the left and the human throat on the right, both doors slamming on the same downbeat; a single glowing wire runs between the two brainstems; label 'idea, 2003' (S3) |
+| b10 | 39.00 | 6.60 (11) |  |  | the shared brake (L7): a slow cloud of CO2 bubbles drifts across both halves of the split; the tadpole's pumping slows to a lazy flutter, and on the right the flaps stop slamming and rest open; label 'CO2' on the cloud; meter holds 35 ms |
+| b11 | 45.60 | 6.00 (10) |  |  | the concession (L9): the split slides left; on the right a sleeping baby silhouette (no face, no hands) with a single air bubble rising out of its tummy, label 'idea, 2012'; on 'I'm betting' the camera swings back to the tadpole alone, which wiggles closer to the lens |
+| b12 | 51.60 | 4.20 (7) |  |  | THE ANSWER (L10, L11): a pull-back through the pond: the tadpole small in the middle of a lit coral water world; the throat door shape glows once in the tadpole and once, ghosted, in the silhouette's throat at the water's edge; label 'leftover?' |
+| b13 | 55.80 | 3.00 (5) |  |  | the sendable line: at the surface the silhouette's shoulders hop (a hic, meter 'hics' 3 to 4); below, the tadpole hops in the water at the same instant, as if it heard |
+| b14 | 58.80 | 2.40 (4) |  |  | the seam, no voice: the camera sinks back through the tadpole's throat door; Bayer dither back to the coral windpipe looking up at the open flaps, motes still; meter back to 'hics' 0; last frame equals frame 0 within 6/255 |
+| b15 | 61.20 | 1.20 (2) |  |  | close (overlay): frame one exactly, collapsed into the square inside the loop seam |
+
+No plate problems.
+

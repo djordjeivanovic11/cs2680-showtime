@@ -1,0 +1,27 @@
+# Beat sheet: what if you fell into jupiter?
+
+18 beats · 64.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (10) | what if you fell / into *jupiter*? |  | frame one: you (white suit, glass helmet, wide eyes) seen from above and behind, spread like a skydiver, already falling toward Jupiter's cream and rust bands that fill the lower two thirds; the Galileo probe (a squat cone, its heat shield down) falls beside you; at 0.4 s the camera recoils with the square's pop, the bands slide past below |
+| b2 | 5.00 | 4.50 (9) |  |  | a side view at the limb: the probe and you streak down toward the thin amber edge of the atmosphere; label 'galileo probe · 1995' with a leader to the probe; the meter (speed) reads 47.4 km/s as you touch the haze, and the first glow starts on the shield |
+| b3 | 9.50 | 4.50 (9) |  |  | the hit: a white-gold shock wave blooms ahead of the probe's shield, you tucked in its wake; the camera shakes; the speed meter falls off a cliff from 47 to under 1 km/s; label '228 g' |
+| b4 | 14.00 | 3.50 (7) |  |  | close on the shield from below: a ring of plasma, white at the centre, peeling orange streaks; label '16,000 °C' |
+| b5 | 17.50 | 4.00 (8) |  |  | the shield falls away; the probe hangs under a cream parachute; you drift beside it into a pale cream cloud deck lit from above; frost sparkles; label 'ammonia ice · -108 °C'; the meter switches to depth, 0 km down |
+| b6 | 21.50 | 3.50 (7) |  |  | inside the cream deck: the whole cloud streams sideways in long horizontal streaks, you and the probe's parachute tipped and dragged along with it; the camera whips to follow; label 'wind · 540 km/h' |
+| b7 | 25.00 | 3.00 (6) |  |  | under the white deck: a tan-to-rust layer of clumpy cloud, dimmer light; you pull a face (scrunched, nose wrinkled behind the visor); label 'hydrogen sulfide' |
+| b8 | 28.00 | 2.50 (5) |  |  | dark grey-brown towers of water cloud; lightning flashes inside them, lighting you and the probe from the side for single frames; label 'water clouds' |
+| b9 | 30.50 | 4.00 (8) |  |  | below the clouds: a deep amber-red haze glowing from beneath, heat shimmer; the probe's skin glows dull red; label '150 °C · 22 bar' |
+| b10 | 34.50 | 2.50 (5) |  |  | the probe's little green signal light blinks, blinks, stops; it sinks away below you into the glow; label '58 minutes'; the music drops out for two beats at the end of the beat |
+| b11 | 37.00 | 2.50 (5) |  |  | the music slams back: a hard cut out to space, the whole of Jupiter cut open like a slice of cake, its layers in rings; a tiny bright tick at the very rim marks how far the probe got; the camera rushes in toward the tick |
+| b12 | 39.50 | 3.00 (6) | *0.19%* / of the way in |  | the number lands: the meter switches from 133 km down to 0.19%; the tick is a hair on the rim against the whole slice; the square hops; the voice rests |
+| b13 | 42.50 | 4.00 (8) |  |  | a tan-orange basketball stands in for the cut planet in the same place, its seam lines where the bands were; a pixel-thin notch on its skin; label 'basketball: 0.2 mm' |
+| b14 | 46.50 | 4.50 (9) |  |  | back inside with you: no probe now, the glow thickens from haze into a slow, shining amber fluid with ripples, you sinking slowly through it; label 'liquid hydrogen'; the meter climbs |
+| b15 | 51.00 | 3.00 (6) |  |  | the fluid turns silver and mirror-like, rippling, reflecting you; the meter reaches about 50%; label 'metallic hydrogen · modelled' |
+| b16 | 54.00 | 5.00 (10) |  |  | pull back out of the planet: up through the layers fast (silver, amber, brown, cream), out of the cloud tops into space, the camera swinging round behind you to frame one's high view of the bands |
+| b17 | 59.00 | 1.50 (3) |  |  | you and the probe fall toward the bands in frame one's pose exactly (the loop) |
+| b18 | 60.50 | 3.50 (7) |  |  | close (overlay) |
+
+No plate problems.
+

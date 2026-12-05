@@ -1,0 +1,91 @@
+{
+ "title": "Why Do We Hiccup? A Hiccup in Slow Motion",
+ "beats": [
+  {
+   "plate": [
+    "Why do we hiccup?"
+   ],
+   "say": "Why do we hiccup? Let's slow one down.",
+   "picture": "Close-up of a person sitting at a table with a half-eaten meal. Their shoulders jerk up mid-hiccup and the frame freezes on the jolt. A 'SLOW-MO' badge appears in the corner."
+  },
+  {
+   "plate": [
+    "Step 1:",
+    "diaphragm jerks down"
+   ],
+   "say": "It starts with your diaphragm, the dome-shaped muscle under your lungs. Something irritates the nerves that control it, like a stuffed, stretched stomach, and it jerks down suddenly and hard.",
+   "picture": "Animated see-through chest over the same frozen person. Lungs are pale blue and the diaphragm is a red dome beneath them. A nerve line flickers yellow, and the dome snaps sharply downward, much farther than a gentle breathing motion shown faintly beside it for comparison."
+  },
+  {
+   "plate": [
+    "Air rushes in"
+   ],
+   "say": "That yanks a sudden gulp of air into your throat.",
+   "picture": "White arrows of air shoot down the windpipe toward the lungs in a fast streak. Ribs flare slightly outward."
+  },
+  {
+   "plate": [
+    "Step 2:",
+    "vocal cords slam shut",
+    "35 ms later"
+   ],
+   "say": "Then, about 35 milliseconds later, far too fast to notice, your vocal cords snap shut.",
+   "picture": "Zoom into the larynx, seen from above. Two pink vocal folds sit open in a V. A stopwatch reads 0 ms when the diaphragm fires, runs to 35 ms, and the folds slam together like closing doors."
+  },
+  {
+   "plate": [
+    "HIC!",
+    "air hits a shut door"
+   ],
+   "say": "The rushing air smacks into that closed door. That's the 'hic.'",
+   "picture": "Side view of the throat. The column of air crashes into the closed vocal folds and bounces. A large sound-wave spike pops onto the screen with the word 'HIC!' The live-action person's shoulders jolt again."
+  },
+  {
+   "plate": [
+    "A reflex loop",
+    "nerve \u2192 brainstem \u2192 muscle"
+   ],
+   "say": "It's a reflex loop. A nerve signal goes in, your brainstem fires, the muscles jerk, and it repeats until the loop calms down.",
+   "picture": "Simple glowing circuit diagram. A pulse travels from the stomach and chest up to the brainstem, then back down to the diaphragm and throat. The loop lights up again and again in rhythm with the person's repeated hiccups."
+  },
+  {
+   "plate": [
+    "But why have it at all?",
+    "Idea 1: a leftover from tadpoles"
+   ],
+   "say": "But why do we have this at all? Nobody knows for sure. One idea is that it's a leftover from our distant ancestors. Tadpoles push water over their gills by pulling in while shutting the airway, a lot like a hiccup.",
+   "picture": "Split screen. Left: a tadpole in water, with its throat pumping and water flowing over its gills while the airway to its lungs stays shut. Right: the human chest animation doing the same pull-in-then-shut motion. Both pulse in sync."
+  },
+  {
+   "plate": [
+    "Idea 2: training baby brains",
+    "13 babies' brainwaves recorded"
+   ],
+   "say": "Another clue: in a 2019 study of 13 babies, every hiccup set off big waves of activity in the brain. That might help babies learn to control their breathing.",
+   "picture": "A sleeping baby in a hospital cot wearing a soft EEG cap. Each time the baby's tummy twitches with a hiccup, a brainwave trace beside them shows a large spike and a glowing region on a cartoon brain lights up."
+  },
+  {
+   "plate": [
+    "Hiccup =",
+    "diaphragm jerk",
+    "+ vocal cords shut 35 ms later"
+   ],
+   "say": "So a hiccup is a muscle jerk plus a door slamming shut 35 milliseconds later. It's a reflex that may be older than humans.",
+   "picture": "Recap: the chest animation plays once at normal speed, with the diaphragm snapping down and the vocal folds closing, while the stopwatch ticks to 35 ms. Cut back to the person, who hiccups one last time and shrugs at the camera."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "During a hiccup the diaphragm and other breathing-in muscles contract suddenly and much harder than in normal breathing, and the glottis (vocal cords) closes about 35 ms later, which makes the 'hic' sound. Stomach stretching is a common trigger.",
+   "source": "Kahrilas PJ, Shi G. 'Why do we hiccup?' Gut 41(5):712\u2013713, 1997. https://pubmed.ncbi.nlm.nih.gov/9414986/"
+  },
+  {
+   "claim": "Hiccups may be a leftover of an ancient motor pattern used for gill ventilation in tadpoles and other animals that breathe both water and air: an inspiratory effort with the glottis closed.",
+   "source": "Straus C, Vasilakos K, Wilson RJA, et al. 'A phylogenetic hypothesis for the origin of hiccough.' BioEssays 25(2):182\u2013188, 2003. https://doi.org/10.1002/bies.10224"
+  },
+  {
+   "claim": "EEG recordings from 13 infants (30\u201342 weeks corrected gestational age) showed that hiccup contractions of the diaphragm trigger large brain responses. The authors suggest this may help infants learn to monitor and control their breathing muscles. This is a hypothesis.",
+   "source": "Whitehead K, Jones L, Laudiano-Dray MP, Meek J, Fabrizi L. 'Event-related potentials following contraction of respiratory muscles in pre-term and full-term infants.' Clinical Neurophysiology 130(12):2216\u20132221, 2019. https://pmc.ncbi.nlm.nih.gov/articles/PMC6907098"
+  }
+ ]
+}

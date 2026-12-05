@@ -1,0 +1,21 @@
+# Beat sheet: why does cilantro taste like soap?
+
+12 beats · 49.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.00 (10) | why does cilantro / taste like *soap*? |  | frame one: two adults side by side at a taqueria table, the same taco on each plate; he bites his and grins, she holds hers up and it is a foaming bar of soap, her face sour; at 3 s a cut close on her, the label 'her DNA' beside her; the bar flips back into the taco she is really holding |
+| b2 | 5.00 | 4.00 (8) |  |  | she holds up a sprig of cilantro; close on the leaves, bead-chain molecules lift off them and tumble up past her face; label 'aldehydes'; one chain turns soap-white and trails bubbles |
+| b3 | 9.00 | 3.50 (7) |  |  | close on her face in profile: the chains drift past her closed mouth and curl up into her nose; cut front: she shudders, two bubbles drift out of her nose |
+| b4 | 12.50 | 5.00 (10) |  |  | close on her nose: the last chains go in, and the camera follows them through the nostril into the dark warm inside; a model of the receptor (a cup of seven columns in a sheet) stands there; a chain drops into the cup, the cup lights and a pulse runs down; labels 'OR6A2', 'model' |
+| b5 | 17.50 | 4.00 (8) |  |  | she walks out of the taqueria door onto a tiled square, the sprig still in her hand; the first few pegs of a crowd pop up on the paving and turn to look at the leaf |
+| b6 | 21.50 | 4.50 (9) | *14,604* people / in one study |  | the square fills with pegs, row after row to the far edge, as the meter counts; the camera cranes up over her shoulder until the whole crowd is one green field; the number holds |
+| b7 | 26.00 | 3.50 (7) |  |  | from above: 1,994 pegs flip to soap white, scattered through the green; then they slide to one side and the crowd stands in two blocks, a white strip beside the green; label 'about 1 in 7' |
+| b8 | 29.50 | 4.50 (9) | one *DNA* letter |  | back with her at the edge of the white block: a ladder of DNA rises beside her, turning; one rung glows white; she leans in to look |
+| b9 | 34.00 | 2.50 (5) |  |  | inside again: she turns the sprig in her fingers and frowns at it; a small DNA ladder stands turning by her plate |
+| b10 | 36.50 | 4.50 (9) |  |  | the glowing rung is carried through the crowd: green pegs carry it too and stay green, white pegs without it stay white; one small sliver of the white strip lights up; label 'about 0.5%' |
+| b11 | 41.00 | 4.50 (9) | same taco, / different *nose* |  | two-shot: he bites and grins, she sniffs hers and it is soap again; she shrugs and smiles; the camera settles back to frame one's view |
+| b12 | 45.50 | 3.50 (7) |  |  | close (overlay): the picture arrives in frame one's pose exactly, so the film loops |
+
+No plate problems.
+

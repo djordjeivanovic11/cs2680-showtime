@@ -1,0 +1,55 @@
+{
+  "metrics": {
+    "words": 193,
+    "minutes (est.)": 1.3,
+    "sentences": 18,
+    "mean sentence length": 10.7,
+    "sd/mean": 0.45,
+    "sentences of 3 words or fewer": "0%",
+    "sentences of 16 words or more": "22%",
+    "sentences opening with So": "6%",
+    "questions per minute": 0.78,
+    "questions answered in the next sentence, no pause": "1 of 1",
+    "self-answered questions per minute": 0.78,
+    "moves (uses/allowance)": {
+      "contrast": "0/1",
+      "reveal-opener": "1/1",
+      "fake-engagement": "0/1",
+      "signpost": "0/2",
+      "naming-stamp": "0/1",
+      "command": "0/2",
+      "caption": "1/1",
+      "connector-q": "1/2",
+      "meta": "0/1",
+      "real-x": "0/1",
+      "drama-adverb": "0/1",
+      "vague-authority": "0/1",
+      "personify": "0/1",
+      "metaphor-marker": "0/2",
+      "hedge": "0/1",
+      "both-sides": "0/1",
+      "result-tail": "0/1",
+      "listicle": "0/1"
+    }
+  },
+  "issues": [
+    {
+      "level": "WARN",
+      "rule": "mean sentence length below 11 words",
+      "text": "10.7",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "more than 5% of sentences open with \"So\"",
+      "text": "1 of 18",
+      "detail": ""
+    },
+    {
+      "level": "WARN",
+      "rule": "self-answered questions over 0.6 a minute (give a pause and a guess, let the picture answer, or say it as a statement)",
+      "text": "So why did you stop? In 2008, researchers in Japan tested this with an experiment.",
+      "detail": "1 in 1.3 min"
+    }
+  ]
+}

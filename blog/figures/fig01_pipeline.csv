@@ -1,0 +1,11 @@
+step,what,source
+1 question,"one ""why"" about the world",notes/architecture.md
+2 research/ledger.md,"each claim, its source, where the film uses it",notes/architecture.md
+3 short.js,beats on the music's bars: on-screen words + spoken line,notes/architecture.md
+4 scenes/*.js,JavaScript that calls the pixel and 3D kit,notes/architecture.md
+5 sound,"ElevenLabs voice, music, effects; mixer ducks music",notes/architecture.md
+6a timing.json,planner puts each beat on the bars,notes/architecture.md
+6b frame(t),"360x640 pixels in Node workers, lit.js light, sdf.js 3D",notes/architecture.md
+6c x3 + type,"@napi-rs/canvas: 1080x1920, words as vector text",notes/architecture.md
+6d ffmpeg,"the MP4: 1080x1920, 60 fps",notes/architecture.md
+skills,31,ls -d skills/*/

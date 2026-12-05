@@ -1,0 +1,20 @@
+# Beat sheet: are you taller in the morning?
+
+11 beats · 62.73 s · 88 BPM (0.682 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.14 (9) | are you taller / in the *morning*? |  | frame one: sunrise in a peach hallway; a sleepy man in striped pyjamas stands with his back to a door frame, yawning; beside his head two pencil marks about 2 cm apart, 'morning' above 'night'; the wall clock reads half past seven; the camera cranes up the frame to the marks |
+| b2 | 6.14 | 6.82 (10) |  |  | close on the top of his head against the frame: the morning mark sits at his hair, the night mark lower; he rolls his eyes up to look, blinks; the clock runs to half past eight and he sinks a little under the mark; label 'try it' |
+| b3 | 12.96 | 6.82 (10) |  |  | the camera swings behind him and pushes into his back; a Bayer dither takes us inside: a tall peach hall, a stack of rounded bones with a plump jelly disc between each pair, one disc with a sleepy face; the camera cranes down the stack; label 'discs' |
+| b4 | 19.77 | 6.14 (9) |  |  | close on two bones and the disc between: the upper bone presses down, the disc bulges and frowns, droplets bead on its rim and fall away; then wide on the whole stack: every disc thins a step, one after another from the top, and the slider on the ruler drops; labels 'water out', 'thinner' |
+| b5 | 25.91 | 8.18 (12) |  |  | the hallway through the day: eight adults in a row along the wall, each against a height rule, the window light swinging from noon to dusk to lamp light; all eight sink a little; label '8 adults' |
+| b6 | 34.09 | 4.09 (6) | *19.3* mm / on average |  | the number: bedtime, lamp light; he is back at the door frame, now under the lower mark; he looks up at the gap above his head, eyes wide; the square hops |
+| b7 | 38.18 | 6.14 (9) |  |  | bedtime still, lamp light: the wall clock, his face and the two marks in one shot; the clock's hands run back to half past seven and replay the first hour to half past eight while a third pencil tick is drawn just over half way down between the marks; his eyes follow the clock, then the tick; label 'first hour: 54%' |
+| b8 | 44.32 | 6.14 (9) |  |  | night: he sleeps on his back under a patchwork quilt, the moon in the window; cut inside: the stack lies on its side, the bones ease apart, droplets drift back into the discs and they plump up, the faced disc smiles in its sleep; label 'water back in' |
+| b9 | 50.45 | 4.09 (6) |  |  | the bedroom wide: the clock on the bedside table turns through the small hours, the window goes from moonlight toward first peach light; his feet reach a little further down the bed; label 'asleep' |
+| b10 | 54.55 | 4.09 (6) | measure *tonight* |  | sunrise again: he gets up, shuffles to the door frame and stands under the morning mark, yawning; the camera cranes back down to the opening frame: frame one again |
+| b11 | 58.64 | 4.09 (6) |  |  | close (overlay) |
+
+No plate problems.
+

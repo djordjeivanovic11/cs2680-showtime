@@ -1,0 +1,21 @@
+# Beat sheet: why do gta's cops never let go?
+
+12 beats · 66.00 s · 120 BPM (0.500 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.00 (8) | why do *gta's cops* / never let go? |  | frame one: a chase seen from in front of it, moving backwards down a blue city avenue: a small yellow getaway car with a scared face and a loot sack on its roof, a police car with furious headlight eyes already ramming its back corner, sparks, red and blue lamps flashing; at 0.5 s the yellow car is knocked sideways; at 2 s a cut to the side, the second hit |
+| b2 | 4.00 | 5.50 (11) |  |  | from high behind: the chase down the avenue, traffic scattering, a hit; then the yellow car hiding at the kerb between two parked cars, eyes shut, while the police car rolls past, stops and looks; on 'a bug' the camera leaves the street straight up into the view from above |
+| b3 | 9.50 | 8.00 (16) |  |  | the nod to the view from above (our own street, not the game's): a robber car follows a dotted route through three numbered rings, the police car follows its own a polite distance behind, and both wait at the stop line; then a studio room in the nineties, three people at beige monitors that freeze and go dark one after another; labels 'race 'n' chase', 'our drawing, not the game', 'reconstruction', 'nearly cancelled' |
+| b4 | 17.50 | 7.00 (14) |  |  | from above again: the police car's dotted route bends neatly round the yellow car, flickers, and snaps into a straight line through it; the police car follows the line, hits, backs up, hits again; cut low to the street: the police car's eyes gone wild, shoving the yellow car sideways in a shower of sparks; labels 'route-finding', 'bug' |
+| b5 | 24.50 | 6.00 (12) |  |  | the studio room: over two shoulders at a monitor where the tiny police car rams the tiny yellow one; then the faces in the screen's light, mouths open, then grins and two arms in the air; the quote 'the police are psycho', gary penn, gamasutra 2011; label 'reconstruction' |
+| b6 | 30.50 | 5.00 (10) |  |  | the chase runs down the avenue beside the camera while stacks of plain blue game cases rise on both sides, higher than buildings; '1997' on screen as the counter leaves zero and climbs |
+| b7 | 35.50 | 3.00 (6) | nearly *480 million* copies / the whole series |  | the number: from high above, a city made of case stacks to the horizon, the two cars tiny on the avenue with their lamps flashing; the square hops |
+| b8 | 38.50 | 9.00 (18) |  |  | from above: three numbered mission rings wait in a row; the yellow car leaves the dotted line, the rings fade, and it does doughnuts round the crossing with three police cars strung out behind it, tyre smoke; cut low into the middle of it; labels 'the plan: missions', 'the fun: this' |
+| b9 | 47.50 | 5.50 (11) |  |  | one move: the camera falls from straight above down to street level behind the two cars, the flat view becoming a street with depth, the police car's lamps filling the middle of the frame; label '2001: 3d' |
+| b10 | 53.00 | 8.50 (17) |  |  | the camera holds behind the chase, then swings up over the two cars, half a turn, and comes down in front of them: frame one's camera, the police car closing the gap, the yellow car's eyes going wide |
+| b11 | 61.50 | 1.00 (2) |  |  | the same camera: the police car a length behind and closing; the picture folds into the square and opens again on the hit, which is frame one exactly (the loop) |
+| b12 | 62.50 | 3.50 (7) |  |  | close (overlay) |
+
+No plate problems.
+

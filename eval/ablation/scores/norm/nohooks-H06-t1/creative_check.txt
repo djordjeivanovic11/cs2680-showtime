@@ -1,0 +1,2 @@
+CREATIVITY SCAN eval/ablation/runs/nohooks-H06-t1/output/film/short.js (skills/creativity): skeleton r---tN-At; CHOICES 7/7; openings 6
+- WARN NEAR-OPENINGS: the 6 alternative OPENINGS all share "cars": one picture reworded, not 6 ideas; generate past the first five, each from a different lens and a different first picture

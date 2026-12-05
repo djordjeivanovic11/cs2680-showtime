@@ -1,0 +1,41 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do traffic jams appear out of nowhere?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+c292b4db	1	1	plate	a traffic jam. / nothing ahead?									
+c292b4db	2	1	say	No crash, no roadworks, and these five are stuck anyway.	five								
+c292b4db	3	2	say	This green one joins at the back.	one								
+c292b4db	4	3	say	Out the front, and the jam's still here.									
+c292b4db	5	4	plate	22 cars. / no bottleneck.	22								
+c292b4db	6	4	say	Annika, hi. The road ahead is the road behind.									
+c292b4db	7	5	say	Physicists in Japan asked: does a jam need a cause?									
+c292b4db	8	6	say	It holds. Then one gap gets a little short.	one								
+c292b4db	9	7	plate	the slowdown grows									
+c292b4db	10	7	say	Each driver slows for the car ahead, and so on down the line.									
+c292b4db	11	8	plate	stopped. / nobody crashed.									
+c292b4db	12	8	say	Everyone here can honestly blame the car in front.									
+c292b4db	13	9	plate	which way does / the jam move?									
+c292b4db	14	9	say	Everyone's going this way, so I'd guess the jam is too.									
+c292b4db	15	10	plate	~20 km/h / backwards.	20								
+c292b4db	16	11	say	So the jam's the one going the wrong way.	one								
+c292b4db	17	12	plate	a stop-and-go wave									
+c292b4db	18	12	say	The front car escapes, and a new one stops at the back.	one								
+c292b4db	19	13	plate	packed close, jams / need no cause.									
+c292b4db	20	13	say	Pack cars close enough, and one tiny wobble grows into a jam.	one								
+c292b4db	21	14	plate	real highway, 1967: / the same speed.	1967								
+c292b4db	22	14	say	Treiterer and Myers caught one from the air, and it matches.	one								
+c292b4db	23	15	say	On-ramps just pack cars closer. The paper calls that only a trigger.									
+c292b4db	24	16	say	Five cars on a little circle, acting just like a highway.	five								
+c292b4db	25	17	say	I blame the physics, never the driver.									
+

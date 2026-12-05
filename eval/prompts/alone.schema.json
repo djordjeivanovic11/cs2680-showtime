@@ -1,0 +1,9 @@
+{"type": "object",
+ "properties": {
+  "title": {"type": "string"},
+  "beats": {"type": "array", "items": {"type": "object",
+    "properties": {"plate": {"type": "array", "items": {"type": "string"}}, "say": {"type": "string"}, "picture": {"type": "string"}},
+    "required": ["plate", "say", "picture"]}},
+  "sources": {"type": "array", "items": {"type": "object",
+    "properties": {"claim": {"type": "string"}, "source": {"type": "string"}}, "required": ["claim", "source"]}}},
+ "required": ["title", "beats", "sources"]}

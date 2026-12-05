@@ -1,0 +1,21 @@
+# Beat sheet: why are blue eyes blue?
+
+12 beats · 59.35 s · 92 BPM (0.652 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.22 (8) | why are blue eyes / *blue*? |  | frame one: top down onto a kid lying in bright lime spring grass with dandelions and daisies, looking straight up at us with big blue eyes; a blink at 0.5 s, a grin; the meter 'blue pigment 0'; then the camera starts down toward the right eye |
+| b2 | 5.22 | 5.22 (8) |  |  | the dive: the eye fills the frame, the iris a ring of pale radial fibres around the pupil (label 'iris'); the camera passes into the iris and the picture becomes a lit cut-through: a thick front layer of clear tangled fibres, a thin dark brown-black layer behind (labels 'front layer', 'back layer') |
+| b3 | 10.44 | 5.22 (8) |  |  | sunlight comes in as a white beam of light packets; inside the front layer the blue packets ricochet off the fibres and fly back out (label 'blue scatters back'); cut for one shot to the kid's own view up into a clear blue sky with the sun, then back into the layer |
+| b4 | 15.65 | 4.57 (7) |  |  | red, orange and yellow packets pass straight through the fibres, reach the dark back layer and wink out with small puffs (label 'absorbed'); the camera pulls back out of the iris: the eye glows blue (label 'no blue pigment') |
+| b5 | 20.22 | 5.22 (8) |  |  | back in the cut-through: brown melanin granules pour into the front layer (label 'melanin'); the light packets now wink out in the front layer, none bounce back |
+| b6 | 25.43 | 4.57 (7) |  |  | cut out to the kid: a drawn demonstration, the same eye filling with melanin turns green, hazel, then brown (label 'more melanin'), then drains back to blue (label 'less') |
+| b7 | 30.00 | 7.83 (12) |  |  | zoom out from the kid in the grass: the meadow is full of people lying in the sun, top down, varied hair, skin and clothes; the count climbs as each one lights (the meter 'blue-eyed danes' to 155) |
+| b8 | 37.83 | 3.91 (6) | one dna stretch / found in *155* |  | the number: a glowing thread runs from person to person through the whole meadow, all 155 on it; the square hops |
+| b9 | 41.74 | 4.57 (7) |  |  | down the thread into a twisting 3D DNA ladder: the marked stretch glows beside a longer gene (label 'melanin gene'); its light dims (label 'turned down'); a cut to the iris's cut-through: only a few melanin granules |
+| b10 | 46.30 | 7.17 (11) |  |  | the thread runs off the meadow to two small groups (labels 'turkey 5', 'jordan 2'); then all the threads gather back up into one glowing knot far above (label 'one ancestor?') |
+| b11 | 53.48 | 1.96 (3) |  |  | back to frame one exactly (the loop): the kid in the grass, blinking |
+| b12 | 55.44 | 3.91 (6) |  |  | close (overlay) |
+
+No plate problems.
+

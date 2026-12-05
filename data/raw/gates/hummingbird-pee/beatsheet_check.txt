@@ -1,0 +1,22 @@
+# Beat sheet: why do hummingbirds pee so much?
+
+13 beats · 68.85 s · 122 BPM (0.492 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.90 (12) | why do hummingbirds / pee so *much*? |  | frame one: a sunlit garden of magenta fuchsias; a male broad-tailed hummingbird hovers with its bill in a hanging flower, wings a blur, throat flashing magenta; a clear drop falls from under its tail and plinks on a leaf; at 0.4 s it pulls out and looks straight at us (the square's pop), blinks; it zips to the next flower in an arc; a second drop |
+| b2 | 5.90 | 4.92 (10) |  |  | macro: the camera dives along the bill into the flower; a big glistening nectar drop at the bottom of the tube; inside it sugar grains glint, sparse; a split bar beside it fills: three parts water (blue), one part sugar (amber); labels 'water' and 'sugar' |
+| b3 | 10.82 | 7.38 (15) |  |  | slow motion side view of the hovering bird: the wings sweep forward and back in a flat figure-eight, turning over on the backstroke; a faint trail traces the path; back to real speed, the wings blur; a glow of warmth pulses in its chest |
+| b4 | 18.20 | 5.41 (11) |  |  | the bird at a red feeder, sipping; the sun races across the sky (time-lapse), the feeder's level drops; beside the bird, translucent bird-sized nectar blobs pop in one by one (each is its own weight), 1, 2, 3, 4; the meter climbs with them |
+| b5 | 23.61 | 2.95 (6) | *4-5x* its own weight / in 12 hours |  | the number: a fifth blob half-forms; the bird looks along the row of four and a half nectar blobs, eyes wide; the square hops |
+| b6 | 26.56 | 4.92 (10) |  |  | the camera arcs round the bird and its row of blobs; the bird gives a little proud wiggle, sips again; a drop falls |
+| b7 | 31.48 | 2.95 (6) |  |  | cut to a garden table in the same sun: one two-litre bottle of water stands on it; label 'you, a day'; the meter switches to litres: 2 L |
+| b8 | 34.43 | 7.38 (15) |  |  | turn 2: bottles rain down onto the lawn round the table and pile into a hill of 150 two-litre bottles; a person (mid distance, arms at their sides) stands beside the pile, looking up at it; label 'you, 70 kg'; the meter climbs to 300 L |
+| b9 | 41.80 | 7.87 (16) |  |  | back to the bird at the flower; its body turns to a 'water view': blue dots stream down from the bill into the gut, out into the body, through two small kidneys glowing beside the spine, and out under the tail as drops; label 'kidneys' |
+| b10 | 49.67 | 5.41 (11) |  |  | the water dots crowd and queue at the kidneys; the bird pauses mid-sip, waits, a drop falls, it sips again |
+| b11 | 55.08 | 7.87 (16) |  |  | the sky runs to dusk and night; the bird perches on a fuchsia twig, fluffs up and closes its eyes; in its water view the kidneys dim to dark; stars; then the first light of sunrise |
+| b12 | 62.95 | 2.95 (6) |  |  | sunrise floods the garden; the bird wakes, zips to the flower and sips: back to frame one exactly (the loop) |
+| b13 | 65.90 | 2.95 (6) |  |  | close (overlay) |
+
+No plate problems.
+

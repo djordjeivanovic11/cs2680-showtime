@@ -1,0 +1,2 @@
+CHARACTER SCAN eval/ablation/runs/nogates-H01-t2/output/film/short.js (skills/character): 15 lines; first person 3, stance 3, reaction 1, plain statements 7/15, length CV 0.25
+- WARN EVEN-SHAPE: line lengths barely vary (CV 0.25): people talk unevenly; let one line be three words and another run on

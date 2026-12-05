@@ -1,0 +1,22 @@
+# Beat sheet: why do your fingers wrinkle in water?
+
+13 beats · 64.80 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.20 (7) | why do your / fingers *wrinkle* / in water? |  | frame one: a low macro of a fingertip pad just under warm amber bath water, deep blue tile behind, bubbles drifting; in fast-forward the first folds rise across the pad; the rubber duck on the rim leans in, eyes widening (C1) |
+| b2 | 4.20 | 4.80 (8) | it's your *nerves* |  | two fingertips side by side in the same water, each with its nerve drawn as a glowing line up the finger; one line is broken at the base. The intact finger folds; the broken-line finger stays glassy smooth; the duck looks from one to the other (C2) |
+| b3 | 9.00 | 4.20 (7) | the *wrinkle* test |  | a clinic: a steel bowl of warm water under an exam lamp, a fingertip lifted out and turned in the light, folds checked; the duck perched on the bowl's edge (label: 1973) (C3) |
+| b4 | 13.20 | 5.40 (9) |  |  | one continuous dive through the skin into the pad: warm red-orange light; a nerve fibre lights from the base of the finger; along it, rings of vessel wall pull tight and the blood stream thins; the meter starts to fall (labels: nerve, blood vessel) (C4) |
+| b5 | 18.60 | 4.20 (7) |  |  | cut to a cross-section of the fingertip under the nail: the soft pad visibly loses volume as the flow thins, the meter falling with it (label: fingertip pad) (C5) |
+| b6 | 22.80 | 4.80 (8) |  |  | same cross-section, camera rising to the surface: the skin layer, no longer filled out, rises into ridges and valleys over the shrunken pad; cut to the surface of the fingertip as the ridges finish (label: skin) (C6) |
+| b7 | 27.60 | 4.80 (8) | pad *shrinks* / skin *folds* |  | the pull back out of the finger to the whole fingertip in the bath, fully wrinkled; the nerve line glows once along the finger as the line says 'orders'; the duck nods (C7) |
+| b8 | 32.40 | 6.60 (11) | sewn back on / *no* wrinkles |  | a hand resting in a clear bowl of warm salt water; one finger has a faint ring scar at its base (no wound, no blood). Inside that finger the vessels widen and glow brighter; its skin stays smooth beside a neighbour that folds; the duck's jaw drops (C8) |
+| b9 | 39.00 | 6.60 (11) | *−28%* / blood flow |  | the number lands and the voice waits for the square's hop: the whole hand from above in the bowl, the normal fingers' vessels dimming as the meter freezes at 72; cut to one fingertip, folds deep (C9) |
+| b10 | 45.60 | 3.60 (6) |  |  | back in the bath: the duck floats into frame beside the wrinkled fingertip and bobs; the square sits on the rim (C12) |
+| b11 | 49.20 | 6.00 (10) | better *grip*? |  | a race: a smooth hand and a wrinkled hand moving wet marbles from bowl to bowl under water; the wrinkled hand pulls ahead (label: 2013); reset, race again, dead heat (label: 2014); the duck shrugs (C10) |
+| b12 | 55.20 | 6.00 (10) | same *places*? |  | two photos of the same fingertip, a day apart, slide over each other and the folds line up loop for loop (label: 1 day later); the camera drops back under the bath water toward the opening fingertip (C11) |
+| b13 | 61.20 | 3.60 (6) | why do your / fingers *wrinkle* / in water? |  | the opening shot again: smooth fingertip under the amber water, the duck back on the rim, so the last frame is frame one |
+
+No plate problems.
+

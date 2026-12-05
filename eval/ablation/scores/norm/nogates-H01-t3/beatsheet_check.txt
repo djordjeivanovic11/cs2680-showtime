@@ -1,0 +1,23 @@
+# Beat sheet: why do fingers wrinkle in water?
+
+14 beats · 65.77 s · 104 BPM (0.577 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.19 (9) | why do fingers / *wrinkle*? |  | frame one: water level in a warm bath, steam drifting, a mint-tiled rim behind; five fingertips poke up through the surface in a row (tips only, no hands); the minutes meter already rolling; time-lapse: four tips crumple into deep folds, the fifth stays glossy smooth and catches a specular highlight; the square pops beside the meter |
+| b2 | 5.19 | 3.46 (6) | its nerve / was *cut* |  | dolly along the row to the smooth tip; a thin glowing nerve line drawn down inside it, with a clean gap in it; the smooth tip sinks a centimetre, embarrassed |
+| b3 | 8.65 | 5.19 (9) | not a *soak* |  | turn 1: a sponge drops into the bath beside the tips and swells up fat (the wrong idea, drawn); the camera pulls back to show the smooth tip sitting in exactly the same water as the four raisins; the sponge sinks out of frame |
+| b4 | 13.85 | 5.77 (10) | nerve says: / *squeeze* |  | dive through the skin of one wrinkling tip into an SDF cross-section: a glowing nerve thread sends a pulse along to red blood vessels, which narrow in steps; label in scene: 'reconstruction' |
+| b5 | 19.61 | 4.62 (8) | less inside, / skin *folds* |  | same cross-section: the soft pad under the skin deflates a little; the skin surface above, held at points, buckles into ridges and valleys; pull up out of the skin to see the outside wrinkle match the folds |
+| b6 | 24.23 | 6.35 (11) | the *bath test* / since 1973 |  | a white enamel basin replaces the bath, clinical light; five tips go in, the meter rolls again; one stays smooth and a small pencil arrow points at it; the paper itself flutters past, two pages, '615' and '616' in the corners |
+| b7 | 30.58 | 3.46 (6) | so why *bother*? |  | macro over one raisin tip: the folds drawn as tread channels, a drop of water runs along a channel and off the edge; a ghosted tyre tread print fades in beside it and out (her bet, not a fact) |
+| b8 | 34.04 | 4.62 (8) | wet *marbles* |  | top-down on two tubs, one full of water with glass marbles at the bottom; two tips (smooth, then wrinkled) pinch marbles across in a race; the meter switches to '% faster, wet'; the options are drawn: smooth or pruney |
+| b9 | 38.65 | 5.77 (10) | *12%* faster |  | the wrinkled tip's marble lands first with a glassy clack; the meter climbs 0 to 12 and the square hops with the 'Whaaaat?'; the voice rests until the hop is done; then the raisin tip bobs up proudly |
+| b10 | 44.42 | 6.35 (11) | *40* people: / no difference |  | turn 2: the tubs multiply to a long row (40), smooth and pruney tips racing side by side and finishing level; the 12% bar is knocked flat to 0 like a skittle, label 'no difference'; the raisin tip sinks |
+| b11 | 50.77 | 6.92 (12) | *nerves* fold / your fingers |  | back at water level in the bath: the cross-section ghosted over one tip (nerve, vessels tighten, fold) and the smooth tip with its broken nerve beside it; on 'what for?' the tread drawing and the flattened bar float up as two small question shapes and drift off with the steam |
+| b12 | 57.69 | 2.88 (5) |  |  | the steam clears; the five tips slide down under the surface with a soft plop each, the smooth one last |
+| b13 | 60.58 | 4.04 (7) |  |  | the water calms; five smooth tips rise back up through the surface, the meter resets to 0 minutes: the loop, ending exactly on frame one before any fold forms |
+| b14 | 64.61 | 1.15 (2) |  |  | close (overlay) |
+
+No plate problems.
+

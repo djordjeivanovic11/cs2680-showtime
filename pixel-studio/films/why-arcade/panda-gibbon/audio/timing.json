@@ -1,0 +1,215 @@
+{
+ "source": "beatsheet",
+ "synthetic": false,
+ "note": "Timing from the short's beat sheet (reading time snapped to the music grid); the narrator's lines (if any) are in `voice`.",
+ "title": "why did an ai call a panda a gibbon?",
+ "bpm": 112,
+ "duration": 50.357,
+ "beats": {
+  "b1": 0,
+  "b2": 5.893,
+  "b3": 11.25,
+  "b4": 15.536,
+  "b5": 20.893,
+  "b6": 25.714,
+  "b7": 28.393,
+  "b8": 30.536,
+  "b9": 35.357,
+  "b10": 40.714,
+  "b11": 46.071,
+  "b12": 49.286
+ },
+ "words": [
+  {
+   "w": "same",
+   "start": 0.1,
+   "end": 0.17,
+   "chunk": "b1"
+  },
+  {
+   "w": "photo.",
+   "start": 0.17,
+   "end": 0.24,
+   "chunk": "b1"
+  },
+  {
+   "w": "panda",
+   "start": 0.24,
+   "end": 0.31,
+   "chunk": "b1"
+  },
+  {
+   "w": "or",
+   "start": 0.31,
+   "end": 0.38,
+   "chunk": "b1"
+  },
+  {
+   "w": "gibbon?",
+   "start": 0.38,
+   "end": 0.45,
+   "chunk": "b1"
+  },
+  {
+   "w": "the",
+   "start": 20.993,
+   "end": 21.063,
+   "chunk": "b5"
+  },
+  {
+   "w": "nudge",
+   "start": 21.063,
+   "end": 21.133,
+   "chunk": "b5"
+  },
+  {
+   "w": "was",
+   "start": 21.133,
+   "end": 21.203,
+   "chunk": "b5"
+  },
+  {
+   "w": "aimed",
+   "start": 21.203,
+   "end": 21.273,
+   "chunk": "b5"
+  },
+  {
+   "w": "at",
+   "start": 21.273,
+   "end": 21.343,
+   "chunk": "b5"
+  },
+  {
+   "w": "gibbon",
+   "start": 21.343,
+   "end": 21.413,
+   "chunk": "b5"
+  },
+  {
+   "w": "99.3%",
+   "start": 25.814,
+   "end": 25.884,
+   "chunk": "b6"
+  },
+  {
+   "w": "sure:",
+   "start": 25.884,
+   "end": 25.954,
+   "chunk": "b6"
+  },
+  {
+   "w": "gibbon",
+   "start": 25.954,
+   "end": 26.024,
+   "chunk": "b6"
+  }
+ ],
+ "voice": [
+  {
+   "id": "b1",
+   "text": "Spot the difference. Go on, you can't. But a computer called one a panda and the other a gibbon.",
+   "start": 0.3,
+   "end": 5.612,
+   "estimated": false,
+   "emph": [
+    "difference.",
+    "can't.",
+    "gibbon."
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "Google researchers showed it the left photo, in twenty fourteen. Panda, fifty-eight percent sure.",
+   "start": 6.093,
+   "end": 10.976,
+   "estimated": false,
+   "emph": [
+    "Panda,"
+   ]
+  },
+  {
+   "id": "b3",
+   "text": "To a computer, a photo is just a grid of numbers, one for every dot.",
+   "start": 11.4,
+   "end": 15.408,
+   "estimated": false,
+   "emph": [
+    "numbers,"
+   ]
+  },
+  {
+   "id": "b4",
+   "text": "They nudged every number by the smallest step the file can store, too small for an eye to see.",
+   "start": 15.686,
+   "end": 20.458,
+   "estimated": false,
+   "emph": [
+    "every"
+   ]
+  },
+  {
+   "id": "b5",
+   "text": "And it wasn't random, because each nudge was aimed, and all those tiny pushes add up.",
+   "start": 21.043,
+   "end": 26.116,
+   "estimated": false,
+   "emph": [
+    "aimed,",
+    "add",
+    "up."
+   ]
+  },
+  {
+   "id": "b7",
+   "text": "A new why every day.",
+   "start": 28.493,
+   "end": 30.14,
+   "estimated": false,
+   "emph": [
+    "why"
+   ]
+  },
+  {
+   "id": "b8",
+   "text": "To you, nothing changed, but the machine is surer of gibbon than it ever was of panda.",
+   "start": 30.686,
+   "end": 35.225,
+   "estimated": false,
+   "emph": [
+    "surer"
+   ]
+  },
+  {
+   "id": "b9",
+   "text": "Later, a team put stickers on a stop sign, and in tests a sign reader called it a speed limit.",
+   "start": 35.507,
+   "end": 40.282,
+   "estimated": false,
+   "emph": [
+    "speed",
+    "limit."
+   ]
+  },
+  {
+   "id": "b10",
+   "text": "It never sees an animal. It adds up numbers, so a change nobody can see tips the sum.",
+   "start": 40.864,
+   "end": 45.865,
+   "estimated": false,
+   "emph": [
+    "nobody"
+   ]
+  },
+  {
+   "id": "b11",
+   "text": "Would you let it read a stop sign, if you can't spot the difference?",
+   "start": 46.171,
+   "end": 49.008,
+   "estimated": false,
+   "emph": [
+    "difference?"
+   ]
+  }
+ ]
+}

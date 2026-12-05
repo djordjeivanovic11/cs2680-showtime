@@ -1,0 +1,49 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why does a boomerang come back?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+49ae8a5f	1	1	plate	a boomerang arm, / going backwards?									
+49ae8a5f	2	1	say	And that's mid-flight, still on its way out.									
+49ae8a5f	3	2	plate	and it still comes back?									
+49ae8a5f	4	3	plate	four arms	four								
+49ae8a5f	5	3	say	I'm Annika. I'd have bet on the curve. It's a plus sign.									
+49ae8a5f	6	4	plate	not like a frisbee									
+49ae8a5f	7	4	say	You throw it standing up, like a wheel.									
+49ae8a5f	8	5	plate	air over an arm: / lift									
+49ae8a5f	9	5	say	Each arm is shaped like a little wing.									
+49ae8a5f	10	6	plate	a wing on its side									
+49ae8a5f	11	6	say	So the lift doesn't hold it up. It pulls it round a bend.									
+49ae8a5f	12	7	plate	top arm: faster									
+49ae8a5f	13	7	say	The top arm whirls forward with the throw, the bottom back against it.									
+49ae8a5f	14	8	plate	more speed, / more lift									
+49ae8a5f	15	8	say	So the top gets shoved harder than the bottom.									
+49ae8a5f	16	9	plate	it should tip over.									
+49ae8a5f	17	9	say	A shove like that should tip it over.									
+49ae8a5f	18	10	plate	spinning, it swerves									
+49ae8a5f	19	10	say	Cambridge's Hugh Hunt: it is in fact a gyroscope.									
+49ae8a5f	20	11	plate	arms spin vs / it flies?									
+49ae8a5f	21	11	say	How fast do the arms whirl, next to its flight? Half? Double?									
+49ae8a5f	22	13	plate	arms spin 1.41× / faster than it flies	1.41								
+49ae8a5f	23	14	say	Oh. So the bottom arm really is reversing, the whole flight.									
+49ae8a5f	24	15	plate	a spinning wing / steers itself home									
+49ae8a5f	25	15	say	It comes back because the top arm lifts harder, and spinning, it swerves instead of tipping.									
+49ae8a5f	26	16	plate	throw it harder: / same circle.									
+49ae8a5f	27	16	say	My favourite bit, on paper at least: it just comes back sooner.									
+49ae8a5f	28	17	plate	boomerang and air / set the size									
+49ae8a5f	29	17	say	Your arm doesn't get a vote.									
+49ae8a5f	30	18	plate	first explained: / 1838	1838								
+49ae8a5f	31	18	say	Someone got this right in a Dublin magazine, and didn't sign it.									
+49ae8a5f	32	19	say	I'm here for the unsigned ones.									
+49ae8a5f	33	20	say	Thrown away, and it finds its own way home.									
+

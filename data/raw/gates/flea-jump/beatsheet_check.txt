@@ -1,0 +1,24 @@
+# Beat sheet: what if you jumped like a flea?
+
+15 beats · 62.90 s · 124 BPM (0.484 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.84 (10) | what if you jumped / like a *flea*? |  | frame one: you, knees tucked to your chest like a jumping flea, already rising past the top-floor balconies of a cream-and-sage apartment block beside a green park, the meter 'height' climbing; the camera orbits slowly round you as you rise; at 0.4 s the roof edge drops past (the square's pop); at 2.6 s a cut: wide from the park, you a small coral figure arcing clean over the block's roof, label '8 storeys' |
+| b2 | 4.84 | 4.36 (9) |  |  | the top of the arc, just above the roof: you hang, arms out for balance, hair lifting; the camera drifts round you; at 1.9 s a cut onto the roof: a ginger cat sitting by a chimney pot, its head tilting up to follow you across the sky; the meter 'time in the air' ticks to ~4.7 s |
+| b3 | 9.19 | 4.36 (9) |  |  | high over the park looking down: a full football pitch, white lines on the grass; your shadow races across the centre circle; the meter becomes distance and counts to ~115 m; at 2.3 s a cut low at the far goal line: you land in a crouch and skid, a long scar of torn turf behind you, a spray of grass bits |
+| b4 | 13.55 | 4.84 (10) |  |  | the take-off, replayed: you crouched at the near touchline, side on, legs uncoiling; at 1.2 s the launch: a burst of turf and a ring of dust, you gone in one frame, speed lines; the meter 'take-off speed' slams 0 to 144 km/h; label 'in 0.04 s'; at 3.0 s a cut: a low wide, the dent in the turf, two trainer prints |
+| b5 | 18.39 | 4.36 (9) |  |  | you crouched again on the touchline, straining, face scrunched, legs trembling, nothing happens; at 2.1 s a cut down into the grass at your trainer's toe, a macro: a real flea (reddish-brown, flat-sided, big hind legs folded) on a grass stem |
+| b6 | 22.74 | 4.36 (9) |  |  | the flea side on, close, a glow over its thorax: a pale pad above the hind leg squeezes and brightens (label 'resilin'), the hind leg folds up and locks; at 2.8 s it lets go: the leg snaps straight, the flea vanishes upward off the stem, the stem whipping |
+| b7 | 27.10 | 4.84 (10) | too quick / to *faint* |  | back to you, the take-off frozen a hand's breadth off the ground, turf bursting up round your shoes; a soft glowing outline of your body shows the blood in your head and chest as a pale wash that stays put; the meter 'your push' reads 0.04 s; label 'fainting takes ~6 s'; at 3.2 s you unfreeze and rocket out of the top of the frame, eyes wide open |
+| b8 | 31.93 | 5.81 (12) |  |  | a tall fairground strength tester (a high striker: a cream-and-green tower with a brass bell far up top) stands on the pitch; the meter becomes 'g on you'; the puck rises: past a mark 'spine breaks ~16 g', past a mark 'ejection seat ~18 g', and keeps going; the camera tilts up after it |
+| b9 | 37.74 | 2.90 (6) | *153* g |  | the drop: the music cuts out for two beats as the puck climbs into silence; it slams the bell high above, the bell rings, the marks for 16 and 18 tiny far below; the meter lands on 153; the square hops; the voice rests |
+| b10 | 40.65 | 4.84 (10) |  |  | you crouched on a big bathroom scale on the grass; the dial spins round and round toward 10,800 kg; the glass on the dial crazes; you wince and stop, still on the scale |
+| b11 | 45.48 | 5.32 (11) |  |  | macro: the flea lands on the scale's mat beside your trainer, then jumps again; the dial doesn't twitch; the meter 'flea's push' reads 108 mg; label 'same 153 g' |
+| b12 | 50.81 | 3.39 (7) | the trick is / being *tiny* |  | you sit on the grass by the scale, rubbing your knee, and peer at the flea on a grass blade by your shoe (a macro with you soft behind); it hops off |
+| b13 | 54.19 | 3.87 (8) |  |  | you look up from the flea, straight at us, eyebrows up; behind you the apartment block and the bell tower; then you crouch, knees tucking |
+| b14 | 58.06 | 1.45 (3) |  |  | you spring: the cut lands on frame one's pose, rising past the top-floor balconies (the loop) |
+| b15 | 59.52 | 3.39 (7) |  |  | close (overlay) |
+
+No plate problems.
+

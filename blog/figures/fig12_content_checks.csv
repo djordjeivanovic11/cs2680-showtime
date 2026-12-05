@@ -1,0 +1,12 @@
+panel,category,items,films
+a,other (no keyword matched),174,48
+a,meter or live number,46,31
+a,plate or label,38,30
+a,"empty, dark or unreadable shot",12,12
+a,claim vs source,8,8
+a,voice runs past its beat,6,6
+a,stale master,5,5
+b,"in ledger, 3+ digits or a decimal",62,62
+b,"in ledger, 1-2 digit number",40,40
+b,not in ledger,0,0
+b,no number found by the script,5,5

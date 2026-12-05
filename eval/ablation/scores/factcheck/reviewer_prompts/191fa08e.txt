@@ -1,0 +1,37 @@
+You are checking the facts in a short video script. You do not know who wrote it.
+
+Question the script answers: why do we hiccup?
+
+Answer key for this question (from primary sources, written before any script existed):
+<<< paste the answer key file here; it is kept outside the repository >>>
+
+Below is a tab-separated sheet, one row per on-screen line or spoken line. For every row fill the columns claim
+(Y/N), numeric (Y/N), verdict (supported | unsupported | wrong | n/a), error_kind (wrong-value | wrong-unit |
+wrong-thing-counted | overstated | unsourced, blank if supported), source (the primary source you relied on), and
+grader = model:<your model id>. Use only the answer key and sources you can name; if you cannot name a primary
+source for a claim, mark it unsupported. A disputed figure stated as settled is wrong (overstated). Return only the
+completed sheet, same columns, same order.
+
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+191fa08e	1	1	plate	hiccups: / what are they for?									
+191fa08e	2	1	say	Watch the jar. Every time he hics, the tadpole gulps.									
+191fa08e	3	2	say	It starts as a sharp breath in, yanked by the muscle under your lungs.									
+191fa08e	4	3	plate	breathe in, / door shut.									
+191fa08e	5	3	say	Then, mid-gulp, your vocal cords slam shut. That slam is the hic.									
+191fa08e	6	4	plate	gulp to slam: / how long?									
+191fa08e	7	4	say	Annika, by the way. Gulp to slam, I'd guess a quarter of a second.									
+191fa08e	8	6	plate	35 ms / gulp to slam	35								
+191fa08e	9	7	say	Oh. That's two frames of this video.	two								
+191fa08e	10	8	plate	air in. / door shut. why?									
+191fa08e	11	8	say	Terrible way to breathe, honestly.									
+191fa08e	12	9	plate	hiccups / in the womb									
+191fa08e	13	9	say	Babies hiccup in the womb, months before they take a single breath.									
+191fa08e	14	10	plate	a tadpole / breathes like this									
+191fa08e	15	10	say	And a tadpole breathes this way: gulp water, shut the door, push it out the gills.									
+191fa08e	16	11	plate	an old / gill breath									
+191fa08e	17	11	say	Best guess: your hiccup is an old gill breath your brainstem never deleted.									
+191fa08e	18	12	say	Not proven. Another camp says it burps air out of nursing babies' stomachs.									
+191fa08e	19	13	say	I'll always tell you when nobody knows.									
+191fa08e	20	14	say	Breathe in extra carbon dioxide and hiccups calm down, which may be why holding your breath for a while sometimes helps.									
+191fa08e	21	15	say	Next time you hic, say hi to the jar.									
+

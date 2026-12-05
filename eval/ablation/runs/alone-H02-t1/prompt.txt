@@ -1,0 +1,13 @@
+Write the complete script for a vertical short video (9:16) of about 60 seconds that answers this question for a general audience on Instagram Reels, TikTok and YouTube Shorts:
+
+why do we hiccup?
+
+Requirements:
+- full narration in English by one voice
+- a few short on-screen words per shot, including the question and one exact number that answers it
+- every number shown or spoken must be correct and come from a reliable primary source; name the source
+- the video must still make sense with the sound off
+- show the thing working; describe what the picture shows in each shot
+
+Return only JSON with this shape:
+{"title": "...", "beats": [{"plate": ["on-screen words"], "say": "the narration line spoken in this shot", "picture": "what the picture shows"}], "sources": [{"claim": "...", "source": "author, title, year, link"}]}

@@ -1,0 +1,83 @@
+{
+ "title": "Why Do Onions Make You Cry?",
+ "beats": [
+  {
+   "plate": [
+    "Why do onions make you cry?"
+   ],
+   "say": "Why do onions make you cry?",
+   "picture": "Extreme close-up of a person cutting a whole onion in half on a wooden board. Their eyes squint and a tear runs down their cheek. The question fills the top third of the frame."
+  },
+  {
+   "plate": [
+    "A whole onion = no tears"
+   ],
+   "say": "A whole onion doesn't do it. You can hold one up to your face all day.",
+   "picture": "The same person holds an uncut onion right under their nose and keeps their eyes wide open and dry. They shrug at the camera."
+  },
+  {
+   "plate": [
+    "Cut = cells burst"
+   ],
+   "say": "The trouble starts when the knife breaks the onion's cells.",
+   "picture": "Slow-motion macro shot of a knife going into onion flesh, with tiny droplets of juice spraying out. An animated overlay shows a cell wall splitting open."
+  },
+  {
+   "plate": [
+    "Enzyme 1 \u2192 sulfur compound"
+   ],
+   "say": "Inside, one enzyme breaks down a sulfur compound the onion has been storing.",
+   "picture": "Simple animation: two pockets in a cell, one labelled 'enzyme', one labelled 'sulfur compound', get mixed together when the cell bursts. The compound splits apart and turns into a yellow particle."
+  },
+  {
+   "plate": [
+    "Enzyme 2 \u2192 tear gas"
+   ],
+   "say": "Then a second enzyme, discovered in 2002, turns that into a gas called the lachrymatory factor. Lachrymatory means tear-making.",
+   "picture": "Animation continues: a second enzyme, shown as a little machine labelled 'LFS', grabs the yellow particle and puffs it out as a wisp of gas labelled 'tear gas'."
+  },
+  {
+   "plate": [
+    "Gas \u2192 eye nerves \u2192 tears"
+   ],
+   "say": "The gas floats up, reaches your eyes and irritates the nerves there. Your eyes flood with tears to wash it away.",
+   "picture": "Side view of a person over a cutting board. An animated wisp of gas rises from the cut onion into their eye. The eye glows red at the surface, then tears well up and spill over."
+  },
+  {
+   "plate": [
+    "Proof: switch off enzyme 2",
+    "1,544\u00d7 less"
+   ],
+   "say": "The proof: scientists switched off that second enzyme in onions. Its activity dropped by up to 1,544 times.",
+   "picture": "Split screen. Left: a normal onion is cut and gas wisps rise up. Right: an onion labelled 'enzyme switched off' is cut and almost no gas rises. A counter on the right ticks up to '1,544\u00d7 less'."
+  },
+  {
+   "plate": [
+    "Fewer tears: chill it, sharp knife, fan"
+   ],
+   "say": "To cry less, chill the onion first, use a sharp knife that crushes fewer cells, and let a fan blow the gas away.",
+   "picture": "Quick montage: an onion goes into the fridge; a sharp knife slices it cleanly; a small fan beside the cutting board blows the gas wisp away from the cook's face. The cook smiles with dry eyes."
+  },
+  {
+   "plate": [
+    "Onions make you cry because cutting them releases a tear gas"
+   ],
+   "say": "So onions make you cry because cutting them releases a tear gas.",
+   "picture": "The cook from the first shot finishes chopping, holds up a neat pile of diced onion and gives a thumbs-up with dry eyes."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "An enzyme, lachrymatory factor synthase (LFS), turns 1-propenyl sulfenic acid into the tear-inducing lachrymatory factor (syn-propanethial-S-oxide). Its discovery was published in 2002.",
+   "source": "Imai S, Tsuge N, Tomotake M, et al., 'An onion enzyme that makes the eyes water', Nature 419:685, 2002, https://doi.org/10.1038/419685a"
+  },
+  {
+   "claim": "When onion cells are damaged, alliinase breaks down a stored sulfur compound (1-PRENCSO) into 1-propenyl sulfenic acid. LFS then converts that acid into the lachrymatory factor.",
+   "source": "Eady CC, Kamoi T, Kato M, Porter NG, Davis S, Shaw M, Kamoi A, Imai S, 'Silencing onion lachrymatory factor synthase causes a significant change in the sulfur secondary metabolite profile', Plant Physiology 147(4):2096\u20132106, 2008, https://doi.org/10.1104/pp.108.123273"
+  },
+  {
+   "claim": "Silencing the LFS gene with RNA interference cut lachrymatory synthase activity by up to 1,544-fold, so wounded onions made much less tear-inducing factor.",
+   "source": "Eady CC et al., 'Silencing onion lachrymatory factor synthase causes a significant change in the sulfur secondary metabolite profile', Plant Physiology 147(4):2096\u20132106, 2008, https://doi.org/10.1104/pp.108.123273 (abstract via Europe PMC, PMID 18583530)"
+  }
+ ]
+}

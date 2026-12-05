@@ -1,0 +1,11 @@
+Put down some dots and count the pairs exactly one stick apart.
+Three dots give you three pairs. Seven, placed just right, give you twelve.
+In 1946, Paul Erdős asked what the most pairs could be, with lots of dots.
+The best answer was a square grid, spaced so one stick fits in lots of directions.
+Erdős guessed that was about as good as it gets.
+For nearly eighty years, nobody could prove it or beat it.
+Then in May 2026, a general reasoning model at OpenAI found a way past the grid.
+It used number theory: build a pattern of points in many dimensions, then flatten it onto the table.
+Add enough dots and the new patterns pull further and further ahead.
+Nine mathematicians checked the proof. Later, a public model managed it too, eight tries out of eight.
+The old guess is gone, but nobody knows the true maximum yet.

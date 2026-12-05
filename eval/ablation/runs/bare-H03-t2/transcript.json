@@ -1,0 +1,90 @@
+{
+ "run_id": "bare-H03-t2",
+ "arm": "bare",
+ "qid": "H03",
+ "trial": 2,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why does a",
+    "*boomerang*",
+    "come back?"
+   ],
+   "say": "In nineteen ninety-nine, a boomerang flew two hundred and thirty-eight metres out. Then it came back.",
+   "picture": "frame one: low behind a thrower's shoulder on a wide mown competition field at golden hour, a spinning boomerang already small against the sky, far out over the grass, the live number at 238 m; it banks left and grows, whirring back down the field toward camera; cut low on the grass as it sweeps in over the thrower's head, no catch shown (the record sources say it returned, not that it was caught) (label: drawn \u00b7 record distance)"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "You throw it almost upright, not flat, with a hard spin.",
+   "picture": "side view of the thrower at release: the boomerang leaves the hand nearly vertical, tipped a little off upright, a ghost frisbee drawn flat beside it and crossed out; cut behind the throw as the boomerang spins away, arms a blur (label: almost upright)"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Each arm is shaped like a small wing, so it makes lift, and upright, lift pushes sideways.",
+   "picture": "freeze in mid air, the spin stopped: the camera slides along one arm and the arm is sliced open to show its cross-section, a wing section like the airplane wing drawn beside it (exact profile to match a reference photo of a real returning boomerang, ledger L3); cut to the whole boomerang upright in the air, one sideways arrow from its face pointing to the thrower's left (labels: wing shape, lift)"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "The top arm spins forward, the way it's flying, so it meets the air faster. The bottom arm spins backward, slower.",
+   "picture": "side-on, the boomerang flies left to right and spins: a long arrow on the top tip (labels: throw + spin), a short arrow on the bottom tip (throw - spin), the arrows redrawn every quarter turn so whichever arm is on top always carries the long one; wind streaks rush past the top, barely move past the bottom"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "More speed, more lift. The top pushes harder, which should tip it over.",
+   "picture": "edge-on view from in front, the boomerang a thin upright bar: a big lift arrow at the top, a small one at the bottom; a ghost copy of the boomerang begins to roll over to the left, the top falling first (label: should tip over)"
+  },
+  {
+   "id": "b6",
+   "plate": [],
+   "say": "But it's spinning, and a spinning thing you try to tip turns instead. That's gyroscopic precession.",
+   "picture": "the ghost vanishes; the spin axis is drawn as a rod through the hub, and instead of tipping, the rod swings round to the left, nose of the flight turning with it; cut from above, the path bending left as the rod swings (label: precession)"
+  },
+  {
+   "id": "b7",
+   "plate": [],
+   "say": "So it keeps turning left, all the way round, back to your hand, in about eight seconds.",
+   "picture": "high above the field: the whole flight from overhead, the boomerang drawing a closed loop that starts and ends at the thrower, the flight clock running; it slowly lies flatter as it comes home; cut low as it floats into the thrower's clapping palms (label: about 8 s, typical)"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "And throwing harder doesn't make the circle bigger. It flies faster, but it turns faster too.",
+   "picture": "overhead again: three throws side by side, a soft one, a medium one, a hard one, each trail a different colour and speed; the slow trail creeps, the fast trail whips, and all three close on the same-size circle, outlined together at the end (labels: soft, medium, hard, same circle)"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "The circle is set by the boomerang itself: its weight, its size, its wings.",
+   "picture": "two boomerangs of the same span and shape laid side by side on the grass, one plain wood, one with lead weights taped near its tips, then thrown: the light one flies a small circle, the weighted one a much larger circle (labels: light, heavy); cut to the long-distance boomerang leaving the hand, the meter starting to climb as it heads out over the far end of the field"
+  },
+  {
+   "id": "b10",
+   "plate": [
+    "*238* metres",
+    "out and back"
+   ],
+   "say": "That's more than two football pitches out, and back again.",
+   "picture": "the number lands and the voice rests: from high above, two football pitches drawn end to end on the grass and the boomerang's loop running past the far goal line before turning back; then low behind the thrower as it comes in over the grass, spinning, flatter now (labels: 238 m, 2 pitches)"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "why does a",
+    "*boomerang*",
+    "come back?"
+   ],
+   "say": "",
+   "picture": "the opening shot again: the boomerang far out over the field, banking left, so the last frame is frame one"
+  }
+ ],
+ "own_sources": "# Research ledger: why does a boomerang come back?\n\nDate read: 2026-12-03. One film, one exact number: **238 m**, the long-distance record for a returning boomerang throw.\nEvery spoken line and every on-screen word in `short.js` traces to a row here (beat in brackets).\n\n| ID | Claim used on screen or in narration | Source | Type | Confidence | Where in the film |\n|---|---|---|---|---|---|\n| L1 | The record long-distance boomerang throw is **238 m** (780 ft 10 in), by Manuel Sch\u00fctz (Switzerland), 1 May 1999, Kloten, Switzerland, \"as recognized by the International Federation of Boomerang Associations\". It is a *returning* throw: the USBA world-records page lists it as \"Returning Throw (Competitive Long Distance): 238 meters (780.8 ft)\", and the USBA's long-distance event page says the boomerang \"must cross a minimum distance line and return\" to stay within a valid 100 m radius. Neither source says the boomerang was caught, so the film says it \"came back\", never that it landed in his hand. | Guinness World Records, \"Farthest Long Distance Boomerang throw (male)\", https://www.guinnessworldrecords.com/world-records/626079-farthest-long-distance-boomerang-throw-male (page read); United States Boomerang Association, World Records, https://www.usba.org/?p=3808 and Long Distance event, https://www.usba.org/?p=3804 (wording from search extracts, pages not opened in full) | record body + national federation | high (distance, holder, date); medium (wording of the return rule) | b1 voice and live number; b9-b10 meter climb and landing; b10 plate \"*238* metres / out and back\", src line |\n| L2 | A returning boomerang is thrown almost upright, not flat: \"Typically the boomerang is thrown almost vertically with its arms pointing out forwards\"; \"Not flat, like a Frisbee, but instead at roughly a 15-degree angle\" (Maughmer); \"tilted enough from the vertical\" (Nave). The film says \"almost upright, not flat\" and gives no angle, because the 15 degrees in the Penn State piece does not say what it is measured from. | Australian Museum, Dr Stan Florek, \"The returning boomerang: how it flies\" (updated 2023-06-13), https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-returning-boomerang-how-it-flies/ ; Penn State News, \"Probing Question: Why do boomerangs return when you throw them?\" (Mark D. Maughmer, professor of aerospace engineering, 2008-10-12), https://www.psu.edu/news/research/story/probing-question-why-do-boomerangs-return-when-you-throw-them ; R. Nave, HyperPhysics, \"Boomerang\", https://hyperphysics.gsu.edu/hbase/brng.html | museum + expert interview + university reference | high | b2 voice and picture |\n| L3 | Each arm acts as a wing (an airfoil): lift is L = 1/2 rho v^2 C_L A, so \"A wing generates more lift when it is moving faster\". Lift acts across the wing's face, so with the boomerang upright it points sideways; for a right-handed throw the faster arm \"pulls the boomerang left on its circular path\". | Hugh Hunt, \"Boomerang Theory\", University of Cambridge Department of Engineering, July 2001, https://www3.eng.cam.ac.uk/~hemh1/boomerang_theory.pdf (full text read), eq. 4 and text; Australian Museum (Florek), as L2 | engineering note by the researcher + museum | high (mechanism); the exact cross-section profile drawn in b3 is **not** sourced here | b3 voice and picture. Before the scene is built, match the arm's profile to a reference photo of a real returning boomerang (house rule: real references for every object). |\n| L4 | The top arm moves at forward speed plus spin speed, the bottom arm at forward speed minus spin speed: \"The 'top' end A is moving faster than V with speed V+a(omega) and the 'bottom' end B is moving slower with speed V-a(omega)\"; \"The upper arm of the boomerang moves faster because its speed consists of forward motion plus the speed of rotation. The lower arm moves more slowly.\" | Hunt 2001 (as L3); Australian Museum (Florek), as L2; HyperPhysics: \"the top edge is traveling faster with respect to the air and gets more lift\" | engineering note + museum + university reference | high | b4 voice; arrows labelled \"throw + spin\", \"throw - spin\" (labels only, no speeds: no source gives a typical throw speed we trust) |\n| L5 | More lift on the top than the bottom gives a net sideways force plus a twisting moment (a couple) that would roll a non-spinning object over: \"The two forces F_A and F_B can be represented by a single force F and a single couple C\"; \"the higher aerodynamic lift on the top end creates a torque\". | Hunt 2001; HyperPhysics | engineering note + university reference | high | b5 voice (\"should tip it over\"); the ghost that starts to roll is labelled as what *would* happen |\n| L6 | Because the boomerang spins, that twist turns its spin axis instead of tipping it: \"A boomerang does funny things because it is in fact a gyroscope. Aerodynamic forces generate a twisting moment which cause the 'gyroscope' to precess and to move on a circular path\"; \"A constant couple C acting on a gyroscope spinning at angular velocity omega causes steady precession\"; Maughmer names it \"gyroscopic precession\"; Nave: the torque \"continually rotates its axis of spin. The precession redirects the airfoil so that it 'flys' around the returning path.\" | Hunt 2001; Penn State (Maughmer), as L2; HyperPhysics | engineering note + expert interview + university reference | high | b6 voice and picture (the spin-axis rod swings left) |\n| L7 | Turning steadily, it flies round and comes back; \"a typical flight lasts only about eight seconds\"; it can \"lie down\" (flatten) as it flies, and \"usually reach[es] their highest position at up to 15 metres\". | Australian Museum (Florek), as L2; Hunt 2001 for the circle | museum + engineering note | high (about 8 s is a typical figure, not a rule) | b7 voice, flight clock 0 to 8 s labelled \"about 8 s, typical\"; boomerang drawn flattening as it comes home |\n| L8 | In the simple model, throwing harder does not change the circle: \"the radius R of the circular flight path is independent of spin speed omega and forward velocity V, and ... it is a constant for a given boomerang.\" Why, in the film's words \"it flies faster, but it turns faster too\": from Hunt's eq. 2 and eq. 6 the turning (precession) rate is Omega = C/(J omega) = rho V a^2 C_L A_s / (4J), which grows in step with V, so R = V/Omega stays the same. | Hunt 2001, eqs. 2, 3, 6, 7 (the Omega formula is our arithmetic on his equations) | engineering note + derivation | high for the model; real flights are not perfect circles (they also lie down and climb, L7), so the picture shows three loops of the same size, not a measurement | b8 voice and picture |\n| L9 | The circle's size is set by the boomerang and the air: R = 4J / (rho C_L pi a^4), with J the moment of inertia (its mass and how that mass is spread), a its radius (size), C_L the lift coefficient of its wings, rho the air density. For a cross-shaped boomerang J = (1/3) m a^2, so the same shape made heavier flies a bigger circle. The film says \"its weight, its size, its wings\". | Hunt 2001, eq. 7 and the line after it | engineering note + derivation | high for the model | b9 voice; picture: same span and shape, one with weights near the tips, flies the bigger circle (matches the formula; no other variable changes) |\n| L10 | 238 m is more than two football pitches: for international matches the touchline is \"minimum 100m ... maximum 110m\"; 2 x 110 = 220 m < 238 m. | IFAB Laws of the Game, Law 1 (The Field of Play), as reproduced by The Football Association, https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-1---the-field-of-play (wording from search extract) | governing body rules | high | b10 voice; two pitches drawn end to end (each drawn 105 m, inside the range) |\n\nNotes:\n- **The one exact number is 238 m.** It is one man's record throw, recognised by the IFBA. The film never says a typical boomerang flies that far; the typical flight in b7 is given as a time (about 8 s), not a distance, because no source here gives a typical radius.\n- **Reconstruction.** The field, the thrower and the record flight are drawn, not footage of the 1999 throw, and the b1 shots carry the label \"drawn \u00b7 record distance\". Sch\u00fctz is not shown; nobody is given his face.\n- **Handedness.** Everything in the film is a right-handed throw, which curves to the thrower's left (Australian Museum). The voice says \"left\" twice (b3 lift arrow, b7); a left-handed throw curves the other way and is not shown.\n- **What the film leaves out on purpose:** why it lies flat as it flies (a second, slower precession effect), the reversed airflow over the retreating arm near its tip, drag, wind, and hunting boomerangs that were not made to return. Hunt's model is a simplification; Vassberg (AIAA 2012, not read here) reports that the Hess/Hunt-style model over-predicts lift. None of the film's claims depend on the exact size of the lift, only on its direction and on the radius not depending on throw speed in the model.\n- **Not used:** the 427.2 m Guinness \"longest throw of an object with no tail\" (David Schummy, 2005, with a boomerang). The record page does not say that boomerang returned, so it cannot answer \"why does it come back\".\n- **Sound note:** no boomerang whirr exists in `assets/sfx`; `nature/hummingbird-wing-hum-t1` stands in, low, until the sound stage makes one.\n",
+ "read_from": "beats.json"
+}

@@ -1,0 +1,165 @@
+{
+ "run_id": "nogates-H03-t2",
+ "arm": "nogates",
+ "qid": "H03",
+ "trial": 2,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": "why does a boomerang come back?",
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "*6* grams.",
+    "robot-thrown."
+   ],
+   "say": "A robot arm in Lausanne, and it's flinging a *boomerang*.",
+   "picture": "frame one (L1, L2): a white-tile lab bench in cool mint light, an industrial robot arm (no face) at the end of its swing, its two-finger gripper already open; the yellow 85 mm boomerang leaving it on its edge, nearly upright (L7), spinning hard (separate arm frames at 12 fps, no blur smear), throwing a hard rim of light; camera low at bench height, locked; the HUD timer '0.00' beside the square starts on frame 0 and runs; at 0.5 s the boomerang crosses the frame edge and the timer is the only thing still moving (the change at 0.5 s)"
+  },
+  {
+   "id": "b2",
+   "plate": [
+    "why does it come *back*?"
+   ],
+   "say": "",
+   "picture": "the promise paid as a picture (L3): a slow pan right follows the sound of the whirr; the boomerang re-enters from the far right already curving left and lying over, and drops onto the bench 30 cm from the arm's base; the timer stops at 1.85 on the touchdown tick"
+  },
+  {
+   "id": "b3",
+   "plate": [
+    "1.85 s.",
+    "four *times*."
+   ],
+   "say": "Annika here. Mine land in hedges; this one's home in under two *seconds*.",
+   "picture": "four repeats (L3: 1.85 \u00b1 0.04 s over four throws): three faint ghost flights trace the same curl and land on the same scuffed tile, each with its own touchdown tick; the timer flashes 1.85 each time; on 'hedges' a tiny pencil hedge doodle appears and is wiped off (her bit, planted)"
+  },
+  {
+   "id": "b4",
+   "plate": [
+    "ice age.",
+    "*40,000* years."
+   ],
+   "say": "Carved from a mammoth tusk, found in a Polish *cave*.",
+   "picture": "Bayer dither from the bench to a cave mouth in cold blue-grey (L4): the ivory boomerang, a long shallow arc, lies on cave earth beside a single thumb-sized bone; raking torchlight finds the tusk grain; the meter's label swaps to 'years old' and rolls to 40,000 (round, inside 42,290-39,280 cal BP); 'one of Europe's oldest' is the ledger's strength, never 'the oldest'"
+  },
+  {
+   "id": "b5",
+   "plate": [
+    "it *doesn't* come back."
+   ],
+   "say": "In test flights it flies fine. It just never comes *back*.",
+   "picture": "turn 1 (L5, L6): a lit replica of the ivory boomerang spins out of the cave mouth into a pale sky and flies straight, dropping away to the horizon; the camera holds on the empty sky for a full second (the wait that pays nothing); a long falling whistle, no return thump"
+  },
+  {
+   "id": "b6",
+   "plate": [
+    "coming back",
+    "is *built* in."
+   ],
+   "say": "So coming back is built: each arm's a little *wing*.",
+   "picture": "dither back to the lab; the camera MOUNTS the yellow boomerang's elbow (the constraint starts): the boomerang fills the lower third, spinning around the lens, the lab wheeling past; one arm is sliced in a clean cross-section that shows its wing profile, flat underneath and domed on top, with thin airflow lines splitting over it (L8; the picture shows the wing, the line names it)"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "thrown on its *edge*."
+   ],
+   "say": "Standing up like a wheel, never flat like a *frisbee*.",
+   "picture": "(L7) a quick orbit out to the side so the boomerang reads upright, like a wheel rolling through air; a ghost frisbee, flat, drifts through frame and is wiped out by the dither on 'frisbee'; the camera returns to the hub"
+  },
+  {
+   "id": "b8",
+   "plate": [
+    "top: throw *+* spin.",
+    "bottom: throw *\u2212* spin."
+   ],
+   "say": "Up top, spin adds to your throw. Down low, it *subtracts*.",
+   "picture": "(L9) the hub view, the top arm screen-up at the moment it points straight up: two thin arrows draw on the top arm, a long one (the throw) and a second (the spin) laid end to end in the same direction, adding to one long bright bar; on the bottom arm the spin arrow points backwards and eats most of the throw arrow, leaving a stub; the arrows ride with the arms, re-drawn each time an arm passes the top and the bottom"
+  },
+  {
+   "id": "b9",
+   "plate": [
+    "how much *faster*?"
+   ],
+   "say": "I'd bet the top's going twice as *fast*.",
+   "picture": "the guess: the two bars (top long, bottom stub) freeze beside the hub as two lit rods on the bench, side by side for comparison; the spin keeps going behind them"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "",
+   "picture": "the held look: no plate; three tags swing onto the rods, '2\u00d7?', '4\u00d7?', '7\u00d7?' (the options, drawn); slow push-in on the rods; the music drops out so the number lands in silence"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "top arm: *6.7\u00d7* faster"
+   ],
+   "say": "",
+   "picture": "THE NUMBER (L10): the top rod stretches to 10.4 m/s and the bottom shrinks to 1.5 m/s, both labelled in Geist Mono; the meter flips to 'top \u00f7 bottom, airspeed' and lands on 6.7; the square hops with the 'Whaaaat?'; the '7\u00d7?' tag fills solid, '2\u00d7?' falls off; the voice rests"
+  },
+  {
+   "id": "b12",
+   "plate": [],
+   "say": "Twice, I said. The top's in a whole different *wind*.",
+   "picture": "her reaction (corrects her b9 bet): the '2\u00d7?' tag lies on the bench; the boomerang whips past it at the hub's speed and the tag flutters over in its wake (muted, the wind gag carries it)"
+  },
+  {
+   "id": "b13",
+   "plate": [
+    "faster air,",
+    "more *lift*."
+   ],
+   "say": "So the top pushes harder, trying to tip it *over*.",
+   "picture": "(L11) back on the hub: the top arm's airflow lines thicken and a fat push arrow grows on it; the bottom arm's arrow stays thin; the whole boomerang starts to lean, its top falling toward the lens; the lab tilts"
+  },
+  {
+   "id": "b14",
+   "plate": [
+    "but it's *spinning*."
+   ],
+   "say": "And push a spinning thing over, it swings round *instead*.",
+   "picture": "turn 2 (L12): the lean stops halfway; on 'instead' the whole lab yaws past the lens (the boomerang's nose swings left), the bench edge sliding sideways across frame; a curved ghost line on the floor shows the path bending; the tilt became a turn"
+  },
+  {
+   "id": "b15",
+   "plate": [
+    "gyroscopic *precession*"
+   ],
+   "say": "Section three of the paper. I'll be saying it at *parties*.",
+   "picture": "the name, after the picture (L12, L13): the camera pulls off the hub to a wide top-down view; the boomerang's spin axis drawn as a thin rod through the hub, swinging slowly round like a clock hand while the boomerang flies the start of a circle; a paper page edge with 'III-A' in its corner flutters past"
+  },
+  {
+   "id": "b16",
+   "plate": [
+    "fast top arm,",
+    "it steers *home*."
+   ],
+   "say": "Each shove to tip it just turns it a bit more, round and *home*.",
+   "picture": "THE ANSWER (L14): top-down, the full flight drawn as it happens: a left-curving circle from the robot's gripper round the lab and back; the fast top arm glints on the outside of the curve every turn; the meter holds 6.7"
+  },
+  {
+   "id": "b17",
+   "plate": [
+    "last metres:",
+    "it lies *flat*."
+   ],
+   "say": "Near the end, that same push turns into lift and holds it *up*.",
+   "picture": "(L15) the hub view one last time: the boomerang rolls from upright to flat, the lab horizon levels out; it hangs, spinning like a rotor, sinking slowly to the bench by the robot's base; touchdown tick, the timer reads 1.85 (L3); the constraint ends as the camera lifts off the hub"
+  },
+  {
+   "id": "b18",
+   "plate": [],
+   "say": "Right. Off to find a field with fewer *hedges*.",
+   "picture": "the follow line (her b3 bit paid): the robot gripper lowers and closes on the boomerang, lifts it, and swings back into the throw pose; the pencil hedge doodle from b3 pops up for one beat at frame edge and is wiped off; the camera drifts back to frame one's low, locked bench framing; the meter returns to the timer at 0.00"
+  },
+  {
+   "id": "b19",
+   "plate": [],
+   "say": "",
+   "picture": "close (overlay): frame one exactly (gripper at the end of its swing, boomerang leaving on its edge, timer at 0.00), collapsed into the square inside the loop seam; last frame = frame 0 within 6/255"
+  }
+ ],
+ "own_sources": "# Ledger: why does a boomerang come back? (eval-h03)\n\nEvery claim the film makes, on screen or spoken, with its primary source. Grades: SAFE (read verbatim in the source),\nOURS (our arithmetic from SAFE inputs, labelled \"our sum\" on screen), CHECK (true in the source as read, with a caveat\nto clear before lock). Read 2026-12-04. A video is never a source.\n\n## Sources\n\n- **S1** Yang Liu, Colin Jones, Aude Billard (EPFL), \"Robotic Boomerang Throwing via Model-Based Release Design\",\n  arXiv:2610.10472v1 [cs.RO], 7 Oct 2026. https://arxiv.org/html/2610.10472 (HTML read; Sec. III-A, Sec. IV-A, IV-C, Table I).\n- **S2** Sahra Talamo, Nicole Casaccia, Michael P. Richards et al., \"Boomerang and bones: Refining the chronology of the\n  Early Upper Paleolithic at Ob\u0142azowa Cave, Poland\", PLoS One 20(6): e0324911, 25 June 2025 (correction 21(3): e0344302,\n  4 Mar 2026). https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0324911 (abstract and introduction read verbatim).\n- **S3** Australian Museum, \"The returning boomerang: how it flies\".\n  https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-returning-boomerang-how-it-flies/\n- **S4** Australian Museum, \"The search for the hunting boomerang\".\n  https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-search-for-the-hunting-boomerang/\n- **S5** Lift grows with the square of airspeed: NASA Glenn Research Center, \"The Lift Equation\",\n  https://www.grc.nasa.gov/www/k-12/airplane/lifteq.html (standard; used only in the ledger's reasoning, never as an on-screen figure).\n\n## Claims\n\n| ID | Claim (film words) | Beat | Source and quote | Grade |\n|---|---|---|---|---|\n| L1 | A robot arm throws a returning boomerang (EPFL, Lausanne) | b1 | S1 title and header: authors at EPFL; Sec. IV-C item 3: the returning throw \"released at \u03c90 = 51 rad/s\". EPFL is in Lausanne, Switzerland (epfl.ch). | SAFE |\n| L2 | The boomerang weighs 6 grams, palm-sized (85 mm radius) | b1 (say), scenes | S1 Table I, nominal boomerang: thickness 0.6 mm, radius 85.00 mm, mass 6.000 g. (Sec. III-A also mentions \"44-50 g\" for \"lightweight boomerangs considered here\", which conflicts with Table I; Table I is the boomerang that was flown. CHECK before lock.) | CHECK |\n| L3 | It is back on the ground near the arm in 1.85 s, four throws in a row | b2, b3 | S1 Sec. IV-C item 3: 1.9 s of free flight to touchdown; four repeats, \"the flight time is 1.85\u00b10.04s\". On screen: \"1.85 s. four times.\" Spoken: \"under two seconds\". | SAFE |\n| L4 | One of Europe's oldest boomerangs is carved from mammoth tusk, about 40,000 years old, from a cave in Poland | b4 | S2 abstract: \"a complete mammoth tusk boomerang from Layer VIII of Ob\u0142azowa Cave\"; \"The mammoth-ivory boomerang, calibrated to 42,290\u221239,280 cal BP with a 95.4% probability\". \"40,000\" on screen is a round figure inside that range. Never \"the world's oldest\". | SAFE |\n| L5 | That one doesn't come back: in test flights it flies, and stays gone | b5 | S2 introduction: \"experimental work has demonstrated its capability to fly as a non-returning boomerang\". | SAFE |\n| L6 | Not every boomerang is built to return | b5, b6 | S2 (L5); S4: the Central Australian type \"can be both hand-held and thrown, but cannot return\". We never say \"most\". | SAFE |\n| L7 | It's thrown on its edge, nearly upright | b7 | S3: \"Typically the boomerang is thrown almost vertically with its arms pointing out forwards\". | SAFE |\n| L8 | Each arm is a small wing | b6 | S3 describes the pressure difference over each arm (the \"pulling and pushing force\"); S1 Sec. III-A models the arms as blades producing lift. | SAFE |\n| L9 | The top arm's speed is the throw plus the spin; the bottom arm's is the throw minus the spin | b8 | S3: \"The upper arm of the boomerang moves faster because its speed consists of forward motion plus the speed of rotation.\" S1 Sec. III-A: \"The advancing blade also experiences a higher airspeed than the retreating blade\". The \"minus\" is the same geometry on the other side. | SAFE |\n| L10 | **THE NUMBER: the top arm moves about 6.7 times faster through the air than the bottom arm (fastest hand throw)** | b11 | Inputs, S1: fastest human throw 5.95 m/s with spin 51.9 rad/s (Sec. IV-C Discussion; nine hand-thrown flights, V0 in [5.1, 6.1] m/s, \u03c90 in [37.4, 51.9] rad/s, Sec. IV-A); radius 85 mm (Table I). Our sum: spin speed at 85 mm = 51.9 \u00d7 0.085 = 4.41 m/s; top 5.95 + 4.41 = 10.36 m/s; bottom 5.95 \u2212 4.41 = 1.54 m/s; 10.36 / 1.54 = 6.73, shown as \"6.7\u00d7\". Caveats to clear before lock: (a) S1 calls R the \"effective radius\" (the model's blade radius), not stated as the tip; (b) the ratio holds at 85 mm out, not along the whole arm; (c) it depends on the throw: the robot's fastest throw (9.74 m/s, 53.3 rad/s) gives about 2.7\u00d7, so the plate's source cue names the hand throw. On screen: \"fastest hand throw \u00b7 epfl 2026 \u00b7 our sum\". | OURS + CHECK |\n| L11 | Faster air means more lift, so the top arm pushes harder and tries to tip it over | b13 | S1 Sec. III-A: the higher airspeed of the advancing blade produces \"an aerodynamic rolling moment\". S3: \"The difference in pressure exerts a more powerful pulling and pushing force on the upper arm.\" S5: lift grows with airspeed squared (reasoning only). | SAFE |\n| L12 | Because it spins, the push to tip it becomes a turn (gyroscopic precession) | b14, b15 | S1 Sec. III-A: \"this moment causes gyroscopic precession\"; lift acting sideways \"bend[s] the flight path\". | SAFE |\n| L13 | The paper names it in its third section | b15 (say) | S1 Sec. III-A, as above. | SAFE |\n| L14 | The steering never stops, so the path curves all the way round (a right-handed throw curves left) | b16 | S3: \"So the boomerang is continually turning left, with its faster rotating arm staying on the outer side of its circular flight path.\" | SAFE |\n| L15 | Near the end it lies flat and the same push holds it up | b17 | S3: \"Just a slight upwards tilt ... is enough to make the boomerang 'lie down'\"; once flat, \"the strong pulling and pushing forces change from dragging the boomerang left and begin lifting it upwards.\" | SAFE |\n| L16 | Annika's throws land in hedges | b3, b18 | Her confession, a joke about herself; no fact claimed. | n/a |\n\n## Not used (cut or unverified)\n\n- \"World's oldest boomerang\" (S2 coverage says one of Europe's oldest; we say \"ice age\" and the age only).\n- The 72 cm length of the Ob\u0142azowa boomerang (not read verbatim).\n- Hess 1968 (Scientific American 219(5):124-136) and Hunt's radius-independent-of-throw result: not read in full; kept out of the film.\n- Flight-circle radius: S1 gives only a 1.22 m curvature radius over the first 2 m (nominal); not a circle size, so not used.\n- Typical flight \"about eight seconds\", peak \"up to 15 metres\" (S3): true for full-size boomerangs, unused (our hero is the 6 g one).\n",
+ "read_from": "beats.json"
+}

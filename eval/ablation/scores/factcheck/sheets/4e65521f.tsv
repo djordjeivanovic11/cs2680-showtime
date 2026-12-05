@@ -1,0 +1,21 @@
+blind_id	item	beat	place	text	numbers_hint	claim	numeric	verdict	error_kind	source	grader	minutes	notes
+4e65521f	1	1	plate	Why do we hiccup?									
+4e65521f	2	1	say	Why do we hiccup? It starts with a muscle that twitches without asking you.									
+4e65521f	3	2	plate	Step 1: diaphragm JERKS	1								
+4e65521f	4	2	say	The diaphragm, the dome of muscle under your lungs, suddenly yanks downward, and air rushes in.									
+4e65521f	5	3	plate	Step 2: 35 ms later… / vocal cords SNAP shut	2 35								
+4e65521f	6	3	say	About thirty-five milliseconds later, your vocal cords slam shut and stop the air cold. That collision is the 'hic'.	thirty five								
+4e65521f	7	4	plate	It's a reflex loop									
+4e65521f	8	4	say	It's a reflex. Nerves from your stomach and chest signal the brainstem, which fires the twitch straight back, so a stretched, full stomach can set it off.									
+4e65521f	9	5	plate	Helps adult breathing? / NO									
+4e65521f	10	5	say	In adults, the snap actually blocks the breath, so it does nothing for breathing. So why do we still have it?									
+4e65521f	11	6	plate	Idea 1: a leftover from tadpoles	1								
+4e65521f	12	6	say	One idea: it's an ancient leftover. Tadpoles pump water over their gills with the airway to the lungs shut, the same move as a hiccup.	one								
+4e65521f	13	7	plate	Idea 2: burping babies	2								
+4e65521f	14	7	say	Another idea: babies swallow air while nursing, and a hiccup's sudden suck could pull that bubble up so it can be burped out.									
+4e65521f	15	8	plate	We hiccup before birth									
+4e65521f	16	8	say	Either way, it's wired in early. Babies can be seen hiccuping on ultrasound before they're even born.									
+4e65521f	17	9	plate	Hiccups > 48 hours? / See a doctor	48								
+4e65521f	18	9	say	Hiccups are usually harmless. But if they last more than forty-eight hours, see a doctor.	forty eight								
+4e65521f	19	10	plate	Why do we hiccup? / Diaphragm jerks → cords shut in 35 ms	35								
+4e65521f	20	10	say	So that's a hiccup: a twitch, a snap, a hic. And scientists still argue about why we kept it.									

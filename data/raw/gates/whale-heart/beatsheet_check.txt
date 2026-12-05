@@ -1,0 +1,22 @@
+# Beat sheet: why does a whale's heart almost stop?
+
+13 beats · 71.63 s · 98 BPM (0.612 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 5.51 (9) | why does a whale's / heart almost *stop*? |  | frame one: sunlit turquoise water just under the surface; a blue whale (face, smile, eye) slides along under the bright rippled ceiling, its blowholes just closing after a breath, a kayak's hull above for scale; inside its chest a warm glow pulses with each beat; the 'your heart' counter ticks beside the whale's meter; then it arches its head down |
+| b2 | 5.51 | 4.90 (8) |  |  | the whale's eye close, looking at us; the viewer's heart counter grows and pulses fast beside the whale's slow glow |
+| b3 | 10.41 | 6.12 (10) |  |  | the dive: head down, flukes up, two strokes, then it glides; the camera follows down; turquoise to blue to indigo, light shafts narrowing; the meter falls |
+| b4 | 16.53 | 6.12 (10) |  |  | close on the flank by the left flipper: a small tag held on by four suction cups; a heartbeat trace runs out of it, beats spreading apart |
+| b5 | 22.65 | 4.29 (7) | as low as / *2* beats a minute |  | the number: deep indigo, a pink cloud of krill lit by the last shafts; the whale fills the frame, one big slow glow of its heart; the square hops |
+| b6 | 26.94 | 7.35 (12) |  |  | the whale glides with its glow dark; the viewer's counter keeps ticking fast; a thin line of time between two whale beats |
+| b7 | 34.29 | 5.51 (9) |  |  | the blowholes shut tight; the whale's body glows faintly with its oxygen, a small bar of it |
+| b8 | 39.80 | 6.73 (11) |  |  | a side view, the whale's body turns dark and see-through to a few glowing blood paths; one slow push from the heart |
+| b9 | 46.53 | 6.12 (10) |  |  | the paths to the brain and heart stay bright, the paths to the tail and flippers dim; labels 'brain', 'heart' |
+| b10 | 52.65 | 6.73 (11) |  |  | turn 2: the whale strokes up hard, light comes back, it breaks the bright surface and blows; the glow pulses fast; the meter races up |
+| b11 | 59.39 | 6.12 (10) |  |  | a wide shot: the whole whale under the kayak (true scale), resting at the surface, glow pulsing |
+| b12 | 65.51 | 2.45 (4) |  |  | back to frame one exactly (the loop) |
+| b13 | 67.96 | 3.67 (6) |  |  | close (overlay) |
+
+No plate problems.
+

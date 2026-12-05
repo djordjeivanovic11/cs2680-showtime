@@ -1,0 +1,90 @@
+{
+ "run_id": "bare-H03-t1",
+ "arm": "bare",
+ "qid": "H03",
+ "trial": 1,
+ "question": "why does a boomerang come back?",
+ "category": "S",
+ "title": null,
+ "beats": [
+  {
+   "id": "b1",
+   "plate": [
+    "why does a",
+    "boomerang",
+    "*come back*?"
+   ],
+   "say": "You throw it away, and about eight seconds later it's flying back at you.",
+   "picture": "frame one: golden-hour park, camera low in the grass; a vermilion two-armed boomerang whirls straight at the lens on its way home, a warm light trail drawing the curve behind it; the thrower (a teenager in a mustard jacket, right-handed) stands behind it, eyes wide, eyebrows going up; it passes close enough to blur; cut wide and high: the curve already bending round towards the thrower"
+  },
+  {
+   "id": "b2",
+   "plate": [],
+   "say": "And watch the throw. It isn't skimmed flat. It leaves the hand almost upright.",
+   "picture": "the picture rewinds fast to the throw (a short tape-wind of the light trail sucking back into the hand); side-on: the arm comes over and the boomerang leaves the hand standing nearly vertical, tipped back a little, spinning; a flat ghost boomerang beside it, skimmed like a frisbee, is struck out (label: almost upright); hands small in frame, five fingers, wrist snap not in close-up"
+  },
+  {
+   "id": "b3",
+   "plate": [],
+   "say": "Each arm is a wing, curved on top and flat underneath. Turn a wing on its side and it pushes sideways.",
+   "picture": "macro: the camera rides beside one spinning arm in the dusk air, then the arm is sliced open in a clean cross-section, curved top and flat underside, air lines bending over it (label: a wing); cut to the whole boomerang upright in flight from behind: one big lift arrow grows out of it, pointing left, not up"
+  },
+  {
+   "id": "b4",
+   "plate": [],
+   "say": "Slow the spin down. The top arm spins forward, with the flight, so it meets faster air.",
+   "picture": "time stretches: the background sun-dust freezes into slow streaks, the meter falls to 0.5 (slowed down); the boomerang turns lazily in front of the camera; long bright speed streaks pour off whichever arm is at the top, the hub's own path marked as a thin line (label: flight + spin)"
+  },
+  {
+   "id": "b5",
+   "plate": [],
+   "say": "The bottom arm spins backward, into slower air. Faster air pushes harder, so the top wins.",
+   "picture": "still slowed: the camera drops to the bottom arm, whose streaks are short and faint (label: flight - spin); cut back wide: a fat push arrow on the top arm, a thin one on the bottom, the two arrows trading places as the arms turn but the fat one always on top"
+  },
+  {
+   "id": "b6",
+   "plate": [],
+   "say": "That extra push on top should tip it over. Because it's spinning, it swivels left instead.",
+   "picture": "a pale ghost boomerang (no spin) takes the same push and flops flat and falls, struck out; the real one, spinning, swivels its nose left instead, a curved arrow round its middle (label: swivel); the slow motion starts to release, the meter climbing"
+  },
+  {
+   "id": "b7",
+   "plate": [
+    "*10* spins",
+    "a second"
+   ],
+   "say": "So the top arm keeps swivelling it left, all the way round, back to you.",
+   "picture": "snap to real speed: the arms blur into a glowing disc, the sun flares behind it, the number lands and the voice rests for the hop; then straight overhead at sunset height: the light trail draws a full circle over the park, the boomerang always facing along it, and the thrower small at the start of the loop turning to follow it home"
+  },
+  {
+   "id": "b8",
+   "plate": [],
+   "say": "I throw out a new why every day.",
+   "picture": "back at ground level: the boomerang settles towards the thrower, beginning to lie flat (the slight tilt taking over), a soft hover in the gold light"
+  },
+  {
+   "id": "b9",
+   "plate": [],
+   "say": "Throw it harder and the circle hardly grows. The boomerang itself sets the size.",
+   "picture": "overhead again: three throws in a row, each a different trail colour, soft (meter 8), normal, hard (meter 11); the faster throws spin faster and fly faster but their three loops land almost on top of each other (labels: soft, hard; then: same circle); cut to the thrower's face, impressed"
+  },
+  {
+   "id": "b10",
+   "plate": [],
+   "say": "In 2008 an astronaut threw one on the space station, where everything floats. It still came back. It just needs air.",
+   "picture": "inside a space station cabin lit warm amber, cables and a floating pen drifting; an astronaut in a polo shirt flicks a small three-bladed indoor boomerang; it loops a couple of metres round the cabin and comes back to them (label: space station, 2008); cut close on their grin as it arrives; the air in the cabin shown as faint drifting dust in the light so the 'needs air' is a picture"
+  },
+  {
+   "id": "b11",
+   "plate": [
+    "why does a",
+    "boomerang",
+    "*come back*?"
+   ],
+   "say": "",
+   "picture": "the cabin's window glows and the cut goes back to the park: the boomerang swings back out to its mark whirling at the lens, the thrower's face behind it, so the last frame is frame one"
+  }
+ ],
+ "own_sources": "# Research ledger: why does a boomerang come back?\n\nDate read: 2026-12-03. One film, one exact number: about 10 spins a second (the Australian Museum gives \"usually 8-11 times per second\").\n\n| Claim used on screen or in narration | Beat | Source | Type | Confidence | Visual idea |\n|---|---|---|---|---|---|\n| A typical returning-boomerang flight lasts about eight seconds: \"a typical flight lasts only about eight seconds\". | b1 voice (\"about eight seconds later\") | Dr Stan Florek, \"The returning Boomerang: how it flies,\" Australian Museum, updated 2023-06-13. https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-returning-boomerang-how-it-flies/ | secondary institutional (museum curator) | high | b1: already on its way home, the thrower watching it come |\n| A returning boomerang is thrown almost upright, not flat: \"Typically the boomerang is thrown almost vertically with its arms pointing out forwards.\" A slight tilt makes it \"lie down\" later in the flight. | b2 voice, b2 label \"almost upright\"; b11 scene (it lies flat as it comes in) | Florek, \"The returning Boomerang: how it flies,\" Australian Museum (as above) | secondary institutional | high | b2: the throw rewound, the boomerang leaving the hand near vertical with a slight tilt |\n| Each arm has a wing section: \"The top surface is slightly convex while the underside is nearly flat.\" | b3 voice, b3 label \"a wing\" | Florek, \"The Boomerang is Curved to Fly,\" Australian Museum, updated 2023-06-13. https://australian.museum/learn/cultures/first-nations-collections/boomerangs/the-boomerang-is-curved-to-fly/ | secondary institutional | high | b3: a cut through one arm, curved top, flat underside, air lines bending over it |\n| Because it flies nearly upright, the wings' lift points sideways, towards the centre of its circle: \"The overall lift force (like a spinning propellor) points towards the centre of the circular flight path.\" For a right-handed throw it pulls left (\"pulls the boomerang left, on its circular flight path\"). | b3 voice (\"a wing on its side pushes sideways\"), b6 voice (\"swivels left\"), b7 voice (\"swivelling it left\") | Hugh Hunt (Cambridge University Engineering Department), \"Unspinning the boomerang,\" Plus Magazine, issue 7, January 1999. https://plus.maths.org/content/node/2382 ; Florek, \"The returning Boomerang: how it flies\" (as above) | primary (the engineer's own explanation) + institutional | high | b3: the lift arrow drawn on the upright wing points left, not up. The film's thrower is right-handed, so \"left\" is correct for what is drawn |\n| The top arm moves through the air faster than the bottom arm: the top's speed is the forward speed plus the spin (Hunt writes V + a\u03c9), the bottom's is the forward speed minus the spin (V \u2212 a\u03c9). \"The upper arm of the boomerang moves faster because its speed consists of forward motion plus the speed of rotation.\" | b4, b5 voice | Hunt, \"Unspinning the boomerang,\" Plus 1999 (as above), section \"The physics of boomerangs\"; Florek, \"The returning Boomerang: how it flies\" (as above) | primary + institutional | high | b4-b5: slowed spin, speed streaks long on the top arm and short on the bottom arm |\n| Faster air gives more lift, so the top arm pushes harder: the top \"generates more lift\"; \"the top edge is traveling faster with respect to the air and gets more lift.\" | b5 voice (\"faster air pushes harder, so the top wins\") | Hunt, Plus 1999 (as above); R. Nave, \"Boomerang,\" HyperPhysics, Georgia State University Department of Physics and Astronomy. https://hyperphysics.gsu.edu/hbase/brng.html | primary + university reference | high | b5: a fat push arrow on the top arm, a thin one on the bottom |\n| The uneven push is a twist (a couple). On a spinning object it causes gyroscopic precession, which swivels the boomerang's heading instead of tipping it over: \"this couple causes precession\"; the torque \"continually rotates its axis of spin, changing the heading of the airfoil so that it follows the curved path.\" | b6 voice (\"should tip it over... it swivels left instead\") | Hunt, Plus 1999 (as above); Nave, HyperPhysics (as above) | primary + university reference | high | b6: a ghost of the boomerang tipping flat (what would happen without spin), then the real one swivelling its nose left |\n| The swivel keeps pace with the circle, so it always faces along its path and comes round: \"If the rate of precession \u03a9 exactly corresponds to the angular velocity of circular motion, then the boomerang rotates at exactly the correct rate to stay tangential to the flight path.\" | b7 voice (\"keeps swivelling it left, all the way round, back to you\"; the film's answer) | Hunt, Plus 1999 (as above) | primary | high | b7: from straight above, the circle drawn as it flies, the boomerang always facing along it |\n| A boomerang usually spins 8-11 times a second, thrown at about 100 km/h: \"rotation, usually 8-11 times per second\"; \"hurled into the air with an initial speed of about 100km per hour\". | b7 plate \"*10* spins / a second\"; meter (10 at real speed, 8 and 11 in b9) | Florek, \"The Boomerang is Curved to Fly,\" Australian Museum (as above) | secondary institutional | medium-high (a curator's typical range, not one measured throw) | meter top right; the plate lands as the slowed spin snaps back to real speed |\n| Throwing harder does not make the circle bigger: in Hunt's model \"the radius R of the circular flight path is independent of spin speed \u03c9 and forward velocity V, and ... it is a constant for a given boomerang: R = 4J/(\u03c1 C_L \u03c0 a^4)\" (J the boomerang's moment of inertia, \u03c1 air density, C_L its lift coefficient, a its radius). | b9 voice (\"throw it harder and the circle hardly grows; the boomerang itself sets the size\") | Hunt, Plus 1999 (as above), equation for R | primary (simplified model) | medium-high | b9: three throws from above, soft (meter 8), normal, hard (meter 11), three loops landing almost on top of each other |\n| A boomerang came back on the International Space Station: Japanese astronaut Takao Doi threw one in his free time on 18 March 2008 (shuttle mission STS-123) and, per a JAXA spokeswoman reported by AFP, \"threw a boomerang and saw it come back\". Doi: \"I was very surprised and moved to see that it flew the same way it does on Earth.\" It was a small three-bladed indoor \"Roomerang\" by Gary Broadbent, flown inside the station's pressurized cabin; Broadbent: \"You need air molecules to generate the lift to make the boomerang turn.\" | b10 voice | AFP, \"Boomerang works in space: Japanese astronaut,\" Tokyo, 2008-03-21, republished at https://space-travel.com/boomerang-works-in-space-japanese-astronaut-999/ ; Nancy Atkinson, \"JAXA Releases Boomerang Experiment Video,\" Universe Today, 2008. https://www.universetoday.com/14103/jaxa-releases-boomerang-experiment-video | news report quoting JAXA and the astronaut + news report of JAXA's video | medium-high (no JAXA page found; two independent reports agree) | b10: inside a station module, everything floating, a small three-bladed boomerang loops a few feet and comes back to the astronaut |\n\n## Read but not used\n\n- Felix Hess, \"The Aerodynamics of Boomerangs,\" Scientific American 219(5), November 1968, p. 124 (https://www.scientificamerican.com/article/the-aerodynamics-of-boomerangs/): the founding computer-and-field study of boomerang flight. Only the standfirst could be read (paywall), so no claim rests on it.\n- Guinness World Records, \"Longest throw of an object with no tail\": David Schummy (Australia), boomerang, 427.2 m, Murrarie Recreation Ground, Queensland, 2005-03-15 (https://www.guinnessworldrecords.com/world-records/longest-throw-no-tail). Not used: the record wording does not say the boomerang came back, so it can't sit in a film about coming back.\n- Florek, \"The search for the hunting boomerang,\" Australian Museum: the Central Australian type \"cannot return\", and First Nations makers also made designs \"with returning potential\". Not used: one minute can't do that history justice, and a half-told version would flatten it.\n\n## Notes\n\n- **The one number** is 10 spins a second, written \"*10* spins / a second\" with the source cue \"australian museum\". The source gives a typical range of 8-11. The film never says every boomerang spins exactly 10 times a second: the meter shows 10 for a typical throw, 8 for the soft throw and 11 for the hard throw in b9, all inside the source's range.\n- **Left and right.** \"Left\" is true for a right-handed throw, which is what the picture shows. The thrower is right-handed in every shot, and the circle turns left as seen by the thrower.\n- **\"Throw it harder and the circle hardly grows\"** follows Hunt's model, where the radius doesn't depend on the throw at all. The voice says \"hardly grows\", not \"never changes\", because wind, tilt and the thrower's aim change real flights.\n- **Slow motion.** The meter's \"0.5\" in b4-b6 is the picture slowed down so the arms can be seen. It is labelled \"slowed down\", never shown as a real spin rate.\n- **No bare \"zero gravity\" in b10.** The station is in free fall, so things float; the voice says \"where everything floats\". It's the air in the cabin that makes the boomerang work there (Broadbent). The boomerang there was three-bladed and small, so b10 draws that one, not the two-armed hero boomerang.\n- **No sacred or cultural imagery.** The hero boomerang is a modern sport boomerang thrown in a park. No dot painting or Aboriginal designs on it, and the film makes no claims about Aboriginal history (see \"Read but not used\").\n- **Reference photos** of a two-armed sport boomerang (about 30-45 cm tip to tip, the elbow about 100-110 degrees) and of the Broadbent Roomerang go to the world-builder before any scene code (physical consistency gate).\n",
+ "read_from": "regex read of short.js"
+}

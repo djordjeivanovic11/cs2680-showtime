@@ -1,0 +1,1 @@
+{"slug":"rain-smell","frames_drawn":60,"warmup":2,"frame_count":4238,"fps":60,"canvas":"360x640","overlay":true,"load_ms":31.5,"mean_ms":2114.97,"median_ms":1820.62,"p90_ms":4009.22,"max_ms":7830.88,"min_ms":250.85,"machine":"Apple M2 Max","cores":12,"node":"v20.19.4"}

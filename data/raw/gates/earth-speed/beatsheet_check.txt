@@ -1,0 +1,22 @@
+# Beat sheet: why don't you feel the earth moving?
+
+13 beats · 72.32 s · 112 BPM (0.536 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 4.29 (8) | why don't you feel / the earth *moving*? |  | frame one: a kitchen garden in morning light, low beside a pale plank laid between two terracotta pots; a chalk start line; a snail with a 7 on its honey shell behind it, a rival snail beside; a kid's hand drops a small flag; the counter beside the question mark is already running |
+| b2 | 4.29 | 5.36 (10) | km since the flag |  | the camera tracks along the plank beside the snail: its eye stalks swing up to look at the counter; a butterfly crosses; washing moves on the line behind |
+| b3 | 9.64 | 5.36 (10) | the ground is moving |  | the camera rises over the kid's shoulder and back: wall, hills, then the garden is a patch on the top of a turning globe, the plank and the snail still on it, drawn far too big (label: not to scale) |
+| b4 | 15.00 | 6.96 (13) | 0.47 km/s / at the equator |  | the globe turns under the garden; a band at the equator lights and runs; the snail leans into it, unimpressed |
+| b5 | 21.96 | 5.89 (11) | round the sun |  | the camera swings behind the globe: the Sun far ahead and to one side, stars drifting past, the globe with its garden cap and its snail racing along a faint curved track |
+| b6 | 27.86 | 3.21 (6) | *29.78 km/s* |  | the number lands: the globe streaks past the camera with the snail on top, eye stalks blown back; the square hops |
+| b7 | 31.07 | 6.43 (12) | 107,208 km/h |  | back on the plank, close: the snail looks at the viewer, then inches on; behind it the hills and clouds; the counter races |
+| b8 | 37.50 | 3.75 (7) | its own width / in 7 minutes |  | from behind the globe again: a ghost of the Earth one width ahead on the track, and the globe slides into it while a seven-minute dial sweeps; the snail rides on top |
+| b9 | 41.25 | 6.43 (12) | it all moves together |  | the garden, wide and side on: butterflies wander every way, the sprinkler's arc falls straight, the washing sways, the kid watches; faint arrows of the same length ride on each of them |
+| b10 | 47.68 | 9.64 (18) | steady speed feels / like standing still |  | the plank becomes a ship's cabin table for a moment: the same snail under a lantern, butterflies flying evenly, a drip falling straight into a jar, sea sliding past the window; then the garden again |
+| b11 | 57.32 | 8.57 (16) |  |  | low on the plank: the snail crosses a chalk mark a hand's width from the start; the kid cheers; the counter is past 1,700 |
+| b12 | 65.89 | 2.68 (5) |  |  | the kid's hand lifts the snail back behind the start line and the flag comes up; the counter spins back to zero: frame one's place exactly (the loop) |
+| b13 | 68.57 | 3.75 (7) |  |  | close (overlay) |
+
+No plate problems.
+

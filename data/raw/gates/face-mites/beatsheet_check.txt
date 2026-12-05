@@ -1,0 +1,20 @@
+# Beat sheet: what lives on your face?
+
+11 beats · 64.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | what lives on your / *face*? |  | frame one: night, a grown-up awake in bed, warm skin against a cool blue room, the camera already falling toward one eyelash; question plate; meter 0 of 19 adults tested |
+| b2 | 6.00 | 6.60 (11) |  |  | the eye, then the skin surface as a landscape with lashes like trunks; one mite walks between them |
+| b3 | 12.60 | 6.00 (10) | *hair follicle* |  | inside the skin: a lit cutaway with the hair, the mite head-down and the yellow gland; label hair follicle |
+| b4 | 18.60 | 6.60 (11) |  |  | the same patch of skin in daylight with the mite buried in its pore, then the light drops to night blue and two mites climb out and meet; label at night |
+| b5 | 25.20 | 6.00 (10) |  |  | the mite in close-up: eight stub legs, ringed tail, two palps; it turns; the vector layer names it (demodex) for the portrait only; then the grown-up asleep |
+| b6 | 31.20 | 7.80 (13) |  |  | nineteen grown-ups in a row at night; a metal spatula samples each face in turn; the meter counts 1 of 19 to 19 of 19 adults tested |
+| b7 | 39.00 | 3.00 (5) |  |  | the bulbs over the nineteen light one by one; the meter counts them again, 1 of 19 to 19 of 19 had mite dna |
+| b8 | 42.00 | 5.40 (9) | every adult tested / *100%* |  | every face lit warm pink; the number lands at 100%; the square hops |
+| b9 | 47.40 | 5.40 (9) |  |  | one cutaway with both kinds: the long mite in the follicle, the short one in the gland; labels in the follicle, in the gland |
+| b10 | 52.80 | 6.60 (11) |  |  | back to the grown-up's face at night; small pale glints come on across the forehead and nose, a few at a time; the hero reacts; the meter holds 100% |
+| b11 | 59.40 | 4.80 (8) |  |  | close (overlay): the picture shrinks to the square window, collapses into the ? dot, loops to frame one |
+
+No plate problems.
+

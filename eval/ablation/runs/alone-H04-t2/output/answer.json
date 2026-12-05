@@ -1,0 +1,80 @@
+{
+ "title": "Why don't spiders stick to their own webs? 3 tricks",
+ "beats": [
+  {
+   "plate": [
+    "Why don't spiders stick to their own webs?"
+   ],
+   "say": "Spiders build traps out of glue. So why don't they get stuck in their own webs?",
+   "picture": "Vertical macro shot of an orb-weaving spider resting at the center of its web. A fly is caught in the sticky spiral beside it, struggling and unable to pull free. The spider steps across the web easily."
+  },
+  {
+   "plate": [
+    "They touch the glue",
+    "hundreds to thousands of times per web"
+   ],
+   "say": "They don't just avoid the glue. While building one web, an orb weaver presses its legs against sticky threads hundreds to thousands of times.",
+   "picture": "Slow-motion close-up of a spider laying the sticky spiral. With each lap, a hind leg reaches out, presses the new beaded sticky thread into place and lets go. A small counter in the corner ticks up with each touch."
+  },
+  {
+   "plate": [
+    "The answer:",
+    "3"
+   ],
+   "say": "Biologists Rafael Lucas Brice\u00f1o and William Eberhard filmed spiders and tested their legs. They found three tricks.",
+   "picture": "A large '3' fills the frame over a lab bench. A microscope sits next to a single spider leg held in fine forceps near a sticky silk line."
+  },
+  {
+   "plate": [
+    "1. Hairy legs",
+    "less contact"
+   ],
+   "say": "One: the legs are covered in dense, branched hairs. The glue mostly touches the hair tips, not the leg, so there's less surface to stick to.",
+   "picture": "Magnified view of a spider leg covered in thick, branched hairs. A sticky silk line with glue droplets is lowered onto it. An animated highlight shows the droplets touching only the hair tips, with gaps beneath."
+  },
+  {
+   "plate": [
+    "2. Non-stick coating"
+   ],
+   "say": "Two: a non-stick coating. When the researchers washed it off with a solvent, the legs stuck to the silk more strongly.",
+   "picture": "Split screen of two isolated spider legs, each touched to a sticky line and then pulled away. Left, labeled 'Coated': the leg comes away cleanly. Right, labeled 'Washed': the thread stretches and clings to the leg before letting go."
+  },
+  {
+   "plate": [
+    "3. Careful moves"
+   ],
+   "say": "Three: technique. The spider moves its legs so it doesn't pull hard against the glue.",
+   "picture": "Slow-motion close-up of a spider's hind leg touching a sticky line and lifting away smoothly. The thread barely stretches. A dotted arrow traces the leg's path away from the glue."
+  },
+  {
+   "plate": [
+    "Hairs + coating + moves",
+    "= 3 tricks"
+   ],
+   "say": "Fewer touch points, a non-stick surface and careful steps. Together they let a spider walk across its own trap.",
+   "picture": "Wide shot of the spider crossing its web back to the trapped fly. Three small icons appear one after another: a branched hair, a droplet with a slash through it and a footstep."
+  },
+  {
+   "plate": [
+    "Brice\u00f1o & Eberhard, 2012",
+    "Naturwissenschaften"
+   ],
+   "say": "The glue still catches flies. The spider just has three ways around it.",
+   "picture": "The spider wraps the trapped fly in silk. The source citation appears at the bottom of the frame."
+  }
+ ],
+ "sources": [
+  {
+   "claim": "Orb-weaving spiders avoid sticking to their webs with three anti-adhesion traits: dense branched setae (hairs) that reduce contact with the glue, careful leg movements, and a chemical/surface coating that reduces adhesion; found through video analysis and experiments with isolated legs",
+   "source": "Rafael Lucas Brice\u00f1o & William G. Eberhard, 'Spiders avoid sticking to their webs: clever leg movements, branched drip-tip setae, and anti-adhesive surfaces', Naturwissenschaften 99(4):337\u2013341, 2012, https://doi.org/10.1007/s00114-012-0901-9"
+  },
+  {
+   "claim": "Orb weavers push against sticky lines 'hundreds to thousands of times' while building each orb, so avoiding the glue alone can't explain why they don't stick",
+   "source": "Brice\u00f1o & Eberhard, Naturwissenschaften, 2012, https://doi.org/10.1007/s00114-012-0901-9; also quoted in the Smithsonian Tropical Research Institute press release 'Why spiders do not stick to their own sticky web sites', 2012, https://phys.org/news/2012-03-spiders-sticky-web-sites.html"
+  },
+  {
+   "claim": "Legs washed with solvent to remove the coating stuck to sticky silk more strongly than unwashed legs",
+   "source": "Brice\u00f1o & Eberhard, Naturwissenschaften, 2012, https://doi.org/10.1007/s00114-012-0901-9; Smithsonian Institution press release, 'Why Spiders Do Not Stick to Their Own Sticky Web Sites', 2012, https://dashboard.si.edu/newsdesk/releases/why-spiders-do-not-stick-their-own-sticky-web-sites"
+  }
+ ]
+}

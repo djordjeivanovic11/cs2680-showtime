@@ -1,0 +1,11 @@
+// films/why-arcade/pistol-shrimp/short.js  (the beat: music beats, on-screen word, Annika's line)
+{ id: "b5", beats: 12, plate: ["bubble"],
+  say: "The bubble swells, then the sea crushes it. That bang is the bubble, not the claw." }
+
+// films/why-arcade/pistol-shrimp/scenes/s05-bubble.js  (lines 16-21, long lines cut with ...)
+function draw(g, t) {
+  const τ = t - B("b5");
+  if (τ < CUT5B) {
+    const fx = slowFx(t);
+    reefShot(g, t, { camera: τ < CUT5A ? swellCam(t) : crushCam(t), objects: [shrimp(slowPose(t)), ...fx.objects], spheres: fx.spheres, near: false...
+  } else {

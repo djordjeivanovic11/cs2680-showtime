@@ -1,0 +1,23 @@
+# Beat sheet: why do your fingers wrinkle in water?
+
+14 beats · 64.20 s · 100 BPM (0.600 s a beat)
+
+| beat | start s | length s (music beats) | plate | meter | scene |
+|---|---|---|---|---|---|
+| b1 | 0.00 | 6.00 (10) | why do your / fingers *wrinkle* / in water? |  | frame one: deep-teal bathwater lit by a warm amber lamp; a girl's wrinkled fingertip rises out of the water into a macro that fills the frame, ridges catching the light, a drop sliding down a fold; cut to her face as she squints at it, unimpressed (meter BLOOD FLOW 100% already on) |
+| b2 | 6.00 | 4.80 (8) | cut nerve: / *no* wrinkles |  | underwater, two hands side by side, palms up; the fingertips of the left hand fold into ridges one by one; on the right hand, one finger with a thin healed scar at its base stays perfectly smooth while its neighbours wrinkle; the girl above the surface leans in, eyebrows up (label: nerve cut) |
+| b3 | 10.80 | 6.00 (10) | a *nerve* test |  | a clinic basin of warm water, the girl's hand resting in it beside a doctor's gloved hand pointing finger by finger; each fingertip ticks wrinkled as the glove passes; cut to her face, impressed despite herself |
+| b4 | 16.80 | 5.40 (9) | *nerves* / → blood vessels |  | one continuous dive from the bath into the fingertip: through the skin into the red-lit pad, a glowing nerve fibre running alongside a fan of fine blood vessels; a pulse of light runs down the nerve and reaches the vessels (labels: nerve, blood vessels) |
+| b5 | 22.20 | 3.60 (6) | vessels *squeeze* |  | macro inside the pad: the vessels tighten like drawn threads, the red glow dims, blood cells slow to a trickle; the meter starts falling |
+| b6 | 25.80 | 4.20 (7) | pad *shrinks* |  | cut-away of the whole fingertip from the side: the pad deflates a little and the skin on top buckles inward into ridges, valleys pulled down from beneath; pull back out through the skin to the wrinkled surface in the bath light; the meter keeps falling |
+| b7 | 30.00 | 7.20 (12) | *28%* less / blood flow |  | the number lands and the voice rests: the girl's fingertip held up against the lamp, ridges sharp, the dimmed vessels faintly visible through the skin, meter frozen at 72%; the square hops; then the two hands again, side by side, the scarred finger flushed pink and smooth beside its wrinkled neighbours (label: cut nerve) |
+| b8 | 37.20 | 4.20 (7) | your *nerves* / make them |  | the girl in the bath turns both hands over, all ten fingertips wrinkled, a glow running down each finger along the nerves; she looks at the camera, smug |
+| b9 | 41.40 | 2.40 (4) |  |  | the girl flicks water at the camera; drops fly past the lens in slow motion, each catching the amber light |
+| b10 | 43.80 | 4.80 (8) | rain *treads*? |  | a wet fingertip presses on a glass tile seen from below: water runs out along the valleys between the ridges; match-cut to a tyre tread pushing water aside on a rainy road, then back to the finger |
+| b11 | 48.60 | 3.00 (5) | wrinkled: / *faster* |  | a tub of water full of glass marbles; the girl's wrinkled fingers pluck them out one after another into a dry bowl, quick and sure (label: wet marbles · 2013) |
+| b12 | 51.60 | 4.80 (8) | 40 people: / *no* difference |  | pull back: rows of forty basins and forty pairs of hands moving marbles at the same speed; the girl's marble stops mid-air, she shrugs at the camera |
+| b13 | 56.40 | 4.20 (7) | next bath: / *check* |  | back in the bath, the girl holds up both hands and wiggles her wrinkled fingers at the camera, the nerve glow fading out under the skin |
+| b14 | 60.60 | 3.60 (6) | why do your / fingers *wrinkle* / in water? |  | the opening shot again: she lowers her hand under the water and lifts one fingertip into the macro, so the last frame is frame one |
+
+No plate problems.
+

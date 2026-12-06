@@ -1,4 +1,4 @@
-# Ablation results (generated 2026-12-04 08:49 UTC by summarize_ablation.py)
+# Ablation results (generated 2026-12-06 19:20 UTC by summarize_ablation.py)
 
 Do not edit by hand. Model `claude-opus-5-5`, effort high, frozen commit `f236f5b5`, CLI `2.1.325 (Claude Code)`, questions H01-H06 (standard), 3 trials, run order randomized (seed 2680). Costs are the CLI's API-equivalent `total_cost_usd`, charged to a subscription plan, not dollars paid. Hardware: my Apple M2 Max laptop (runs are API-bound).
 

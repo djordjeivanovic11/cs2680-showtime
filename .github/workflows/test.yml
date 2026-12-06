@@ -16,7 +16,14 @@ jobs:
       run:
         working-directory: pixel-studio
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout can't fetch SHA-256 repositories yet; a plain clone detects the format itself
+      - name: Check out
+        working-directory: .
+        run: |
+          git clone --depth 1 --no-checkout "https://github.com/${GITHUB_REPOSITORY}.git" .
+          git fetch --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+          git log --oneline -1
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -43,7 +50,14 @@ jobs:
     name: analysis re-runs to the committed numbers
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # actions/checkout can't fetch SHA-256 repositories yet; a plain clone detects the format itself
+      - name: Check out
+        working-directory: .
+        run: |
+          git clone --depth 1 --no-checkout "https://github.com/${GITHUB_REPOSITORY}.git" .
+          git fetch --depth 1 origin "$GITHUB_REF"
+          git checkout -q FETCH_HEAD
+          git log --oneline -1
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

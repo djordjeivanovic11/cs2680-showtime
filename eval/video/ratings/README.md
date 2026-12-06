@@ -1,18 +1,19 @@
-# Rating the picture test blind
+# Ratings for the picture test
 
-For the owner. Rate before you open `../RESULTS.md`, the blog's picture-test section or its Figure 8: those name
-the setups.
+What is here, and how each file was made.
 
-1. Watch each film in `blind/<id>.mp4` (muted copies; the ids are random). Each `<id>-sheet.png` shows eight stills.
-2. In `sheet.csv`, score each film 1-5 (1 poor, 3 acceptable, 5 excellent) on:
-   `looks_3d_pixel_art`, `shapes_anatomy`, `motion_camera`, `explains_question`, `would_post`.
-3. Rank the films of each question in `rank_in_question` (1 = best; two repeats, so six films per question), and
-   add any `notes`.
-4. Then move the key into the repository, `mv ~/cs2680-private/video-key.csv key.csv`, and run
-   `python3 -I eval/video/analyze_video.py`. It fills in the owner rows of `../RESULTS.md`.
+- `key.csv`: which random id is which run, question and setup. It was kept outside the repository while the films
+  were being rated, and committed once the ratings were done.
+- `sheets/<id>.jpg`: each film's contact sheet, eight stills from 5% to 93% of the film, the only thing the model
+  judge saw. `sheets/tool-<name>.jpg` are the online tools' sheets, built the same way from `../tools/`.
+- `model_scores.csv`: the model judge, one film at a time, 1-5 on four items (`../score_model.py`).
+- `model_ranks.csv`, `model_ranks_crop.csv`: the model judge, the three films of each question and repeat side by
+  side, two orders, as rendered and with every film's bottom 360 px removed (`../rank_model.py`; added after the
+  one-at-a-time scores came back).
+- `tool_scores.csv`, `tool_ranks.csv`: the online tools on the boomerang question, scored alone and ranked side by
+  side with the three Claude Code boomerang films (`../score_tools.py`).
+- `sheet.csv`: the blind rating sheet prepared for the owner. It stayed empty: the owner watched the films side by
+  side with the setups named (`../compare.html`), and his view is reported as his opinion in the blog, not as blind
+  scores. That is also why the owner rows of `../RESULTS.md` are empty.
 
-The blinded MP4s and full-size stills in `blind/` are not in git (the films are about 200 MB each); `../make_blind.py`
-makes them from `~/cs2680-video/`. JPEG copies of the contact sheets are in `sheets/`.
-
-Files: `model_scores.csv` (the model rater, one film at a time), `model_ranks.csv` and `model_ranks_crop.csv`
-(the side-by-side ranking by `../rank_model.py`, as rendered and with every film's bottom 360 px removed).
+The full-size films (about 200 MB each) and the blinded copies made by `../make_blind.py` are not in git.

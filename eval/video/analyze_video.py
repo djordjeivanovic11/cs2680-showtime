@@ -111,6 +111,42 @@ def main():
             for a in ARMS) + " |")
         for a in ARMS:
             rows[ARMS.index(a)][f"rank_{tag.split()[0]}_mean"] = mean([num(r["rank"]) for r in rk if r["arm"] == a])
+    # spread of the model's scores and ranks per setup (standard deviation over films or judgements)
+    md += ["", "## Spread (standard deviation; scores over 6 films, ranks over 12 judgements)", "",
+           "| | " + " | ".join(NAMES[a] for a in ARMS) + " |", "|---|" + "---|" * len(ARMS)]
+    def sd(xs):
+        xs = [x for x in xs if x is not None]
+        return round(st.stdev(xs), 2) if len(xs) > 1 else ""
+    for i in MODEL_ITEMS:
+        md.append(f"| model: {i.replace('_', ' ')} | " + " | ".join(
+            str(sd([num(model.get(k["blind_id"], {}).get(i)) for k in key if k["arm"] == a])) for a in ARMS) + " |")
+    for tag, f in [("as rendered", "model_ranks.csv"), ("crop", "model_ranks_crop.csv")]:
+        rk = [dict(r, arm=by_bid.get(r["blind_id"], {}).get("arm", "")) for r in read(os.path.join(R, f))]
+        if rk:
+            md.append(f"| side-by-side rank, {tag} | " + " | ".join(
+                str(sd([num(r["rank"]) for r in rk if r["arm"] == a])) for a in ARMS) + " |")
+    md.append("| cost per run, range ($) | " + " | ".join(
+        "{:.2f}-{:.2f}".format(min(c), max(c)) if (c := [num(r["cost_usd"]) for r in runs.values() if r["arm"] == a and num(r["cost_usd"])]) else ""
+        for a in ARMS) + " |")
+    md.append("| wall minutes, range | " + " | ".join(
+        "{}-{}".format(min(c), max(c)) if (c := [num(r["wall_min"]) for r in runs.values() if r["arm"] == a]) else ""
+        for a in ARMS) + " |")
+    # the online tools on the boomerang question (score_tools.py)
+    ts = read(os.path.join(R, "tool_scores.csv"))
+    tr = read(os.path.join(R, "tool_ranks.csv"))
+    if ts:
+        h03 = {k["arm"]: model.get(k["blind_id"], {}) for k in key if k["qid"] == "H03" and runs.get(k["run_id"], {}).get("rep") == "1"}
+        cols = [("plugin", h03.get("plugin", {})), ("long", h03.get("long", {})), ("short", h03.get("short", {}))] + \
+               [(t["tool"], t) for t in ts]
+        md += ["", "## The online tools on the boomerang question (exploratory, score_tools.py)", "",
+               "Fliki, Pictory and HeyGen run by hand on free plans (tools/NOTES.md), judged from stills like the films; "
+               "the three Claude Code columns are the boomerang films of repeat 1.", "",
+               "| | " + " | ".join(c for c, _ in cols) + " |", "|---|" + "---|" * len(cols)]
+        for i in MODEL_ITEMS:
+            md.append(f"| model: {i.replace('_', ' ')} | " + " | ".join(str(m.get(i, "")) for _, m in cols) + " |")
+        for c, lab in [("no", "as rendered"), ("yes", "crop")]:
+            md.append(f"| six-film side-by-side, {lab}: ranks (two orders) | " + " | ".join(
+                ", ".join(r["rank"] for r in tr if r["film"] == f and r["crop"] == c) for f, _ in cols) + " |")
     with open(os.path.join(HERE, "results_by_arm.csv"), "w", newline="") as fh:
         w = csv.DictWriter(fh, fieldnames=list(rows[0]))
         w.writeheader(); w.writerows(rows)

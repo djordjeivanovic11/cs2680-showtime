@@ -55,3 +55,29 @@ Each question and repeat, the three contact sheets shown together, A/B/C shuffle
 | as rendered: ranked first | 0 of 12 | 7 of 12 | 5 of 12 |
 | crop: mean rank (1 = best), 6 groups x 2 orders | 1.58 | 2.17 | 2.25 |
 | crop: ranked first | 6 of 12 | 4 of 12 | 2 of 12 |
+
+## Spread (standard deviation; scores over 6 films, ranks over 12 judgements)
+
+| | with the plugin | long prompt, no plugin | short prompt, no plugin |
+|---|---|---|---|
+| model: looks 3d pixel art | 0.55 | 0.41 | 0.41 |
+| model: shapes anatomy | 0.41 | 0.75 | 0.41 |
+| model: explains question | 0.55 | 0.52 | 0.52 |
+| model: would post | 0.52 | 0.41 | 0.52 |
+| side-by-side rank, as rendered | 0.39 | 0.51 | 0.75 |
+| side-by-side rank, crop | 0.67 | 0.94 | 0.75 |
+| cost per run, range ($) | 6.49-12.46 | 4.28-11.88 | 2.75-4.49 |
+| wall minutes, range | 41.0-65.7 | 42.3-150.0 | 18.7-27.5 |
+
+## The online tools on the boomerang question (exploratory, score_tools.py)
+
+Fliki, Pictory and HeyGen run by hand on free plans (tools/NOTES.md), judged from stills like the films; the three Claude Code columns are the boomerang films of repeat 1.
+
+| | plugin | long | short | fliki | pictory | heygen |
+|---|---|---|---|---|---|---|
+| model: looks 3d pixel art | 3 | 4 | 3 | 1 | 3 | 3 |
+| model: shapes anatomy | 3 | 3 | 3 | 2 | 3 | 2 |
+| model: explains question | 4 | 3 | 3 | 2 | 2 | 3 |
+| model: would post | 2 | 3 | 2 | 1 | 2 | 2 |
+| six-film side-by-side, as rendered: ranks (two orders) | 2, 5 | 3, 2 | 1, 1 | 6, 6 | 5, 3 | 4, 4 |
+| six-film side-by-side, crop: ranks (two orders) | 2, 3 | 4, 4 | 1, 1 | 6, 6 | 5, 5 | 3, 2 |

@@ -9,3 +9,6 @@ __pycache__/
 
 # picture test: blinded films (~200 MB each) and full-size stills stay local; JPEG sheets are in ratings/sheets/
 eval/video/ratings/blind/
+
+# online tools' exports: stills only go in the repo
+eval/video/tools/**/*.mp4

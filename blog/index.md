@@ -33,6 +33,7 @@ twelve of the films. The headline result: watching the films myself, I found the
 setups, with a long prompt that copies the plugin's method close behind and the task alone far behind. A model judging
 stills scored the setups about the same one at a time, and side by side its ranking flipped with a single design
 choice. Only the plugin also makes the narration, music and brand layer, which this test didn't ask the others for.
+Three online video tools given the same question (Fliki, Pictory and HeyGen) made none of the film asked for.
 
 ![Twelve film covers: owl, octopus, chameleon, zebra, giraffe, rubber ducks, Saturn, Neptune, move 37, Yugo,
 roller coaster, Pisa, each labelled with its length in seconds.](figures/fig03_covers.png)
@@ -58,9 +59,9 @@ median quote is $9,680 and six to nine weeks. The tools that exist make other ki
 *Table 1. What exists, from the vendors' own pages and the papers.*
 
 No tool goes from a question to a finished, narrated, animated film in one consistent style, drawn by code, with a
-source behind its number. Those tools make a different product, so I compare them by price only. The fair
-competitor is the agent itself: what Claude Code makes when you ask it for the same film without my plugin. That is
-the main experiment in this post.
+source behind its number. To test that claim rather than assert it, I ran the three closest tools, Fliki, Pictory and
+HeyGen, on one of my questions (Section 4). The other fair competitor is the agent itself: what Claude Code makes when
+you ask it for the same film without my plugin. That is the main experiment in this post.
 
 ## 2. The design: how code becomes a video
 
@@ -197,8 +198,8 @@ plugin: what matters is whether Claude Code makes a better film with it than wit
 | | Picture test | Script test | The 107 films |
 |---|---|---|---|
 | **Question** | Does the plugin make better films? | Does it make the facts more accurate? | What does it cost, how long does it take, does it work at volume? |
-| **Baselines** | Claude Code with a long prompt; Claude Code with the task alone | the plugin with layers removed; Claude Code alone | stock-video tools, AI video and hand animation, by published price |
-| **Workload** | 3 new questions x 3 setups x 2 runs = 18 films | 6 new questions x 5 setups x 3 runs = 90 scripts | every film I made, 12 to 30 November |
+| **Baselines** | Claude Code with a long prompt; Claude Code with the task alone; Fliki, Pictory and HeyGen on the boomerang question | the plugin with layers removed; Claude Code alone | AI video and hand animation, by published price |
+| **Workload** | 3 new questions x 3 setups x 2 runs = 18 films, plus 3 tool films | 6 new questions x 5 setups x 3 runs = 90 scripts | every film I made, 12 to 30 November |
 | **Metrics** | film made at spec; cost and time; 1-5 scores and side-by-side ranks from a model judge; my own viewing | numbers wrong or unsupported per script, judged against an answer key | paid cost per film, render time, same frame twice (determinism), numbers in the ledger, views |
 | **Protocol** | plan and predictions written before the first run; judge sees random ids, never the setup | plan written before the first run; grader sees sheets without the setup | records left by the renderer, ElevenLabs and Claude Code logs; Instagram's API |
 
@@ -222,6 +223,16 @@ shown one film's stills and never the setup, scored it 1-5 on four items: looks 
 correctly, explains the question, would post it. Because those scores came back bunched, I added a side-by-side
 judgement: the three films of one question shown together in a shuffled order, ranked best to worst, each group judged
 twice with the order rotated. Finally I watched all 18 side by side myself, knowing the setups.
+
+**The online tools.** I gave Fliki, Pictory and HeyGen the boomerang question on their free plans, in a browser, with
+a detailed prompt that spells out the look and the six story beats (the closest these tools have to the long prompt),
+accepted every default and edited nothing. The same model judge then scored their stills and ranked them side by side
+with the three Claude Code boomerang films.
+
+**The by-hand baseline.** The course's second product baseline is the task done by hand, timed. Here that means a
+person drawing and animating a lit 3D pixel-art film frame by frame, which takes a trained animator and which I can't
+do: timing my own attempt would measure my drawing, not the workflow. So the by-hand baseline is what professionals
+publish: $1,000 to $8,000 for a freelance minute, and six to nine weeks for a studio (Section 1).
 
 ## 4. Results
 
@@ -258,17 +269,18 @@ every film's scores, ranks and the judge's notes.
 | Per setup | Plugin | Long prompt | Short prompt |
 |---|---|---|---|
 | Films at spec (1080x1920, 60 fps, 45-75 s) | 6 of 6 | 6 of 6 | 6 of 6 |
-| Cost per run (at API prices, mean) | $8.41 | $7.77 (5 logged) | $3.70 |
-| Minutes per run (median) | 55.0 | 61.4 | 22.6 |
-| Model, 1-5: looks like lit 3D pixel art | 3.50 | 3.83 | 3.83 |
-| Model, 1-5: shapes and anatomy read correctly | 3.17 | 3.17 | 3.17 |
-| Model, 1-5: explains the question | 3.50 | 3.33 | 3.67 |
-| Model, 1-5: would post as it is | 2.67 | 2.83 | 2.67 |
-| Model, side by side as rendered: mean rank (1 = best) | 2.83 | 1.42 | 1.75 |
-| Model, side by side, bottom strip cut: mean rank | 1.58 | 2.17 | 2.25 |
+| Cost per run (at API prices, mean, range) | $8.41 ($6.49-12.46) | $7.77 ($4.28-11.88; 5 logged) | $3.70 ($2.75-4.49) |
+| Minutes per run (median, range) | 55.0 (41-66) | 61.4 (42-150) | 22.6 (19-28) |
+| Model, 1-5: looks like lit 3D pixel art | 3.50 ± 0.55 | 3.83 ± 0.41 | 3.83 ± 0.41 |
+| Model, 1-5: shapes and anatomy read correctly | 3.17 ± 0.41 | 3.17 ± 0.75 | 3.17 ± 0.41 |
+| Model, 1-5: explains the question | 3.50 ± 0.55 | 3.33 ± 0.52 | 3.67 ± 0.52 |
+| Model, 1-5: would post as it is | 2.67 ± 0.52 | 2.83 ± 0.41 | 2.67 ± 0.52 |
+| Model, side by side as rendered: mean rank (1 = best) | 2.83 ± 0.39 | 1.42 ± 0.51 | 1.75 ± 0.75 |
+| Model, side by side, bottom strip cut: mean rank | 1.58 ± 0.67 | 2.17 ± 0.94 | 2.25 ± 0.75 |
 | My view, watching all 18 (setups known) | best light and colour | close behind | weakest by a wide margin |
 
-*Table 3. The picture test, 18 runs. Cost is what the session's tokens would cost at Anthropic's list API prices; I
+*Table 3. The picture test, 18 runs. ± is one standard deviation, over six films for scores and twelve judgements
+for ranks. Cost is what the session's tokens would cost at Anthropic's list API prices; I
 paid a flat monthly plan. Model rows: a fresh Claude session shown stills only, never the setup. The last row is my
 own opinion, not a blind rating; no one has rated the films blind yet.*
 
@@ -322,6 +334,45 @@ wasn't logged.
 - The long prompt would beat the short one. Side by side as rendered it did (mean rank 1.42 against 1.75), and I
   agree; the one-at-a-time scores tied them.
 
+### Against the online tools
+
+None of the three tools made the film the prompt asked for (Figure 11, Table 4). Fliki and HeyGen came back at
+720x1280, at 30 and 25 frames a second, 40 and 36 seconds long, with a watermark; Pictory's free plan wouldn't download
+its video at all. Every Claude Code run delivered 1080x1920 at 60 frames a second and about a minute. Fliki and HeyGen did add a voice and music.
+
+![Four rows of four stills at 5, 30, 55 and 80% of each film: the plugin's boomerang film, then HeyGen, Pictory and
+Fliki on the same question.](figures/fig23_tools_boomerang.png)
+
+*Figure 11. The boomerang question: the plugin's film (first run) above the three online tools' films, at the same
+four moments. Pictory's stills are screenshots of its preview, since the free plan wouldn't export the video.*
+
+| Boomerang question | Plugin | HeyGen | Pictory | Fliki |
+|---|---|---|---|---|
+| What came back | 1080x1920, 60 fps, 59.5 s | 720x1280, 25 fps, 36 s, watermark | no download on the free plan | 720x1280, 30 fps, 40 s, watermark |
+| Look | lit 3D pixel art | flat 8-bit sprites, some voxel shots | flat 8-bit sprites | smooth cartoon 3D, no pixels |
+| Model, 1-5: 3D pixel look / shapes / explains / would post | 3 / 3 / 4 / 2 | 3 / 2 / 3 / 2 | 3 / 3 / 2 / 2 | 1 / 2 / 2 / 1 |
+| Model, six films side by side: ranks as rendered | 2, 5 | 4, 4 | 5, 3 | 6, 6 |
+| Model, six films side by side: ranks with the strip cut | 2, 3 | 3, 2 | 5, 5 | 6, 6 |
+
+*Table 4. The online tools against the plugin's boomerang film. Ranks are out of six films (the three tools and the
+three Claude Code boomerang films of the first run), judged twice in rotated orders. Details: `eval/video/tools/`.*
+
+- **Fliki** missed the brief entirely: a smooth cartoon look with smiling faces on the boomerang and no pixels at
+  all, a glider plane standing in for the wing, captions cut off mid-word ("SPINN"). It came last in every judgement.
+- **Pictory** drew tidy flat 8-bit sprites, without the lit 3D look, and its free plan wouldn't download the video at
+  all.
+- **HeyGen** ranked ahead of Pictory side by side with the strip cut (3 and 2 against 5 and 5) and level with it as
+  rendered (4 and 4 against 5 and 3). Its first run spent 27 minutes planning, but it stopped at
+  the free plan's limit with no video; a 40-second retry gave flat sprites with some voxel shots, and a look that changes from shot to
+  shot.
+
+The model judge scored the plugin's boomerang film at or above every tool on every item, and side by side the plugin
+placed ahead of a tool in 9 of 12 head-to-head pairs (all 4 against Fliki, 3 of 4 against Pictory, 2 of 4 against
+HeyGen). In that six-film ranking the short-prompt Claude Code film came first all four times. Across all three
+questions, though, the short prompt averaged a worse rank than the long prompt as rendered (1.75 against 1.42) and
+than the plugin with the strip cut (2.25 against 1.58, Table 3), so one question's result shouldn't be generalised. Watching them, I would post none of the three tools' films; the
+gap to the plugin is the lit 3D look, the resolution and length, and a film I can download and post.
+
 ### The plugin doesn't change the facts
 
 The script test asked whether the plugin's rules make the numbers more accurate. Five setups each wrote the ledger and
@@ -337,10 +388,10 @@ answer key, on sheets that hid the setup.
 | Numbers wrong in value, unit or thing counted | 0.11 | 0.11 | 0.22 | 0.11 | 0.11 |
 | Numbers no source supports | 1.06 | 0.94 | 1.28 | 0.83 | 0.56 |
 
-*Table 4. The script test: 90 runs, 18 per setup. Cost is at API prices. Graded by Claude Opus 5.5, the same model
+*Table 5. The script test: 90 runs, 18 per setup. Cost is at API prices. Graded by Claude Opus 5.5, the same model
 that wrote the scripts, not by people.*
 
-Wrong numbers were rare in every setup (Table 4; twelve in all 90 scripts), and Full, Bare and Alone tied at 0.11 per script.
+Wrong numbers were rare in every setup (Table 5; twelve in all 90 scripts), and Full, Bare and Alone tied at 0.11 per script.
 Alone had fewer unsupported numbers (0.56 against 1.06), within the noise, and cost about a twelfth as much. Shown
 pairs of scripts, a model judge found Alone's clearer than Full's in all 18 pairs, yet picked Full's as the one it
 would rather watch in 16 of 18. The same model looks up the same sources with or without the plugin, so this is the result I should
@@ -351,11 +402,11 @@ have expected: the plugin's job is the film, not the facts.
 The median film needed $0.28 of inputs that cost money per film: the narrator's voice ($0.07, logged) and the
 computer time to render it ($0.20, estimated at cloud rates). With an ElevenLabs music take it came to about $0.45.
 Claude Code ran on my $100 a month plan, a flat fee whatever the number of films. Across the 107
-films the middle half cost $0.26 to $0.46 and the most expensive $1.25. Figure 11 compares the routes.
+films the middle half cost $0.26 to $0.46 and the most expensive $1.25. Figure 12 compares the routes.
 
 ![Cost of one 60-second video by route, on a log scale.](figures/fig05_cost_per_video.png)
 
-*Figure 11. Cost of one minute of video by route, log scale; bar = central value, line = low and high estimate.
+*Figure 12. Cost of one minute of video by route, log scale; bar = central value, line = low and high estimate.
 Showtime's bar is logged voice credits plus estimated music and render; every other route is from published prices.*
 
 The flat plan hides the model's share. Priced at API rates, the Claude Code sessions for the films come to $2,295,
@@ -385,8 +436,10 @@ from scratch took 67.5 to 194.5 minutes, almost all of it drawing frames; films 
   short prompt they cost twice as much and took twice as long.
 - **Scripts, against Alone.** Full had more unsupported numbers (within the noise), cost about twelve times as much,
   and the judge found Alone's scripts clearer.
-- **Against stock tools.** Fliki ($0.16 a video) and Pictory ($0.48) are as cheap and return a video in minutes, where
-  a render from scratch takes one to three hours; they make a different product.
+- **Price per video against the online tools.** By published price, Fliki ($0.16 a video) is cheaper than the
+  plugin's $0.45 and Pictory ($0.48) about the same, though neither made the film asked for (Table 4). A render from
+  scratch takes one to three hours.
+- **Against HeyGen, side by side.** The plugin placed ahead of HeyGen in only 2 of 4 head-to-head pairs.
 - **Range and audience.** It draws one look, lit pixel art. Viewers watched a median 36% of each film, and the five
   Reels drew 7 shares.
 - **Its own checks.** On today's rules none of the 112 scripts passes every check, mostly because two checks arrived
@@ -405,22 +458,24 @@ from scratch took 67.5 to 194.5 minutes, almost all of it drawing frames; films 
   too rare to separate setups.
 - **Model grading.** The script test's answer keys were drafted by a model after the runs began (hashed before any
   grading), and the grader is from the same family as the writers.
-- **Prices, not runs.** Hand animation and AI video are compared by published prices; I didn't run them.
+- **The online tools ran once, on free plans.** One question, one run each, on free plans (720x1280 exports, watermarks,
+  length limits), and HeyGen at 40 seconds after its free limit stopped a 60-second run. Paid plans might do better. Hand
+  animation and AI video models are compared by published prices.
 - **One machine.** The same-frame test ran on one machine and one Node version; costs and times miss the sessions on
   the cloud render machines.
 
 ## 6. Which goal I reached, and what changed
 
 Showtime is not the project I proposed. My proposal was a computer-use tool; I dropped it early for this one because
-this was far more fun. So I never wrote goal tiers for Showtime. Table 5 gives the tiers I would have set at the start,
+this was far more fun. So I never wrote goal tiers for Showtime. Table 6 gives the tiers I would have set at the start,
 written now. What I expected was a flat 2D tool: an agent writing code for 8-bit explainers, sprites on a flat
-background, like the left of Figure 12. What I didn't expect was to get the look of 3D, and to learn how a renderer
+background, like the left of Figure 13. What I didn't expect was to get the look of 3D, and to learn how a renderer
 works on the way.
 
 ![Left: the shrimp moment drawn as flat 8-bit pixel art. Right: the same moment from the real film, lit 3D pixel
 art.](figures/fig19_flat_vs_lit.png)
 
-*Figure 12. The same moment twice. Left: a flat 8-bit version drawn for this post (`scripts/eightbit_shrimp.mjs`),
+*Figure 13. The same moment twice. Left: a flat 8-bit version drawn for this post (`scripts/eightbit_shrimp.mjs`),
 the look I set out to make. Right: frame 1,860 of the real film.*
 
 | Tier | What I would have proposed | Reached? |
@@ -429,7 +484,7 @@ the look I set out to make. Right: frame 1,860 of the real film.*
 | 100% | The same with the look of 3D: lit, shaded shapes with depth, anatomy that reads correctly, the same frame every time | Yes, except human bodies |
 | 125% | Run a real channel with it: films at volume, posted on real platforms, a website, real viewers | Yes: 107 films, Reels on Instagram, films on YouTube, [whyarcade.com](https://whyarcade.com) |
 
-*Table 5. The goal tiers, written in hindsight.*
+*Table 6. The goal tiers, written in hindsight.*
 
 The current Claude models turned out to be good at creatures when given a reference photo: an owl, an octopus or a
 shrimp comes out right. They are weak at fine human detail: hands bent the wrong way and a thumb passed through a coin,
@@ -439,14 +494,14 @@ repository is cut from it.
 
 **What changed.** My first draft of this post tested whether the setup makes the number on screen come out right. The
 script test found no difference there, so I added the test that matters for a film plugin, the picture test, planned
-on 5 December before its first run. The script test also changed from its plan: 90 runs instead of 54, graded by a
+on 5 December before its first run; after it I also ran the three closest online tools on one of its questions. The script test also changed from its plan: 90 runs instead of 54, graded by a
 model instead of people, with answer keys written after the runs began.
 
 ## 7. Links
 
 - **Code, data and evaluation:** [github.com/djordjeivanovic11/cs2680-showtime](https://github.com/djordjeivanovic11/cs2680-showtime).
   A fresh clone passed `npm ci`, 365 tests and the determinism check on 5 December. The picture test is in `eval/video/`: the plan, both prompts, every run's session log and the
-  code it wrote, the key, the scores, and `compare.html`.
+  code it wrote, the key, the scores, `compare.html`, and the online tools' stills and prompt in `eval/video/tools/`.
 - **The films:** [whyarcade.com](https://whyarcade.com), [@whyarcade](https://www.instagram.com/whyarcade/) on
   Instagram, and the four YouTube links at the top.
 - **Render one yourself**, with no API key (the full rubber-ducks film took 9 minutes on my laptop):
@@ -498,7 +553,8 @@ written that much scene code, research and checking by hand in a semester.
 **What it cost.** Claude Code ran on my $100 a month plan, nothing extra per film. At API prices the logs
 show about $5,400 of usage across all logged days, $2,295 of it for the films. ElevenLabs used about $9 of
 credits for narration and $3 to $10 for music at list price. The script test used $158 of usage at API
-prices and $18 for fact-checking, and the picture test $112 for its 17 logged runs, all on the same plan.
+prices and $18 for fact-checking, and the picture test $112 for its 17 logged runs, all on the same plan. The online
+tools ran on their free plans, for $0.
 
 ## What it adds up to
 
@@ -509,8 +565,9 @@ files, I made 107 of them in four weeks, for a median $0.28 of paid inputs each 
 
 Would I use the plugin? Yes. In my setup it's the only one that makes the whole film (voice, music, brand, sources,
 safe zones; the picture test asked the others for pictures only), and to my eye its pictures have the best light and
-colour of the three. The only setup that comes close on pictures is a prompt
-that copies its method, and the task alone gives much weaker films. What I can't yet claim is that strangers see the
+colour of the three. The only setup that comes close on pictures is a prompt that copies its method, the task alone
+gives much weaker films, and none of the online tools made the film at all: not the look, not the resolution or length, and
+in one case not even a download. What I can't yet claim is that strangers see the
 difference: a model judging stills didn't, and viewers who don't know the setups are the next test.
 
 <img src="figures/qr-whyarcade.png" alt="QR code that opens https://whyarcade.com" width="160">

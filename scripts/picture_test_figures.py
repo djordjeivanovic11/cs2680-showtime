@@ -3,6 +3,8 @@
 
 - blog/figures/fig21_compare_<question>.png: for one question (first repeat), one row per setup, four stills
   (5%, 30%, 55% and 80% of the film).
+- blog/figures/fig23_tools_boomerang.png: the plugin's boomerang film (repeat 1) above the three online tools' films
+  (Fliki, Pictory, HeyGen; stills from eval/video/tools/<tool>/), at the same four moments.
 - blog/figures/fig22_defects.png: one still per kind of defect the side-by-side judge named, boxed in red, and
   a plugin still before and after the bottom strip is cut.
 
@@ -76,11 +78,30 @@ def defects(key):
     img.save(os.path.join(OUT, "fig22_defects.png"), optimize=True)
 
 
+def tools(key):
+    s = 0.75
+    w, h, left, top = int(TW * s), int(TH * s), 190, 50
+    rows = [("Plugin", None), ("HeyGen", "heygen"), ("Pictory", "pictory"), ("Fliki", "fliki")]
+    img = Image.new("RGB", (left + 4 * (w + 8), top + len(rows) * (h + 12)), "white")
+    d = ImageDraw.Draw(img)
+    for c, pct in enumerate(["5%", "30%", "55%", "80%"]):
+        d.text((left + c * (w + 8) + w // 2, top - 14), f"{pct} into the film", fill=SOFT, font=font(F, 20), anchor="ms")
+    plug = next(k["blind_id"] for k in key if k["qid"] == "H03" and k["arm"] == "plugin" and k["run_id"].endswith("1"))
+    for r, (label, tool) in enumerate(rows):
+        y = top + r * (h + 12)
+        d.text((12, y + h // 2), label, fill=INK, font=font(FB, 26), anchor="lm")
+        for c, (k, pct) in enumerate(zip([0, 2, 4, 6], ["05", "30", "55", "80"])):
+            t = tile(plug, k) if tool is None else Image.open(os.path.join(REPO, "eval", "video", "tools", tool, f"{tool}-{pct}.png")).convert("RGB")
+            img.paste(t.resize((w, h), Image.LANCZOS), (left + c * (w + 8), y))
+    img.save(os.path.join(OUT, "fig23_tools_boomerang.png"), optimize=True)
+
+
 def main():
     key = list(csv.DictReader(open(os.path.join(R, "key.csv"))))
     compare(key)
     defects(key)
-    print("wrote fig21_compare_*.png and fig22_defects.png in", OUT)
+    tools(key)
+    print("wrote fig21_compare_*.png, fig22_defects.png and fig23_tools_boomerang.png in", OUT)
 
 
 if __name__ == "__main__":

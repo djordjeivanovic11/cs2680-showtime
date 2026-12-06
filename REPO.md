@@ -98,6 +98,7 @@ All local numbers were measured on this machine; versions read on 2026-12-03.
 | matplotlib | 3.11.2, through `uv run --no-project --with matplotlib==3.11.2` | |
 | uv | 0.10.2 | `uv --version` |
 | Claude Code CLI (the 90 runs) | 2.1.325, model `claude-opus-5-5`, effort high | `eval/ablation/runs.csv` |
+| Claude Code CLI (the picture test, 18 runs and the model judge) | model `claude-opus-5-5`, effort high, $30 and 150-minute caps per run, $1 to $1.50 per judgement | `eval/video/run_video.py`, `runs/<run>/` start-up records |
 | Git commit of the evidence | `f236f5b5` (`f236f5b581c3f5f589dc94ee78c088a4018a3e5f`) in the private studio repository | `data/env.json` |
 
 Caveats that travel with these numbers:
@@ -110,7 +111,7 @@ Caveats that travel with these numbers:
 
 ## 3. Workloads
 
-Every number in the poster, blog and repository comes from one of three workloads. They are never mixed in one
+Every number in the poster, blog and repository comes from one of five workloads. They are never mixed in one
 figure.
 
 | ID | Workload | Size | Used for |
@@ -118,6 +119,8 @@ figure.
 | W1 | Development set: the 107 finished films of the channel | 113 film folders, 112 beat sheets, 107 masters, median 69.6 s, 48.7 GB of masters (`summary.json:catalogue`) | the observational numbers: timing against plan, loudness, check results, render cost, reviews. The skills and checks were tuned on these films, so they are never used as a comparison |
 | W2 | Reproduction set: the five example films in `pixel-studio/films/why-arcade/` | rubber-ducks (2,790 frames), tunguska-1908 (2,861), panda-gibbon (3,021), owl-head-270 (4,320), yugo-cheapest-car (4,500) (`data/render.csv`) | a stranger's install check: stills, one render, determinism, free checks (section 1.3) |
 | W3 | Held-out questions H01-H06: six "why" questions frozen on 2026-12-03 before any run | 90 runs (5 setups x 6 questions x 3 trials) | the controlled comparison (section 1.2); questions in `eval/heldout-questions.md` |
+| W4 | The picture test: held-out questions H03 (boomerang), H04 (spiders), H06 (traffic), run 5-6 December 2026 | 18 runs (3 setups x 3 questions x 2 trials), plan written before the first run | the plugin against Claude Code with a long prompt and with the task alone; `eval/video/` |
+| W5 | The online tools on H03 (boomerang): Fliki, Pictory, HeyGen, free plans, run by hand on 6 December 2026 | 3 films (HeyGen's at 40 s after its free limit stopped a 60 s run) | baseline 1, the strongest existing tools; `eval/video/tools/NOTES.md` |
 
 `eval/heldout-questions.md` lists twelve questions; H07-H12 were never run. T1-T6 in `eval/answer-key.md` are an
 earlier task set built from existing films; it was not used for any result.
@@ -147,6 +150,17 @@ ElevenLabs credits; `_observed` columns are what the API returned, `_estimate` c
 - **Rendering the other 102 films** needs the studio's film folders, which are not published.
 - **The Instagram figures** come from one read on 2026-11-17; a later re-read on 2026-12-03 failed on account
   permissions, so they cannot be refreshed from here.
+
+- **The picture test (W4).** `python3 -I eval/video/analyze_video.py` re-makes `eval/video/RESULTS.md` from the
+  committed run table, key and model scores; `eval/video/make_compare.py` re-makes `compare.html`; and
+  `uv run --no-project --with pillow python -I scripts/picture_test_figures.py` re-draws Figures 7-10 and 13 of the
+  blog from the committed contact sheets. Re-running the 18 sessions needs the `claude` CLI and about $112 of usage
+  (API-equivalent); `eval/video/run_video.py` holds the exact settings, and every session's stream and the code it
+  wrote are in `eval/video/runs/`. The full-size films (3.3 GB) are not committed; the contact sheets and the small
+  side-by-side videos in `blog/media/` are.
+- **The online tools (W5)** were run by hand in a browser on free plans; their exports are kept out of the
+  repository because they are built from the vendors' stock and voices. Their stills and the prompt are in
+  `eval/video/tools/`, and `eval/video/score_tools.py` re-runs the model judge on them.
 
 ## 5. A limit of the reproduction check
 

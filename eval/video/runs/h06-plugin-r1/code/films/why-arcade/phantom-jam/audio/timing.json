@@ -1,0 +1,453 @@
+{
+ "source": "beatsheet",
+ "synthetic": false,
+ "note": "Timing from the short's beat sheet (reading time snapped to the music grid); the narrator's lines (if any) are in `voice`.",
+ "title": "why do jams come from nowhere?",
+ "bpm": 120,
+ "duration": 57.5,
+ "beats": {
+  "b1": 0,
+  "b2": 3.5,
+  "b3": 7,
+  "b4": 11,
+  "b5": 14.5,
+  "b6": 18.5,
+  "b7": 22.5,
+  "b8": 26.5,
+  "b9": 30.5,
+  "b10": 35.5,
+  "b11": 40.5,
+  "b12": 45.5,
+  "b13": 50.5,
+  "b14": 55.5
+ },
+ "words": [
+  {
+   "w": "why",
+   "start": 0.1,
+   "end": 0.17,
+   "chunk": "b1"
+  },
+  {
+   "w": "do",
+   "start": 0.17,
+   "end": 0.24,
+   "chunk": "b1"
+  },
+  {
+   "w": "jams",
+   "start": 0.24,
+   "end": 0.31,
+   "chunk": "b1"
+  },
+  {
+   "w": "come",
+   "start": 0.31,
+   "end": 0.38,
+   "chunk": "b1"
+  },
+  {
+   "w": "from",
+   "start": 0.38,
+   "end": 0.45,
+   "chunk": "b1"
+  },
+  {
+   "w": "nowhere?",
+   "start": 0.45,
+   "end": 0.52,
+   "chunk": "b1"
+  },
+  {
+   "w": "no",
+   "start": 3.6,
+   "end": 3.67,
+   "chunk": "b2"
+  },
+  {
+   "w": "crash.",
+   "start": 3.67,
+   "end": 3.74,
+   "chunk": "b2"
+  },
+  {
+   "w": "no",
+   "start": 3.74,
+   "end": 3.81,
+   "chunk": "b2"
+  },
+  {
+   "w": "roadworks.",
+   "start": 3.81,
+   "end": 3.88,
+   "chunk": "b2"
+  },
+  {
+   "w": "it's",
+   "start": 7.1,
+   "end": 7.17,
+   "chunk": "b3"
+  },
+  {
+   "w": "a",
+   "start": 7.17,
+   "end": 7.24,
+   "chunk": "b3"
+  },
+  {
+   "w": "circle.",
+   "start": 7.24,
+   "end": 7.31,
+   "chunk": "b3"
+  },
+  {
+   "w": "nothing",
+   "start": 7.31,
+   "end": 7.38,
+   "chunk": "b3"
+  },
+  {
+   "w": "in",
+   "start": 7.38,
+   "end": 7.45,
+   "chunk": "b3"
+  },
+  {
+   "w": "it.",
+   "start": 7.45,
+   "end": 7.52,
+   "chunk": "b3"
+  },
+  {
+   "w": "tested",
+   "start": 11.1,
+   "end": 11.17,
+   "chunk": "b4"
+  },
+  {
+   "w": "for",
+   "start": 11.17,
+   "end": 11.24,
+   "chunk": "b4"
+  },
+  {
+   "w": "real:",
+   "start": 11.24,
+   "end": 11.31,
+   "chunk": "b4"
+  },
+  {
+   "w": "japan,",
+   "start": 11.31,
+   "end": 11.38,
+   "chunk": "b4"
+  },
+  {
+   "w": "2008",
+   "start": 11.38,
+   "end": 11.45,
+   "chunk": "b4"
+  },
+  {
+   "w": "same",
+   "start": 14.6,
+   "end": 14.67,
+   "chunk": "b5"
+  },
+  {
+   "w": "speed.",
+   "start": 14.67,
+   "end": 14.74,
+   "chunk": "b5"
+  },
+  {
+   "w": "same",
+   "start": 14.74,
+   "end": 14.81,
+   "chunk": "b5"
+  },
+  {
+   "w": "gaps.",
+   "start": 14.81,
+   "end": 14.88,
+   "chunk": "b5"
+  },
+  {
+   "w": "one",
+   "start": 18.6,
+   "end": 18.67,
+   "chunk": "b6"
+  },
+  {
+   "w": "driver",
+   "start": 18.67,
+   "end": 18.74,
+   "chunk": "b6"
+  },
+  {
+   "w": "brakes",
+   "start": 18.74,
+   "end": 18.81,
+   "chunk": "b6"
+  },
+  {
+   "w": "a",
+   "start": 18.81,
+   "end": 18.88,
+   "chunk": "b6"
+  },
+  {
+   "w": "little",
+   "start": 18.88,
+   "end": 18.95,
+   "chunk": "b6"
+  },
+  {
+   "w": "the",
+   "start": 22.6,
+   "end": 22.67,
+   "chunk": "b7"
+  },
+  {
+   "w": "next",
+   "start": 22.67,
+   "end": 22.74,
+   "chunk": "b7"
+  },
+  {
+   "w": "brakes",
+   "start": 22.74,
+   "end": 22.81,
+   "chunk": "b7"
+  },
+  {
+   "w": "a",
+   "start": 22.81,
+   "end": 22.88,
+   "chunk": "b7"
+  },
+  {
+   "w": "bit",
+   "start": 22.88,
+   "end": 22.95,
+   "chunk": "b7"
+  },
+  {
+   "w": "more",
+   "start": 22.95,
+   "end": 23.02,
+   "chunk": "b7"
+  },
+  {
+   "w": "then",
+   "start": 26.6,
+   "end": 26.67,
+   "chunk": "b8"
+  },
+  {
+   "w": "it",
+   "start": 26.67,
+   "end": 26.74,
+   "chunk": "b8"
+  },
+  {
+   "w": "comes",
+   "start": 26.74,
+   "end": 26.81,
+   "chunk": "b8"
+  },
+  {
+   "w": "back",
+   "start": 26.81,
+   "end": 26.88,
+   "chunk": "b8"
+  },
+  {
+   "w": "for",
+   "start": 26.88,
+   "end": 26.95,
+   "chunk": "b8"
+  },
+  {
+   "w": "you",
+   "start": 26.95,
+   "end": 27.02,
+   "chunk": "b8"
+  },
+  {
+   "w": "the",
+   "start": 30.6,
+   "end": 30.67,
+   "chunk": "b9"
+  },
+  {
+   "w": "jam",
+   "start": 30.67,
+   "end": 30.74,
+   "chunk": "b9"
+  },
+  {
+   "w": "rolls",
+   "start": 30.74,
+   "end": 30.81,
+   "chunk": "b9"
+  },
+  {
+   "w": "backward",
+   "start": 30.81,
+   "end": 30.88,
+   "chunk": "b9"
+  },
+  {
+   "w": "22",
+   "start": 35.6,
+   "end": 35.67,
+   "chunk": "b10"
+  },
+  {
+   "w": "cars,",
+   "start": 35.67,
+   "end": 35.74,
+   "chunk": "b10"
+  },
+  {
+   "w": "a",
+   "start": 35.74,
+   "end": 35.81,
+   "chunk": "b10"
+  },
+  {
+   "w": "230",
+   "start": 35.81,
+   "end": 35.88,
+   "chunk": "b10"
+  },
+  {
+   "w": "m",
+   "start": 35.88,
+   "end": 35.95,
+   "chunk": "b10"
+  },
+  {
+   "w": "ring,",
+   "start": 35.95,
+   "end": 36.02,
+   "chunk": "b10"
+  },
+  {
+   "w": "nothing",
+   "start": 36.02,
+   "end": 36.09,
+   "chunk": "b10"
+  },
+  {
+   "w": "else",
+   "start": 36.09,
+   "end": 36.16,
+   "chunk": "b10"
+  },
+  {
+   "w": "highways",
+   "start": 40.6,
+   "end": 40.67,
+   "chunk": "b11"
+  },
+  {
+   "w": "make",
+   "start": 40.67,
+   "end": 40.74,
+   "chunk": "b11"
+  },
+  {
+   "w": "the",
+   "start": 40.74,
+   "end": 40.81,
+   "chunk": "b11"
+  },
+  {
+   "w": "same",
+   "start": 40.81,
+   "end": 40.88,
+   "chunk": "b11"
+  },
+  {
+   "w": "wave",
+   "start": 40.88,
+   "end": 40.95,
+   "chunk": "b11"
+  },
+  {
+   "w": "packed",
+   "start": 45.6,
+   "end": 45.67,
+   "chunk": "b12"
+  },
+  {
+   "w": "tight,",
+   "start": 45.67,
+   "end": 45.74,
+   "chunk": "b12"
+  },
+  {
+   "w": "every",
+   "start": 45.74,
+   "end": 45.81,
+   "chunk": "b12"
+  },
+  {
+   "w": "brake",
+   "start": 45.81,
+   "end": 45.88,
+   "chunk": "b12"
+  },
+  {
+   "w": "grows",
+   "start": 45.88,
+   "end": 45.95,
+   "chunk": "b12"
+  },
+  {
+   "w": "a",
+   "start": 50.6,
+   "end": 50.67,
+   "chunk": "b13"
+  },
+  {
+   "w": "jam",
+   "start": 50.67,
+   "end": 50.74,
+   "chunk": "b13"
+  },
+  {
+   "w": "is",
+   "start": 50.74,
+   "end": 50.81,
+   "chunk": "b13"
+  },
+  {
+   "w": "a",
+   "start": 50.81,
+   "end": 50.88,
+   "chunk": "b13"
+  },
+  {
+   "w": "wave",
+   "start": 50.88,
+   "end": 50.95,
+   "chunk": "b13"
+  },
+  {
+   "w": "of",
+   "start": 50.95,
+   "end": 51.02,
+   "chunk": "b13"
+  },
+  {
+   "w": "brakes",
+   "start": 51.02,
+   "end": 51.09,
+   "chunk": "b13"
+  }
+ ],
+ "voice": []
+}

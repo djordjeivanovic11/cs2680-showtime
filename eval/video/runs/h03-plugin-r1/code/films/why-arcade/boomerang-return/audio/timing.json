@@ -1,0 +1,523 @@
+{
+ "source": "beatsheet",
+ "synthetic": false,
+ "note": "Timing from the short's beat sheet (reading time snapped to the music grid); the narrator's lines (if any) are in `voice`.",
+ "title": "why does a boomerang come back?",
+ "bpm": 120,
+ "duration": 59.5,
+ "beats": {
+  "b1": 0,
+  "b2": 4,
+  "b3": 7,
+  "b4": 9.5,
+  "b5": 13,
+  "b6": 16,
+  "b7": 19,
+  "b8": 22.5,
+  "b9": 25.5,
+  "b10": 28,
+  "b11": 31.5,
+  "b12": 35.5,
+  "b13": 38,
+  "b14": 42,
+  "b15": 47,
+  "b16": 50,
+  "b17": 53.5,
+  "b18": 57.5
+ },
+ "words": [
+  {
+   "w": "why",
+   "start": 0.1,
+   "end": 0.17,
+   "chunk": "b1"
+  },
+  {
+   "w": "does",
+   "start": 0.17,
+   "end": 0.24,
+   "chunk": "b1"
+  },
+  {
+   "w": "a",
+   "start": 0.24,
+   "end": 0.31,
+   "chunk": "b1"
+  },
+  {
+   "w": "boomerang",
+   "start": 0.31,
+   "end": 0.38,
+   "chunk": "b1"
+  },
+  {
+   "w": "come",
+   "start": 0.38,
+   "end": 0.45,
+   "chunk": "b1"
+  },
+  {
+   "w": "back?",
+   "start": 0.45,
+   "end": 0.52,
+   "chunk": "b1"
+  },
+  {
+   "w": "you",
+   "start": 4.1,
+   "end": 4.17,
+   "chunk": "b2"
+  },
+  {
+   "w": "throw",
+   "start": 4.17,
+   "end": 4.24,
+   "chunk": "b2"
+  },
+  {
+   "w": "it",
+   "start": 4.24,
+   "end": 4.31,
+   "chunk": "b2"
+  },
+  {
+   "w": "away.",
+   "start": 4.31,
+   "end": 4.38,
+   "chunk": "b2"
+  },
+  {
+   "w": "is",
+   "start": 7.1,
+   "end": 7.17,
+   "chunk": "b3"
+  },
+  {
+   "w": "it",
+   "start": 7.17,
+   "end": 7.24,
+   "chunk": "b3"
+  },
+  {
+   "w": "the",
+   "start": 7.24,
+   "end": 7.31,
+   "chunk": "b3"
+  },
+  {
+   "w": "bend?",
+   "start": 7.31,
+   "end": 7.38,
+   "chunk": "b3"
+  },
+  {
+   "w": "a",
+   "start": 9.6,
+   "end": 9.67,
+   "chunk": "b4"
+  },
+  {
+   "w": "cross",
+   "start": 9.67,
+   "end": 9.74,
+   "chunk": "b4"
+  },
+  {
+   "w": "comes",
+   "start": 9.74,
+   "end": 9.81,
+   "chunk": "b4"
+  },
+  {
+   "w": "back",
+   "start": 9.81,
+   "end": 9.88,
+   "chunk": "b4"
+  },
+  {
+   "w": "too.",
+   "start": 9.88,
+   "end": 9.95,
+   "chunk": "b4"
+  },
+  {
+   "w": "each",
+   "start": 13.1,
+   "end": 13.17,
+   "chunk": "b5"
+  },
+  {
+   "w": "arm",
+   "start": 13.17,
+   "end": 13.24,
+   "chunk": "b5"
+  },
+  {
+   "w": "is",
+   "start": 13.24,
+   "end": 13.31,
+   "chunk": "b5"
+  },
+  {
+   "w": "a",
+   "start": 13.31,
+   "end": 13.38,
+   "chunk": "b5"
+  },
+  {
+   "w": "wing",
+   "start": 13.38,
+   "end": 13.45,
+   "chunk": "b5"
+  },
+  {
+   "w": "thrown",
+   "start": 16.1,
+   "end": 16.17,
+   "chunk": "b6"
+  },
+  {
+   "w": "upright,",
+   "start": 16.17,
+   "end": 16.24,
+   "chunk": "b6"
+  },
+  {
+   "w": "spinning",
+   "start": 16.24,
+   "end": 16.31,
+   "chunk": "b6"
+  },
+  {
+   "w": "the",
+   "start": 19.1,
+   "end": 19.17,
+   "chunk": "b7"
+  },
+  {
+   "w": "top",
+   "start": 19.17,
+   "end": 19.24,
+   "chunk": "b7"
+  },
+  {
+   "w": "tip",
+   "start": 19.24,
+   "end": 19.31,
+   "chunk": "b7"
+  },
+  {
+   "w": "meets",
+   "start": 19.31,
+   "end": 19.38,
+   "chunk": "b7"
+  },
+  {
+   "w": "faster",
+   "start": 19.38,
+   "end": 19.45,
+   "chunk": "b7"
+  },
+  {
+   "w": "air",
+   "start": 19.45,
+   "end": 19.52,
+   "chunk": "b7"
+  },
+  {
+   "w": "faster",
+   "start": 22.6,
+   "end": 22.67,
+   "chunk": "b8"
+  },
+  {
+   "w": "air,",
+   "start": 22.67,
+   "end": 22.74,
+   "chunk": "b8"
+  },
+  {
+   "w": "more",
+   "start": 22.74,
+   "end": 22.81,
+   "chunk": "b8"
+  },
+  {
+   "w": "lift",
+   "start": 22.81,
+   "end": 22.88,
+   "chunk": "b8"
+  },
+  {
+   "w": "that",
+   "start": 25.6,
+   "end": 25.67,
+   "chunk": "b9"
+  },
+  {
+   "w": "should",
+   "start": 25.67,
+   "end": 25.74,
+   "chunk": "b9"
+  },
+  {
+   "w": "tip",
+   "start": 25.74,
+   "end": 25.81,
+   "chunk": "b9"
+  },
+  {
+   "w": "it",
+   "start": 25.81,
+   "end": 25.88,
+   "chunk": "b9"
+  },
+  {
+   "w": "over",
+   "start": 25.88,
+   "end": 25.95,
+   "chunk": "b9"
+  },
+  {
+   "w": "spinning",
+   "start": 28.1,
+   "end": 28.17,
+   "chunk": "b10"
+  },
+  {
+   "w": "things",
+   "start": 28.17,
+   "end": 28.24,
+   "chunk": "b10"
+  },
+  {
+   "w": "turn",
+   "start": 28.24,
+   "end": 28.31,
+   "chunk": "b10"
+  },
+  {
+   "w": "instead",
+   "start": 28.31,
+   "end": 28.38,
+   "chunk": "b10"
+  },
+  {
+   "w": "so",
+   "start": 31.6,
+   "end": 31.67,
+   "chunk": "b11"
+  },
+  {
+   "w": "it",
+   "start": 31.67,
+   "end": 31.74,
+   "chunk": "b11"
+  },
+  {
+   "w": "steers",
+   "start": 31.74,
+   "end": 31.81,
+   "chunk": "b11"
+  },
+  {
+   "w": "in",
+   "start": 31.81,
+   "end": 31.88,
+   "chunk": "b11"
+  },
+  {
+   "w": "a",
+   "start": 31.88,
+   "end": 31.95,
+   "chunk": "b11"
+  },
+  {
+   "w": "circle",
+   "start": 31.95,
+   "end": 32.02,
+   "chunk": "b11"
+  },
+  {
+   "w": "throw",
+   "start": 35.6,
+   "end": 35.67,
+   "chunk": "b12"
+  },
+  {
+   "w": "it",
+   "start": 35.67,
+   "end": 35.74,
+   "chunk": "b12"
+  },
+  {
+   "w": "harder?",
+   "start": 35.74,
+   "end": 35.81,
+   "chunk": "b12"
+  },
+  {
+   "w": "same",
+   "start": 38.1,
+   "end": 38.17,
+   "chunk": "b13"
+  },
+  {
+   "w": "circle.",
+   "start": 38.17,
+   "end": 38.24,
+   "chunk": "b13"
+  },
+  {
+   "w": "the",
+   "start": 38.24,
+   "end": 38.31,
+   "chunk": "b13"
+  },
+  {
+   "w": "boomerang",
+   "start": 38.31,
+   "end": 38.38,
+   "chunk": "b13"
+  },
+  {
+   "w": "sets",
+   "start": 38.38,
+   "end": 38.45,
+   "chunk": "b13"
+  },
+  {
+   "w": "it",
+   "start": 38.45,
+   "end": 38.52,
+   "chunk": "b13"
+  },
+  {
+   "w": "record:",
+   "start": 42.1,
+   "end": 42.17,
+   "chunk": "b14"
+  },
+  {
+   "w": "238",
+   "start": 42.17,
+   "end": 42.24,
+   "chunk": "b14"
+  },
+  {
+   "w": "m",
+   "start": 42.24,
+   "end": 42.31,
+   "chunk": "b14"
+  },
+  {
+   "w": "out",
+   "start": 42.31,
+   "end": 42.38,
+   "chunk": "b14"
+  },
+  {
+   "w": "and",
+   "start": 42.38,
+   "end": 42.45,
+   "chunk": "b14"
+  },
+  {
+   "w": "back",
+   "start": 42.45,
+   "end": 42.52,
+   "chunk": "b14"
+  },
+  {
+   "w": "manuel",
+   "start": 47.1,
+   "end": 47.17,
+   "chunk": "b15"
+  },
+  {
+   "w": "schütz,",
+   "start": 47.17,
+   "end": 47.24,
+   "chunk": "b15"
+  },
+  {
+   "w": "1999",
+   "start": 47.24,
+   "end": 47.31,
+   "chunk": "b15"
+  },
+  {
+   "w": "more",
+   "start": 50.1,
+   "end": 50.17,
+   "chunk": "b16"
+  },
+  {
+   "w": "than",
+   "start": 50.17,
+   "end": 50.24,
+   "chunk": "b16"
+  },
+  {
+   "w": "2",
+   "start": 50.24,
+   "end": 50.31,
+   "chunk": "b16"
+  },
+  {
+   "w": "football",
+   "start": 50.31,
+   "end": 50.38,
+   "chunk": "b16"
+  },
+  {
+   "w": "pitches",
+   "start": 50.38,
+   "end": 50.45,
+   "chunk": "b16"
+  },
+  {
+   "w": "lopsided",
+   "start": 53.6,
+   "end": 53.67,
+   "chunk": "b17"
+  },
+  {
+   "w": "lift",
+   "start": 53.67,
+   "end": 53.74,
+   "chunk": "b17"
+  },
+  {
+   "w": "+",
+   "start": 53.74,
+   "end": 53.81,
+   "chunk": "b17"
+  },
+  {
+   "w": "spin",
+   "start": 53.81,
+   "end": 53.88,
+   "chunk": "b17"
+  },
+  {
+   "w": "=",
+   "start": 53.88,
+   "end": 53.95,
+   "chunk": "b17"
+  },
+  {
+   "w": "a",
+   "start": 53.95,
+   "end": 54.02,
+   "chunk": "b17"
+  },
+  {
+   "w": "circle",
+   "start": 54.02,
+   "end": 54.09,
+   "chunk": "b17"
+  }
+ ],
+ "voice": []
+}

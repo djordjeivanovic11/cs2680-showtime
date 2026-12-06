@@ -1,0 +1,3 @@
+#!/bin/sh
+# render stills in parallel: ./rs.sh beat:frac ...
+printf '%s\n' "$@" | xargs -P 10 -I{} node still.js {} 2>&1 | grep -v '^$'

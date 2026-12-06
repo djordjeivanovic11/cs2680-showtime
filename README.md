@@ -41,8 +41,8 @@ This repository is the final project for CS2680 Modern AI Systems (Harvard, Fall
 with the plugin, without it but with a long prompt spelling out its method, and with the task alone. All 18 films
 came out at spec. A model rating stills one film at a time scored the setups about the same (would post: 2.67, 2.83,
 2.67 of 5). Side by side it ranked the plugin's films last as rendered (mean rank 2.83), naming the dark strip the
-plugin draws under the platforms' caption area, and first once that strip was cut from every film (1.58). The owner's
-blind ratings are still to come. Details: [`eval/video/RESULTS.md`](eval/video/RESULTS.md) and [`eval/video/README.md`](eval/video/README.md).
+plugin draws under the platforms' caption area, and first once that strip was cut from every film (1.58). Watching them side by side (setups known), the plugin's films have the best light and colour, the long
+prompt comes close, the short prompt is much weaker. Details: [`eval/video/RESULTS.md`](eval/video/RESULTS.md) and [`eval/video/README.md`](eval/video/README.md).
 
 **Script test.** On six held-out questions, 90 runs (5 setups x 6 questions x 3 trials, `claude-opus-5-5`), Showtime's
 skills, hooks and checks did **not** produce fewer wrong numbers than plain Claude Code. Numeric errors per

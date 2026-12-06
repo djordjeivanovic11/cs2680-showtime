@@ -65,4 +65,36 @@ stream, the film and stills, copied from `~/cs2680-video/` after the runs), `rat
   films from their contact sheets, two orders each; and a second version with every film's bottom 360 px removed,
   because every plugin judgement named the dark strip the plugin's brand layer draws there (`shortbrand.js`,
   `fade`), under the platforms' caption area.
-- My blind ratings: `ratings/README.md`. Results: `RESULTS.md`.
+- Results: `RESULTS.md`. Every film side by side: `compare.html` (open it from a clone; it plays the small copies in
+  `blog/media/`).
+
+## Timeline (from `runs.csv`)
+
+- 5 December, before the runs: this plan, the prompts and the predictions.
+- 5 December 22:32 to 6 December 02:42: the 18 runs, overnight, up to six at a time, in the shuffled order of
+  `run_log.txt` and `run_log_r2.txt`. Each row of `runs.csv` has its start time, minutes, cost and turns.
+- 6 December, after the runs: `make_blind.py` gave each film a random id and a contact sheet; `score_model.py` and
+  `rank_model.py` rated them; `analyze_video.py` wrote `RESULTS.md`.
+
+## How the films were scored
+
+1. **Spec check** (`run_video.py`): `ffprobe` on each `film.mp4` for size, frame rate and length.
+2. **Model rater, one film at a time** (`score_model.py`): a fresh `claude -p` session (Opus 5.5, read-only, no
+   plugins, no setup name) reads the film's contact sheet (eight stills, 5% to 93% of the film) and three larger
+   frames, and scores 1-5: looks like lit 3D pixel art, shapes and anatomy, explains the question, would post.
+   The prompt is in the script. Output: `ratings/model_scores.csv`.
+3. **Model judge, side by side** (`rank_model.py`, exploratory, added after step 2): the three films of one question
+   and repeat, labelled A, B, C in a shuffled order, ranked best to worst with each film's visible defects; every group
+   judged twice, the second time rotated. Then again with every film's bottom 360 px cut (`--crop`).
+   Output: `ratings/model_ranks.csv`, `ratings/model_ranks_crop.csv`.
+4. **My own view**: I watched all 18 films side by side (`compare.html`) with the setups known, so it is not blind.
+   The empty blind sheet is `ratings/sheet.csv`.
+
+## Files
+
+- `prompts/task.txt` (the task, all setups), `prompts/method.txt` (the long prompt's 691 words of method).
+- `runs/<run>/prompt.txt`: the exact prompt each run got. `runs/<run>/cli.jsonl.gz`: its whole session (images and
+  long tool outputs trimmed by `collect_runs.py`). `runs/<run>/code/`: the files the session wrote (programs, ledger,
+  beat sheet; for plugin runs the film folder), without installed packages, renders or frames.
+- `ratings/key.csv`: which random id is which run and setup (kept private until the ratings were done).
+- `ratings/sheets/`: the contact sheets the model saw. The full-size films (3.3 GB) are not in the repo.

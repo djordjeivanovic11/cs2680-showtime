@@ -353,7 +353,7 @@ posted.[^ig] This shows what the tool does at volume and what it costs.
 **The picture test.** The product is a Claude Code plugin, so the comparison that matters is Claude Code with it
 against Claude Code without it, on the same film. Three new questions, three setups (the plugin; a plain session;
 a plain session given a long prompt that spells out the plugin's whole method), two runs each, and the 18 finished
-films rated blind by a fresh Claude session, one at a time and side by side. My own blind ratings follow.[^vid]
+films rated blind by a fresh Claude session, one at a time and side by side, and then watched by me side by side.[^vid]
 
 **The script test.** Ninety sessions on six new questions, from the full setup down to plain Claude Code in an empty
 folder, with every claim in every script fact-checked blind by a fresh Claude session.[^abl]
@@ -400,6 +400,9 @@ picture test asked for pictures only, so none of the films has sound.
 
 <video src="media/picture_test_traffic.mp4" poster="media/picture_test_traffic.jpg" controls muted loop playsinline width="100%"></video>
 
+The second repeat's films are in `blog/media/` (`*_r2.mp4`), and `eval/video/compare.html` shows all six groups with
+each film's scores, ranks and the judge's notes.
+
 | Per setup | Plugin | Long prompt | Short prompt |
 |---|---|---|---|
 | Films at spec (1080x1920, 60 fps, 45-75 s) | 6 of 6 | 6 of 6 | 6 of 6 |
@@ -411,7 +414,7 @@ picture test asked for pictures only, so none of the films has sound.
 | Model rater, 1-5: would post as it is | 2.67 | 2.83 | 2.67 |
 | Side by side, as rendered: mean rank (1 = best) | 2.83 | 1.42 | 1.75 |
 | Side by side, bottom strip cut from every film: mean rank | 1.58 | 2.17 | 2.25 |
-| My blind ratings (with motion) | pending | pending | pending |
+| My view, watching the films (setups known) | best light and colour | close behind | weakest by a wide margin |
 
 *Table 2. The picture test, 18 runs. Model rater: a fresh Claude session shown each film's stills alone, without
 the setup's name. Side by side: the three films of one question and repeat shown together, shuffled, judged twice.
@@ -463,6 +466,15 @@ short and long setups never touched. On pictures alone, as a model rated them fr
 method in a long prompt draws about as well as it does with the plugin. The test also
 showed me one fix to make: the strip should fade instead of ending in a hard edge. My own blind ratings, the measure I
 wrote down before the runs, go in the last row of Table 2.
+
+**What I saw.** I watched all 18 films side by side, knowing which setup made each, so this is my judgement, not a
+blind score. The plugin's films have the best lighting and colour: a warm key light, a rim on every edge, glow and
+one dominant hue, the same in every film. The long-prompt films come close, and that is expected: the long prompt
+is the plugin's method written out, 691 words I could only write because I had built the plugin. Someone without it
+would have to work out how to describe that look themselves, so the long prompt is the best case for going without the
+plugin, not the usual case. The short-prompt films, what you get from the task alone, look much lower in quality to
+me: flatter light, cruder shapes, and the cut-off captions. The model rater, working from stills, didn't separate
+the short prompt on the look (3.83, the same as the long prompt); that is one reason I trust the motion more.
 
 ### What does a film cost?
 
@@ -602,8 +614,8 @@ before.[^follow]
 
 ## Limitations
 
-- **The picture test is rated by a model so far, from stills.** My own blind ratings, which see the motion, are
-  pending, and even with random ids I know the plugin's look. The side-by-side ranking and the version with the
+- **The picture test's ratings are a model's, from stills, and mine, not blind.** I watched the films knowing the
+  setups, and I would know the plugin's look even with random ids. The side-by-side ranking and the version with the
   bottom strip cut were added after the first scores came back.
 - **Small samples.** The picture test has three questions with two runs each; the script test six. Differences in
   wrong numbers were too small to separate setups.
@@ -747,8 +759,10 @@ code drew the same frame, byte for byte, in all 100 sampled pairs on one machine
 
 The plugin's value is that whole pipeline, the same channel-ready film every time. Against Claude Code with a good
 prompt, the tests so far don't show a better picture or more accurate script on their own, as a model judged them
-(see Results). The next things to find out are how my own blind ratings rank the 18 films, and whether people grade
-the scripts the way the model did.
+(see Results). Watching the films, I would use the plugin: its light and colour are the best of the three, the only
+setup that comes close is a prompt that copies its method, and the task alone gives much weaker films. The next
+things to find out are whether viewers who don't know the setups agree, and whether people grade the scripts the way
+the model did.
 
 <img src="figures/qr-whyarcade.png" alt="QR code that opens https://whyarcade.com" width="160">
 

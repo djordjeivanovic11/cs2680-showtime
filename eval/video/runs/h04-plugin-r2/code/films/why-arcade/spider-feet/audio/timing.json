@@ -1,0 +1,503 @@
+{
+ "source": "beatsheet",
+ "synthetic": false,
+ "note": "Timing from the short's beat sheet (reading time snapped to the music grid); the narrator's lines (if any) are in `voice`.",
+ "title": "why don't spiders stick to their webs?",
+ "bpm": 120,
+ "duration": 58,
+ "beats": {
+  "b1": 0,
+  "b2": 4,
+  "b3": 7,
+  "b4": 10.5,
+  "b5": 14,
+  "b6": 18,
+  "b7": 21,
+  "b8": 25,
+  "b9": 28.5,
+  "b10": 32,
+  "b11": 35.5,
+  "b12": 39,
+  "b13": 43.5,
+  "b14": 47.5,
+  "b15": 52,
+  "b16": 56.5
+ },
+ "words": [
+  {
+   "w": "why",
+   "start": 0.1,
+   "end": 0.17,
+   "chunk": "b1"
+  },
+  {
+   "w": "don't",
+   "start": 0.17,
+   "end": 0.24,
+   "chunk": "b1"
+  },
+  {
+   "w": "spiders",
+   "start": 0.24,
+   "end": 0.31,
+   "chunk": "b1"
+  },
+  {
+   "w": "stick",
+   "start": 0.31,
+   "end": 0.38,
+   "chunk": "b1"
+  },
+  {
+   "w": "to",
+   "start": 0.38,
+   "end": 0.45,
+   "chunk": "b1"
+  },
+  {
+   "w": "webs?",
+   "start": 0.45,
+   "end": 0.52,
+   "chunk": "b1"
+  },
+  {
+   "w": "a",
+   "start": 4.1,
+   "end": 4.17,
+   "chunk": "b2"
+  },
+  {
+   "w": "fly",
+   "start": 4.17,
+   "end": 4.24,
+   "chunk": "b2"
+  },
+  {
+   "w": "sticks.",
+   "start": 4.24,
+   "end": 4.31,
+   "chunk": "b2"
+  },
+  {
+   "w": "she",
+   "start": 4.31,
+   "end": 4.38,
+   "chunk": "b2"
+  },
+  {
+   "w": "doesn't.",
+   "start": 4.38,
+   "end": 4.45,
+   "chunk": "b2"
+  },
+  {
+   "w": "the",
+   "start": 7.1,
+   "end": 7.17,
+   "chunk": "b3"
+  },
+  {
+   "w": "spiral",
+   "start": 7.17,
+   "end": 7.24,
+   "chunk": "b3"
+  },
+  {
+   "w": "is",
+   "start": 7.24,
+   "end": 7.31,
+   "chunk": "b3"
+  },
+  {
+   "w": "beaded",
+   "start": 7.31,
+   "end": 7.38,
+   "chunk": "b3"
+  },
+  {
+   "w": "with",
+   "start": 7.38,
+   "end": 7.45,
+   "chunk": "b3"
+  },
+  {
+   "w": "glue",
+   "start": 7.45,
+   "end": 7.52,
+   "chunk": "b3"
+  },
+  {
+   "w": "usual",
+   "start": 10.6,
+   "end": 10.67,
+   "chunk": "b4"
+  },
+  {
+   "w": "answer:",
+   "start": 10.67,
+   "end": 10.74,
+   "chunk": "b4"
+  },
+  {
+   "w": "she",
+   "start": 10.74,
+   "end": 10.81,
+   "chunk": "b4"
+  },
+  {
+   "w": "walks",
+   "start": 10.81,
+   "end": 10.88,
+   "chunk": "b4"
+  },
+  {
+   "w": "dry",
+   "start": 10.88,
+   "end": 10.95,
+   "chunk": "b4"
+  },
+  {
+   "w": "lines",
+   "start": 10.95,
+   "end": 11.02,
+   "chunk": "b4"
+  },
+  {
+   "w": "but",
+   "start": 14.1,
+   "end": 14.17,
+   "chunk": "b5"
+  },
+  {
+   "w": "her",
+   "start": 14.17,
+   "end": 14.24,
+   "chunk": "b5"
+  },
+  {
+   "w": "back",
+   "start": 14.24,
+   "end": 14.31,
+   "chunk": "b5"
+  },
+  {
+   "w": "leg",
+   "start": 14.31,
+   "end": 14.38,
+   "chunk": "b5"
+  },
+  {
+   "w": "pushes",
+   "start": 14.38,
+   "end": 14.45,
+   "chunk": "b5"
+  },
+  {
+   "w": "the",
+   "start": 14.45,
+   "end": 14.52,
+   "chunk": "b5"
+  },
+  {
+   "w": "glue",
+   "start": 14.52,
+   "end": 14.59,
+   "chunk": "b5"
+  },
+  {
+   "w": "every",
+   "start": 18.1,
+   "end": 18.17,
+   "chunk": "b6"
+  },
+  {
+   "w": "spoke.",
+   "start": 18.17,
+   "end": 18.24,
+   "chunk": "b6"
+  },
+  {
+   "w": "every",
+   "start": 18.24,
+   "end": 18.31,
+   "chunk": "b6"
+  },
+  {
+   "w": "lap.",
+   "start": 18.31,
+   "end": 18.38,
+   "chunk": "b6"
+  },
+  {
+   "w": "so",
+   "start": 21.1,
+   "end": 21.17,
+   "chunk": "b7"
+  },
+  {
+   "w": "look",
+   "start": 21.17,
+   "end": 21.24,
+   "chunk": "b7"
+  },
+  {
+   "w": "at",
+   "start": 21.24,
+   "end": 21.31,
+   "chunk": "b7"
+  },
+  {
+   "w": "her",
+   "start": 21.31,
+   "end": 21.38,
+   "chunk": "b7"
+  },
+  {
+   "w": "foot",
+   "start": 21.38,
+   "end": 21.45,
+   "chunk": "b7"
+  },
+  {
+   "w": "only",
+   "start": 25.1,
+   "end": 25.17,
+   "chunk": "b8"
+  },
+  {
+   "w": "hair",
+   "start": 25.17,
+   "end": 25.24,
+   "chunk": "b8"
+  },
+  {
+   "w": "tips",
+   "start": 25.24,
+   "end": 25.31,
+   "chunk": "b8"
+  },
+  {
+   "w": "touch",
+   "start": 25.31,
+   "end": 25.38,
+   "chunk": "b8"
+  },
+  {
+   "w": "the",
+   "start": 25.38,
+   "end": 25.45,
+   "chunk": "b8"
+  },
+  {
+   "w": "glue",
+   "start": 25.45,
+   "end": 25.52,
+   "chunk": "b8"
+  },
+  {
+   "w": "slow",
+   "start": 28.6,
+   "end": 28.67,
+   "chunk": "b9"
+  },
+  {
+   "w": "push.",
+   "start": 28.67,
+   "end": 28.74,
+   "chunk": "b9"
+  },
+  {
+   "w": "fast",
+   "start": 28.74,
+   "end": 28.81,
+   "chunk": "b9"
+  },
+  {
+   "w": "pull.",
+   "start": 28.81,
+   "end": 28.88,
+   "chunk": "b9"
+  },
+  {
+   "w": "and",
+   "start": 32.1,
+   "end": 32.17,
+   "chunk": "b10"
+  },
+  {
+   "w": "a",
+   "start": 32.17,
+   "end": 32.24,
+   "chunk": "b10"
+  },
+  {
+   "w": "non-stick",
+   "start": 32.24,
+   "end": 32.31,
+   "chunk": "b10"
+  },
+  {
+   "w": "coat",
+   "start": 32.31,
+   "end": 32.38,
+   "chunk": "b10"
+  },
+  {
+   "w": "rinse",
+   "start": 35.6,
+   "end": 35.67,
+   "chunk": "b11"
+  },
+  {
+   "w": "it",
+   "start": 35.67,
+   "end": 35.74,
+   "chunk": "b11"
+  },
+  {
+   "w": "off:",
+   "start": 35.74,
+   "end": 35.81,
+   "chunk": "b11"
+  },
+  {
+   "w": "it",
+   "start": 35.81,
+   "end": 35.88,
+   "chunk": "b11"
+  },
+  {
+   "w": "sticks",
+   "start": 35.88,
+   "end": 35.95,
+   "chunk": "b11"
+  },
+  {
+   "w": "harder",
+   "start": 35.95,
+   "end": 36.02,
+   "chunk": "b11"
+  },
+  {
+   "w": "1,500",
+   "start": 39.1,
+   "end": 39.17,
+   "chunk": "b12"
+  },
+  {
+   "w": "pushes",
+   "start": 39.17,
+   "end": 39.24,
+   "chunk": "b12"
+  },
+  {
+   "w": "per",
+   "start": 39.24,
+   "end": 39.31,
+   "chunk": "b12"
+  },
+  {
+   "w": "leg,",
+   "start": 39.31,
+   "end": 39.38,
+   "chunk": "b12"
+  },
+  {
+   "w": "per",
+   "start": 39.38,
+   "end": 39.45,
+   "chunk": "b12"
+  },
+  {
+   "w": "web",
+   "start": 39.45,
+   "end": 39.52,
+   "chunk": "b12"
+  },
+  {
+   "w": "hairy,",
+   "start": 43.6,
+   "end": 43.67,
+   "chunk": "b13"
+  },
+  {
+   "w": "coated",
+   "start": 43.67,
+   "end": 43.74,
+   "chunk": "b13"
+  },
+  {
+   "w": "feet",
+   "start": 43.74,
+   "end": 43.81,
+   "chunk": "b13"
+  },
+  {
+   "w": "that",
+   "start": 43.81,
+   "end": 43.88,
+   "chunk": "b13"
+  },
+  {
+   "w": "let",
+   "start": 43.88,
+   "end": 43.95,
+   "chunk": "b13"
+  },
+  {
+   "w": "go",
+   "start": 43.95,
+   "end": 44.02,
+   "chunk": "b13"
+  },
+  {
+   "w": "shave",
+   "start": 47.6,
+   "end": 47.67,
+   "chunk": "b14"
+  },
+  {
+   "w": "the",
+   "start": 47.67,
+   "end": 47.74,
+   "chunk": "b14"
+  },
+  {
+   "w": "hairs:",
+   "start": 47.74,
+   "end": 47.81,
+   "chunk": "b14"
+  },
+  {
+   "w": "stuck",
+   "start": 47.81,
+   "end": 47.88,
+   "chunk": "b14"
+  },
+  {
+   "w": "sticky",
+   "start": 52.1,
+   "end": 52.17,
+   "chunk": "b15"
+  },
+  {
+   "w": "web.",
+   "start": 52.17,
+   "end": 52.24,
+   "chunk": "b15"
+  },
+  {
+   "w": "non-stick",
+   "start": 52.24,
+   "end": 52.31,
+   "chunk": "b15"
+  },
+  {
+   "w": "feet.",
+   "start": 52.31,
+   "end": 52.38,
+   "chunk": "b15"
+  }
+ ],
+ "voice": []
+}

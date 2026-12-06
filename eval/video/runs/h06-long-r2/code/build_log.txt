@@ -1,0 +1,42 @@
+frames 3570, chunks 24, to render 24, workers 11
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+Truncating packet of size 8294400 to 8192
+chunk 3 [450-600) done in 256s
+Truncating packet of size 8294400 to 8192
+chunk 4 [600-750) done in 268s
+chunk 2 [300-450) done in 276s
+Truncating packet of size 8294400 to 8192
+chunk 9 [1350-1500) done in 308s
+Truncating packet of size 8294400 to 8192
+chunk 10 [1500-1650) done in 316s
+Truncating packet of size 8294400 to 8192
+chunk 5 [750-900) done in 323s
+chunk 1 [150-300) done in 345s
+Truncating packet of size 8294400 to 8192
+chunk 0 [0-150) done in 351s
+chunk 8 [1200-1350) done in 478s
+Truncating packet of size 8294400 to 8192
+chunk 6 [900-1050) done in 489s
+Truncating packet of size 8294400 to 8192
+chunk 7 [1050-1200) done in 506s
+chunk 13 [1950-2100) done in 235s
+chunk 12 [1800-1950) done in 266s
+chunk 11 [1650-1800) done in 295s
+chunk 17 [2550-2700) done in 213s
+chunk 18 [2700-2850) done in 212s
+chunk 14 [2100-2250) done in 266s
+chunk 22 [3300-3450) done in 83s
+chunk 23 [3450-3570) done in 61s
+chunk 19 [2850-3000) done in 119s
+chunk 20 [3000-3150) done in 111s
+chunk 21 [3150-3300) done in 96s
+chunk 16 [2400-2550) done in 305s
+chunk 15 [2250-2400) done in 396s
+wrote film.mp4 in 715 s

@@ -337,9 +337,9 @@ wasn't logged.
 
 ### Against the online tools
 
-None of the three tools made the film the prompt asked for (Figure 11, Table 4). Fliki and HeyGen came back at
-720x1280, at 30 and 25 frames a second, 40 and 36 seconds long, with a watermark; Pictory's free plan wouldn't download
-its video at all. Every Claude Code run delivered 1080x1920 at 60 frames a second and about a minute. Fliki and HeyGen did add a voice and music.
+The plugin made the film the prompt asked for; none of the three online tools did. Each tool got the same detailed
+prompt, and the prompt set concrete requirements, so the comparison can be checked requirement by requirement
+(Table 4) and by eye (Figure 11).
 
 ![Four rows of four stills at 5, 30, 55 and 80% of each film: the plugin's boomerang film, then HeyGen, Pictory and
 Fliki on the same question.](figures/fig23_tools_boomerang.png)
@@ -347,38 +347,35 @@ Fliki on the same question.](figures/fig23_tools_boomerang.png)
 *Figure 11. The boomerang question: the plugin's film (first run) above the three online tools' films, at the same
 four moments. Pictory's stills are screenshots of its preview, since the free plan wouldn't export the video.*
 
-| Boomerang question | Plugin | HeyGen | Pictory | Fliki |
+| What the prompt asked for | Plugin | HeyGen | Pictory | Fliki |
 |---|---|---|---|---|
-| What came back | 1080x1920, 60 fps, 59.5 s | 720x1280, 25 fps, 36 s, watermark | no download on the free plan | 720x1280, 30 fps, 40 s, watermark |
-| Look | lit 3D pixel art | flat 8-bit sprites, some voxel shots | flat 8-bit sprites | smooth cartoon 3D, no pixels |
-| Model, 1-5: 3D pixel look / shapes / explains / would post | 3 / 3 / 4 / 2 | 3 / 2 / 3 / 2 | 3 / 3 / 2 / 2 | 1 / 2 / 2 / 1 |
-| Model, six films side by side: ranks as rendered | 2, 5 | 4, 4 | 5, 3 | 6, 6 |
-| Model, six films side by side: ranks with the strip cut | 2, 3 | 3, 2 | 5, 5 | 6, 6 |
+| 55 to 65 seconds, vertical | yes: 59.5 s, 1080x1920, 60 fps | no: 36 s (a 60 s run hit the free limit), 720x1280, 25 fps | unknown: no download | no: 40 s, 720x1280, 30 fps |
+| Lit, shaded 3D shapes shown as crisp pixels | yes | partly: flat 8-bit sprites, some voxel shots | no: flat 8-bit sprites | no: smooth cartoon 3D, no pixels |
+| The same boomerang and thrower throughout | yes | no: the style changes from shot to shot | yes | no: a glider plane stands in for the wing |
+| Short words, readable, never cut off | yes | yes | caught mid-reveal in the stills | no: "SPINN", "hits faster air than" |
+| One exact number, with its source on screen | yes: the record throw, Manuel Schütz, 1999, and the physics source (Hunt, Cambridge, 2001) | number (238 m), no source in its stills | number (427.2 m), no source in its stills | no number |
+| A clean film to post | yes | watermark | no download on the free plan | watermark |
+| Model judge, 1-5: 3D pixel look / shapes / explains / would post | 3 / 3 / 4 / 2 | 3 / 2 / 3 / 2 | 3 / 3 / 2 / 2 | 1 / 2 / 2 / 1 |
 
-*Table 4. The online tools against the plugin's boomerang film. Ranks are out of six films (the three tools and the
-three Claude Code boomerang films of the first run), judged twice in rotated orders. Details: `eval/video/tools/`.*
+*Table 4. The boomerang question, requirement by requirement, from the prompt and each film's stills. The plugin's
+film is the picture test's first run, which was made without voice or music; Fliki and HeyGen added both. Details and
+stills: `eval/video/tools/`.*
 
-- **Fliki** missed the brief entirely: a smooth cartoon look with smiling faces on the boomerang and no pixels at
-  all, a glider plane standing in for the wing, captions cut off mid-word ("SPINN"). It came last in every judgement.
-- **Pictory** drew tidy flat 8-bit sprites, without the lit 3D look, and its free plan wouldn't download the video at
-  all.
-- **HeyGen** ranked ahead of Pictory side by side with the strip cut (3 and 2 against 5 and 5) and level with it as
-  rendered (4 and 4 against 5 and 3). Its first run spent 27 minutes planning, but it stopped at
-  the free plan's limit with no video; a 40-second retry gave flat sprites with some voxel shots, and a look that changes from shot to
-  shot.
+**Why the gap is so wide.** The plugin draws every shape in code, as distance functions lit by its own renderer
+(Section 2). So the same lit boomerang can appear in every shot, from any angle and at full resolution, and the number on screen comes with a ledger behind it. The
+tools' films show what they lack: the boomerang changes style between shots or gives way to a plane, the 3D look is
+missing or flat, and none put a source next to its number.
 
-The model judge scored the plugin's boomerang film at or above every tool on every item, and side by side the plugin
-placed ahead of a tool in 9 of 12 head-to-head pairs (all 4 against Fliki, 3 of 4 against Pictory, 2 of 4 against
-HeyGen). In that six-film ranking the short-prompt Claude Code film came first all four times. Across all three
-questions, though, the short prompt averaged a worse rank than the long prompt as rendered (1.75 against 1.42) and
-than the plugin with the strip cut (2.25 against 1.58, Table 3), so one question's result shouldn't be generalised.
+**What the model judge saw.** It scored the plugin's film at or above every tool on every item. Ranking six films side
+by side (the three tools and the three Claude Code boomerang films), it placed the plugin ahead of a tool in 9 of 12
+head-to-head pairs, ahead of Fliki every time, and it put Fliki last in every judgement. It ranked the short-prompt
+Claude Code film first; across all three questions, though, the short prompt averaged a worse rank than the long prompt
+as rendered and than the plugin with the strip cut (Table 3).
 
-I see it differently. Watching all six boomerang films in motion, the plugin's is clearly the best to me: brighter,
-more 3D, better looking and more engaging, with the same designed type and live counter as every film on the channel.
-The model saw stills and called the plugin's look "smooth 3D with light dithering"; it also read one still, taken
-while the distance counter was still climbing (237 m), as a mismatch with the 238 m record. I would post none of the
-three tools' films; the gap to the plugin is the lit 3D look, the resolution and length, and a film I can download and
-post.
+**What I see.** Watching all six in motion, the plugin's film is clearly the best: brighter, more 3D, better looking and
+more engaging, with the same designed type and live counter as every film on the channel. The model saw only stills,
+called the plugin's look "smooth 3D with light dithering", and read one still taken while the distance counter was
+still climbing (237 m) as a mismatch with the 238 m record. I would post none of the three tools' films.
 
 ### The plugin doesn't change the facts
 

@@ -27,7 +27,7 @@ The project is called Showtime. It's a Claude Code plugin: you give it a "why" q
 turn their heads 270 degrees?", and it gives back a one-minute vertical animated film with a narrator, music and
 one exact number that has a written source. Over about four weeks I built it and made 107 finished films with it,
 all 1080x1920 at 60 frames a second, with a median length of 69.6 seconds.[^cat] If you want to see what the code
-produces before reading how, four of them are on YouTube: [why do cats land on their feet?](https://www.youtube.com/watch?v=Nrpfcp1nNeM),
+produces before reading how (Figure 1 shows twelve), four of them are on YouTube: [why do cats land on their feet?](https://www.youtube.com/watch?v=Nrpfcp1nNeM),
 [why is this shrimp hotter than lava?](https://www.youtube.com/watch?v=BQVAE3Nx33A),
 [why did america's cheapest car vanish?](https://www.youtube.com/watch?v=_9D2WFgEEjw) and
 [why do gta's cops never let go?](https://www.youtube.com/watch?v=jS1HIhGK70k). The shrimp film is the one this
@@ -378,7 +378,7 @@ entirely in code, with one sourced number on screen, picture only. Every session
 The questions were three none of my films had covered: why a boomerang comes back, why spiders don't stick to their
 own webs, and why traffic jams appear from nowhere. Each setup ran each question twice, 18 runs in all, in a
 shuffled order. I wrote down the setups, measures and predictions before the first run.[^vid] Figure 8 shows one
-frame from each film of the first repeat.
+frame from each film of the first repeat, and Table 2 gives the numbers.
 
 ![A grid of nine frames, one row per question (boomerang, spider, traffic) and one column per setup (plugin, long
 prompt, short prompt).](figures/fig20_picture_test.png)
@@ -415,30 +415,38 @@ setup's name, and gave nearly every film a 3 or a 4 on every item. On "would I p
 judgement after seeing them.
 
 **Side by side, one design choice decides it.** Shown the three films of a question together, the same kind of judge
-ranked the plugin's films last in 10 of 12 judgements and first in none (mean rank 2.83). Its reason was the same every time: a dark strip across the bottom fifth of
-every frame. That strip is deliberate. The plugin darkens the bottom 360 pixels, where Instagram, TikTok and YouTube
-print the caption, the account name and the sound, so their white text stays readable, and its rules keep the film's own
-words above that line. On a phone that strip sits under the platform's text; on a contact sheet it looks like a
-broken frame. So I cut the bottom 360 pixels from every film in all three setups, which is roughly what a viewer sees
-with the platform's text over it, and asked again. Then the plugin's films came first (mean rank 1.58, first in 6 of 12). The cut also hides
-the no-plugin films' words that sat in that strip, words a platform's own text would cover. Both rankings were added
-after the main measures and rest on 12 judgements per setup (six groups, each in two orders), so they show what a judge sees, not a settled result.
+ranked the plugin's films last in 10 of 12 judgements and first in none (mean rank 2.83). Its reason was the same
+every time: a dark strip across the bottom fifth of every frame.
 
-**What each setup gets wrong.** The judge's notes, read across all the films, are consistent. The short-prompt films
-have the boldest retro look, but their captions sit in boxes that cut words off mid-word ("comes back t", "into a
+That strip is deliberate. The plugin darkens the bottom 360 pixels, where Instagram, TikTok and YouTube print the
+caption, the account name and the sound, so their white text stays readable, and its rules keep the film's own words
+above that line. On a phone the strip sits under the platform's text; on a contact sheet it looks like a broken frame.
+
+So I cut the bottom 360 pixels from every film in all three setups, roughly what a viewer sees with the platform's
+text on top, and asked again. Then the plugin's films came first (mean rank 1.58, first in 6 of 12). The cut also
+hides any words the no-plugin films put in that strip, which a platform's text would cover too. Both side-by-side
+rankings were added after the main measures and rest on 12 judgements per setup (six groups, each in two orders), so
+they are exploratory.
+
+**What each setup gets wrong.** The short-prompt films have the boldest retro look, but their captions sit in boxes that cut words off mid-word ("comes back t", "into a
 circ") or stay empty. The long-prompt films are clean and warm, but parts pass through each other (a boomerang
 through a creature's head, cars merging in a queue), and some put their captions at the very bottom edge. The
 plugin's films carry the same design in every film: the question mark with its square, a live counter in the corner,
-and crisp type set apart from the picture. The judge's complaints about them were the strip,
-small labels that the picture runs through, and words over busy backgrounds.
+and crisp type set apart from the picture. Besides the strip, the judge faulted small labels that the
+picture runs through.
 
-**Against my predictions.** I predicted the no-plugin setups would miss the spec in some runs; all 18 runs made it.
-I predicted the plugin would score higher on the 3D look and on "would post"; the model rater didn't see that.
+**Against my predictions.** What the plan predicted, and what happened:
 
-**What this means.** Judged on stills by a model, the setups' pictures are close: Claude Opus 5.5 told the method in
-a long prompt draws about as well as it does with the plugin. What the plugin adds is that it makes the
-whole channel's film every time, the brand, the counter, the source on screen, the safe zones, and the sound, voice
-and render pipeline the short and long setups never touched; the picture test asked for pictures only. It also
+- The no-plugin setups would miss the spec in some runs. All 18 runs made it.
+- The plugin would score higher on the 3D look and on "would post". The model rater didn't see that.
+- The plugin would be ranked first for most questions. As rendered it was first in none; after the cut, in half.
+- The long prompt would beat the short one. The model rater scored them equal on the 3D look; side by side as
+  rendered the long prompt ranked 1.42 against 1.75.
+
+**What this means.** The plugin is the whole channel pipeline, and the test measured pictures only. It makes the
+channel's film every time: the brand, the counter, the safe zones, and the narration, music and render that the
+short and long setups never touched. On pictures alone, as a model rated them from stills, Claude Opus 5.5 told the
+method in a long prompt draws about as well as it does with the plugin. The test also
 showed me one fix to make: the strip should fade instead of ending in a hard edge. My own blind ratings of the 18
 films come next; they are the measure I wrote down before the runs.
 
@@ -457,7 +465,7 @@ $0.45. On top of that I pay $100 a month for my Claude plan, a flat fee whatever
 
 Across the 107 films the middle half cost between $0.26 and $0.46, and the most expensive $1.25.[^paid] A single take
 of a minute from an AI video model costs at least $7.20, and one freelance minute (at $3,000, a typical figure) would pay these inputs for
-thousands of films (Figure 9).[^cost]
+thousands of films, even at the $0.45 a film with a music take that Figure 9 plots.[^cost]
 
 ![Cost of one 60-second video by route, on a log scale.](figures/fig05_cost_per_video.png)
 
@@ -515,7 +523,7 @@ its source.
 
 ### Does the plugin change the facts?
 
-No, and it shouldn't. The same model looks up the same sources whether or not the plugin is loaded. In the script
+No difference showed, and I didn't expect one. The same model looks up the same sources whether or not the plugin is loaded. In the script
 test, five setups each wrote the ledger and script for six new questions, three times each. **Full** is the repo as
 built (skills, hooks and checks); **No hooks** and **No checks** each remove one layer; **Bare** keeps only the
 drawing toolkit and one example film, so it is the closest to "the same repo without the plugin's method"; **Alone**
@@ -535,9 +543,9 @@ runs began and hashed before any grading.[^abl]
 *Table 3. The script test: 90 runs, 18 per setup (No checks is `nogates` in the data). Fact-checked by a model of the
 same family as the writers, not by people. Data: `eval/ablation/RESULTS.md`.*
 
-On the main measure, numbers outright wrong, Full, Bare and Alone tied at 0.11 per script; only twelve numbers in
+On the main measure in Table 3, numbers outright wrong, Full, Bare and Alone tied at 0.11 per script; only twelve numbers in
 all 90 scripts were wrong. Alone's scripts had fewer unsupported numbers on average (0.56 against Full's 1.06), but
-the difference is within the noise. Alone was also shorter, cost a tenth as much, and a model judge found its
+the difference is within the noise. Alone was also shorter, cost about a twelfth as much ($0.19 against $2.20), and a model judge found its
 scripts clearer. Asked which script it would rather watch, the same judge picked Full over Alone in 16 of 18 pairs
 and split Full against Bare 7 to 7, with 4 undecided (Figure 12). I had predicted the setup would cut wrong numbers; there
 were too few wrong numbers in any setup to show that. The plugin's job is the film, not the facts, which is what
@@ -550,22 +558,24 @@ in both orders. Data: `blog/figures/p3_pairwise.csv`.*
 
 ### Did people watch?
 
-Five Reels drew 10,156 views from 8,867 accounts, about 2,000 views each, with no paid promotion, on an account that had 8 followers. The Yugo led with 2,293. Two-thirds to three-quarters of viewers stayed
+As of 17 November, five Reels had drawn 10,156 views from 8,867 accounts, about 2,000 views each, with no paid promotion, on an account that had 8 followers. The Yugo led with 2,293. Two-thirds to three-quarters of viewers stayed
 past the first three seconds (skip rates of 25.5% to 33.9%), and the median film was watched for 36% of its length,
 21 to 35 seconds a view. The two films built as a story with stakes drew all 7 shares, 6 of them for the
 Yugo.[^ig][^hist] Four of the five went up within 17 minutes of each other, on an account Meta had restricted the day
-before; the read is from 17 November.[^follow]
+before.[^follow]
 
 ### Where Showtime did worse
 
 - **Pictures, judged by a model on stills.** The plugin's films didn't score above plain Claude Code given a long
   prompt, and side by side as rendered they came last, because of the dark strip at the bottom of each frame.
-- **Cost.** Stock-clip tools are as cheap or cheaper: Fliki $0.16 a video, Pictory $0.48.[^cost]
+- **Cost.** Stock-clip tools, which make a different product (Table 1), are as cheap or cheaper: Fliki $0.16 a
+  video, Pictory $0.48.[^cost]
 - **Speed.** A render from scratch takes 67.5 to 194.5 minutes, where stock tools return a video in minutes.[^render]
 - **Range.** It draws one look, lit pixel art with simple 3D.
-- **Audience.** Viewers watched a median 36% of each film, and five Reels drew 7 shares.[^ig]
+- **Audience, early.** Viewers watched a median 36% of each film, and five Reels drew 7 shares (as of 17
+  November).[^ig]
 - **Scripts, against Alone** (plain Claude in an empty folder) on six new questions: Full had more flagged numeric
-  claims per script (1.44 against 0.83, within the noise), cost ten times as much, and the model judge found Alone's
+  claims per script (1.44 against 0.83, within the noise), cost about twelve times as much, and the model judge found Alone's
   scripts clearer in all 18 pairs.[^abl]
 - **Its own checks.** On today's rules none of the 112 scripts passes every check, mostly because two checks arrived
   after nearly every film was made.[^gates]
@@ -713,12 +723,13 @@ put the type on top, and a renderer can turn those files into a narrated film. W
 I made 107 of them in about four weeks, for a median $0.28 of paid inputs each on top of a fixed plan, and the same
 code drew the same frame, byte for byte, in all 100 sampled pairs on one machine.
 
-What I didn't show is that the plugin makes a better picture than Claude Code with a good prompt. On 18 new films a
-model judging stills scored the setups about the same, ranked the plugin's films last as rendered, because of the dark
-strip it draws under the platforms' captions, and first when that strip was cut from every film. Nor does it write
-better scripts: on six new questions it didn't, as far as a model could tell. What the plugin does give is the same
-channel-ready film every time, the brand, the counter, the safe zones, the narration, the music and the render, from
-one folder of text files. The next things to find out are how my own blind ratings rank the 18 films, and whether
+What the plugin gives is the same channel-ready film every time, the brand, the counter, the safe zones, the
+narration, the music and the render, from one folder of text files. What I didn't show is that it makes a better
+picture than Claude Code with a good prompt: on 18 new films a model judging stills scored the setups about the same,
+ranked the plugin's films last as rendered, because of the dark strip it draws under the platforms' captions, and, in
+a ranking I added afterwards, first when that strip was cut. On scripts it didn't reduce wrong numbers (too few to
+measure); a model judge preferred its scripts to plain Claude's in 16 of 18 pairs to watch, and found plain Claude's
+clearer in all 18. The next things to find out are how my own blind ratings rank the 18 films, and whether
 people grade the scripts the way the model did.
 
 <img src="figures/qr-whyarcade.png" alt="QR code that opens https://whyarcade.com" width="160">

@@ -19,9 +19,13 @@ asked "what does the picture look like at 31.0 seconds?", and the film's scene c
 that question 60 times for every second of the film, stitch the answers together, add the narration and the music,
 and you have a video.
 
-This post is mostly about that idea: how a few text files become an animated, narrated film. It follows one frame,
-frame 1,860 of the shrimp film, from the question to the finished MP4. Then it says what the whole thing costs,
-where it fails, and whether the AI setup I built around it was worth it.
+This post is mostly about that idea: how a few text files become an animated, narrated film. In order, it covers:
+
+- the gap: why no existing tool makes this kind of film;
+- how the code becomes a video, following one frame, frame 1,860 of the shrimp film, from the question to the MP4;
+- the results: whether Claude Code makes better films with my plugin than without it, what a film costs and how
+  long it takes, and where it does worse;
+- the limits, which goal I reached, and how I used AI.
 
 The project is called Showtime. It's a Claude Code plugin: you give it a "why" question, such as "why can owls
 turn their heads 270 degrees?", and it gives back a one-minute vertical animated film with a narrator, music and
@@ -110,8 +114,8 @@ narrator. The median film has 12 beats.[^cat] This is the shrimp film's fifth:
   say: "The bubble swells, then the sea crushes it. That bang is the bubble, not the claw." }
 ```
 
-`beats: 12` counts beats of the music, so the word does two jobs here: a beat of the script is a moment, and this
-one lasts 12 beats of the song. The film's music runs at 98 beats a minute, so b5 lasts about 7.3 seconds, from
+One word does two jobs here. A beat of the script is a moment of the film; the field `beats: 12` is its length in
+beats of the music, so this moment lasts 12 beats of the song. The film's music runs at 98 beats a minute, so b5 lasts about 7.3 seconds, from
 28.8 s to 36.1 s.[^timing] The same file sets the meter, the live number in the corner. In this film it starts at
 1,170 under the label "lava, °c" and climbs to 4,700.[^ledger]
 
@@ -397,7 +401,7 @@ Rows: boomerang, spider, traffic. All contact sheets: `eval/video/ratings/sheets
 | Model rater, 1-5: would post as it is | 2.67 | 2.83 | 2.67 |
 | Side by side, as rendered: mean rank (1 = best) | 2.83 | 1.42 | 1.75 |
 | Side by side, bottom strip cut from every film: mean rank | 1.58 | 2.17 | 2.25 |
-| My blind ratings (with motion) | to come | to come | to come |
+| My blind ratings (with motion) | pending | pending | pending |
 
 *Table 2. The picture test, 18 runs. Model rater: a fresh Claude session shown each film's stills alone, without
 the setup's name. Side by side: the three films of one question and repeat shown together, shuffled, judged twice.
@@ -447,8 +451,8 @@ picture runs through.
 channel's film every time: the brand, the counter, the safe zones, and the narration, music and render that the
 short and long setups never touched. On pictures alone, as a model rated them from stills, Claude Opus 5.5 told the
 method in a long prompt draws about as well as it does with the plugin. The test also
-showed me one fix to make: the strip should fade instead of ending in a hard edge. My own blind ratings of the 18
-films come next; they are the measure I wrote down before the runs.
+showed me one fix to make: the strip should fade instead of ending in a hard edge. My own blind ratings, the measure I
+wrote down before the runs, go in the last row of Table 2.
 
 ### What does a film cost?
 
@@ -524,10 +528,16 @@ its source.
 ### Does the plugin change the facts?
 
 No difference showed, and I didn't expect one. The same model looks up the same sources whether or not the plugin is loaded. In the script
-test, five setups each wrote the ledger and script for six new questions, three times each. **Full** is the repo as
-built (skills, hooks and checks); **No hooks** and **No checks** each remove one layer; **Bare** keeps only the
-drawing toolkit and one example film, so it is the closest to "the same repo without the plugin's method"; **Alone**
-is plain Claude Code in an empty folder, with a prompt that spells out the rules. A fresh Claude session
+test, five setups each wrote the ledger and script for six new questions, three times each:
+
+| Setup | What it keeps |
+|---|---|
+| **Full** | the repo as built: skills, hooks and checks |
+| **No hooks**, **No checks** | Full with one layer removed |
+| **Bare** | only the drawing toolkit and one example film: the same repo without the plugin's method |
+| **Alone** | plain Claude Code in an empty folder, with a prompt that spells out the rules |
+
+A fresh Claude session
 fact-checked every claim against an answer key, on sheets that hid which setup wrote them. The prompts, the main
 measure and the pass rules were written down before the first run; the answer keys were drafted by a model after the
 runs began and hashed before any grading.[^abl]
@@ -582,8 +592,8 @@ before.[^follow]
 
 ## Limitations
 
-- **The picture test is rated by a model so far, from stills.** My own blind ratings of the films, with motion,
-  come next, and even with random ids I know the plugin's look. The side-by-side ranking and the version with the
+- **The picture test is rated by a model so far, from stills.** My own blind ratings, which see the motion, are
+  pending, and even with random ids I know the plugin's look. The side-by-side ranking and the version with the
   bottom strip cut were added after the first scores came back.
 - **Small samples.** The picture test has three questions with two runs each; the script test six. Differences in
   wrong numbers were too small to separate setups.
@@ -637,11 +647,13 @@ shows the films. Claude made the films and prepared the posts; I approved each o
 optimised for was views on Instagram, and the five Reels had 10,156 views between them, about 2,000 each, from an
 account that had 8 followers (see "Did people watch?").[^ig][^follow]
 
+### What changed from the proposal and the plans
+
 **The experiments had their own plans.** Before the script test I wrote down a plan for it: 54 blind-graded
 runs of three setups, then more setups and a second grader. I ran the 54 runs plus two more setups (90 in all),
 graded by a model instead of people, with answer keys written after the runs began rather than before.[^abl]
 For the picture test I wrote down the setups, measures and predictions on 5 December, before the first of its 18
-runs, and ran them as planned; the side-by-side ranking was added afterwards, and my own ratings are still to come.[^vid]
+runs, and ran them as planned; the side-by-side ranking was added afterwards.[^vid]
 
 **What changed.** My first draft of this post treated the project as a test of whether the setup makes the number
 on screen come out right. The script test found no difference there, so I added the test that matters for a film

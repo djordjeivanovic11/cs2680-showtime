@@ -1,6 +1,6 @@
 # Blog figures
 
-All figures come from one script. Run it from the repo root, after the two free data scripts:
+All chart figures come from one script; `fig15` to `fig18` are illustrations composed by hand with ImageMagick from the poster's process images (no PNG/SVG/CSV pipeline, no data). Run it from the repo root, after the two free data scripts:
 
 ```bash
 python3 -I scripts/number_ledger.py      # -> data/number_ledger.csv
@@ -33,6 +33,10 @@ grayscale.
 | `fig13_gates` | The free checks re-run on 3 Dec over 112 folders with a script | `fig13_gates.csv` | `data/gates.csv` (raw output in `data/raw/gates/`) |
 | `fig14_instagram` | The 5 posted Reels: views, skip rate, average watch per view | `fig14_instagram.csv` | `data/platform.csv` |
 | `qr-whyarcade.png` | QR code for `https://whyarcade.com` (error correction M); used in the blog's Links section, and meant for the poster | none | none |
+| `fig15_code_to_frame` | From text files to one frame: the pistol-shrimp ledger row L1, beat b5 from `short.js` and the `reefShot` call from `scenes/s05-bubble.js`, beside the frame they draw at t = 31.0 s (frame 1,860). Illustration composed with ImageMagick, not data | none | `poster/process/code/excerpt-short.txt`, `poster/process/code/frame.png`; ledger row as quoted in the blog |
+| `fig16_distance_to_3d` | Where the 3D comes from: the sphere distance function from `kit/sdf.js`, the shrimp's distance field (bands every 0.2 units) and the same shrimp lit. Illustration composed with ImageMagick, not data | none | `poster/process/sdf/shrimp-distance-field.png`, `poster/process/sdf/shrimp-lit.png`, `pixel-studio/toolkits/pixel-space/kit/sdf.js` (`sdSphere`) |
+| `fig17_pixels_to_output` | One frame up close: the 360x640 canvas, a 40x40-pixel inset, light bands without and with Bayer dither (64x64 crop of the light stage), and the 1080x1920 output with vector type. Illustration composed with ImageMagick, not data | none | `poster/process/pixels/` (`logical-360x640-x5.png`, `inset-40x40-grid.png`, `dither-off.png`, `dither-on.png`, `composite-1080x1920.png`), `poster/process/captions.json` |
+| `fig18_frames_over_time` | Eight finished frames of the pistol-shrimp film from t = 0.3 s to 62.0 s, each labelled with time, frame number and beat; frame 1,860 outlined. Illustration composed with ImageMagick, not data | none | `poster/process/time/01-b1-t0.3.png` ... `08-b9-t62.0.png`, `poster/process/time/frames.json` |
 
 ## Key numbers and caveats
 

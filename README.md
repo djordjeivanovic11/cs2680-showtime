@@ -9,7 +9,8 @@ ledger row behind it. No generated images or stock footage.
 It made 107 finished films during development; five were posted as Instagram Reels.
 
 **See what it makes: [whyarcade.com](https://whyarcade.com)** (the films' site, which links to
-[@whyarcade](https://www.instagram.com/whyarcade/) on Instagram).
+[@whyarcade](https://www.instagram.com/whyarcade/) on Instagram). Four films on YouTube: [why do cats land on their feet?](https://www.youtube.com/watch?v=Nrpfcp1nNeM), [why is this shrimp hotter than lava?](https://www.youtube.com/watch?v=BQVAE3Nx33A), [why did america's cheapest car vanish?](https://www.youtube.com/watch?v=_9D2WFgEEjw) and [why do gta's cops never let go?](https://www.youtube.com/watch?v=jS1HIhGK70k).
+The Yugo film is one of the five examples in this repository, so you can also render it yourself (below).
 
 This repository is the final project for CS2680 Modern AI Systems (Harvard, Fall 2026, product track).
 

@@ -17,3 +17,4 @@ committed in `data/`, so nothing else depends on re-running them.
 | `cost_figure.py` | cost of one 60 s video by route; writes `data/cost_per_video.csv` (formulas in `notes/cost-estimates.md`) | yes, with `uv` |
 | `insta_figure.py` | the poster's Instagram table from `data/platform.csv`; writes `poster/fig-instagram.*` | yes, with `uv` |
 | `blog_figures.py` | the blog's figures in `blog/figures/` | the chart figures yes; the film covers and frame grids need the private studio's rendered films |
+| `eightbit_shrimp.mjs` | draws the shrimp moment as flat 8-bit pixel art and puts it beside the real frame: `blog/figures/fig19_*` | yes (after `npm ci` in `pixel-studio/`) |

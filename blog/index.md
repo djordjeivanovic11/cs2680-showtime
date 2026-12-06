@@ -541,21 +541,52 @@ day before, with 8 followers, and I have one read of them.[^follow]
 
 ## Which goal I reached, and what changed
 
-Showtime is the project I proposed on 28 October. Before the runs I wrote down goal tiers.
+Showtime is not the project I first proposed. My proposal was a computer-use tool. I dropped it early for this,
+because this was far more fun. So I never wrote goal tiers for Showtime, and the table below is how I would have
+set them at the start, written now, looking back at what I expected then.
 
-| Tier | What it asked for | Done? |
+What I expected was a flat 2D tool: an agent that writes the code for 8-bit pixel-art videos, sprites on a flat
+background, like the left panel of Figure 13. That alone already seemed cool to me, an agent making little 8-bit
+explainers from a question. What I didn't expect was to get the look of 3D, with light, shadow and depth, and to
+learn how a renderer really works on the way: shapes as distance functions, rays, light rounded into pixel-art
+shades.
+
+![Left: the shrimp moment drawn as flat 8-bit pixel art, with sprites, a small palette and hard outlines. Right: the
+same moment from the real film, lit 3D pixel art.](figures/fig19_flat_vs_lit.png)
+
+*Figure 13. The same moment twice. Left: a flat 8-bit version, drawn for this post by `scripts/eightbit_shrimp.mjs`
+on a 108x192 canvas and scaled up 10x, to show the look I set out to make. Right: frame 1,860 of the real film.*
+
+| Tier | What I would have proposed | Reached? |
 |---|---|---|
-| 75% | Demo and numbers on existing films, plus 54 blind-graded runs of three setups, with a confidence interval | Yes, but graded by a model; people's grades pending |
-| 100% | Twelve questions, more setups and baselines, a second grader, a number-to-ledger script | Partly: two more setups (36 runs) and a cheap number-to-ledger check |
-| 125% | Also Veo 3.1, a muted recall test, how local an edit stays | No |
+| 75% | An agent that turns a "why" question into a short flat 2D 8-bit video: pixel sprites, on-screen words, one sourced number, music, all drawn by code | Yes. Flat sprites are still in the kit, on their own 8-12 fps clock (Step 5) |
+| 100% | The same with the look of 3D: lit, shaded, shadowed shapes with depth, shapes and anatomy that read correctly, and the same frame every time | Yes, except human bodies (below) |
+| 125% | Run a real channel with it: films at volume, posted on real platforms, a website, real viewers | Yes: 107 films, Reels on Instagram, films on YouTube, scheduled posts, [whyarcade.com](https://whyarcade.com) |
 
-I reached the 75% tier, with one large gap: a model graded it, not people. The plan changed twice. On 3 December,
-when the paid runs looked unaffordable, I re-scoped to describing the system and measuring the existing films for
-free: cost, time, checks, determinism, the reviewer's fixes and the Instagram read. Then I ran the comparison
-anyway, on my Claude plan, 90 runs over two days.
+**75%.** Every film starts from a question and ends as a video drawn by code, with its number in a ledger. The flat
+sprite layer I first imagined is still there and still used, for walking characters and other 2D props.
 
-The framing changed too. My first draft treated the project as a test of whether the setup makes the number on
-screen come out right. The experiment found no difference there, so the post is about what the tool is, how it
+**100%.** Getting to 3D was the part I didn't plan for. The shapes come from distance functions, which a model can
+write and revise as plain code (Step 4). The current Claude models turned out to be very good at shapes and
+anatomy when they have a picture to work from: given a reference photo, an owl, an octopus or a shrimp comes out
+right. They are weak at anything that needs fine, dexterous detail on a human: the position of an arm, hands, feet,
+a face. Hands bent the wrong way and a thumb passed through a coin, so human features became a known weak spot with
+its own rules (reference photos, a frame-by-frame check of every hand), and animals the strong one.[^anat]
+
+**125%.** I used the tool to run Why Arcade, an explainer channel. That work lives in a separate private
+repository, the studio, because it is full of secrets: the API keys, account logins and platform tokens and the
+tools that post and schedule for the live accounts. This public repository is cut from it. The studio holds the
+evidence: 107 finished films, posts on Instagram and YouTube, scheduled posts, and the website whyarcade.com that
+shows the films. Claude made the films and prepared the posts; I approved each one before it went up. What I
+optimised for was views on Instagram, and the five Reels had 10,156 views between them, about 2,000 each, from an
+account that had 8 followers (see "Did people watch?").[^ig][^follow]
+
+**The experiment had its own plan.** Before the controlled comparison I wrote down a plan for it: 54 blind-graded
+runs of three setups, then more setups and a second grader. I ran the 54 runs plus two more setups (90 in all),
+graded by a model instead of people, with answer keys written after the runs began rather than before.[^abl]
+
+**What changed.** My first draft of this post treated the project as a test of whether the setup makes the number
+on screen come out right. The experiment found no difference there, so the post is about what the tool is, how it
 turns code into video, and what that costs.
 
 ## Links, demo and how to reproduce
@@ -576,8 +607,9 @@ python3 -I eval/compare.py --grader model   # the pre-registered paired test
 uv run --no-project --with matplotlib==3.11.2 python -I eval/figures/make_figures.py
 ```
 
-The catalogue measurements and the image figures were harvested from my private studio repository; the scripts and
-their outputs are here, but re-running the harvest needs the studio's films.
+The catalogue measurements and the image figures were harvested from my private studio repository, which stays
+private because it holds the channel's keys and account access; the scripts and their outputs are here, but
+re-running the harvest needs the studio's films.
 
 ## How I used AI
 

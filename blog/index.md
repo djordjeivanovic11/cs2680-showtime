@@ -390,6 +390,16 @@ prompt, short prompt).](figures/fig20_picture_test.png)
 *Figure 8. The middle frame of each first-repeat film. Columns, left to right: plugin, long prompt, short prompt.
 Rows: boomerang, spider, traffic. All contact sheets: `eval/video/ratings/sheets/`.*
 
+The same three first-repeat films of each question, playing side by side (left to right: plugin, long prompt,
+short prompt; boomerang, then spider, then traffic). They are small, silent copies, 360 pixels wide each; the
+picture test asked for pictures only, so none of the films has sound.
+
+<video src="media/picture_test_boomerang.mp4" poster="media/picture_test_boomerang.jpg" controls muted loop playsinline width="100%"></video>
+
+<video src="media/picture_test_spider.mp4" poster="media/picture_test_spider.jpg" controls muted loop playsinline width="100%"></video>
+
+<video src="media/picture_test_traffic.mp4" poster="media/picture_test_traffic.jpg" controls muted loop playsinline width="100%"></video>
+
 | Per setup | Plugin | Long prompt | Short prompt |
 |---|---|---|---|
 | Films at spec (1080x1920, 60 fps, 45-75 s) | 6 of 6 | 6 of 6 | 6 of 6 |

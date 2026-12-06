@@ -290,7 +290,8 @@ with its square and a live counter in the corner). The long-prompt films come cl
 prompt is the plugin's method written out, 691 words I could only write because I had built the plugin. Someone
 without it would have to work out how to describe that look themselves, so the long prompt is the best case for going
 without the plugin, not the usual one. The short-prompt films, from the task alone, look much lower in quality to me:
-flatter light, blockier shapes and captions that break.
+flatter light, blockier shapes and captions that break. Ten friends I showed the films to agreed: watching the three setups'
+films side by side, on a page that named each setup and played the plugin's film first, all ten picked the plugin's.
 
 **What the model judge saw, one film at a time: a tie.** It gave nearly every film a 3 or a 4 on every item, and on
 "would post" the setups are within 0.2 of each other. It rated the short prompt's look as high as the long prompt's

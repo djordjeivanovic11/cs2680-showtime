@@ -370,8 +370,14 @@ The model judge scored the plugin's boomerang film at or above every tool on eve
 placed ahead of a tool in 9 of 12 head-to-head pairs (all 4 against Fliki, 3 of 4 against Pictory, 2 of 4 against
 HeyGen). In that six-film ranking the short-prompt Claude Code film came first all four times. Across all three
 questions, though, the short prompt averaged a worse rank than the long prompt as rendered (1.75 against 1.42) and
-than the plugin with the strip cut (2.25 against 1.58, Table 3), so one question's result shouldn't be generalised. Watching them, I would post none of the three tools' films; the
-gap to the plugin is the lit 3D look, the resolution and length, and a film I can download and post.
+than the plugin with the strip cut (2.25 against 1.58, Table 3), so one question's result shouldn't be generalised.
+
+I see it differently. Watching all six boomerang films in motion, the plugin's is clearly the best to me: brighter,
+more 3D, better looking and more engaging, with the same designed type and live counter as every film on the channel.
+The model saw stills and called the plugin's look "smooth 3D with light dithering"; it also read one still, taken
+while the distance counter was still climbing (237 m), as a mismatch with the 238 m record. I would post none of the
+three tools' films; the gap to the plugin is the lit 3D look, the resolution and length, and a film I can download and
+post.
 
 ### The plugin doesn't change the facts
 

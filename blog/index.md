@@ -41,14 +41,9 @@ far cheaper, checks no facts and draws every clip a little differently.[^cost] A
 for generated voices and music; the median film costs $0.28. On top of that comes my fixed $100/month Claude
 plan, with nothing extra per film.
 
-Getting Claude Code to draw a frame took less of my time than getting it to make films that differ from each
-other. In my own use (not a measured comparison), the films it wrote on its own drifted toward one shape, and a
-check I added late found the same sign-off line spoken in 11 of them.[^auto] So most of my work went into the
-setup around the model: method files that tell it how to do each stage, checks that run after every file it
-writes, and a second Claude session that reviews each film.
-
-I also tested whether that setup makes a script's numbers more accurate than a plain Claude session given the same
-question. On six new questions it didn't, as far as a model grader could tell. I come back to that after showing how the pipeline works.
+Around the model sits a setup: method files that tell Claude how to do each stage, checks that run after every
+file it writes, and a second Claude session that reviews each film. I tested whether that setup makes a script's
+numbers more accurate than a plain Claude session given the same question. On six new questions it didn't, as far as a model grader could tell. I come back to that after showing how the pipeline works.
 
 ## What exists, and what is missing
 
@@ -952,7 +947,6 @@ file at the repository root is named in full. `summary.json:x` means key `x` in 
 [^arch6]: `notes/architecture.md` §6 (render path and segment cache key).
 [^gates]: `summary.json:gates` and `all_text_gates_clean` (0 of 112); per-check counts in `blog/figures/fig13_gates.csv` (chart `fig13_gates.png`); raw output in `data/raw/gates/<film>/`. The two new checks date from my decision log entry D-066 (2026-11-19; private studio repository, not included).
 [^gimli]: `data/raw/gates/gimli-glider/tells_spoken.txt` (two ERROR entries).
-[^auto]: `data/raw/gates/autoresearch/character_check.txt` (SAME-LINE: one sign-off shared across 11 films); `summary.json:gates.character_check.any_error` = 11.
 [^claude]: Every logged session in this repo from 1 November to 3 December comes to about $5,400 at API prices; 1 to 11 November ($3,038) was mostly building the toolkit. Spread over all 114 folders, toolkit and website work included, the film window comes to $20.13 a film (the dashed line in Figure 10). `data/claude_usage_summary.json` (window 2026-11-12 to 2026-11-30, $2,295.10; 114 folders, $20.13 all-in; 102 films with direct attribution, median $5.35, Q1-Q3 $0.54-$21.82, max $148.07; direct share 0.583; the rule: a session is charged to a film when that film makes up at least 60% of the film-folder mentions in its tool calls; the note that cloud-machine and other-agent sessions are missing); `data/claude_usage_by_day.csv` (all logged days $5,400.74: 1-11 Nov $3,037.75, window $2,295.10, 3 Dec $67.89; peak $829 on 13 Nov; chart `blog/figures/fig07_claude_cost_by_day.png`; totals printed by `scripts/blog_figures.py`), `data/claude_usage_by_film.csv`; made by `scripts/claude_usage.py`. Folder count: 112 with `short.js`, plus `nostril-blocked` (ledger, no script) and `scout`. Cross-check: `data/claude_cost_estimate.json` ($2,082.51 over 12-18 Nov / 107 = $19.46).
 [^usage]: Across all 102 films, usage per film fell with the date each script was first committed (Spearman rho = -0.50), an ordering, not when the work happened. Films made inside one big batch session get less charged to them, which may be why 14 November sits so low. `blog/figures/fig09_usage_vs_date.csv` and `fig09_usage_vs_date.png` (`data/claude_usage_by_film.csv` joined to `data/films.csv:short_js_first_commit`, an ordering, not when the work happened); Spearman rho -0.504 over 102 films, printed by `scripts/blog_figures.py`. gimli-glider's script was first committed on 2026-12-03, after its November sessions.
 [^sess]: `data/claude_sessions_by_film.csv`, made by `scripts/claude_sessions.py` (same attribution rule as `claude_usage.py`; agent minutes = gaps of 5 min or less between events; human prompts = user text that is not a tool result, not meta and not a message the tool inserted). Agent minutes median 41.8 (Q1-Q3 3.4-83.9); span median 3.06 h (0.97-15.35 h); 177 prompts in all main sessions 2026-11-12 to 11-30; 3 films with a prompt in a session charged to them.

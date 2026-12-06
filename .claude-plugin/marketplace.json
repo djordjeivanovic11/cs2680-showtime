@@ -1,0 +1,12 @@
+{
+  "name": "showtime",
+  "description": "Showtime: the pixel-studio Claude Code plugin, which turns a \"why\" question into a lit pixel-art 60-second film drawn in code.",
+  "owner": { "name": "Djordje Ivanovic" },
+  "plugins": [
+    {
+      "name": "pixel-studio",
+      "source": "./pixel-studio",
+      "description": "Lit pixel-art 60-second films as MP4, PPTX/PDF shows and decks, with the toolkit, all skills and five example films."
+    }
+  ]
+}

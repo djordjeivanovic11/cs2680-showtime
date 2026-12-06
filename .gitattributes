@@ -1,0 +1,13 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.flac binary
+*.wav binary
+*.pdf binary
+*.woff2 binary
+*.ttf binary
+# saved experiment runs and generated data: hidden from diffs and language stats
+eval/ablation/runs/** linguist-generated
+eval/video/runs/** linguist-generated
+data/raw/** linguist-generated

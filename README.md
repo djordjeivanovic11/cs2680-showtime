@@ -1,5 +1,7 @@
 # Showtime: ask a question, get a one-minute animated explainer
 
+[![test](https://github.com/djordjeivanovic11/cs2680-showtime/actions/workflows/test.yml/badge.svg)](https://github.com/djordjeivanovic11/cs2680-showtime/actions/workflows/test.yml)
+
 Showtime is a Claude Code plugin that turns a "why" question into a finished 60-second vertical film
 (1080 x 1920, 60 fps) with sourced facts, narration, music and sound. Claude Code writes text files: a
 source ledger, a beat sheet, and JavaScript scenes. A deterministic renderer then draws every frame from
@@ -145,8 +147,9 @@ The ready-made objects (a picture of every 2D asset, a list of the 3D models, th
 
 Step by step, with every command: [`pixel-studio/FIRST-FILM.md`](pixel-studio/FIRST-FILM.md). In short, a new film needs more than the examples:
 
-- **Claude Code**, with the `pixel-studio` plugin installed (`/plugin marketplace add /path/to/cs2680-showtime/pixel-studio`,
-  then `/plugin install pixel-studio@pixel-studio`), started in your project folder. Then
+- **Claude Code**, with the `pixel-studio` plugin installed, started in your project folder. Install it straight
+  from GitHub with `/plugin marketplace add djordjeivanovic11/cs2680-showtime`, then
+  `/plugin install pixel-studio@showtime` (or, from a local clone, `/plugin marketplace add ./cs2680-showtime`). Then
   `/why-film <a "why" question>` runs one film through research, beat sheet, scenes, sound and render, loading
   the right skills at each stage, and stops for your review. The house rules it follows are in the project's
   `CLAUDE.md`.
@@ -174,7 +177,7 @@ Step by step, with every command: [`pixel-studio/FIRST-FILM.md`](pixel-studio/FI
 ## Reproduce the numbers
 
 All commands run from the repository root. [`REPO.md`](REPO.md) gives
-the command behind each number, the machine and software versions, and the three workloads.
+the command behind each number, the machine and software versions, and the five workloads.
 
 ```bash
 python3 -I scripts/summarize.py              # data/*.csv -> data/summary.json (byte-identical to the committed one)
@@ -201,6 +204,14 @@ Every figure ships with the CSV it plots, next to it. What cannot be re-run from
 The paid sound-effect library, platform publishing and account code, cloud render credentials, business
 strategy files and the studio's other films. None is needed to install the plugin, run the examples or
 reproduce the analysis. `toolkits/pixel-space/render/remote.json` ships disabled.
+
+## Contributing
+
+Bug reports, new drawing assets, renderer fixes and clearer skills are welcome. Start with
+[`CONTRIBUTING.md`](CONTRIBUTING.md) (setup, where things live, the rules a change must keep). The CI runs the plugin's
+tests and re-runs the analysis on every pull request. Please report security problems privately
+([`SECURITY.md`](SECURITY.md)), and follow the [code of conduct](CODE_OF_CONDUCT.md). Changes are listed in
+[`CHANGELOG.md`](CHANGELOG.md); to cite the project, use [`CITATION.cff`](CITATION.cff).
 
 ## Licence
 

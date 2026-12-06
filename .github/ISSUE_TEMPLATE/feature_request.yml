@@ -1,0 +1,16 @@
+name: Feature or asset request
+description: A new drawing asset, look, check, skill or command.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: want
+    attributes:
+      label: What you would like
+      description: What it should do or look like, and the film or question that needs it.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What you can't do today, or what it would make better.

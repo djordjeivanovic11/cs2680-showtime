@@ -85,13 +85,13 @@ From a local folder (this one, or a clone of it):
 /plugin install pixel-studio@pixel-studio
 ```
 
-From GitHub, this folder is `pixel-studio/` inside the repository
-[github.com/djordjeivanovic11/cs2680-showtime](https://github.com/djordjeivanovic11/cs2680-showtime). Clone it and add the folder:
+Straight from GitHub (this folder is `pixel-studio/` inside
+[github.com/djordjeivanovic11/cs2680-showtime](https://github.com/djordjeivanovic11/cs2680-showtime), whose root holds
+the marketplace):
 
 ```
-git clone https://github.com/djordjeivanovic11/cs2680-showtime.git
-/plugin marketplace add /path/to/cs2680-showtime/pixel-studio
-/plugin install pixel-studio@pixel-studio
+/plugin marketplace add djordjeivanovic11/cs2680-showtime
+/plugin install pixel-studio@showtime
 ```
 
 Or try it without installing: `claude --plugin-dir /path/to/pixel-studio`.

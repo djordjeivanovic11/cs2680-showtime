@@ -23,9 +23,11 @@ node /path/to/pixel-studio/scripts/init.mjs --channel my-channel
 to `channels/_persona/`, and the house rules to `CLAUDE.md`. Then, in Claude Code inside `my-films/`:
 
 ```
-/plugin marketplace add /path/to/pixel-studio
-/plugin install pixel-studio@pixel-studio
+/plugin marketplace add djordjeivanovic11/cs2680-showtime
+/plugin install pixel-studio@showtime
 ```
+
+(From a local copy instead: `/plugin marketplace add /path/to/pixel-studio`, then `/plugin install pixel-studio@pixel-studio`.)
 
 ## 2. Make it yours (once)
 

@@ -1,0 +1,31 @@
+name: Bug report
+description: Something renders wrong, a command fails, or a check misfires.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what you got instead. A screenshot or still helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce
+      description: The film (e.g. rubber-ducks), the frame or time, and the exact command you ran.
+      render: bash
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, `node -v`, `python3 -V`, `ffmpeg -version` (first line), and the commit you are on.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Output or error
+      render: text

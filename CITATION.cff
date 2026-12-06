@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Showtime or its evaluation, please cite it as below."
+title: "Showtime: ask a question, get a minute-long animated explainer"
+type: software
+authors:
+  - family-names: Ivanovic
+    given-names: Djordje
+version: 0.2.0
+date-released: 2026-12-06
+license: Apache-2.0
+repository-code: "https://github.com/djordjeivanovic11/cs2680-showtime"
+url: "https://whyarcade.com"
+keywords:
+  - claude code
+  - plugin
+  - pixel art
+  - video generation
+  - signed distance functions
+  - agents

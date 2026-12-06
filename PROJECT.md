@@ -9,10 +9,12 @@ CS2680 Modern AI Systems, Harvard, Fall 2026, product track. Install and quick s
 | Poster, 36 x 24 in | [`poster/poster.pdf`](poster/poster.pdf); source [`poster/build.mjs`](poster/build.mjs); every number sourced in [`poster/SOURCES.md`](poster/SOURCES.md) ([folder guide](poster/README.md)) |
 | Reproduce: commands, machine, software, workloads, what cannot be re-run | [`REPO.md`](REPO.md) |
 | The controlled comparison (90 runs) | [`eval/`](eval/) ([guide](eval/README.md)); runs and grades in [`eval/ablation/`](eval/ablation/) ([guide](eval/ablation/README.md)); results in [`eval/ablation/RESULTS.md`](eval/ablation/RESULTS.md) |
+| The picture test (18 films, plugin vs no plugin) and the online tools | [`eval/video/`](eval/video/) ([guide](eval/video/README.md)); results in [`eval/video/RESULTS.md`](eval/video/RESULTS.md); tools in [`eval/video/tools/`](eval/video/tools/NOTES.md) |
 | Experiment figures | [`figures/`](figures/) ([guide](figures/README.md)) |
 | Raw measurements from the 107-film catalogue | [`data/`](data/) ([column guide](data/README.md)) |
 | Scripts that harvest, summarize and draw | [`scripts/`](scripts/) ([guide](scripts/README.md)) |
 | Notes: architecture, costs, related work, references, evidence | [`notes/`](notes/) ([guide](notes/README.md)) |
+| Contributing, security, conduct, changes, citation | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`SECURITY.md`](SECURITY.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`CHANGELOG.md`](CHANGELOG.md), [`CITATION.cff`](CITATION.cff); CI in [`.github/workflows/test.yml`](.github/workflows/test.yml) |
 | Live demo for the poster session | [`demo/`](demo/) ([guide](demo/README.md)); script in [`demo/script.md`](demo/script.md) |
 
 ## What depends on files outside this repository

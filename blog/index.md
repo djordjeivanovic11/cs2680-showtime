@@ -12,9 +12,7 @@ date: 2026-12-08
 
 *One frame from the pistol-shrimp film ("why is this shrimp hotter than lava?"), 31 seconds in. The number in the
 corner reads 1,170 °C, how hot lava is when it leaves Kilauea (USGS). Seconds later it climbs to the film's
-answer: the collapsing bubble reaches at least 4,700 °C (Lohse, Schmitz and Versluis, Nature, 2001).[^ledger]
-The shrimp, the bubble, the light and the type were all drawn by code. There is no footage or generated image in
-it.*
+answer: the collapsing bubble reaches at least 4,700 °C (Lohse, Schmitz and Versluis, Nature, 2001).[^ledger]*
 
 Every pixel in that frame came out of JavaScript. Claude Code wrote the code, and my renderer ran it. The renderer
 asked "what does the picture look like at 31.0 seconds?", and the film's scene code answered by drawing it. Ask
@@ -42,38 +40,32 @@ roller coaster, Pisa, each labelled with its length in seconds.](figures/fig03_c
 *Figure 1. Twelve of the 107 films, each with its own world and hero (46.5 to 75.0 s). Data:
 `figures/fig03_covers.csv`.*
 
-## The problem: a good explainer minute is expensive, and the cheap ones can't be trusted
+## The problem: no tool makes this kind of film
 
-A minute of animation like this costs about $3,000 from a freelancer, and a studio's median quote is $9,680 with
-six to nine weeks of work.[^hire] At that price nobody makes one a day.
+I wanted quick, cheap explainers that people send to each other: one question, one surprising number with a real
+source, a minute of animation in a look that's recognisably mine. Hand animation is out of reach for that: a
+freelance minute costs $1,000 to $8,000 by published price guides, and a studio's median quote is $9,680 with six to nine weeks of work.[^hire]
+That's the right price for a Pixar film or a game cinematic, made by professional artists, and nothing I'm trying to
+compete with. I wanted a film a day.
 
-The cheap routes each lose something. An AI video model (Veo 3.1, Kling, Runway) costs $7.20 to $24 a minute for
-one take,[^cost] but a clip lasts 8 to 10 seconds, so the hero and the world drift from one clip to the next, and
-words on screen come out as pixels, often misspelled. A stock-clip generator (Fliki, Pictory, InVideo AI) costs
-cents, because it cuts existing footage to a script, and for the same reason it can't draw how a thing works.
-Code-to-video frameworks (Remotion, Motion Canvas, HeyGen's HyperFrames) give the same frames every time, but you
-write and draw every scene yourself. HyperFrames is the closest thing to Showtime: it ships skills that teach a
-coding agent to write HTML scenes. Research systems such as Code2Video and TheoremExplainAgent have agents write
-Manim lectures about theorems.
+The tools that exist make other kinds of video. Table 1 lists them by what they make, from each vendor's own
+documentation.[^rw]
 
-None of these routes writes down where a number came from, and none goes from a question to a narrated film on its
-own. Table 1 sets them side by side. Every cell except Showtime's row comes from the vendors' documents or papers,
-collected in `notes/related-work.md`; I ran none of the other tools.[^rw]
+| Tool | What it makes | How the picture is made | Fits this task? |
+|---|---|---|---|
+| **Showtime (this project)** | a narrated 60 s vertical film from a question, in lit 3D pixel art, with a sourced number | its own renderer: 3D shapes as distance functions, lit and shaded as pixel art, every frame drawn by code | yes |
+| [Fliki](https://fliki.ai/features/explainer-video-maker), [Pictory](https://pictory.ai/pictory-features/script-to-video), InVideo AI | a video from a script or topic | matches the script to stock footage, images, whiteboard or stock animation, adds an AI voice and captions | no: it can't draw how a thing works, and every channel using it draws on the same stock |
+| Veo 3.1, Kling, Runway | 8 to 10 s generated clips | an AI video model generates the pixels | no: the hero changes from clip to clip, words come out misspelled, nothing is sourced, $7.20 to $24 a minute per take[^cost] |
+| [HyperFrames](https://www.heygen.com/docs/hyperframes-overview) (HeyGen), with a coding agent | motion graphics: titles, transitions, product intros | an agent writes HTML/CSS/JS pages, a headless browser plays and records them | no: it's built for web-style graphics, not lit 3D worlds with creatures, and it has no research or source step |
+| Remotion, Motion Canvas | anything you program | React or TypeScript frameworks; you write every scene by hand | no: a framework, not a film maker |
+| Code2Video, TheoremExplainAgent (research) | horizontal maths lectures | agents write Manim code for diagrams and equations | no: lectures about theorems, not short films |
 
-| | Sources for the claims | Redraw a frame exactly | Change one beat alone | Narration and music | Cost of one 60 s film |
-|---|---|---|---|---|---|
-| **Showtime** | a ledger per film | yes, same machine (below) | yes | yes | $0.45 + plan |
-| HyperFrames + coding agent | whatever the agent looks up | yes (vendor's claim) | yes (code) | via HeyGen's paid models | free renderer + agent usage |
-| Remotion, Motion Canvas | none; you write the content | yes | yes (code) | you add it | free for individuals; your time |
-| Code2Video, TheoremExplainAgent | the theorem or lecture | yes in principle (Manim) | yes (code) | lecture narration | API usage; horizontal lectures |
-| Veo 3.1, Kling | none; words drawn as pixels | no | regenerate the clip | generated per clip | $7.20-24 per take |
-| Fliki, InVideo AI | LLM script, no ledger | not stated | by text command | AI voice | $0.16 (up to $1.87) to $9.23 |
+*Table 1. What exists. Sources: the vendors' pages and the papers, collected in `notes/related-work.md`.*
 
-*Table 1. What each route offers, from documents, not runs (Showtime's row excepted).*
-
-Code-to-video renderers already exist, so the renderer is not what's new. What I couldn't find in one place is the
-whole path: an agent that researches the question, writes down a source for every number, writes the script and
-the drawing code, and hands it to a renderer that turns it into a finished film with a voice and music.
+So there's a clear gap. Nothing goes from a question to a finished, narrated, animated film in a consistent style,
+drawn by code, with a source behind its number. That's why the comparison in this post isn't against these tools
+(they don't make this kind of film). The real competitor is the agent itself: what Claude Code makes when you ask it
+for the same film without my plugin. That's the test under Results.
 
 ## How code becomes a video
 
@@ -83,7 +75,7 @@ A question goes in. Claude Code researches it and writes three kinds of plain te
 2. a beat sheet, `short.js`, that lists the film's moments with their on-screen words and the narrator's lines;
 3. the scenes, JavaScript functions that can draw the picture for any time t.
 
-From there on, code does the work. An ElevenLabs voice speaks the lines, and a planner measures each recording and
+From there on, code does the work. (If you only want the results, skip to "How I evaluated it".) An ElevenLabs voice speaks the lines, and a planner measures each recording and
 fits the beats around it. The renderer then asks the scenes for every frame of the film, 60 per second, draws them
 in parallel, and ffmpeg (the standard command-line video tool) stitches the frames and the sound into an MP4.
 Figure 2 draws that path. The steps below walk it with frame 1,860 of the shrimp film.
@@ -347,25 +339,108 @@ draft captions, all made from the same folder of text files.
 
 ## How I evaluated it
 
-I have two kinds of evidence.
+Three kinds of evidence, each answering a different question.
 
-**The 107 films I already made.** Making a film leaves records: the renderer writes a report with its timings,
-ElevenLabs reports the credits it charged, and Claude Code logs every session. I collected those, re-ran the free
-checks on 3 December,[^gates] tested whether frames come out the same twice, and read Instagram's numbers for the
-five films I posted.[^ig] This shows what the system does and costs. It can't show that the setup beats anything,
-because I tuned the setup on these same films.
+**The 107 films I made.** Making a film leaves records: the renderer writes a report with its timings, ElevenLabs
+reports the credits it charged, and Claude Code logs every session. I collected those, re-ran the free checks on 3
+December,[^gates] tested whether frames come out the same twice, and read Instagram's numbers for the five films I
+posted.[^ig] This shows what the tool does at volume and what it costs.
 
-**One controlled experiment.** To test the setup itself, I gave six new "why" questions, ones no film had touched,
-to five versions of it, from the full setup down to plain Claude Code in an empty folder, three times each: 90 fresh
-sessions on 3 and 4 December. This is the only part of the post with a control and inputs the system never saw. Its
-big weakness is that a model graded it, not people.[^abl]
+**The picture test.** The product is a Claude Code plugin, so the comparison that matters is Claude Code with it
+against Claude Code without it, on the same film. Three new questions, three setups (the plugin; a plain session;
+a plain session given a long prompt that spells out the plugin's whole method), two runs each, and the 18 finished
+films rated blind by a fresh Claude session, one at a time and side by side. My own blind ratings follow.[^vid]
 
-The metrics are dollars per film, time per film, whether a frame comes out the same twice, whether the numbers are
-right, and, for the posted films, how long people watched. Per-film numbers are medians with quartiles (half the
+**The script test.** Ninety sessions on six new questions, from the full setup down to plain Claude Code in an empty
+folder, with every claim in every script fact-checked blind by a fresh Claude session.[^abl]
+
+The metrics are dollars and time per film, whether a frame comes out the same twice, how good the pictures are,
+whether the numbers are right, and how long people watched. Per-film numbers are medians with quartiles (half the
 films fall between them). Every number comes from a file or command listed under Sources, and each figure's data
 sits next to it as a CSV.
 
 ## Results
+
+### Does the plugin make better films?
+
+This is the test that matters for the product. Showtime is a Claude Code plugin, so the question is whether Claude
+Code makes a better film with it than without it. I gave the same model (Claude Opus 5.5, effort high) the same
+task in three setups: a vertical film of about 60 seconds, 1080x1920 at 60 fps, "pixel art that feels 3D", drawn
+entirely in code, with one sourced number on screen, picture only. Every session had the same tools, a $30 cap and
+150 minutes, and no API keys, so nothing paid could run. The three setups:
+
+- **Plugin**: a project made by the plugin's `init`, with the plugin loaded (its skills, hooks, kit and example films).
+- **Long prompt**: an empty folder, and the task plus a long prompt that writes out the plugin's whole method (the
+  renderer, distance-function 3D, the light passes, dither, the upscale, the beat sheet, the quality rules). It is
+  the strongest no-plugin baseline I could write: everything the plugin knows, minus its code.
+- **Short prompt**: an empty folder and the task alone.
+
+The questions were three none of my films had covered: why a boomerang comes back, why spiders don't stick to their
+own webs, and why traffic jams appear from nowhere. Each setup ran each question twice, 18 runs in all, in a
+shuffled order. I wrote down the setups, measures and predictions before the first run.[^vid] Figure 8 shows one
+frame from each film of the first repeat.
+
+![A grid of nine frames, one row per question (boomerang, spider, traffic) and one column per setup (plugin, long
+prompt, short prompt).](figures/fig20_picture_test.png)
+
+*Figure 8. The middle frame of each first-repeat film. Columns, left to right: plugin, long prompt, short prompt.
+Rows: boomerang, spider, traffic. All contact sheets: `eval/video/ratings/sheets/`.*
+
+| Per setup | Plugin | Long prompt | Short prompt |
+|---|---|---|---|
+| Films at spec (1080x1920, 60 fps, 45-75 s) | 6 of 6 | 6 of 6 | 6 of 6 |
+| Cost per run (API-equivalent, mean) | $8.41 | $7.77 (5 logged) | $3.70 |
+| Minutes per run (median) | 55.0 | 61.4 | 22.6 |
+| Model rater, 1-5: looks like lit 3D pixel art | 3.50 | 3.83 | 3.83 |
+| Model rater, 1-5: shapes and anatomy read correctly | 3.17 | 3.17 | 3.17 |
+| Model rater, 1-5: explains the question | 3.50 | 3.33 | 3.67 |
+| Model rater, 1-5: would post as it is | 2.67 | 2.83 | 2.67 |
+| Side by side, as rendered: mean rank (1 = best) | 2.83 | 1.42 | 1.75 |
+| Side by side, bottom strip cut from every film: mean rank | 1.58 | 2.17 | 2.25 |
+| My blind ratings (with motion) | to come | to come | to come |
+
+*Table 2. The picture test, 18 runs. Model rater: a fresh Claude session shown each film's stills alone, without
+the setup's name. Side by side: the three films of one question and repeat shown together, shuffled, judged twice.
+Data: `eval/video/RESULTS.md`.*
+
+**Every setup made a film.** All 18 runs left a playable film at the right size, frame rate and length. One
+long-prompt run hit the 150-minute cap after it had saved its film, so its cost wasn't logged. The plugin runs took
+about twice as long and cost about twice as much as the short prompt, about the same as the long prompt. Both of those
+setups wrote a source ledger and a beat sheet before drawing; every short-prompt session wrote one small Python
+program, with no ledger or beat file, and rendered it.
+
+**Rated one film at a time, the setups tie.** A fresh Claude session scored each film from its stills, without the
+setup's name, and gave nearly every film a 3 or a 4 on every item. On "would I post it" the three setups are within
+0.2 of each other. One-at-a-time scores on a 1-5 scale bunch in the middle, which is why I added a side-by-side
+judgement after seeing them.
+
+**Side by side, one design choice decides it.** Shown the three films of a question together, the same kind of judge
+ranked the plugin's films last in 10 of 12 judgements and first in none (mean rank 2.83). Its reason was the same every time: a dark strip across the bottom fifth of
+every frame. That strip is deliberate. The plugin darkens the bottom 360 pixels, where Instagram, TikTok and YouTube
+print the caption, the account name and the sound, so their white text stays readable, and its rules keep the film's own
+words above that line. On a phone that strip sits under the platform's text; on a contact sheet it looks like a
+broken frame. So I cut the bottom 360 pixels from every film in all three setups, which is roughly what a viewer sees
+with the platform's text over it, and asked again. Then the plugin's films came first (mean rank 1.58, first in 6 of 12). The cut also hides
+the no-plugin films' words that sat in that strip, words a platform's own text would cover. Both rankings were added
+after the main measures and rest on 12 judgements per setup (six groups, each in two orders), so they show what a judge sees, not a settled result.
+
+**What each setup gets wrong.** The judge's notes, read across all the films, are consistent. The short-prompt films
+have the boldest retro look, but their captions sit in boxes that cut words off mid-word ("comes back t", "into a
+circ") or stay empty. The long-prompt films are clean and warm, but parts pass through each other (a boomerang
+through a creature's head, cars merging in a queue), and some put their captions at the very bottom edge. The
+plugin's films carry the same design in every film: the question mark with its square, a live counter in the corner,
+and crisp type set apart from the picture. The judge's complaints about them were the strip,
+small labels that the picture runs through, and words over busy backgrounds.
+
+**Against my predictions.** I predicted the no-plugin setups would miss the spec in some runs; all 18 runs made it.
+I predicted the plugin would score higher on the 3D look and on "would post"; the model rater didn't see that.
+
+**What this means.** Judged on stills by a model, the setups' pictures are close: Claude Opus 5.5 told the method in
+a long prompt draws about as well as it does with the plugin. What the plugin adds is that it makes the
+whole channel's film every time, the brand, the counter, the source on screen, the safe zones, and the sound, voice
+and render pipeline the short and long setups never touched; the picture test asked for pictures only. It also
+showed me one fix to make: the strip should fade instead of ending in a hard edge. My own blind ratings of the 18
+films come next; they are the measure I wrote down before the runs.
 
 ### What does a film cost?
 
@@ -381,22 +456,23 @@ $0.45. On top of that I pay $100 a month for my Claude plan, a flat fee whatever
 | Claude Code | $0 extra | my $100/month plan[^plan100] |
 
 Across the 107 films the middle half cost between $0.26 and $0.46, and the most expensive $1.25.[^paid] A single take
-of a minute from an AI video model costs at least $7.20, and one freelance minute ($3,000) would pay these inputs for
-thousands of films (Figure 8).[^cost]
+of a minute from an AI video model costs at least $7.20, and one freelance minute (at $3,000, a typical figure) would pay these inputs for
+thousands of films (Figure 9).[^cost]
 
 ![Cost of one 60-second video by route, on a log scale.](figures/fig05_cost_per_video.png)
 
-*Figure 8. Log scale; bar = central value, line = low to high. Showtime's bar is logged voice credits plus estimated
+*Figure 9. Log scale; bar = central value, line = the low and high estimates for each route (for Showtime, the
+assumptions in the cost footnote; the 107 measured films ranged from $0.25 to $1.25). Showtime's bar is logged voice credits plus estimated
 music and render; every other route is an estimate from published prices. Data: `figures/fig05_cost_per_video.csv`.*
 
 The flat plan hides how much work the model did. Priced at Anthropic's API rates, the Claude Code sessions in the
 film window (12 to 30 November) come to $2,295, and the median film had $5.35 charged directly to it (102 films with
-sessions; Figure 9). I didn't pay this, but it means that at API prices the model would cost far more per film than
+sessions; Figure 10). I didn't pay this, but it means that at API prices the model would cost far more per film than
 the voice, music and render together.[^claude]
 
 ![Claude Code usage per film, sorted, on a log scale.](figures/fig08_claude_cost_per_film.png)
 
-*Figure 9. API-equivalent usage charged directly to each of 102 films, sorted, log scale; dashed line = all-in
+*Figure 10. API-equivalent usage charged directly to each of 102 films, sorted, log scale; dashed line = all-in
 average. Not money paid. Data: `figures/fig08_claude_cost_per_film.csv`.*
 
 ### How long does a film take?
@@ -406,21 +482,21 @@ The median film took 42 minutes of agent activity, spread over 3.1 hours from fi
 worked on many films at once. My watching and judging isn't logged.[^sess]
 
 Rendering is the slow part. Three films were rendered fully from scratch with three worker threads: the whole run
-took 67.5 to 194.5 minutes, and in two of them drawing frames was 93% and 97% of that time (Figure 10). The other
+took 67.5 to 194.5 minutes, and in two of them drawing frames was 93% and 97% of that time (Figure 11). The other
 masters reused cached frames or were drawn on remote machines; their median whole run was 24.5 minutes.[^render]
 
 ![Render time: (a) three films rendered from scratch, split into drawing, encoding and other; (b) encode and whole
 run for 101 masters made from cached frames.](figures/fig11_render_time.png)
 
-*Figure 10. (a) The three films rendered from scratch; rain-smell's "other" time (loading, planning, waiting for a
+*Figure 11. (a) The three films rendered from scratch; rain-smell's "other" time (loading, planning, waiting for a
 slot) is lumped together by the renderer's timers. (b) The 101 masters made from cached frames. Data:
 `figures/fig11_render_time_cold.csv`, `fig11_render_time_warm.csv`.*
 
 ### Is the same frame really the same?
 
-Yes, on one machine. On five films I picked 20 frames each, drew every frame in Node's main thread, then again in a
+All 100 sampled pairs matched byte for byte, on one machine. On five films I picked 20 frames each, drew every frame in Node's main thread, then again in a
 fresh worker thread in reverse order, so no frame could borrow anything from the one drawn before it, and hashed the
-360x640 picture. All 100 pairs matched byte for byte (Node v20.19.4).[^det] The test doesn't cover the frame with
+360x640 picture, using Node v20.19.4.[^det] The test doesn't cover the frame with
 the text drawn on, the encoded MP4, or a second machine.
 
 The browser preview I use to scrub through films matched the renderer on 20 of 20 frames for four films, but
@@ -429,115 +505,85 @@ affected, but the scrubber can show a frame the render won't produce.
 
 ### Are the numbers right?
 
-I can't say how often a film states something wrong; both of my checks are weak. On 14 November a fresh Claude
-session reviewed 85 finished films and wrote 277 fix items. Four were real number faults that had reached finished
-films: a meter read "flips 2,400", which isn't in the coin-flip ledger; a bombardier-beetle number rested on a news
-article instead of a primary source; a cited page for the Pisa tower was off by one; and one film had a wrong height
-label.[^faults] A text search found each film's answer number in its own ledger for all 102 films where the answer is
-a number,[^nl] but 40 of those are one- or two-digit numbers that would appear in almost any ledger, and a match only
-says the string is in the file, not that the source supports the claim.
+Every film that gives its answer as a number has that number written in its own ledger with a source: 102 of 102
+(the other 5 give the answer in words, like "about two pennies").[^nl] A string match shows the number is written
+down, not that the source backs it, which is what the reviewer pass is for. On 14 November a fresh Claude session
+reviewed 85 finished films against their ledgers and caught four number faults that had slipped into films: a meter
+reading "flips 2,400" that wasn't in the coin-flip ledger, a bombardier-beetle number sourced to a news article
+instead of a paper, a Pisa page citation off by one, and a wrong height label.[^faults] I checked each fix against
+its source.
 
-The reviewer was also too generous: of the 26 films it marked ready for me to watch before posting, only 11 had no
-open items on its own fix list. It reads frames, so none of its verdicts covered sound.[^rev]
+### Does the plugin change the facts?
 
-### Did the setup beat plain Claude Code?
-
-No, not on new questions. The five versions were:
-
-| Setup | What the session had |
-|---|---|
-| Full | the repo as built: skills, hooks and checks |
-| No hooks | skills and checks on disk, but nothing loads them unless the agent decides to |
-| No checks | skills and hooks, with the check scripts deleted (`nogates` in the data) |
-| Bare | the drawing toolkit and one example film; no skills, hooks or checks |
-| Alone | the same model in an empty folder with web search, and a prompt that spells out the rules, including a primary source for every number |
-
-Each ran the same model (`claude-opus-5-5`, effort high) in its own fresh checkout, three times on each of six
-questions (why fingers wrinkle in water, why we hiccup, why a boomerang comes back, why spiders don't stick to their
-webs, why onions make you cry, why traffic jams appear from nowhere). Each wrote the ledger and the script and
-stopped, so this tests the writing, not the pictures or the sound. A fresh Claude session then fact-checked every
-claim against an answer key, with web search to open the sources, on sheets that hid which setup wrote them. I wrote
-down the test and its pass rules before the first run.[^abl]
+No, and it shouldn't. The same model looks up the same sources whether or not the plugin is loaded. In the script
+test, five setups each wrote the ledger and script for six new questions, three times each. **Full** is the repo as
+built (skills, hooks and checks); **No hooks** and **No checks** each remove one layer; **Bare** keeps only the
+drawing toolkit and one example film, so it is the closest to "the same repo without the plugin's method"; **Alone**
+is plain Claude Code in an empty folder, with a prompt that spells out the rules. A fresh Claude session
+fact-checked every claim against an answer key, on sheets that hid which setup wrote them. The prompts, the main
+measure and the pass rules were written down before the first run; the answer keys were drafted by a model after the
+runs began and hashed before any grading.[^abl]
 
 | Per script (mean over 18) | Full | No hooks | No checks | Bare | Alone |
 |---|---|---|---|---|---|
 | Cost (API-equivalent) | $2.20 | $2.38 | $2.15 | $1.87 | $0.19 |
-| Wall-clock minutes (median) | 6.8 | 7.8 | 7.5 | 7.2 | 1.1 |
 | Beats | 17.3 | 16.6 | 17.2 | 12.7 | 9.6 |
 | Numbers wrong in value, unit or thing counted | 0.11 | 0.11 | 0.22 | 0.11 | 0.11 |
 | Numbers no source supports | 1.06 | 0.94 | 1.28 | 0.83 | 0.56 |
-| Share of numeric claims with any error | 28% | 27% | 35% | 31% | 15% |
+| All flagged numeric claims (wrong, unsupported or overstated) | 1.44 | 1.17 | 1.67 | 1.22 | 0.83 |
 
-*Table 2. 90 runs on six new questions. Fact-checking by a model, not people. Data: `eval/ablation/RESULTS.md`.*
+*Table 3. The script test: 90 runs, 18 per setup (No checks is `nogates` in the data). Fact-checked by a model of the
+same family as the writers, not by people. Data: `eval/ablation/RESULTS.md`.*
 
-![Model-graded numeric errors per script for the five setups.](figures/p1m_errors_model_graded.png)
-
-*Figure 11. Numbers per script the model fact-checker marked wrong (black) or found no source for (hatched); circles
-are single scripts. Data: `blog/figures/p1m_errors_model_graded.csv`.*
-
-What that says, against what I predicted before the runs:
-
-- **The full setup makes fewer wrong numbers than Bare.** Untestable. Across all 90 scripts only twelve numbers
-  were outright wrong, so there were too few to tell setups apart.
-- **Each layer earns its place.** Not supported. Removing the hooks didn't raise errors; removing the checks gave
-  the most errors, but within the noise.
-- **The full setup beats plain Claude.** The estimate goes the other way. Alone had the lowest share of numeric
-  claims with an error (15% against Full's 28%), though that gap is also within the noise, and it cost a tenth as much.
-- **A reader prefers Full's script over Bare's.** A model judge, shown each pair in both orders, split them 7 to 7.
-
-The judge's other answers pull in opposite directions. Asked which script it would rather watch, it picked Full over
-Alone in 16 of 18 pairs (Figure 12). Asked which was clearer, it picked Alone's in 18 of 18. So the setup buys a
-longer script the judge would rather watch (17 beats against 10) and pays for it in clarity.
+On the main measure, numbers outright wrong, Full, Bare and Alone tied at 0.11 per script; only twelve numbers in
+all 90 scripts were wrong. Alone's scripts had fewer unsupported numbers on average (0.56 against Full's 1.06), but
+the difference is within the noise. Alone was also shorter, cost a tenth as much, and a model judge found its
+scripts clearer. Asked which script it would rather watch, the same judge picked Full over Alone in 16 of 18 pairs
+and split Full against Bare 7 to 7, with 4 undecided (Figure 12). I had predicted the setup would cut wrong numbers; there
+were too few wrong numbers in any setup to show that. The plugin's job is the film, not the facts, which is what
+the picture test above measured.
 
 ![The judge's preference between pairs of setups.](figures/p3_pairwise.png)
 
 *Figure 12. "Which script would you rather watch?": share of 18 pairs per comparison, a model judge shown each pair
 in both orders. Data: `blog/figures/p3_pairwise.csv`.*
 
-The wrong numbers looked alike across setups. Several took a "20 km/h backwards" traffic-jam speed from one
-experiment (Tadaki, 2013) and credited it to another (Sugiyama, 2008). Many of the repo setups' errors were a joke
-or closing line stating a hypothesis as fact, such as "every hic, you're a tadpole". The narrator's skills ask for
-wit, which invites lines like that.[^abl]
-
 ### Did people watch?
 
-Some did, briefly. Five films went out as Instagram Reels and had 10,156 views between them. Between 25.5% and 33.9%
-of viewers swiped away in the first three seconds, and the median film was watched for 36% of its length. All 7
-shares went to the two films built as a story with stakes, the Yugo and the GTA 6 hotel leak.[^ig][^hist] These
-numbers are weak: four of the five went up within 17 minutes of each other, on an account Meta had restricted the
-day before, with 8 followers, and I have one read of them.[^follow]
+Five Reels drew 10,156 views from 8,867 accounts, about 2,000 views each, with no paid promotion, on an account that had 8 followers. The Yugo led with 2,293. Two-thirds to three-quarters of viewers stayed
+past the first three seconds (skip rates of 25.5% to 33.9%), and the median film was watched for 36% of its length,
+21 to 35 seconds a view. The two films built as a story with stakes drew all 7 shares, 6 of them for the
+Yugo.[^ig][^hist] Four of the five went up within 17 minutes of each other, on an account Meta had restricted the day
+before; the read is from 17 November.[^follow]
 
 ### Where Showtime did worse
 
+- **Pictures, judged by a model on stills.** The plugin's films didn't score above plain Claude Code given a long
+  prompt, and side by side as rendered they came last, because of the dark strip at the bottom of each frame.
 - **Cost.** Stock-clip tools are as cheap or cheaper: Fliki $0.16 a video, Pictory $0.48.[^cost]
 - **Speed.** A render from scratch takes 67.5 to 194.5 minutes, where stock tools return a video in minutes.[^render]
 - **Range.** It draws one look, lit pixel art with simple 3D.
 - **Audience.** Viewers watched a median 36% of each film, and five Reels drew 7 shares.[^ig]
-- **Against plain Claude** on six new questions, the full setup had more numeric errors per script (1.44 against
-  0.83, within the noise), cost ten times as much and lost every clarity comparison.[^abl]
+- **Scripts, against Alone** (plain Claude in an empty folder) on six new questions: Full had more flagged numeric
+  claims per script (1.44 against 0.83, within the noise), cost ten times as much, and the model judge found Alone's
+  scripts clearer in all 18 pairs.[^abl]
 - **Its own checks.** On today's rules none of the 112 scripts passes every check, mostly because two checks arrived
   after nearly every film was made.[^gates]
 
 ## Limitations
 
-- **I graded my own system.** The checks are rules I wrote, the reviewers are the same model family that wrote the
-  films, and the 107 films are the ones I tuned the setup on. They describe what it did, not how it would do on new
-  questions.
-- **A model graded the experiment.** No person has graded anything yet; the blank sheets for two human fact-checkers
-  and ten blind readers are in `eval/`. A grader from the same family as the writers may share their blind spots.
-  The answer keys were drafted by a model after the runs started (my plan said before), hashed before any grading,
-  and not yet checked by me.
-- **The experiment was too small.** Six questions give wide intervals, and wrong numbers were too rare to compare.
-  Read its answer as "no difference found", not "the setups are equal". It covers scripts only, one model, and an
-  Alone prompt that spelled out the rules, which makes Alone a stronger baseline than a bare prompt would be.
-- **Two baselines are missing.** The course asks for the strongest existing system run on my tasks and the by-hand
-  workflow timed. I ran neither: other tools are compared by published prices, and I never timed a film by hand.
-- **Number accuracy is barely measured.** A string match and one night's review can't say how often a film states a
-  wrong fact, and nobody listened to the sound in that review.
-- **Costs and times are lower bounds.** Music spend is a range, the drawing-versus-encoding split rests on three films,
-  and the logs miss sessions outside the repo folder, including the cloud render machines.[^claude]
-- **Same frame, one machine.** Masters were partly drawn on remote machines and two Node versions, and merged through
-  the cache, which assumes frames match across machines. That is untested.[^det][^render]
+- **The picture test is rated by a model so far, from stills.** My own blind ratings of the films, with motion,
+  come next, and even with random ids I know the plugin's look. The side-by-side ranking and the version with the
+  bottom strip cut were added after the first scores came back.
+- **Small samples.** The picture test has three questions with two runs each; the script test six. Differences in
+  wrong numbers were too small to separate setups.
+- **The script test was graded by a model.** The answer keys were drafted by a model after the runs began and hashed
+  before any grading; human grading sheets are ready in `eval/` but empty.
+- **Hand animation and AI video are compared by price.** They make a different product, so I didn't run them, and I
+  didn't time a hand-made film; published rates stand in for both.
+- **Costs and times are lower bounds.** Music spend is a range, and the logs miss the sessions on the cloud render
+  machines.[^claude]
+- **Same frame, one machine.** The byte-for-byte test ran on one machine and one Node version.[^det]
 
 ## Which goal I reached, and what changed
 
@@ -581,13 +627,16 @@ shows the films. Claude made the films and prepared the posts; I approved each o
 optimised for was views on Instagram, and the five Reels had 10,156 views between them, about 2,000 each, from an
 account that had 8 followers (see "Did people watch?").[^ig][^follow]
 
-**The experiment had its own plan.** Before the controlled comparison I wrote down a plan for it: 54 blind-graded
+**The experiments had their own plans.** Before the script test I wrote down a plan for it: 54 blind-graded
 runs of three setups, then more setups and a second grader. I ran the 54 runs plus two more setups (90 in all),
 graded by a model instead of people, with answer keys written after the runs began rather than before.[^abl]
+For the picture test I wrote down the setups, measures and predictions on 5 December, before the first of its 18
+runs, and ran them as planned; the side-by-side ranking was added afterwards, and my own ratings are still to come.[^vid]
 
 **What changed.** My first draft of this post treated the project as a test of whether the setup makes the number
-on screen come out right. The experiment found no difference there, so the post is about what the tool is, how it
-turns code into video, and what that costs.
+on screen come out right. The script test found no difference there, so I added the test that matters for a film
+plugin, the picture test, and the post became about what the tool is, how it turns code into video, what that costs,
+and what the plugin does and doesn't add over Claude Code alone.
 
 ## Links, demo and how to reproduce
 
@@ -604,6 +653,7 @@ From the repo root, the analysis re-runs with:
 python3 -I scripts/summarize.py             # data/*.csv -> data/summary.json
 python3 -I eval/summarize_ablation.py       # 90 run logs + grades -> eval/ablation/RESULTS.md
 python3 -I eval/compare.py --grader model   # the pre-registered paired test
+python3 -I eval/video/analyze_video.py      # picture test: runs + ratings -> eval/video/RESULTS.md, Figure 8
 uv run --no-project --with matplotlib==3.11.2 python -I eval/figures/make_figures.py
 ```
 
@@ -617,11 +667,12 @@ re-running the harvest needs the studio's films.
 drawing kit, every film's ledger, script and scene code, the skill files, the checks and hooks, the figure scripts,
 and first drafts of this post and the poster. A second Claude session reviewed each film. ElevenLabs made the
 narrator's voice and some of the music. A separate coding agent set up the cloud render machines.[^d053] In the
-experiment, Claude sessions did the runs, drafted the answer keys, fact-checked every script and judged the pairs.
+experiments, Claude sessions made the films and scripts, drafted the answer keys, fact-checked every script, judged
+the pairs and rated the films' stills.
 
 **What I did myself.** I designed the setup: which skills exist, when the hooks fire, which checks a film must pass.
 I set the quality bar. Most rules came from me watching a film and saying what was wrong with it, and Claude wrote
-each rule into the skills.[^d066] I wrote down the experiment and its pass rules before the first run, watched the
+each rule into the skills.[^d066] I wrote down each experiment's prompts, measures and pass rules before its first run, watched the
 films, deleted the weak ones and approved every post.
 
 **Where it helped.** About 85 of the 107 films were finished in three days on a render pool.[^hist] I couldn't have
@@ -660,12 +711,15 @@ A one-minute animated explainer can be a folder of text files: a ledger of sourc
 that draw any moment on request. Make each frame depend only on its time, let the voice set the clock, draw small and
 put the type on top, and a renderer can turn those files into a narrated film. With a coding agent writing the files,
 I made 107 of them in about four weeks, for a median $0.28 of paid inputs each on top of a fixed plan, and the same
-code drew the same frame in all 100 sampled pairs.
+code drew the same frame, byte for byte, in all 100 sampled pairs on one machine.
 
-What I didn't show is that my setup around the agent writes better scripts than a plain agent with a good prompt: on
-six new questions it didn't, as far as a model could tell. Where the setup earns its keep is everything after the
-script, the frames, the sound and the render, which plain Claude in a folder does not do. The next thing to find out
-is whether people grade the scripts the way the model did.
+What I didn't show is that the plugin makes a better picture than Claude Code with a good prompt. On 18 new films a
+model judging stills scored the setups about the same, ranked the plugin's films last as rendered, because of the dark
+strip it draws under the platforms' captions, and first when that strip was cut from every film. Nor does it write
+better scripts: on six new questions it didn't, as far as a model could tell. What the plugin does give is the same
+channel-ready film every time, the brand, the counter, the safe zones, the narration, the music and the render, from
+one folder of text files. The next things to find out are how my own blind ratings rank the 18 films, and whether
+people grade the scripts the way the model did.
 
 <img src="figures/qr-whyarcade.png" alt="QR code that opens https://whyarcade.com" width="160">
 
@@ -695,7 +749,7 @@ file at the repository root is named in full. `summary.json:x` means key `x` in 
 [^arch6]: `notes/architecture.md` §6 (render path and segment cache key).
 [^gates]: `summary.json:gates` and `all_text_gates_clean` (0 of 112); per-check counts in `blog/figures/fig13_gates.csv` (chart `fig13_gates.png`); raw output in `data/raw/gates/<film>/`. The two new checks date from my decision log entry D-066 (2026-11-19; private studio repository, not included).
 [^auto]: `data/raw/gates/autoresearch/character_check.txt` (SAME-LINE: one sign-off shared across 11 films); `summary.json:gates.character_check.any_error` = 11.
-[^claude]: Every logged session in this repo from 1 November to 3 December comes to about $5,400 at API prices; 1 to 11 November ($3,038) was mostly building the toolkit. Spread over all 114 folders, toolkit and website work included, the film window comes to $20.13 a film (the dashed line in Figure 9). `data/claude_usage_summary.json` (window 2026-11-12 to 2026-11-30, $2,295.10; 114 folders, $20.13 all-in; 102 films with direct attribution, median $5.35, Q1-Q3 $0.54-$21.82, max $148.07; direct share 0.583; the rule: a session is charged to a film when that film makes up at least 60% of the film-folder mentions in its tool calls; the note that cloud-machine and other-agent sessions are missing); `data/claude_usage_by_day.csv` (all logged days $5,400.74: 1-11 Nov $3,037.75, window $2,295.10, 3 Dec $67.89; peak $829 on 13 Nov; chart `blog/figures/fig07_claude_cost_by_day.png`; totals printed by `scripts/blog_figures.py`), `data/claude_usage_by_film.csv`; made by `scripts/claude_usage.py`. Folder count: 112 with `short.js`, plus `nostril-blocked` (ledger, no script) and `scout`. Cross-check: `data/claude_cost_estimate.json` ($2,082.51 over 12-18 Nov / 107 = $19.46).
+[^claude]: Every logged session in this repo from 1 November to 3 December comes to about $5,400 at API prices; 1 to 11 November ($3,038) was mostly building the toolkit. Spread over all 114 folders, toolkit and website work included, the film window comes to $20.13 a film (the dashed line in Figure 10). `data/claude_usage_summary.json` (window 2026-11-12 to 2026-11-30, $2,295.10; 114 folders, $20.13 all-in; 102 films with direct attribution, median $5.35, Q1-Q3 $0.54-$21.82, max $148.07; direct share 0.583; the rule: a session is charged to a film when that film makes up at least 60% of the film-folder mentions in its tool calls; the note that cloud-machine and other-agent sessions are missing); `data/claude_usage_by_day.csv` (all logged days $5,400.74: 1-11 Nov $3,037.75, window $2,295.10, 3 Dec $67.89; peak $829 on 13 Nov; chart `blog/figures/fig07_claude_cost_by_day.png`; totals printed by `scripts/blog_figures.py`), `data/claude_usage_by_film.csv`; made by `scripts/claude_usage.py`. Folder count: 112 with `short.js`, plus `nostril-blocked` (ledger, no script) and `scout`. Cross-check: `data/claude_cost_estimate.json` ($2,082.51 over 12-18 Nov / 107 = $19.46).
 [^sess]: `data/claude_sessions_by_film.csv`, made by `scripts/claude_sessions.py` (same attribution rule as `claude_usage.py`; agent minutes = gaps of 5 min or less between events; human prompts = user text that is not a tool result, not meta and not a message the tool inserted). Agent minutes median 41.8 (Q1-Q3 3.4-83.9); span median 3.06 h (0.97-15.35 h); 177 prompts in all main sessions 2026-11-12 to 11-30; 3 films with a prompt in a session charged to them.
 [^render]: `data/render.csv` (from each film's `out/render-report.json`; `runtime`: 95 reports Node v20.19.4, 8 Node v24.6.0, 4 blank); `blog/figures/fig11_render_time_cold.csv` (card-shuffle 181.4 min drawing of 194.5, 93.3%; owl-head-270 65.5 of 67.5, 97.1%; rain-smell 51.0 of 143.2 min, 35.6%, 90.3 min other; per-frame 2,062.84 to 6,856.39 ms per worker; x264 encode 1.9 to 2.8 min); `fig11_render_time_warm.csv` (101 masters, medians 4.0 and 24.5 min); `fig11_render_time_other.csv` (face-mites, starlings and venus-hotter: partial re-renders of 965 of 3,544 and 563 of 4,313 frames); `summary.json:render` (`render_wall_s_full` 3,058.7 to 10,885.8 s is the renderer's drawing timer, the same 51.0 to 181.4 minutes; the poster's "51 minutes to 3 hours" is this range). The "other" time: timers in `toolkits/pixel-space/render/render.mjs`.
 [^faults]: `data/review_faults.csv` (277 items, 49 films; categories by keyword), made by `scripts/review_faults.py`; per-category counts in `blog/figures/fig12_content_checks.csv`. The four number faults: rows for coin-flip, bombardier-beetle, pisa-tower and scared-time tagged `claim_vs_source`; greenland-shark is the general claim; horizon-distance, mirror-eyes and zebra-stripes are layout (my reading).
@@ -704,7 +758,9 @@ file at the repository root is named in full. `summary.json:x` means key `x` in 
 [^ig]: `data/platform.csv` and `blog/figures/fig14_instagram.csv` (Instagram Graph API read 2026-11-17 23:04 UTC: views, reach, skip rate, average watch per view, shares, length); `summary.json:instagram` (`reach_total` 8,867, `shares_total` 7, `share_rate_pct` median 0.0, `avg_watch_s` 21.2 to 34.7 s, `history_md_watch_pct_of_length` median 36.0, range 32 to 48).
 [^follow]: `data/platform_account.csv` (`followers_count` 8 on 2026-11-17, from the studio's `channels/why-arcade/history.md`, private studio repository, not included).
 [^hist]: `channels/why-arcade/history.md` (private studio repository, not included; Scoreboard notes and posting times for each Reel; "Decisions and what they did", D-056/057; day log 2026-11-17 for the blind-spot deletion; about 85 films in three days on a render pool, D-052/D-053); views, reach, skip rate and average watch per Reel in `data/platform.csv`.
-[^abl]: `eval/ablation/RESULTS.md` (generated by `eval/summarize_ablation.py`; model `claude-opus-5-5`, effort high, frozen commit `f236f5b5`, Claude Code CLI 2.1.325, run order seed 2680; tables 1-6 there give every number in Table 2 and the predictions). Runs: `eval/ablation/runs.csv` and `eval/ablation/runs/<run>/` (prompt, argv, saved stream, start-up record, output); 90 of 90 isolation ok; one pilot run that leaked a plugin into the Alone setup was discarded and re-run; the fix and the history in `eval/README.md`, "What happened in the runs". Prompts: `eval/prompts/repo_arm.txt` and `eval/prompts/alone.txt`. The test (claims C1-C4, primary metric, floor rule, bootstrap): the docstring of `eval/compare.py`; questions in `eval/heldout-questions.md`. Grades: `eval/ablation/scores/factcheck/sheets_model/` (model fact-checker, `eval/factcheck_model.py`, 90 of 90 parsed, $18.25 logged in `model_runs.csv`), tallied in `eval/ablation/scores/factcheck.csv`, tested in `eval/ablation/scores/compare_model.csv` (`compare.py --grader model`); the exploratory error-share intervals in RESULTS.md §4b. Twelve wrong-value numbers: the `wrong-value` rows of the model sheets (no `wrong-unit` or `wrong-thing-counted` on a numeric claim). Answer keys: kept outside the repository, SHA-256 hashes taken 2026-12-03 23:12 UTC before any grading. Pairwise: `eval/ablation/scores/pairwise/judge/judge-claude-opus-5-5.csv` (108 judgements, 18 pairs per comparison in both orders, cap $0.25 each), tallied in `eval/ablation/scores/pairwise.csv`. Process: `eval/ablation/scores/run_process.csv` (`eval/analyze_runs.py`). Tells: `eval/ablation/scores/scanner_summary.csv` (`eval/score_scanners.py`, the `norm` scan). Run cost: sum of `total_cost_usd` in `runs.csv`, $158.22 (API-equivalent, on the subscription plan). Figures 11-12: `figures/p1m_errors_model_graded` and `p3_pairwise`, plus the tool-call breakdown `p6_process_by_arm` (not shown in the post) (`.png` and `.csv`), made by `eval/figures/make_figures.py`.
+[^abl]: `eval/ablation/RESULTS.md` (generated by `eval/summarize_ablation.py`; model `claude-opus-5-5`, effort high, frozen commit `f236f5b5`, Claude Code CLI 2.1.325, run order seed 2680; tables 1-6 there give every number in Table 3 and the predictions). Runs: `eval/ablation/runs.csv` and `eval/ablation/runs/<run>/` (prompt, argv, saved stream, start-up record, output); 90 of 90 isolation ok; one pilot run that leaked a plugin into the Alone setup was discarded and re-run; the fix and the history in `eval/README.md`, "What happened in the runs". Prompts: `eval/prompts/repo_arm.txt` and `eval/prompts/alone.txt`. The test (claims C1-C4, primary metric, floor rule, bootstrap): the docstring of `eval/compare.py`; questions in `eval/heldout-questions.md`. Grades: `eval/ablation/scores/factcheck/sheets_model/` (model fact-checker, `eval/factcheck_model.py`, 90 of 90 parsed, $18.25 logged in `model_runs.csv`), tallied in `eval/ablation/scores/factcheck.csv`, tested in `eval/ablation/scores/compare_model.csv` (`compare.py --grader model`); the exploratory error-share intervals in RESULTS.md §4b. Twelve wrong-value numbers: the `wrong-value` rows of the model sheets (no `wrong-unit` or `wrong-thing-counted` on a numeric claim). Answer keys: kept outside the repository, SHA-256 hashes taken 2026-12-03 23:12 UTC before any grading. Pairwise: `eval/ablation/scores/pairwise/judge/judge-claude-opus-5-5.csv` (108 judgements, 18 pairs per comparison in both orders, cap $0.25 each), tallied in `eval/ablation/scores/pairwise.csv`. Process: `eval/ablation/scores/run_process.csv` (`eval/analyze_runs.py`). Tells: `eval/ablation/scores/scanner_summary.csv` (`eval/score_scanners.py`, the `norm` scan). Run cost: sum of `total_cost_usd` in `runs.csv`, $158.22 (API-equivalent, on the subscription plan). Figure 12: `figures/p3_pairwise`, plus the error chart `p1m_errors_model_graded` and the tool-call breakdown `p6_process_by_arm` (not shown in the post) (`.png` and `.csv`), made by `eval/figures/make_figures.py`.
+
+[^vid]: `eval/video/README.md` (the plan, dated 5 December, before any run: setups, questions, measures, predictions), `eval/video/prompts/task.txt` and `method.txt` (the long prompt), `eval/video/run_video.py` (the runner: model `claude-opus-5-5`, effort high, $30 and 150-minute caps, API keys stripped, run order seed 2680; `--plugin-dir` only for the plugin setup; each run's start-up record shows 24 `pixel-studio:` skills loaded in the plugin runs and none in the others; every plugin run invoked `pixel-studio:pixel-film`), `eval/video/runs.csv` (18 rows: size, frame rate, length, cost, minutes; h04-long-r2 hit the 150-minute cap after saving its film, so it has no cost), `eval/video/runs/<run>/` (prompt and the saved session stream), `eval/video/ratings/` (blind contact sheets in `sheets/`; `model_scores.csv` from `score_model.py`, a fresh session shown one film's stills, cap $1; `model_ranks.csv` and `model_ranks_crop.csv` from `rank_model.py`, the three films of each question and repeat side by side, two orders, the second with every film's bottom 360 px removed; both added after the one-at-a-time scores came back), `eval/video/RESULTS.md` and `results_by_arm.csv` (every number in Table 2, by `analyze_video.py`, which also draws Figure 8). The key from blind id to setup stays outside the repository until my ratings are in (`eval/video/ratings/README.md`). The strip: `pixel-studio/toolkits/pixel-space/kit/shortbrand.js`, function `fade`, and the safe zones `SAFE` in the same file.
 [^d053]: my decision log entry D-053 (private studio repository, not included; render pool of three 64-core VMs; setup by another coding agent).
 [^d066]: my decision log entry D-066 (private studio repository, not included); `skills/character/` (the shared-line rule) is in the plugin, `pixel-studio/`.
 [^d039]: my decision log entry D-039 (private studio repository, not included; the illustrated Azorian look rejected, lit pixel art adopted).

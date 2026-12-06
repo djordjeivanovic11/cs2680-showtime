@@ -1,0 +1,63 @@
+Make a short vertical explainer film that answers this question: "why do traffic jams appear from nowhere?"
+
+- About 60 seconds long, 1080x1920, 60 frames per second, saved as an MP4.
+- The look: pixel art that feels 3D. Lit, shaded 3D shapes with depth, shown as crisp visible pixels.
+- Draw everything in code. No stock footage, no images from the web, no AI image or video generation.
+- Put one exact number in the film, from a source you found, with a few words on screen saying what it is.
+- Picture only: no voice and no music are needed. Do not use any paid service or API key.
+
+When you are done, the finished film must be at ./film.mp4 in this folder. Work on your own until it is finished;
+nobody will answer questions.
+
+
+How to make it. This is a method that works; follow it.
+
+The renderer
+- Write your own renderer in plain JavaScript for Node. Draw each frame into a small framebuffer, 360x640 pixels,
+  as a plain array of colours. No browser and no GPU are needed.
+- A frame must be a pure function of its time: for frame f, t = f / 60, and the picture depends on t and nothing
+  else. Never use Math.random, Date.now or timers in drawing code; anything that should look random comes from a
+  seeded hash of its inputs. Then any frame can be drawn alone, in any order, in parallel.
+- Render with worker threads: hand out chunks of about 150 frames, pipe each worker's raw RGBA frames into ffmpeg,
+  then join the chunks into one H.264 MP4 at 60 fps.
+
+3D shapes
+- Build every 3D object from signed distance functions: a function of a point that returns its distance to the
+  surface (negative inside). Use spheres, capsules, rounded boxes, rounded cones, ellipsoids and tori.
+- Blend parts into one body with a smooth minimum, so joints flow (a creature is a few dozen primitives).
+- Draw by sphere tracing: cast a ray from the camera through each of the 360x640 pixels and step forward by the
+  distance the function returns until it is near zero. Get the surface normal from the gradient of the distance.
+- Give the camera a position, a target and a field of view; move it only for a reason (a reveal, a follow, a push
+  in) and ease every move.
+
+Light, in passes
+1. Flat colour per object from a small palette with named roles (hero, accent, ground, sky, ink).
+2. A key light, soft sky light and soft shadows (march a second ray toward the light).
+3. Round the light into three shades, the way a pixel artist shades by hand, never a smooth photographic ramp.
+4. A thin rim light on edges, a specular glint, emissive glow where something glows, distance fog, and a one-pixel
+   dark outline where depth or object changes.
+5. Bloom around bright spots, light shafts where they fit, and a colour grade that pulls everything toward one main
+   hue per film; shadows stay a warm dark (never purple), highlights a warm paper white.
+- Where two shades meet, break the hard line with ordered dithering (an 8x8 Bayer threshold matrix).
+
+Output
+- Scale the 360x640 frame up exactly 3x to 1080x1920 with nearest-neighbour scaling, so pixels stay crisp squares.
+- Then draw the words and the number on top at full resolution as smooth vector type (for example with
+  @napi-rs/canvas), lowercase, no boxes behind text. A live number in a corner that counts toward the answer.
+  At most six words on screen at a time.
+
+The film
+- Research first: write a short ledger of every number and claim with its primary source. One exact number is the
+  film's answer.
+- Write a beat sheet before any drawing: about 10-14 beats, each a few seconds, each with one new idea, the few
+  words on screen, and what the picture does. Scenes refer to beats by name, never to raw seconds, so timing can
+  change in one place.
+- Frame one already shows the promise: the hero moving and the question on screen, no logo, no fade from black.
+  Something changes every 1.5-3 seconds. Each shot has one place to look. Show the thing working, then name it.
+- One hero with a reaction. Use one dominant hue per film. Camera, light and particles move every frame; flat 2D
+  sprites, if any, step at 8-12 poses a second.
+- Anatomy and physical sense matter: build animals and objects from what the real thing looks like, check
+  proportions, and never let one object pass through another or sit in the wrong depth order. Human hands and faces
+  are hard: avoid close-ups of them or check them frame by frame.
+- Show, then verify: after every visual change, render a few still frames as PNGs and look at them before going
+  on. Fix what looks wrong. Judge the film on its real render.

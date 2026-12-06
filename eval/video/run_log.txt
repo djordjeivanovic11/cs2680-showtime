@@ -1,0 +1,18 @@
+h03-plugin-r1
+h06-plugin-r1
+h03-short-r1
+h04-plugin-r1
+h04-long-r1
+h04-short-r1
+h03-long-r1
+h06-short-r1
+h06-long-r1
+[h03-plugin-r1] film=yes 41.0 min $7.104644240000002 
+[h06-plugin-r1] film=yes 65.7 min $6.494512015000001 
+[h03-short-r1] film=yes 25.7 min $4.4915752 
+[h04-plugin-r1] film=yes 56.3 min $12.455357690000001 
+[h04-short-r1] film=yes 18.7 min $3.1763926750000007 
+[h04-long-r1] film=yes 131.9 min $11.877459975 
+[h03-long-r1] film=yes 66.0 min $10.295492310000002 
+[h06-short-r1] film=yes 18.9 min $2.751718255 
+[h06-long-r1] film=yes 42.3 min $4.567266934999997 

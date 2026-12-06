@@ -1,0 +1,10 @@
+Make a short vertical explainer film that answers this question: "why does a boomerang come back?"
+
+- About 60 seconds long, 1080x1920, 60 frames per second, saved as an MP4.
+- The look: pixel art that feels 3D. Lit, shaded 3D shapes with depth, shown as crisp visible pixels.
+- Draw everything in code. No stock footage, no images from the web, no AI image or video generation.
+- Put one exact number in the film, from a source you found, with a few words on screen saying what it is.
+- Picture only: no voice and no music are needed. Do not use any paid service or API key.
+
+When you are done, the finished film must be at ./film.mp4 in this folder. Work on your own until it is finished;
+nobody will answer questions.

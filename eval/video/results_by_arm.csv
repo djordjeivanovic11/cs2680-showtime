@@ -1,0 +1,4 @@
+arm,runs,films,at_spec,cost_usd_mean,wall_min_median,model_looks_3d_pixel_art,model_shapes_anatomy,model_explains_question,model_would_post,owner_looks_3d_pixel_art,owner_shapes_anatomy,owner_motion_camera,owner_explains_question,owner_would_post,owner_rank_mean,rank_as_mean,rank_crop_mean
+plugin,6,6,6,8.41,55.0,3.5,3.17,3.5,2.67,,,,,,,2.83,1.58
+long,6,6,6,7.77,61.4,3.83,3.17,3.33,2.83,,,,,,,1.42,2.17
+short,6,6,6,3.7,22.6,3.83,3.17,3.67,2.67,,,,,,,1.75,2.25

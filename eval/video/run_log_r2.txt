@@ -1,0 +1,18 @@
+h03-short-r2
+h04-plugin-r2
+h04-short-r2
+h06-plugin-r2
+h06-long-r2
+h03-plugin-r2
+h03-long-r2
+h04-long-r2
+h06-short-r2
+[h03-short-r2] film=yes 21.8 min $3.2747081749999993 
+[h04-short-r2] film=yes 23.5 min $4.260220075000002 
+[h04-plugin-r2] film=yes 43.1 min $8.720444245 
+[h06-plugin-r2] film=yes 53.7 min $6.976299570000001 
+[h06-long-r2] film=yes 43.3 min $4.2828147900000015 
+[h03-plugin-r2] film=yes 57.2 min $8.714975130000006 
+[h06-short-r2] film=yes 27.5 min $4.2536543 
+[h03-long-r2] film=yes 56.7 min $7.84294557 
+[h04-long-r2] film=yes 150.0 min $ timeout 150 min

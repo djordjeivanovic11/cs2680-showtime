@@ -17,7 +17,8 @@ This repository is the final project for CS2680 Modern AI Systems (Harvard, Fall
 - **Write-up:** [`blog/index.md`](blog/index.md)
 - **Poster:** [`poster/poster.pdf`](poster/poster.pdf) (36 x 24 in;
   every number sourced in [`poster/SOURCES.md`](poster/SOURCES.md))
-- **Main experiment:** [`eval/ablation/RESULTS.md`](eval/ablation/RESULTS.md)
+- **Picture test (plugin vs no plugin, 18 films):** [`eval/video/RESULTS.md`](eval/video/RESULTS.md)
+- **Script test (90 runs):** [`eval/ablation/RESULTS.md`](eval/ablation/RESULTS.md)
 
 ## Terms
 
@@ -34,9 +35,16 @@ This repository is the final project for CS2680 Modern AI Systems (Harvard, Fall
   says "(private studio repository, not included)" where something lives only there.
 - **H01-H06:** the six held-out "why" questions the experiment used.
 
-## Main result
+## Main results
 
-On six held-out questions, 90 runs (5 setups x 6 questions x 3 trials, `claude-opus-5-5`), Showtime's
+**Picture test.** Claude Code made a 60-second pixel-art film for three new questions, twice each, in three setups:
+with the plugin, without it but with a long prompt spelling out its method, and with the task alone. All 18 films
+came out at spec. A model rating stills one film at a time scored the setups about the same (would post: 2.67, 2.83,
+2.67 of 5). Side by side it ranked the plugin's films last as rendered (mean rank 2.83), naming the dark strip the
+plugin draws under the platforms' caption area, and first once that strip was cut from every film (1.58). The owner's
+blind ratings are still to come. Details: [`eval/video/RESULTS.md`](eval/video/RESULTS.md) and [`eval/video/README.md`](eval/video/README.md).
+
+**Script test.** On six held-out questions, 90 runs (5 setups x 6 questions x 3 trials, `claude-opus-5-5`), Showtime's
 skills, hooks and checks did **not** produce fewer wrong numbers than plain Claude Code. Numeric errors per
 script were 1.44 for the full setup and 0.83 for plain Claude, and no pair's 95% interval excludes zero. The
 pre-registered accuracy test was untestable: only 12 wrong values appeared across all 90 scripts. A model judge
@@ -52,7 +60,7 @@ of the same family; no person has graded yet.** Details, and where Showtime did 
 | [`pixel-studio/`](pixel-studio/) | The product, as a Claude Code plugin: the rendering toolkit (`toolkits/pixel-space/`: runtime, lit pixel-art and SDF 3D kit, renderer, preview, tools), 21 skills (method files) with their scanners and hooks, agents, commands, the channel's brand files, and five finished example films with their source, research and final audio mix |
 | [`blog/`](blog/) | The write-up ([`blog/index.md`](blog/index.md)) and its figures, each with the CSV it plots |
 | [`poster/`](poster/) | The 36 x 24 in poster as printed ([`poster/poster.pdf`](poster/poster.pdf)), its build script and the pictures it is built from |
-| [`eval/`](eval/) | The controlled comparison: frozen questions, the runner, all 90 run logs ([guide](eval/ablation/README.md)), grading and analysis ([guide](eval/README.md)) |
+| [`eval/`](eval/) | The picture test ([`eval/video/`](eval/video/): plan, runner, 18 run logs, blind sheets, ratings) and the script test: frozen questions, the runner, all 90 run logs ([guide](eval/ablation/README.md)), grading and analysis ([guide](eval/README.md)) |
 | [`data/`](data/) | Raw measurements from the 107-film catalogue ([column guide](data/README.md)) |
 | [`scripts/`](scripts/), [`figures/`](figures/) | The scripts that harvest, summarize and draw ([guide](scripts/README.md)); the experiment figures ([guide](figures/README.md)) |
 | [`notes/`](notes/), [`demo/`](demo/) | Architecture, costs, related work and references ([guide](notes/README.md)); the poster-session demo ([guide](demo/README.md)) |

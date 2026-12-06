@@ -37,6 +37,10 @@ grayscale.
 | `fig16_distance_to_3d` | Where the 3D comes from: the sphere distance function from `kit/sdf.js`, the shrimp's distance field (bands every 0.2 units) and the same shrimp lit. Illustration composed with ImageMagick, not data | none | `poster/process/sdf/shrimp-distance-field.png`, `poster/process/sdf/shrimp-lit.png`, `pixel-studio/toolkits/pixel-space/kit/sdf.js` (`sdSphere`) |
 | `fig17_pixels_to_output` | One frame up close: the 360x640 canvas, a 40x40-pixel inset, light bands without and with Bayer dither (64x64 crop of the light stage), and the 1080x1920 output with vector type. Illustration composed with ImageMagick, not data | none | `poster/process/pixels/` (`logical-360x640-x5.png`, `inset-40x40-grid.png`, `dither-off.png`, `dither-on.png`, `composite-1080x1920.png`), `poster/process/captions.json` |
 | `fig18_frames_over_time` | Eight finished frames of the pistol-shrimp film from t = 0.3 s to 62.0 s, each labelled with time, frame number and beat; frame 1,860 outlined. Illustration composed with ImageMagick, not data | none | `poster/process/time/01-b1-t0.3.png` ... `08-b9-t62.0.png`, `poster/process/time/frames.json` |
+| `fig00_shrimp_frame` | The post's opening frame: pistol-shrimp, t = 31.0 s (frame 1,860), the finished 1080x1920 output. A copy, not data | none | `poster/process/layers/11-composite-1080x1920.png` |
+| `fig21_compare_<question>` | Picture test, first run of each question (boomerang, spider, traffic): one row per setup (plugin, long prompt, short prompt), four stills at 5, 30, 55 and 80% of the film. Made by `scripts/picture_test_figures.py` | none (the data are the stills) | `eval/video/ratings/sheets/<id>.jpg`, `eval/video/ratings/key.csv` |
+| `fig22_defects` | The faults the side-by-side judge named most, one still each boxed in red, and a plugin still before and after the bottom 360 rows are cut (the crop check). Made by `scripts/picture_test_figures.py` | none | the same sheets and key; the judge's notes in `eval/video/ratings/model_ranks.csv` |
+| `fig23_tools_boomerang` | The plugin's boomerang film (first run) above Fliki, Pictory and HeyGen on the same question, at 5, 30, 55 and 80%. Made by `scripts/picture_test_figures.py` | none | the plugin's sheet and the key; `eval/video/tools/<tool>/<tool>-<pct>.png` |
 | `fig19_flat_vs_lit` | The shrimp moment as flat 8-bit pixel art (drawn for the post, 108x192 scaled 10x) beside frame 1,860 of the real film; the full-size flat frame is `fig19_flat_8bit_1080x1920.png`. Illustration, not data; made by `node scripts/eightbit_shrimp.mjs` (needs `cd pixel-studio && npm ci` first) | none | `poster/process/layers/11-composite-1080x1920.png`, the pixel fonts in `pixel-studio/` |
 
 ## Key numbers and caveats
@@ -63,7 +67,7 @@ grayscale.
 - **F14.** 10,156 views in total; skip rate 25.5-33.9%; average watch per view 21-35 s (32-48% of length). One
   read on 17 Nov, 6-29 hours after posting; a later re-read on 3 Dec failed on account permissions.
 
-**Copied from the evaluation (Figures 12-14 in the post).** `p1m_errors_model_graded`, `p3_pairwise` and
+**Copied from the evaluation (used by an earlier draft of the post and kept for the script test's record; the post's Table 5 gives the same numbers).** `p1m_errors_model_graded`, `p3_pairwise` and
 `p6_process_by_arm` (PNG and CSV) are made by `eval/figures/make_figures.py` into `figures/`
 (greyscale, matplotlib 3.11.2) and copied here unchanged, so the post's folder stands alone. Re-copy after
 re-running that script:
@@ -73,3 +77,5 @@ uv run --no-project --with matplotlib==3.11.2 python -I eval/figures/make_figure
 for f in p1m_errors_model_graded p3_pairwise p6_process_by_arm; do
   cp figures/$f.{png,csv} blog/figures/; done
 ```
+
+`fig20_picture_test.png` is a summary chart of the picture test scores, drawn by `eval/video/analyze_video.py` (data in `eval/video/ratings/model_scores.csv`); kept for the record, not used in the post.

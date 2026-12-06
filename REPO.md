@@ -153,7 +153,7 @@ ElevenLabs credits; `_observed` columns are what the API returned, `_estimate` c
 
 - **The picture test (W4).** `python3 -I eval/video/analyze_video.py` re-makes `eval/video/RESULTS.md` from the
   committed run table, key and model scores; `eval/video/make_compare.py` re-makes `compare.html`; and
-  `uv run --no-project --with pillow python -I scripts/picture_test_figures.py` re-draws Figures 7-10 and 13 of the
+  `uv run --no-project --with pillow python -I scripts/picture_test_figures.py` re-draws Figures 7-11 of the
   blog from the committed contact sheets. Re-running the 18 sessions needs the `claude` CLI and about $112 of usage
   (API-equivalent); `eval/video/run_video.py` holds the exact settings, and every session's stream and the code it
   wrote are in `eval/video/runs/`. The full-size films (3.3 GB) are not committed; the contact sheets and the small

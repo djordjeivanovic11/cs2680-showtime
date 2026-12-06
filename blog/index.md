@@ -141,7 +141,7 @@ camera function, with three framing options left out:[^ledger]
 
 ```js
 export const swellCam = (t) => {
-  const τ = t - B("b5"), fx = slowFx(t);   // τ: seconds since beat b5 began
+  const τ = t-B("b5"), fx = slowFx(t);   // τ: seconds since beat b5 began
   const u = seg(τ, 0, CUT5A);              // 0 at the start of b5, 1 after CUT5A = 3.0 s
   return lineCam(EYES(), fx.at, { r: lerp(9.8, 9.0, ease.out(u)), ... });
 };
@@ -735,14 +735,10 @@ put the type on top, and a renderer can turn those files into a narrated film. W
 I made 107 of them in about four weeks, for a median $0.28 of paid inputs each on top of a fixed plan, and the same
 code drew the same frame, byte for byte, in all 100 sampled pairs on one machine.
 
-What the plugin gives is the same channel-ready film every time, the brand, the counter, the safe zones, the
-narration, the music and the render, from one folder of text files. What I didn't show is that it makes a better
-picture than Claude Code with a good prompt: on 18 new films a model judging stills scored the setups about the same,
-ranked the plugin's films last as rendered, because of the dark strip it draws under the platforms' captions, and, in
-a ranking I added afterwards, first when that strip was cut. On scripts it didn't reduce wrong numbers (too few to
-measure); a model judge preferred its scripts to plain Claude's in 16 of 18 pairs to watch, and found plain Claude's
-clearer in all 18. The next things to find out are how my own blind ratings rank the 18 films, and whether
-people grade the scripts the way the model did.
+The plugin's value is that whole pipeline, the same channel-ready film every time. Against Claude Code with a good
+prompt, the tests so far don't show a better picture or more accurate script on their own, as a model judged them
+(see Results). The next things to find out are how my own blind ratings rank the 18 films, and whether people grade
+the scripts the way the model did.
 
 <img src="figures/qr-whyarcade.png" alt="QR code that opens https://whyarcade.com" width="160">
 

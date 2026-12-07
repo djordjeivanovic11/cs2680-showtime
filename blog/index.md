@@ -664,10 +664,8 @@ a semester.
   frames as a broken frame, when it is there on purpose for the platforms' captions. Its written notes gave this away,
   and re-ranking the films with the band cut off tested it.
 
-**What it cost.** Claude Code ran on my $100 a month plan, nothing extra per film. At API prices the logs show about
-$5,400 of usage across all logged days, $2,295 of it for the films. ElevenLabs used about $9 of credits for narration
-and $3 to $10 for music at list price. The script test used $158 of usage at API prices and $18 for fact-checking,
-and the picture test $112 for its 17 logged runs, all on the same plan. The online tools ran on their free plans, for
+**What it cost.** All of this was done on my $100 a month Claude Code plan, with nothing extra per film. The
+narrator's voice and some of the music came from ElevenLabs, for about $12 to $19 of credits.
 $0.
 
 ## What it adds up to

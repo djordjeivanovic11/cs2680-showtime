@@ -665,7 +665,7 @@ a semester.
   and re-ranking the films with the band cut off tested it.
 
 **What it cost.** All of this was done on my $100 a month Claude Code plan, with nothing extra per film. The
-narrator's voice and some of the music came from ElevenLabs, for about $12 to $19 of credits.
+narrator's voice and some of the music came from ElevenLabs, for about $20 of credits.
 
 ## What it adds up to
 

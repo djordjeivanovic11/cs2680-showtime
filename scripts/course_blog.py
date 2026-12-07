@@ -34,10 +34,7 @@ toc: true
 draft: false
 ---
 
-*CS2680 final project, product track. Code, data and every number's source:
-[github.com/djordjeivanovic11/cs2680-showtime]({gh}).*
-
-'''.format(gh=GH)
+'''
 
 
 def renumber(text):

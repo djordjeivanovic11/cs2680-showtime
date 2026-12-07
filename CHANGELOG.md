@@ -5,6 +5,9 @@
 - Repository: contributing guide, security policy, code of conduct, issue and pull-request templates, CI that runs
   the plugin tests and re-runs the analysis, a marketplace at the repository root so the plugin installs straight
   from GitHub, a plugin icon, and a citation file.
+- Write-up revised for clarity (7 December): links to the repository and the plugin at the top, a plainer opening
+  on how frames and the cache work, each point said once, clearer tables, and a birthday poster drawn by the same
+  renderer (Figure 2, names and address changed). `scripts/course_blog.py` regenerates the course-blog copy.
 
 ## 0.2.0 (2026-12-06), the CS2680 final release
 

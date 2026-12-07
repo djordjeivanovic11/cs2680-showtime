@@ -8,6 +8,12 @@ authors: "Djordje Ivanovic"
 date: 2026-12-08
 ---
 
+**Repository, with the plugin, the data and every experiment:**
+[github.com/djordjeivanovic11/cs2680-showtime](https://github.com/djordjeivanovic11/cs2680-showtime). The plugin
+itself is in [`pixel-studio/`](https://github.com/djordjeivanovic11/cs2680-showtime/tree/main/pixel-studio); install
+it in Claude Code with `/plugin marketplace add djordjeivanovic11/cs2680-showtime`, then
+`/plugin install pixel-studio@showtime`. The films are at [whyarcade.com](https://whyarcade.com).
+
 <img src="figures/fig00_shrimp_frame.png" alt="A finished frame from the pistol-shrimp film: a lit pixel-art shrimp beside a glowing bubble, with the live number 1,170 in the top corner and the label 'bubble'." width="300">
 
 *One frame from the pistol-shrimp film ("why is this shrimp hotter than lava?"), 31 seconds in. The number in the

@@ -44,12 +44,11 @@ three setups. Only what Claude Code had to work with changed:
 I also gave the same question to three online video tools: Fliki, Pictory and HeyGen. In short:
 
 - **Only the plugin makes the whole film**: narration, music, the brand design and sourced numbers. None of the online
-  tools made the film I asked for, and their pictures are far worse. Two only imitate the pixel look with flat 8-bit
-  sprites (HeyGen, Pictory), the third drops it for a smooth cartoon (Fliki), and HeyGen's film changes style from
-  shot to shot. The two films I could download were 36 and 40 seconds long, at 720x1280, with a watermark.
+  tools made the film I asked for, and their pictures are far worse: flat 8-bit sprites or a smooth cartoon instead of
+  lit pixel art, in short, low-resolution, watermarked videos (Table 4).
 - **On the pictures, I think the plugin's films are the best by a distance**: brighter, more 3D, better looking and
-  more engaging. Ten friends agreed when I showed them the films side by side at a birthday gathering on 6 December,
-  the same evening I gave a poster made with the plugin as a birthday present. The long prompt comes closest, because it copies the plugin's method, and its frames
+  more engaging. Ten friends agreed when I showed them the films side by side at a birthday gathering on 6 December.
+  The long prompt comes closest, because it copies the plugin's method, and its frames
   are nearly as good. To me its films are still less entertaining: slower, less snappy, with less texture and colour
   in each frame. I think the gap comes from what a prompt can't carry: the plugin's skills for holding attention, for
   timing the picture against the words and sound, and for on-screen words that sound human. In a full film the plugin
@@ -78,8 +77,7 @@ two evenings, and it is the present the ten friends saw that evening (Figure 2).
 dunks a basketball and the other arches backwards over a high-jump bar above a running track covered in statistics
 formulas, with friends cheering from a picnic table and a porch.](figures/fig24_gift_poster.png)
 
-*Figure 2. A birthday present drawn by the same renderer, in about two hours of work over two evenings. The names
-and address on it are changed for this post.*
+*Figure 2. A birthday present drawn by the same renderer. The names and address on it are changed for this post.*
 
 ## 1. The problem and the gap
 
@@ -245,9 +243,8 @@ Finally the canvas is scaled up exactly three times to 1080x1920, each pixel bec
 the live number and the brand mark (a question mark whose dot is a vermilion square) are drawn on top at full
 resolution as vector type, so the word "bubble" on screen is sharp while the shrimp behind it is pixel art.
 
-The brand layer also darkens the bottom of every frame. Instagram, TikTok and YouTube print the caption, account
-name and sound title over the bottom of a vertical video. The plugin puts a dark band there so their white text stays
-readable, and keeps the film's own words above it. This band matters in the results.
+The brand layer also draws the dark band described at the top of this post along the bottom of every frame, under
+the platforms' text, and keeps the film's own words above it.
 
 ![How one frame is made, in seven stages: depth, surface normals, flat colour, light in three shades, shine fog
 and outline, rays bloom and grade, then the 3x upscale with vector text.](figures/fig02_one_frame.png)
@@ -275,7 +272,7 @@ to "inside the bubble"; the outlined frame is the one taken apart above.*
 I ran three evaluations, each for a different question (Table 2). The picture test is the main one, because it
 checks what a film plugin is for: does Claude Code make a better film with it than without it?
 
-Some costs below are given "at API prices". Claude Code ran on my flat monthly plan, so those figures are what the
+Some costs below are given "at API prices". Claude Code ran on my flat $100 a month plan, so those figures are what the
 same usage would cost at Anthropic's list prices for the API, not what I paid.
 
 | | Picture test | Script test | The 107 films |
@@ -292,9 +289,8 @@ same usage would cost at Anthropic's list prices for the API, not what I paid.
 
 I gave the same model (Claude Opus 5.5, on its high reasoning setting) the same task in three setups. The task: a
 vertical film of about 60 seconds, 1080x1920 at 60 fps, "pixel art that feels 3D", drawn entirely in code, with one
-sourced number on screen. I asked for the picture only, with no voice or music, so the setups compete on the picture.
-Every session had the same tools, a $30 cap and 150 minutes. None had API keys, so no session could generate voice
-or music.
+sourced number on screen. I asked for the picture only, with no voice or music, so the setups compete on the picture;
+no session had the API keys to make sound anyway. Every session had the same tools, a $30 cap and 150 minutes.
 
 - **Plugin**: a project made by the plugin's setup command, with the plugin loaded.
 - **Long prompt**: an empty folder, and the task plus a 691-word prompt that writes out the plugin's method (the
@@ -344,9 +340,8 @@ in Section 1.
 
 ## 4. Results
 
-**At a glance.** The picture test compares pictures only, since only the plugin was able to add voice and music. The
-whole film, with narration, music and sources, is shown by the 107 films and by the comparison with the online tools
-(Table 4).
+**At a glance.** No setup could add voice or music in the picture test, so it compares pictures only. The whole film,
+with narration, music and sources, is shown by the 107 films and by the comparison with the online tools (Table 4).
 
 ### Which setup made the best films?
 
@@ -358,7 +353,7 @@ way through). Read across a row to follow one film, and down a column to compare
 the film.](figures/fig21_compare_boomerang.png)
 
 *Figure 8. Why does a boomerang come back? Rows: plugin, long prompt, short prompt. Look at the light and depth on the
-boomerang, and at the plugin's dark band at the bottom, which the platforms' captions cover.*
+boomerang, and at the plugin's dark band at the bottom.*
 
 ![The spider question: three rows (plugin, long prompt, short prompt), four stills each.](figures/fig21_compare_spider.png)
 
@@ -408,8 +403,7 @@ judgement.
 
 **Side by side, one design choice decided it.** As rendered, the judge ranked the plugin's films last in 10 of 12
 judgements and first in none. Its reason every time was the dark band at the bottom of the frame (Figure 11, third
-panel). On a phone that band sits under the platform's text; on a contact sheet it looks like a broken frame. So I
-cut the bottom 360 pixels from every film in all three setups, roughly what a viewer sees once the platform's text
+panel). So I cut the bottom 360 pixels from every film in all three setups, roughly what a viewer sees once the platform's text
 covers it, and asked again. Now the plugin's films came first in 6 of 12 judgements, with the best mean rank (1.58,
 against 2.17 and 2.25). Both rankings were added after the main measures and rest on 12 judgements per setup, so I
 treat them as exploratory.
@@ -427,9 +421,8 @@ film (the question mark with its square, and a live counter in the corner). The 
 that's expected. The long prompt is the plugin's method written out, 691 words I could only write because I had built
 the plugin. Someone without it would have to work out how to describe that look themselves, so the long prompt is the
 best case for going without the plugin, not the usual one. The short-prompt films, from the task alone, look much
-worse to me: flatter light, blockier shapes and captions that break. Ten friends agreed. At a birthday gathering on
-6 December they watched the three setups' films side by side, on a page that named each setup and played the plugin's film first,
-and all ten picked the plugin's.
+worse to me: flatter light, blockier shapes and captions that break. Ten friends agreed: all ten picked the plugin's
+films, watching them side by side on a page that named each setup and played the plugin's film first.
 
 The judge's notes, read across all 18 films, show what each setup gets wrong (Figure 11):
 
@@ -478,8 +471,7 @@ stills: `eval/video/tools/`.*
 
 The gap is this wide because the plugin draws every shape in code, as distance functions lit by its own renderer
 (Section 2). So the same lit boomerang can appear in every shot, from any angle and at full resolution, and the
-number on screen has a ledger behind it. The tools' films show what they lack: the boomerang changes style between
-shots or gives way to a plane, the 3D look is missing or flat, and none puts a source next to its number.
+number on screen has a ledger behind it.
 
 The model judge scored the plugin's film at or above every tool on every item. It also ranked all six boomerang films
 side by side (the three tools and the three Claude Code films), in two orders, as rendered and with the bottom band
@@ -488,10 +480,9 @@ the 12: ahead of Fliki every time, which the judge put last in every judgement. 
 Code film first. Across all three questions, though, the short prompt averaged a worse rank than the long prompt as
 rendered, and than the plugin with the band cut (Table 3).
 
-Watching all six in motion, I think the plugin's film is the best by a distance: brighter, more 3D, better looking and
-more engaging, with the same designed type and live counter as every film on the channel. The model saw only stills.
-It called the plugin's look "smooth 3D with light dithering", and it read one still, taken while the distance counter
-was still climbing (237 m), as a mismatch with the 238 m record. I would post none of the three tools' films.
+Watching all six in motion, I would post none of the three tools' films. The judge saw only stills, which hid some of
+the plugin's strengths: it called its look "smooth 3D with light dithering", and it read one still, taken while the
+distance counter was still climbing (237 m), as a mismatch with the 238 m record.
 
 ### The plugin doesn't change the facts
 
@@ -515,7 +506,7 @@ without the plugin, and what the plugin changes is the film.
 
 The median film needed $0.28 of inputs that cost money per film: the narrator's voice ($0.07, logged) and the
 computer time to render it ($0.20, estimated at cloud rates). With music generated by ElevenLabs it came to about
-$0.45. Claude Code ran on my $100 a month plan, a flat fee whatever the number of films. Across the 107 films the
+$0.45. Across the 107 films the
 middle half cost $0.26 to $0.46, and the most expensive $1.25. Figure 13 compares the routes.
 
 ![Cost of one 60-second video by route, on a log scale.](figures/fig05_cost_per_video.png)
@@ -573,9 +564,8 @@ almost all of it drawing frames. Films that reused cached frames took a median 2
 - **Model grading.** The script test was planned as 54 runs graded by people; it became 90 runs graded by a model. Its
   answer keys were drafted by a model after the runs began (hashed before any grading), and the grader is from the
   same family as the writers.
-- **The online tools ran once, on free plans.** One question, one run each, on free plans (watermarks, length limits,
-  and 720x1280 exports where there was an export at all). HeyGen made 36 seconds after its free limit stopped a
-  60-second run. Paid plans might do better. Hand animation and AI video models are compared by published prices.
+- **The online tools ran once, on free plans.** One question, one run each, on free plans with their watermarks, length
+  limits and lower resolution. Paid plans might do better. Hand animation and AI video models are compared by published prices.
 - **One machine.** The same-frame test ran on one machine and one Node version. Costs and times miss the sessions on
   the cloud render machines.
 
@@ -660,9 +650,8 @@ a semester.
 - **It made a mistake in the experiment.** The plain-Claude setup was supposed to run with nothing of mine loaded,
   using Claude Code's "safe mode". In the first trial run, safe mode still loaded one of my plugins. A check at the
   start of each run caught it, and I threw that run away and re-ran it with every plugin switched off.
-- **A model judge misread a design choice.** The side-by-side judge treated the dark band at the bottom of the plugin's
-  frames as a broken frame, when it is there on purpose for the platforms' captions. Its written notes gave this away,
-  and re-ranking the films with the band cut off tested it.
+- **A model judge misread a design choice.** The side-by-side judge took the plugin's bottom band for a broken frame. Its
+  written notes gave this away, and re-ranking the films with the band cut off tested it.
 
 **What it cost.** All of this was done on my $100 a month Claude Code plan, with nothing extra per film. The
 narrator's voice and some of the music came from ElevenLabs, for about $20 of credits.
